@@ -5,7 +5,7 @@
 <h3>Что люди сделали с Claude Opus 5.6 — открывай и играй</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/работы-13-6b4eff)](#-игры)
+[![Works](https://img.shields.io/badge/работы-15-6b4eff)](#-игры)
 [![Demos](https://img.shields.io/badge/видеодемо-7-ff7a59)](#-видеодемо)
 [![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--11--26-2ea44f)](#-как-помочь)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,13 +16,13 @@
 
 </div>
 
-13 работ онлайн и 7 видеодемо на Claude Opus 5.6, все ссылки проверены 2026-11-26. Обновляется каждый день; ⭐ помогает.
+15 работ онлайн и 7 видеодемо на Claude Opus 5.6, все ссылки проверены 2026-11-26. Обновляется каждый день; ⭐ помогает.
 
 > ⚠️ Claude Opus 5.6 официально ещё не анонсирована. С 2026-11-24 часть пользователей Claude сообщает, что их направляют на неё в скрытом тесте. Каждую запись к Opus 5.6 относит сам автор; мы проверяем, что ссылка работает, а не какая модель за ней стояла.
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 0 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 4 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 2 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 7 · [📺 Видеодемо](#-видеодемо) 7 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 0 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 5 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 3 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 7 · [📺 Видеодемо](#-видеодемо) 7 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/001.gif" width="100%" alt="Интеллектуальный взрыв — презентация из одного промпта"></a><br>
 <b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">Интеллектуальный взрыв — презентация из одного промпта</a></b><br>
-<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.9k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Пост</a></sub><br>
 <sub>Презентация о будущем ИИ и интеллектуальном взрыве, сделанная по одному промпту; графику, анимацию и переходы модель выбрала сама. Промпт — в ответе автора. Грузится медленно, лучше смотреть с компьютера.</sub>
 </td>
 <td width="33%" valign="top">
@@ -58,13 +58,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide — «Danny Boy» в исполнении кода"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide — «Danny Boy» в исполнении кода</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 947 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
 <sub>«Danny Boy» поёт голос, написанный на чистом Python, картинка тоже нарисована кодом. Без TTS, сэмплов и библиотек, один HTML-файл; промпт в репозитории.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON! — 106-секундный фанфильм по One Piece"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON! — 106-секундный фанфильм по One Piece</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 915 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Видео</a></sub><br>
 <sub>Фанфильм, нарисованный, озвученный и спетый целиком кодом. (В посте по ошибке написано One Punch Man, автор исправил это в ответе.)</sub>
 </td>
 </tr>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/001.gif" width="100%" alt="Интеллектуальный взрыв — презентация из одного промпта"></a><br>
 <b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">Интеллектуальный взрыв — презентация из одного промпта</a></b><br>
-<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.9k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Пост</a></sub><br>
 <sub>Презентация о будущем ИИ и интеллектуальном взрыве, сделанная по одному промпту; графику, анимацию и переходы модель выбрала сама. Промпт — в ответе автора. Грузится медленно, лучше смотреть с компьютера.</sub>
 </td>
 <td width="33%" valign="top">
@@ -118,21 +118,30 @@
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="Пеликан на велосипеде"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">Пеликан на велосипеде</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 696 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Видео</a></sub><br>
 <sub>Классический тест «пеликан на велосипеде» в виде анимированной 3D-сцены.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="assets/gifs/011.gif" width="100%" alt="Уютный луг от первого лица"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Уютный луг от первого лица</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 477 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Видео</a></sub><br>
 <sub>Небольшой мир-луг, по которому можно гулять от первого лица. Автор говорит, что это самый чистый результат, который он видел у моделей.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="assets/gifs/023.gif" width="100%" alt="3D-симулятор экскаватора"></a><br>
+<b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D-симулятор экскаватора</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 232 · <a href="https://x.com/lucian__03/status/2125410894939111807">▶ Видео</a></sub><br>
+<sub>Симулятор экскаватора на three.js в одном HTML-файле, сделанный с одного раза без внешних моделей и текстур; свет, тени и металл почти как в жизни. Для сравнения есть версия Opus 5.5 по тому же промпту.</sub><br>
+<sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
+</td>
+</tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 4 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 5 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -143,13 +152,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/001.gif" width="100%" alt="Интеллектуальный взрыв — презентация из одного промпта"></a><br>
 <b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">Интеллектуальный взрыв — презентация из одного промпта</a></b><br>
-<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.9k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Пост</a></sub><br>
 <sub>Презентация о будущем ИИ и интеллектуальном взрыве, сделанная по одному промпту; графику, анимацию и переходы модель выбрала сама. Промпт — в ответе автора. Грузится медленно, лучше смотреть с компьютера.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ru.md">Смотреть все 2 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ru.md">Смотреть все 3 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -172,7 +181,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide — «Danny Boy» в исполнении кода"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide — «Danny Boy» в исполнении кода</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 947 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
 <sub>«Danny Boy» поёт голос, написанный на чистом Python, картинка тоже нарисована кодом. Без TTS, сэмплов и библиотек, один HTML-файл; промпт в репозитории.</sub>
 </td>
 </tr>
@@ -180,19 +189,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON! — 106-секундный фанфильм по One Piece"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON! — 106-секундный фанфильм по One Piece</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 915 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Видео</a></sub><br>
 <sub>Фанфильм, нарисованный, озвученный и спетый целиком кодом. (В посте по ошибке написано One Punch Man, автор исправил это в ответе.)</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="assets/gifs/007.gif" width="100%" alt="Opus Creates — фильм одним кадром на собственном WebGPU-рендерере"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates — фильм одним кадром на собственном WebGPU-рендерере</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 835 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Видео</a></sub><br>
 <sub>Два часа работы: модель с нуля написала свой WebGPU-рендерер — без three.js, библиотек и ассетов. Волна застывает собором, осколки становятся птицами, а в конце появляется «I'm Opus. What should we make?». Промпт и результаты — в папке.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="assets/gifs/006.gif" width="100%" alt="Go Satori — 118-секундное фан-аниме по Dragon Ball"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori — 118-секундное фан-аниме по Dragon Ball</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 655 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Видео</a></sub><br>
 <sub>Автор называет модель «Opus Next». Картинка нарисована на Python, музыка и пение синтезированы на JavaScript без зависимостей; промпт в репозитории.</sub>
 </td>
 </tr>
@@ -200,7 +209,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="assets/gifs/008.gif" width="100%" alt="The City Stands Up — город встаёт"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up — город встаёт</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 270 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Видео</a></sub><br>
 <sub>С первой попытки, без правок: город поднимается 600-метровым роботом и сражается с морским титаном. 66-секундный 3D-фильм и играбельный бой в одном HTML-файле на three.js; промпт и код в репозитории.</sub>
 </td>
 </tr>
@@ -247,17 +256,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="assets/gifs/019.gif" width="100%" alt="Мир внутри часов"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125285225769164985">Мир внутри часов</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 342 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Видео</a></sub><br>
+<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="assets/gifs/020.gif" width="100%" alt="What is Your Story? — концептуальный ролик запуска"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? — концептуальный ролик запуска</a></b><br>
+<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 352 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="assets/gifs/020.gif" width="100%" alt="What is Your Story? — концептуальный ролик запуска"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? — концептуальный ролик запуска</a></b><br>
-<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 333 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Видео</a></sub><br>
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="assets/gifs/019.gif" width="100%" alt="Мир внутри часов"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125285225769164985">Мир внутри часов</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 343 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -281,5 +290,5 @@
 
 ## 📰 Новости
 
-- **2026-11-26**: +13 работ и +7 видеодемо.
+- **2026-11-26**: +15 работ и +7 видеодемо.
 - **2026-11-26**: Первая версия — 57 работ + 61 видеодемо, у каждой GIF-превью.

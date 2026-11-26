@@ -41,17 +41,17 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="Un monde dans une montre"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125285225769164985">Un monde dans une montre</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 342 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Vidéo</a></sub><br>
+<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story? : un film de lancement conceptuel"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? : un film de lancement conceptuel</a></b><br>
+<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 352 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story? : un film de lancement conceptuel"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? : un film de lancement conceptuel</a></b><br>
-<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 333 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Vidéo</a></sub><br>
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="Un monde dans une montre"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125285225769164985">Un monde dans une montre</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 343 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>

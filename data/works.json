@@ -11,7 +11,7 @@
   "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
   "extra_links": [],
   "post": "https://x.com/fluxxrider/status/2125622238481371372",
-  "likes": 29322,
+  "likes": 29854,
   "preview": "assets/gifs/001.gif",
   "videos": []
  },
@@ -27,7 +27,7 @@
   "url": "https://github.com/ChetasLua/the-tea-ride",
   "extra_links": [],
   "post": "https://x.com/chetaslua/status/2125253343480275008",
-  "likes": 5471,
+  "likes": 5489,
   "preview": "assets/gifs/002.gif",
   "videos": [
    {
@@ -48,7 +48,7 @@
   "url": "https://github.com/ChetasLua/noroi-iwai",
   "extra_links": [],
   "post": "https://x.com/chetaslua/status/2125331978891461023",
-  "likes": 4298,
+  "likes": 4309,
   "preview": "assets/gifs/003.gif",
   "videos": [
    {
@@ -69,7 +69,7 @@
   "url": "https://github.com/ChetasLua/bide",
   "extra_links": [],
   "post": "https://x.com/chetaslua/status/2125288009990103316",
-  "likes": 945,
+  "likes": 947,
   "preview": "assets/gifs/004.gif",
   "videos": [
    {
@@ -90,7 +90,7 @@
   "url": "https://github.com/ChetasLua/don-film",
   "extra_links": [],
   "post": "https://x.com/chetaslua/status/2125590864043082001",
-  "likes": 906,
+  "likes": 915,
   "preview": "assets/gifs/005.gif",
   "videos": [
    {
@@ -111,7 +111,7 @@
   "url": "https://github.com/ChetasLua/go-satori",
   "extra_links": [],
   "post": "https://x.com/chetaslua/status/2125533613907382396",
-  "likes": 652,
+  "likes": 655,
   "preview": "assets/gifs/006.gif",
   "videos": [
    {
@@ -132,7 +132,7 @@
   "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything",
   "extra_links": [],
   "post": "https://x.com/RezAIT00/status/2125766502985224495",
-  "likes": 778,
+  "likes": 835,
   "preview": "assets/gifs/007.gif",
   "videos": [
    {
@@ -153,7 +153,7 @@
   "url": "https://github.com/RezAIT00/the-city-stands-up",
   "extra_links": [],
   "post": "https://x.com/RezAIT00/status/2125584762710466881",
-  "likes": 265,
+  "likes": 270,
   "preview": "assets/gifs/008.gif",
   "videos": [
    {
@@ -176,7 +176,7 @@
    "全部测试 https://tests.jazii.dev/"
   ],
   "post": "https://x.com/notjazii/status/2125249122685129131",
-  "likes": 1576,
+  "likes": 1577,
   "preview": "assets/gifs/009.gif",
   "videos": [
    {
@@ -199,7 +199,7 @@
    "全部测试 https://tests.jazii.dev/"
   ],
   "post": "https://x.com/notjazii/status/2125235869716287677",
-  "likes": 695,
+  "likes": 696,
   "preview": "assets/gifs/010.gif",
   "videos": [
    {
@@ -222,7 +222,7 @@
    "全部测试 https://tests.jazii.dev/"
   ],
   "post": "https://x.com/notjazii/status/2125583440859037877",
-  "likes": 471,
+  "likes": 477,
   "preview": "assets/gifs/011.gif",
   "videos": [
    {
@@ -287,7 +287,7 @@
   "url": null,
   "extra_links": [],
   "post": "https://x.com/chetaslua/status/2125226204764733481",
-  "likes": 3678,
+  "likes": 3680,
   "preview": "assets/gifs/014.gif",
   "videos": [
    {
@@ -308,7 +308,7 @@
   "url": null,
   "extra_links": [],
   "post": "https://x.com/fluxxrider/status/2125639426416202093",
-  "likes": 2480,
+  "likes": 2536,
   "preview": "assets/gifs/015.gif",
   "videos": [
    {
@@ -329,7 +329,7 @@
   "url": null,
   "extra_links": [],
   "post": "https://x.com/LeeLinAI123/status/2125403314221142191",
-  "likes": 2105,
+  "likes": 2117,
   "preview": "assets/gifs/016.gif",
   "videos": [
    {
@@ -392,7 +392,7 @@
   "url": null,
   "extra_links": [],
   "post": "https://x.com/RezAIT00/status/2125285225769164985",
-  "likes": 342,
+  "likes": 343,
   "preview": "assets/gifs/019.gif",
   "videos": [
    {
@@ -413,12 +413,51 @@
   "url": null,
   "extra_links": [],
   "post": "https://x.com/JaydenDavisNC/status/2125695643368947902",
-  "likes": 333,
+  "likes": 352,
   "preview": "assets/gifs/020.gif",
   "videos": [
    {
     "url": "https://video.twimg.com/amplify_video/2125695128283000832/vid/avc1/1920x1080/RXyFNnjcR6ZW6r-_.mp4?tag=29",
     "duration_s": 51.333
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "section": "网页与工具",
+  "title": "Opus 5.6, in tiles",
+  "title_zh": "Opus 5.6, in tiles 瓷砖拼成的 Opus 互动页",
+  "description": "A one-shot fan page about Anthropic and Opus told in tiles (tokens): lay down a word of your own, watch it think, and switch effort levels.",
+  "description_zh": "一次生成的 Opus 5.6 粉丝互动页：用一块块瓷砖（token）讲 Anthropic 和 Opus，能输入自己的词、看它「思考」、切换推理档位",
+  "added": "2026-11-26",
+  "author": "fluxxrider",
+  "url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/fluxxrider/status/2125189502700597647",
+  "likes": 25,
+  "preview": "assets/gifs/022.gif",
+  "videos": []
+ },
+ {
+  "id": 23,
+  "section": "3D 场景",
+  "title": "3D excavator simulator",
+  "title_zh": "3D 挖掘机模拟器",
+  "description": "A three.js excavator simulator in one HTML file, one shot with no external models or textures; lighting, shadows and metal look close to real. The Opus 5.5 version from the same prompt is linked for comparison.",
+  "description_zh": "不用外部模型和贴图，一个 HTML 文件一次做出的 three.js 3D 挖掘机模拟器，灯光、阴影、金属质感接近实拍；附同一提示词的 Opus 5.5 版对比",
+  "added": "2026-11-26",
+  "author": "lucian__03",
+  "url": "https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1",
+  "extra_links": [
+   "Opus 5.5 版 https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx"
+  ],
+  "post": "https://x.com/lucian__03/status/2125410894939111807",
+  "likes": 232,
+  "preview": "assets/gifs/023.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125318296396599296/vid/avc1/3840x1850/KruLbFeM1AWwpUtG.mp4?tag=29",
+    "duration_s": 20.6
    }
   ]
  }

@@ -41,17 +41,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="表盘里的微观世界：50 分钟生成的无限循环 three.js 场景，无外部素材"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125285225769164985">表盘里的微观世界：50 分钟生成的无限循环 three.js 场景，无外部素材</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 342 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ 视频</a></sub><br>
+<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="《What is Your Story?》：用 Opus 5.6 做的一支「Claude Fable 5.5 发布」概念片"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">《What is Your Story?》：用 Opus 5.6 做的一支「Claude Fable 5.5 发布」概念片</a></b><br>
+<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 352 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="《What is Your Story?》：用 Opus 5.6 做的一支「Claude Fable 5.5 发布」概念片"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">《What is Your Story?》：用 Opus 5.6 做的一支「Claude Fable 5.5 发布」概念片</a></b><br>
-<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 333 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 视频</a></sub><br>
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="表盘里的微观世界：50 分钟生成的无限循环 three.js 场景，无外部素材"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125285225769164985">表盘里的微观世界：50 分钟生成的无限循环 three.js 场景，无外部素材</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 343 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ 视频</a></sub><br>
 
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 4개
+# 🌍 3D 월드와 장면 · 전체 5개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -16,19 +16,26 @@
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="자전거 타는 펠리컨"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">자전거 타는 펠리컨</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 696 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 영상</a></sub><br>
 <sub>고전적인 「자전거 타는 펠리컨」 테스트를 3D 애니메이션 장면으로 만들었습니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="1인칭 아늑한 초원"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">1인칭 아늑한 초원</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 477 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 영상</a></sub><br>
 <sub>1인칭으로 걸어 다닐 수 있는 작은 초원 세계. 제작자는 어떤 모델에서 본 것보다 깔끔한 결과물이라고 말합니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D 굴삭기 시뮬레이터"></a><br>
+<b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D 굴삭기 시뮬레이터</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 232 · <a href="https://x.com/lucian__03/status/2125410894939111807">▶ 영상</a></sub><br>
+<sub>외부 모델이나 텍스처 없이 HTML 파일 하나로 한 번에 만든 three.js 굴삭기 시뮬레이터. 조명, 그림자, 금속 질감이 실사에 가깝고, 같은 프롬프트의 Opus 5.5 버전도 비교용으로 있습니다.</sub><br>
+<sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D 스켈레톤 시계"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D 스켈레톤 시계</a></b><br>

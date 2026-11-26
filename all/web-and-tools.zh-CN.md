@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 2 个
+# 🧰 网页与工具 · 全部 3 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="../assets/gifs/001.gif" width="100%" alt="智能爆炸 · 一条提示词做的演示文稿"></a><br>
 <b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">智能爆炸 · 一条提示词做的演示文稿</a></b><br>
-<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.9k · <a href="https://x.com/fluxxrider/status/2125622238481371372">原帖</a></sub><br>
 <sub>一条提示词一次做成的「AI 未来与智能爆炸」演示文稿，动效、图形、转场全由它自己决定；提示词在作者自己的跟帖里。加载慢，建议用电脑看</sub>
 </td>
 <td width="33%" valign="top">
@@ -18,6 +18,12 @@
 <sub>🆕 · <a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 28 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 视频</a></sub><br>
 <sub>57 分钟做出的 Chrome 插件：边打字边标出错误，能在 Gmail、Notion、LinkedIn 里用，整个 100KB 纯 JavaScript</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles 瓷砖拼成的 Opus 互动页"></a><br>
+<b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles 瓷砖拼成的 Opus 互动页</a></b><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 25 · <a href="https://x.com/fluxxrider/status/2125189502700597647">原帖</a></sub><br>
+<sub>一次生成的 Opus 5.6 粉丝互动页：用一块块瓷砖（token）讲 Anthropic 和 Opus，能输入自己的词、看它「思考」、切换推理档位</sub>
 </td>
 </tr>
 </table>

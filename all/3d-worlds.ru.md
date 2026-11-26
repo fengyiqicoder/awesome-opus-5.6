@@ -1,4 +1,4 @@
-# 🌍 3D-миры и сцены · все 4
+# 🌍 3D-миры и сцены · все 5
 
 [← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
 
@@ -16,19 +16,26 @@
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="Пеликан на велосипеде"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">Пеликан на велосипеде</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 696 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Видео</a></sub><br>
 <sub>Классический тест «пеликан на велосипеде» в виде анимированной 3D-сцены.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Уютный луг от первого лица"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Уютный луг от первого лица</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 477 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Видео</a></sub><br>
 <sub>Небольшой мир-луг, по которому можно гулять от первого лица. Автор говорит, что это самый чистый результат, который он видел у моделей.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D-симулятор экскаватора"></a><br>
+<b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D-симулятор экскаватора</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 232 · <a href="https://x.com/lucian__03/status/2125410894939111807">▶ Видео</a></sub><br>
+<sub>Симулятор экскаватора на three.js в одном HTML-файле, сделанный с одного раза без внешних моделей и текстур; свет, тени и металл почти как в жизни. Для сравнения есть версия Opus 5.5 по тому же промпту.</sub><br>
+<sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D-часы-скелетон"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D-часы-скелетон</a></b><br>

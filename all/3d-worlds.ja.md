@@ -1,4 +1,4 @@
-# 🌍 3D ワールドとシーン · 全 4 件
+# 🌍 3D ワールドとシーン · 全 5 件
 
 [← メインリストに戻る](../README.ja.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · **日本語** · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -16,19 +16,26 @@
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="自転車に乗るペリカン"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">自転車に乗るペリカン</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 696 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
 <sub>定番の「自転車に乗るペリカン」テストを 3D アニメーションのシーンにしたもの。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="一人称で歩ける草原"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">一人称で歩ける草原</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 477 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 動画</a></sub><br>
 <sub>一人称で歩き回れる小さな草原の世界。作者はどのモデルの出力よりもきれいだと言っています。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D ショベルカー シミュレーター"></a><br>
+<b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D ショベルカー シミュレーター</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 232 · <a href="https://x.com/lucian__03/status/2125410894939111807">▶ 動画</a></sub><br>
+<sub>外部モデルやテクスチャなしで HTML 1 ファイルに一発で作った three.js のショベルカーシミュレーター。照明・影・金属感は実写に近く、同じプロンプトの Opus 5.5 版も比較用に付いています。</sub><br>
+<sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D スケルトン腕時計"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D スケルトン腕時計</a></b><br>

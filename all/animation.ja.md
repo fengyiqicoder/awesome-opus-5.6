@@ -21,7 +21,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide：コードが歌う「Danny Boy」"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide：コードが歌う「Danny Boy」</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 947 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 動画</a></sub><br>
 <sub>素の Python で書いた歌声が「Danny Boy」を歌い、映像もコードで手描き。TTS・サンプル・ライブラリなし、HTML 1 ファイル。プロンプトはリポジトリにあります。</sub>
 </td>
 </tr>
@@ -29,19 +29,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!：106 秒の『ONE PIECE』ファンアニメ"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!：106 秒の『ONE PIECE』ファンアニメ</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 915 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 動画</a></sub><br>
 <sub>作画・音楽・歌唱をすべてコードで作ったファンアニメ（元投稿はワンパンマンと誤記、作者が返信で訂正）。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates：自作 WebGPU レンダラーのワンカット映像"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates：自作 WebGPU レンダラーのワンカット映像</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 835 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 動画</a></sub><br>
 <sub>2 時間かけて WebGPU レンダラーをゼロから自作。three.js もライブラリも素材も使わず、大波が大聖堂に固まり、破片が鳥になり、最後に「I'm Opus. What should we make?」と表示されます。フォルダにプロンプトと生成物があります。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori：118 秒の『ドラゴンボール』ファンアニメ"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori：118 秒の『ドラゴンボール』ファンアニメ</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 655 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 動画</a></sub><br>
 <sub>作者はモデルを「Opus Next」と呼んでいます。映像は Python、音楽と歌は依存なしの JavaScript で合成。プロンプトはリポジトリにあります。</sub>
 </td>
 </tr>
@@ -49,7 +49,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up：街が立ち上がる"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up：街が立ち上がる</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 270 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 動画</a></sub><br>
 <sub>修正なしの一発生成。街が 600 m のロボットとして立ち上がり、海の巨獣と戦います。66 秒の 3D 映像と遊べる格闘ゲームが three.js の HTML 1 ファイルに。プロンプトとソースはリポジトリに。</sub>
 </td>
 </tr>

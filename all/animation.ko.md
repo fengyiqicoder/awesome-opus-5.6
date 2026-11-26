@@ -21,7 +21,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide: 코드가 부르는 「Danny Boy」"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide: 코드가 부르는 「Danny Boy」</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 947 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 영상</a></sub><br>
 <sub>순수 Python으로 쓴 목소리가 「Danny Boy」를 부르고, 그림도 코드로 그렸습니다. TTS, 샘플, 라이브러리 없이 HTML 파일 하나이며 저장소에 프롬프트가 있습니다.</sub>
 </td>
 </tr>
@@ -29,19 +29,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!: 106초 「원피스」 팬 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 915 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
 <sub>그림, 음악, 노래를 모두 코드로 만든 팬 애니메이션입니다(원본 게시물에 원펀맨으로 잘못 적었고 제작자가 답글로 정정했습니다).</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates: 직접 만든 WebGPU 렌더러의 원테이크 영상"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates: 직접 만든 WebGPU 렌더러의 원테이크 영상</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 835 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 영상</a></sub><br>
 <sub>2시간 동안 WebGPU 렌더러를 처음부터 직접 작성했습니다. three.js, 라이브러리, 에셋 없이 거대한 파도가 대성당으로 굳고 파편이 새가 되며, 마지막에 「I'm Opus. What should we make?」가 나옵니다. 폴더에 프롬프트와 결과물이 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori: 118초 「드래곤볼」 팬 애니메이션"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori: 118초 「드래곤볼」 팬 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 655 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 영상</a></sub><br>
 <sub>제작자는 이 모델을 「Opus Next」라고 부릅니다. 화면은 Python으로 그리고 음악과 노래는 의존성 없는 JavaScript로 합성했으며, 저장소에 프롬프트가 있습니다.</sub>
 </td>
 </tr>
@@ -49,7 +49,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up: 일어서는 도시"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up: 일어서는 도시</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 270 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 영상</a></sub><br>
 <sub>수정 없이 한 번에 생성: 도시가 600m 로봇으로 일어나 바다 거인과 싸웁니다. 66초 3D 영상과 플레이 가능한 격투가 three.js HTML 파일 하나에 들어 있고, 프롬프트와 소스는 저장소에 있습니다.</sub>
 </td>
 </tr>

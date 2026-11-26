@@ -21,7 +21,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide: «Danny Boy» cantada por código"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide: «Danny Boy» cantada por código</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 947 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
 <sub>«Danny Boy» cantada por una voz escrita en Python puro y dibujada a mano con código. Sin TTS, sin muestras, sin librerías, un solo HTML; el prompt está en el repo.</sub>
 </td>
 </tr>
@@ -29,19 +29,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!: fan film de One Piece de 106 segundos"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!: fan film de One Piece de 106 segundos</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 915 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Video</a></sub><br>
 <sub>Un fan film dibujado, musicalizado y cantado solo con código. (El post dice One Punch Man por error; el autor lo corrigió en una respuesta.)</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates: un plano secuencia con su propio renderizador WebGPU"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates: un plano secuencia con su propio renderizador WebGPU</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 835 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Video</a></sub><br>
 <sub>Dos horas de trabajo: escribió desde cero su propio renderizador WebGPU, sin three.js, librerías ni recursos. Una ola se congela en catedral, los fragmentos se vuelven pájaros y termina con «I'm Opus. What should we make?». El prompt y los resultados están en la carpeta.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori: anime fan de Dragon Ball de 118 segundos"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori: anime fan de Dragon Ball de 118 segundos</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 655 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Video</a></sub><br>
 <sub>El autor llama al modelo «Opus Next». Imagen dibujada en Python, música y canto sintetizados en JavaScript sin dependencias; el prompt está en el repo.</sub>
 </td>
 </tr>
@@ -49,7 +49,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up: la ciudad se levanta"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up: la ciudad se levanta</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 270 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
 <sub>De una sola vez, sin correcciones: una ciudad se levanta como un robot de 600 m y pelea contra un titán marino. Un corto 3D de 66 segundos más una pelea jugable en un HTML de three.js; prompt y código en el repo.</sub>
 </td>
 </tr>

@@ -41,17 +41,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="腕時計の中の世界"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125285225769164985">腕時計の中の世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 342 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ 動画</a></sub><br>
+<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story?：コンセプトのローンチ映像"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?：コンセプトのローンチ映像</a></b><br>
+<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 352 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story?：コンセプトのローンチ映像"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?：コンセプトのローンチ映像</a></b><br>
-<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 333 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 動画</a></sub><br>
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="腕時計の中の世界"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125285225769164985">腕時計の中の世界</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 343 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ 動画</a></sub><br>
 
 </td>
 </tr>
