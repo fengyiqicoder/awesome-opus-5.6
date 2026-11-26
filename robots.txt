@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://opuslist.000ooo.ooo/sitemap.xml

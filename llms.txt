@@ -1,0 +1,50 @@
+# Opus List
+
+> A hand-checked index of 15 live works and 7 video demos that 9 creators built with Claude Opus 5.6 (the next Opus model from Anthropic, in stealth testing since 2026-11-24 and not yet officially announced; the model name is the claim of each creator): browser games, 3D worlds, web tools and code-driven films. Every link is opened before it is added; updated every 12 hours. Last updated 2026-11-26.
+
+Each work has a detail page with the creator, the live link, the original X post, like count and a GIF preview. The site is available in 10 languages (/zh/, /zh-tw/, /ja/, /ko/, /es/, /pt/, /fr/, /de/, /ru/). Source list: https://github.com/fengyiqicoder/awesome-opus-5.6
+
+## Sections
+
+- [3D Worlds & Scenes](https://opuslist.000ooo.ooo/3d-worlds/): 5 entries
+- [Web Pages & Tools](https://opuslist.000ooo.ooo/web-and-tools/): 3 entries
+- [Animation & Film](https://opuslist.000ooo.ooo/animation/): 7 entries
+- [Video Demos](https://opuslist.000ooo.ooo/video-demos/): 7 entries
+
+## Facts
+
+- What is Claude Opus 5.6? Claude Opus 5.6 is an AI model from Anthropic, released on 2026-11-09. Within days people used it to build complete browser games, 3D worlds, tools and code-driven films from prompts. Opus List tracks them: 15 live works and 7 video demos from 9 creators so far.
+- What have people built with Claude Opus 5.6? By section: Games 0, 3D Worlds & Scenes 5, Web Pages & Tools 3, Animation & Film 7, Video Demos 7. The most-liked entry is The Intelligence Explosion — a one-prompt presentation by @fluxxrider, with 29,854 likes on X.
+- How much does it cost to build something with Claude Opus 5.6? It varies a lot. In their own posts, creators report about $30 of API tokens and 1 h 18 min for {go}, a one-prompt rocket game, and an estimated $2,618 for an overnight build of {rome}. Most runs fall between minutes and many hours.
+- Where can I find the prompts behind these works? {c} creators published their own prompts; those cards link straight to them, free. For the other works, Opus List wrote {n} prompts reconstructed from each work's code or video and packaged them as one Claude Skill.
+- How is the list checked and updated? Every link is opened before it is added. The list refreshes every 12 hours with new works and current like counts from X, and anyone can submit a work on GitHub.
+
+## Most-liked works
+
+- [The Intelligence Explosion — a one-prompt presentation](https://opuslist.000ooo.ooo/w/the-intelligence-explosion-a-one-prompt-presentation/): by @fluxxrider, 29,854 likes, Web Pages & Tools. A presentation on the future of AI and the intelligence explosion, made from one prompt; the graphics, motion and transitions were all its own choice. The prompt is in the creator's reply. Slow to load; best on a computer.
+- [The Tea Ride — an 81.6-second film](https://opuslist.000ooo.ooo/w/the-tea-ride-an-81-6-second-film/): by @chetaslua, 5,489 likes, Animation & Film. An 81.6-second film in one HTML file where a single score drives both the synth and the picture. Pure three.js: every mesh, texture and note is code, zero assets.
+- [Noroi Iwai — a 114-second anime short](https://opuslist.000ooo.ooo/w/noroi-iwai-a-114-second-anime-short/): by @chetaslua, 4,309 likes, Animation & Film. A 114-second anime fan film drawn, animated, scored and sung entirely in code: Python for the picture, zero-dependency JavaScript for the sound. The prompt is in the post image.
+- [An anime short in pure code](https://opuslist.000ooo.ooo/w/an-anime-short-in-pure-code/): by @chetaslua, 3,680 likes, Video Demos.
+- [A video about recursive self-improvement](https://opuslist.000ooo.ooo/w/a-video-about-recursive-self-improvement/): by @fluxxrider, 2,536 likes, Video Demos.
+- [Every frame drawn in Python](https://opuslist.000ooo.ooo/w/every-frame-drawn-in-python/): by @LeeLinAI123, 2,117 likes, Video Demos.
+- [Pirate ship at sunset](https://opuslist.000ooo.ooo/w/pirate-ship-at-sunset/): by @notjazii, 1,577 likes, 3D Worlds & Scenes. A fully interactive 3D scene of a pirate ship sailing at sunset, pure code with no external assets.
+- [Bide — Danny Boy, sung by code](https://opuslist.000ooo.ooo/w/bide-danny-boy-sung-by-code/): by @chetaslua, 947 likes, Animation & Film. Danny Boy sung by a voice written in plain Python and drawn by hand in code. No TTS, no samples, no libraries, one HTML file; the prompt is in the repo.
+- [DON! — a 106-second One Piece fan film](https://opuslist.000ooo.ooo/w/don-a-106-second-one-piece-fan-film/): by @chetaslua, 915 likes, Animation & Film. A fan film drawn, scored and sung entirely in code. (The post says One Punch Man by mistake; the creator corrected it in a reply.)
+- [Opus Creates — a one-take film on its own WebGPU renderer](https://opuslist.000ooo.ooo/w/opus-creates-a-one-take-film-on-its/): by @RezAIT00, 835 likes, Animation & Film. Two hours of work: it wrote its own WebGPU renderer from scratch, with no three.js, libraries or assets. A wave freezes into a cathedral, shards become birds, and it ends on "I'm Opus. What should we make?" The prompt and outputs are in the folder.
+- [Pelican riding a bicycle](https://opuslist.000ooo.ooo/w/pelican-riding-a-bicycle/): by @notjazii, 696 likes, 3D Worlds & Scenes. The classic pelican-on-a-bike test, built as an animated 3D scene.
+- [Go Satori — a 118-second Dragon Ball fan anime](https://opuslist.000ooo.ooo/w/go-satori-a-118-second-dragon-ball-fan/): by @chetaslua, 655 likes, Animation & Film. The creator calls the model "Opus Next". Picture drawn in Python, score and singing synthesized in zero-dependency JavaScript; the prompt is in the repo.
+- [A fully interactive 3D scene in 17 minutes](https://opuslist.000ooo.ooo/w/a-fully-interactive-3d-scene-in-17-minutes/): by @pr0mptcat, 619 likes, Video Demos.
+- [Cozy first-person meadow](https://opuslist.000ooo.ooo/w/cozy-first-person-meadow/): by @notjazii, 477 likes, 3D Worlds & Scenes. A small meadow world you can walk through in first person. The creator calls it the cleanest output he has seen from any model.
+- [An FPS in three.js, built in 3 hours](https://opuslist.000ooo.ooo/w/an-fps-in-three-js-built-in-3/): by @RezAIT00, 403 likes, Video Demos.
+- [What is Your Story? — a concept launch film](https://opuslist.000ooo.ooo/w/what-is-your-story-a-concept-launch-film/): by @JaydenDavisNC, 352 likes, Video Demos.
+- [A world inside a watch](https://opuslist.000ooo.ooo/w/a-world-inside-a-watch/): by @RezAIT00, 343 likes, Video Demos.
+- [The City Stands Up](https://opuslist.000ooo.ooo/w/the-city-stands-up/): by @RezAIT00, 270 likes, Animation & Film. One shot, no corrections: a city stands up as a 600 m robot and fights a sea titan. A 66-second 3D film plus a playable fight in one three.js HTML file; prompt and source in the repo.
+- [3D excavator simulator](https://opuslist.000ooo.ooo/w/3d-excavator-simulator/): by @lucian__03, 232 likes, 3D Worlds & Scenes. A three.js excavator simulator in one HTML file, one shot with no external models or textures; lighting, shadows and metal look close to real. The Opus 5.5 version from the same prompt is linked for comparison.
+- [3D skeleton watch](https://opuslist.000ooo.ooo/w/3d-skeleton-watch/): by @lucian__03, 51 likes, 3D Worlds & Scenes. A 3D skeleton watch with gears, mainspring and metal finishes, plus an animation that takes every part apart and puts it back together.
+- [Inkling — an open-source Grammarly alternative](https://opuslist.000ooo.ooo/w/inkling-an-open-source-grammarly-alternative/): by @starmexxx, 28 likes, Web Pages & Tools. A Chrome extension built in 57 minutes that underlines mistakes as you type in Gmail, Notion and LinkedIn. About 100 KB of plain JavaScript.
+- [Opus 5.6, in tiles](https://opuslist.000ooo.ooo/w/opus-5-6-in-tiles/): by @fluxxrider, 25 likes, Web Pages & Tools. A one-shot fan page about Anthropic and Opus told in tiles (tokens): lay down a word of your own, watch it think, and switch effort levels.
+
+## Optional
+
+- [All works as JSON](https://github.com/fengyiqicoder/awesome-opus-5.6/blob/main/data/works.json)
+- [Sitemap](https://opuslist.000ooo.ooo/sitemap.xml)
