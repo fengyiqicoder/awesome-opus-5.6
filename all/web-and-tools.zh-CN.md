@@ -1,0 +1,27 @@
+# 🧰 网页与工具 · 全部 2 个
+
+[← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
+
+首页每类只放原帖点赞 ≥100 的前 24 个，这里是这一类的全部，按点赞数排序。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="../assets/gifs/001.gif" width="100%" alt="智能爆炸 · 一条提示词做的演示文稿"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">智能爆炸 · 一条提示词做的演示文稿</a></b><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">原帖</a></sub><br>
+<sub>一条提示词一次做成的「AI 未来与智能爆炸」演示文稿，动效、图形、转场全由它自己决定；提示词在作者自己的跟帖里。加载慢，建议用电脑看</sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling 开源写作助手（Grammarly 替代）"></a><br>
+<b><a href="http://inkling-writer.vercel.app">Inkling 开源写作助手（Grammarly 替代）</a></b><br>
+<sub>🆕 · <a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 28 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 视频</a></sub><br>
+<sub>57 分钟做出的 Chrome 插件：边打字边标出错误，能在 Gmail、Notion、LinkedIn 里用，整个 100KB 纯 JavaScript</sub><br>
+<sub><a href="https://github.com/STARMEXXX/inkling">源码</a></sub>
+</td>
+</tr>
+</table>
+
+其他分类：[🎮 游戏](games.zh-CN.md) · [🌍 3D 世界与场景](3d-worlds.zh-CN.md) · [🎬 动画与短片（附源码）](animation.zh-CN.md) · [📺 只有视频](video-demos.zh-CN.md)
+
+[← 回到首页](../README.zh-CN.md)

@@ -1,0 +1,43 @@
+# 🌍 3D ワールドとシーン · 全 4 件
+
+[← メインリストに戻る](../README.ja.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · **日本語** · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
+
+トップページには各カテゴリで 100 いいね以上の上位 24 件だけを載せています。このページはこのカテゴリの全件を、いいね数順に並べたものです。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="夕日の海賊船"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">夕日の海賊船</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 動画</a></sub><br>
+<sub>夕日の中を進む海賊船の、完全にインタラクティブな 3D シーン。純粋なコードで外部素材なし。</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="自転車に乗るペリカン"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">自転車に乗るペリカン</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
+<sub>定番の「自転車に乗るペリカン」テストを 3D アニメーションのシーンにしたもの。</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="一人称で歩ける草原"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">一人称で歩ける草原</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 動画</a></sub><br>
+<sub>一人称で歩き回れる小さな草原の世界。作者はどのモデルの出力よりもきれいだと言っています。</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D スケルトン腕時計"></a><br>
+<b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D スケルトン腕時計</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 51 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 動画</a></sub><br>
+<sub>歯車、ゼンマイ、金属の質感まで作り込んだ 3D スケルトン腕時計。全部品が分解されて再び組み上がるアニメーション付き。</sub>
+</td>
+</tr>
+</table>
+
+ほかのカテゴリ：[🎮 ゲーム](games.ja.md) · [🧰 Web ページとツール](web-and-tools.ja.md) · [🎬 アニメーションと映像](animation.ja.md) · [📺 動画デモ](video-demos.ja.md)
+
+[← メインリストに戻る](../README.ja.md)

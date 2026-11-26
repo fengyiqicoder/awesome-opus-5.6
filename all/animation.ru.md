@@ -1,0 +1,60 @@
+# 🎬 Анимация и фильмы · все 7
+
+[← Назад к списку](../README.ru.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · **Русский**
+
+На главной странице в каждом разделе — не больше 24 самых популярных записей (только от 100 лайков); здесь все записи раздела, по числу лайков.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride — фильм на 81,6 секунды"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride — фильм на 81,6 секунды</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Видео</a></sub><br>
+<sub>Фильм на 81,6 секунды в одном HTML-файле: одна партитура управляет и синтезатором, и картинкой. Чистый three.js — каждая сетка, текстура и нота сделаны кодом, без ассетов.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai — аниме-короткометражка на 114 секунд"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai — аниме-короткометражка на 114 секунд</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Видео</a></sub><br>
+<sub>114-секундный фанатский аниме-фильм, нарисованный, анимированный, озвученный и спетый целиком кодом: картинка на Python, звук на JavaScript без зависимостей. Промпт — на картинке в посте.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide — «Danny Boy» в исполнении кода"></a><br>
+<b><a href="https://github.com/ChetasLua/bide">Bide — «Danny Boy» в исполнении кода</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
+<sub>«Danny Boy» поёт голос, написанный на чистом Python, картинка тоже нарисована кодом. Без TTS, сэмплов и библиотек, один HTML-файл; промпт в репозитории.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! — 106-секундный фанфильм по One Piece"></a><br>
+<b><a href="https://github.com/ChetasLua/don-film">DON! — 106-секундный фанфильм по One Piece</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Видео</a></sub><br>
+<sub>Фанфильм, нарисованный, озвученный и спетый целиком кодом. (В посте по ошибке написано One Punch Man, автор исправил это в ответе.)</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates — фильм одним кадром на собственном WebGPU-рендерере"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates — фильм одним кадром на собственном WebGPU-рендерере</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Видео</a></sub><br>
+<sub>Два часа работы: модель с нуля написала свой WebGPU-рендерер — без three.js, библиотек и ассетов. Волна застывает собором, осколки становятся птицами, а в конце появляется «I'm Opus. What should we make?». Промпт и результаты — в папке.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori — 118-секундное фан-аниме по Dragon Ball"></a><br>
+<b><a href="https://github.com/ChetasLua/go-satori">Go Satori — 118-секундное фан-аниме по Dragon Ball</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Видео</a></sub><br>
+<sub>Автор называет модель «Opus Next». Картинка нарисована на Python, музыка и пение синтезированы на JavaScript без зависимостей; промпт в репозитории.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up — город встаёт"></a><br>
+<b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up — город встаёт</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Видео</a></sub><br>
+<sub>С первой попытки, без правок: город поднимается 600-метровым роботом и сражается с морским титаном. 66-секундный 3D-фильм и играбельный бой в одном HTML-файле на three.js; промпт и код в репозитории.</sub>
+</td>
+</tr>
+</table>
+
+Другие разделы: [🎮 Игры](games.ru.md) · [🌍 3D-миры и сцены](3d-worlds.ru.md) · [🧰 Сайты и инструменты](web-and-tools.ru.md) · [📺 Видеодемо](video-demos.ru.md)
+
+[← Назад к списку](../README.ru.md)

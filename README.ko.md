@@ -1,0 +1,285 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Awesome Opus 5.6" width="820">
+
+<h3>Claude Opus 5.6로 만든, 바로 열어 즐길 수 있는 작품들</h3>
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Works](https://img.shields.io/badge/작품-13-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-7-ff7a59)](#-영상-데모)
+[![Links checked](https://img.shields.io/badge/링크_확인-2026--11--26-2ea44f)](#-기여하기)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
+
+**🌐 웹 버전: [opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/ko/)** (검색 가능, 작품별 상세 페이지)
+
+</div>
+
+Claude Opus 5.6로 만든 작품 13개와 영상 데모 7개, 링크는 2026-11-26에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
+
+> ⚠️ Claude Opus 5.6는 아직 공식 발표되지 않았습니다. 2026-11-24부터 일부 Claude 사용자가 비공개 테스트로 연결됐다고 말하고 있습니다. 여기 있는 항목은 모두 제작자 본인이 Opus 5.6로 만들었다고 밝힌 것이며, 저희가 확인하는 것은 링크가 열리는지이지 실제 모델이 아닙니다.
+
+## 📑 목차
+
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 0 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 4 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 2 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 7 · [📺 영상 데모](#-영상-데모) 7 · [🤝 기여하기](#-기여하기)
+
+## ⭐ 가장 사랑받은 작품
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/001.gif" width="100%" alt="지능 폭발: 프롬프트 하나로 만든 프레젠테이션"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">지능 폭발: 프롬프트 하나로 만든 프레젠테이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">게시물</a></sub><br>
+<sub>AI의 미래와 지능 폭발에 관한 프레젠테이션을 프롬프트 하나로 만들었습니다. 그래픽, 모션, 전환은 모두 모델이 직접 정했습니다. 프롬프트는 제작자 답글에 있습니다. 로딩이 느리니 PC로 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="assets/gifs/002.gif" width="100%" alt="The Tea Ride: 81.6초 단편"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride: 81.6초 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 영상</a></sub><br>
+<sub>HTML 파일 하나에 담긴 81.6초 단편으로, 하나의 악보가 신시사이저와 화면을 함께 움직입니다. 순수 three.js로 메시, 텍스처, 음표가 모두 코드이며 에셋은 없습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/003.gif" width="100%" alt="Noroi Iwai: 114초 애니메이션 단편"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai: 114초 애니메이션 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 영상</a></sub><br>
+<sub>그림, 애니메이션, 음악, 노래까지 모두 코드로 만든 114초 팬 애니메이션. 화면은 Python, 소리는 의존성 없는 JavaScript입니다. 프롬프트는 원본 게시물 이미지에 있습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="assets/gifs/009.gif" width="100%" alt="노을 속 해적선"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">노을 속 해적선</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 영상</a></sub><br>
+<sub>노을 속을 항해하는 해적선의 완전히 상호작용 가능한 3D 장면. 순수 코드이며 외부 에셋이 없습니다.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide: 코드가 부르는 「Danny Boy」"></a><br>
+<b><a href="https://github.com/ChetasLua/bide">Bide: 코드가 부르는 「Danny Boy」</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 영상</a></sub><br>
+<sub>순수 Python으로 쓴 목소리가 「Danny Boy」를 부르고, 그림도 코드로 그렸습니다. TTS, 샘플, 라이브러리 없이 HTML 파일 하나이며 저장소에 프롬프트가 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
+<b><a href="https://github.com/ChetasLua/don-film">DON!: 106초 「원피스」 팬 애니메이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
+<sub>그림, 음악, 노래를 모두 코드로 만든 팬 애니메이션입니다(원본 게시물에 원펀맨으로 잘못 적었고 제작자가 답글로 정정했습니다).</sub>
+</td>
+</tr>
+</table>
+
+## 🆕 최신
+
+지난 3일 안에 올라온 작품, 좋아요 순.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/001.gif" width="100%" alt="지능 폭발: 프롬프트 하나로 만든 프레젠테이션"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">지능 폭발: 프롬프트 하나로 만든 프레젠테이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">게시물</a></sub><br>
+<sub>AI의 미래와 지능 폭발에 관한 프레젠테이션을 프롬프트 하나로 만들었습니다. 그래픽, 모션, 전환은 모두 모델이 직접 정했습니다. 프롬프트는 제작자 답글에 있습니다. 로딩이 느리니 PC로 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="assets/gifs/002.gif" width="100%" alt="The Tea Ride: 81.6초 단편"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride: 81.6초 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 영상</a></sub><br>
+<sub>HTML 파일 하나에 담긴 81.6초 단편으로, 하나의 악보가 신시사이저와 화면을 함께 움직입니다. 순수 three.js로 메시, 텍스처, 음표가 모두 코드이며 에셋은 없습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/003.gif" width="100%" alt="Noroi Iwai: 114초 애니메이션 단편"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai: 114초 애니메이션 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 영상</a></sub><br>
+<sub>그림, 애니메이션, 음악, 노래까지 모두 코드로 만든 114초 팬 애니메이션. 화면은 Python, 소리는 의존성 없는 JavaScript입니다. 프롬프트는 원본 게시물 이미지에 있습니다.</sub>
+</td>
+</tr>
+</table>
+
+## 🎮 게임
+
+<table>
+</table>
+
+<div align="right"><a href="#-목차">↑ 목차로</a></div>
+
+## 🌍 3D 월드와 장면
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="assets/gifs/009.gif" width="100%" alt="노을 속 해적선"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">노을 속 해적선</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 영상</a></sub><br>
+<sub>노을 속을 항해하는 해적선의 완전히 상호작용 가능한 3D 장면. 순수 코드이며 외부 에셋이 없습니다.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="자전거 타는 펠리컨"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">자전거 타는 펠리컨</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 영상</a></sub><br>
+<sub>고전적인 「자전거 타는 펠리컨」 테스트를 3D 애니메이션 장면으로 만들었습니다.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="assets/gifs/011.gif" width="100%" alt="1인칭 아늑한 초원"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">1인칭 아늑한 초원</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 영상</a></sub><br>
+<sub>1인칭으로 걸어 다닐 수 있는 작은 초원 세계. 제작자는 어떤 모델에서 본 것보다 깔끔한 결과물이라고 말합니다.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 4개 보기 →</a></b></p>
+
+<div align="right"><a href="#-목차">↑ 목차로</a></div>
+
+## 🧰 웹 페이지와 도구
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/001.gif" width="100%" alt="지능 폭발: 프롬프트 하나로 만든 프레젠테이션"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">지능 폭발: 프롬프트 하나로 만든 프레젠테이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.3k · <a href="https://x.com/fluxxrider/status/2125622238481371372">게시물</a></sub><br>
+<sub>AI의 미래와 지능 폭발에 관한 프레젠테이션을 프롬프트 하나로 만들었습니다. 그래픽, 모션, 전환은 모두 모델이 직접 정했습니다. 프롬프트는 제작자 답글에 있습니다. 로딩이 느리니 PC로 보세요.</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/web-and-tools.ko.md">전체 2개 보기 →</a></b></p>
+
+<div align="right"><a href="#-목차">↑ 목차로</a></div>
+
+## 🎬 애니메이션과 영상
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="assets/gifs/002.gif" width="100%" alt="The Tea Ride: 81.6초 단편"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride: 81.6초 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 영상</a></sub><br>
+<sub>HTML 파일 하나에 담긴 81.6초 단편으로, 하나의 악보가 신시사이저와 화면을 함께 움직입니다. 순수 three.js로 메시, 텍스처, 음표가 모두 코드이며 에셋은 없습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/003.gif" width="100%" alt="Noroi Iwai: 114초 애니메이션 단편"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai: 114초 애니메이션 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 영상</a></sub><br>
+<sub>그림, 애니메이션, 음악, 노래까지 모두 코드로 만든 114초 팬 애니메이션. 화면은 Python, 소리는 의존성 없는 JavaScript입니다. 프롬프트는 원본 게시물 이미지에 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide: 코드가 부르는 「Danny Boy」"></a><br>
+<b><a href="https://github.com/ChetasLua/bide">Bide: 코드가 부르는 「Danny Boy」</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 영상</a></sub><br>
+<sub>순수 Python으로 쓴 목소리가 「Danny Boy」를 부르고, 그림도 코드로 그렸습니다. TTS, 샘플, 라이브러리 없이 HTML 파일 하나이며 저장소에 프롬프트가 있습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
+<b><a href="https://github.com/ChetasLua/don-film">DON!: 106초 「원피스」 팬 애니메이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
+<sub>그림, 음악, 노래를 모두 코드로 만든 팬 애니메이션입니다(원본 게시물에 원펀맨으로 잘못 적었고 제작자가 답글로 정정했습니다).</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="assets/gifs/007.gif" width="100%" alt="Opus Creates: 직접 만든 WebGPU 렌더러의 원테이크 영상"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates: 직접 만든 WebGPU 렌더러의 원테이크 영상</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 영상</a></sub><br>
+<sub>2시간 동안 WebGPU 렌더러를 처음부터 직접 작성했습니다. three.js, 라이브러리, 에셋 없이 거대한 파도가 대성당으로 굳고 파편이 새가 되며, 마지막에 「I'm Opus. What should we make?」가 나옵니다. 폴더에 프롬프트와 결과물이 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/go-satori"><img src="assets/gifs/006.gif" width="100%" alt="Go Satori: 118초 「드래곤볼」 팬 애니메이션"></a><br>
+<b><a href="https://github.com/ChetasLua/go-satori">Go Satori: 118초 「드래곤볼」 팬 애니메이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 영상</a></sub><br>
+<sub>제작자는 이 모델을 「Opus Next」라고 부릅니다. 화면은 Python으로 그리고 음악과 노래는 의존성 없는 JavaScript로 합성했으며, 저장소에 프롬프트가 있습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/the-city-stands-up"><img src="assets/gifs/008.gif" width="100%" alt="The City Stands Up: 일어서는 도시"></a><br>
+<b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up: 일어서는 도시</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 영상</a></sub><br>
+<sub>수정 없이 한 번에 생성: 도시가 600m 로봇으로 일어나 바다 거인과 싸웁니다. 66초 3D 영상과 플레이 가능한 격투가 three.js HTML 파일 하나에 들어 있고, 프롬프트와 소스는 저장소에 있습니다.</sub>
+</td>
+</tr>
+</table>
+
+<div align="right"><a href="#-목차">↑ 목차로</a></div>
+
+## 📺 영상 데모
+
+제작자가 영상만 올리고 공개 링크는 없습니다. 미리보기를 누르면 원본 게시물로 이동합니다.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/014.gif" width="100%" alt="순수 코드로 만든 애니메이션 단편"></a><br>
+<b><a href="https://x.com/chetaslua/status/2125226204764733481">순수 코드로 만든 애니메이션 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.7k · <a href="https://x.com/chetaslua/status/2125226204764733481">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="assets/gifs/015.gif" width="100%" alt="재귀적 자기 개선에 관한 영상"></a><br>
+<b><a href="https://x.com/fluxxrider/status/2125639426416202093">재귀적 자기 개선에 관한 영상</a></b><br>
+<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 2.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/016.gif" width="100%" alt="모든 프레임을 Python으로 그린 영상"></a><br>
+<b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">모든 프레임을 Python으로 그린 영상</a></b><br>
+<sub>🆕 · <a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.1k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="assets/gifs/017.gif" width="100%" alt="17분 만에 만든 인터랙티브 3D 장면"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">17분 만에 만든 인터랙티브 3D 장면</a></b><br>
+<sub>🆕 · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 619 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="assets/gifs/018.gif" width="100%" alt="3시간 만에 만든 three.js FPS"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125368341002924390">3시간 만에 만든 three.js FPS</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 403 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="assets/gifs/019.gif" width="100%" alt="시계 속 세상"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125285225769164985">시계 속 세상</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 342 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="assets/gifs/020.gif" width="100%" alt="What is Your Story?: 콘셉트 런칭 영상"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?: 콘셉트 런칭 영상</a></b><br>
+<sub>🆕 · <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 333 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+## 🤝 기여하기
+
+빠진 작품을 찾았나요? 작품 링크와 원본 게시물을 담아 [issue](../../issues/new/choose)를 열어 주세요. 링크가 바로 열려야 하고 Opus 5.6로 만든 작품이어야 합니다.
+
+## 면책 조항
+
+모든 작품의 권리는 제작자에게 있습니다. 이 저장소는 색인만 하며, 몇 초짜리 저해상도 GIF 미리보기만 두고 작품이나 영상 원본은 보관하지 않습니다. 전체 영상은 원본 게시물에서 보세요. 미리보기나 항목 삭제를 원하는 제작자는 issue로 알려 주세요. Anthropic과는 관계가 없습니다.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=fengyiqicoder/awesome-opus-5.6&type=Date)](https://star-history.com/#fengyiqicoder/awesome-opus-5.6&Date)
+
+## License
+
+[CC0 1.0](LICENSE) — 목록 자체는 퍼블릭 도메인입니다.
+
+## 📰 소식
+
+- **2026-11-26**: 작품 +13, 영상 데모 +7.
+- **2026-11-26**: 첫 공개 — 작품 57개 + 영상 데모 61개, 모두 GIF 미리보기 포함.

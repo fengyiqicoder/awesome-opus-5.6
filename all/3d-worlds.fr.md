@@ -1,0 +1,43 @@
+# 🌍 Mondes et scènes 3D · les 4
+
+[← Retour à la liste](../README.fr.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · **Français** · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
+
+La page principale affiche au plus les 24 entrées les plus aimées de chaque section (seulement celles à 100+ j'aime) ; cette page contient toutes celles de la section, triées par j'aime.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Bateau pirate au coucher du soleil"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Bateau pirate au coucher du soleil</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ Vidéo</a></sub><br>
+<sub>Une scène 3D entièrement interactive d'un bateau pirate naviguant au coucher du soleil, en code pur, sans asset externe.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="Pélican à vélo"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">Pélican à vélo</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Vidéo</a></sub><br>
+<sub>Le test classique du pélican à vélo, sous forme de scène 3D animée.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Prairie douillette à la première personne"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Prairie douillette à la première personne</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Vidéo</a></sub><br>
+<sub>Un petit monde de prairie à parcourir à la première personne. L'auteur dit n'avoir jamais vu un rendu aussi propre, tous modèles confondus.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="Montre squelette en 3D"></a><br>
+<b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">Montre squelette en 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 51 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ Vidéo</a></sub><br>
+<sub>Une montre squelette en 3D avec engrenages, ressort et finitions métalliques, et une animation qui démonte chaque pièce puis la remonte.</sub>
+</td>
+</tr>
+</table>
+
+Autres sections : [🎮 Jeux](games.fr.md) · [🧰 Pages web et outils](web-and-tools.fr.md) · [🎬 Animation et films](animation.fr.md) · [📺 Démos vidéo](video-demos.fr.md)
+
+[← Retour à la liste](../README.fr.md)

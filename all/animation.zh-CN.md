@@ -1,0 +1,60 @@
+# 🎬 动画与短片（附源码） · 全部 7 个
+
+[← 回到首页](../README.zh-CN.md) · [English](animation.md) · **简体中文** · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
+
+首页每类只放原帖点赞 ≥100 的前 24 个，这里是这一类的全部，按点赞数排序。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride 茶之旅 81.6 秒短片"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride 茶之旅 81.6 秒短片</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 视频</a></sub><br>
+<sub>一个 HTML 文件里的 81.6 秒短片，同一份乐谱同时驱动合成器和画面；纯 three.js，网格、贴图、音符全是代码，零素材</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai 114 秒动漫短片"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai 114 秒动漫短片</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 视频</a></sub><br>
+<sub>画面、动画、配乐和演唱全用代码完成的 114 秒动漫同人短片：画面用 Python 画，声音用零依赖的 JavaScript 合成；提示词在原帖图片里</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide：代码唱的《Danny Boy》"></a><br>
+<b><a href="https://github.com/ChetasLua/bide">Bide：代码唱的《Danny Boy》</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 视频</a></sub><br>
+<sub>用纯 Python 写出的人声唱《Danny Boy》，画面也是代码手绘；不用 TTS、不用采样、不用库，一个 HTML 文件，仓库附提示词</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! 106 秒《海贼王》同人动画"></a><br>
+<b><a href="https://github.com/ChetasLua/don-film">DON! 106 秒《海贼王》同人动画</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 视频</a></sub><br>
+<sub>画面、配乐、演唱全用代码完成的 106 秒同人动画（原帖误写成一拳超人，作者在跟帖里更正了）</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates：自写 WebGPU 渲染器的一镜到底"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates：自写 WebGPU 渲染器的一镜到底</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 视频</a></sub><br>
+<sub>跑了 2 小时，自己从零写了 WebGPU 渲染器，不用 three.js、不用库、不用素材，巨浪凝成教堂、碎片化作飞鸟，结尾打出「I'm Opus. What should we make?」；目录里有提示词和生成结果</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori 118 秒《龙珠》同人动画"></a><br>
+<b><a href="https://github.com/ChetasLua/go-satori">Go Satori 118 秒《龙珠》同人动画</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 视频</a></sub><br>
+<sub>作者叫它「Opus Next」：118 秒同人动画，画面用 Python 画，配乐和演唱用零依赖 JavaScript 合成，仓库附提示词</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up 城市站起来"></a><br>
+<b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up 城市站起来</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 视频</a></sub><br>
+<sub>一次生成、没让它改：一座城市站起来变成 600 米机器人大战海中巨兽，66 秒 3D 短片外加可玩的格斗，一个 three.js HTML 文件，仓库附提示词</sub>
+</td>
+</tr>
+</table>
+
+其他分类：[🎮 游戏](games.zh-CN.md) · [🌍 3D 世界与场景](3d-worlds.zh-CN.md) · [🧰 网页与工具](web-and-tools.zh-CN.md) · [📺 只有视频](video-demos.zh-CN.md)
+
+[← 回到首页](../README.zh-CN.md)

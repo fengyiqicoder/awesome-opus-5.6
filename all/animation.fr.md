@@ -1,0 +1,60 @@
+# 🎬 Animation et films · les 7
+
+[← Retour à la liste](../README.fr.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · **Français** · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
+
+La page principale affiche au plus les 24 entrées les plus aimées de chaque section (seulement celles à 100+ j'aime) ; cette page contient toutes celles de la section, triées par j'aime.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride : un court métrage de 81,6 secondes"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride : un court métrage de 81,6 secondes</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Vidéo</a></sub><br>
+<sub>Un court métrage de 81,6 secondes dans un seul fichier HTML, où une même partition pilote le synthé et l'image. Three.js pur : chaque maillage, texture et note est du code, aucun asset.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai : un court métrage anime de 114 secondes"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai : un court métrage anime de 114 secondes</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Vidéo</a></sub><br>
+<sub>Un fan film anime de 114 secondes dessiné, animé, mis en musique et chanté entièrement en code : Python pour l'image, JavaScript sans dépendance pour le son. Le prompt est dans l'image du post.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide : « Danny Boy » chantée par du code"></a><br>
+<b><a href="https://github.com/ChetasLua/bide">Bide : « Danny Boy » chantée par du code</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 945 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Vidéo</a></sub><br>
+<sub>« Danny Boy » chantée par une voix écrite en Python pur et dessinée à la main en code. Sans TTS, sans samples, sans bibliothèque, un seul HTML ; le prompt est dans le dépôt.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! : fan film One Piece de 106 secondes"></a><br>
+<b><a href="https://github.com/ChetasLua/don-film">DON! : fan film One Piece de 106 secondes</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 906 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Vidéo</a></sub><br>
+<sub>Un fan film dessiné, mis en musique et chanté entièrement en code. (Le post indique One Punch Man par erreur ; l'auteur a corrigé en réponse.)</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates : un plan-séquence sur son propre moteur WebGPU"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates : un plan-séquence sur son propre moteur WebGPU</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 778 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Vidéo</a></sub><br>
+<sub>Deux heures de travail : il a écrit de zéro son propre moteur de rendu WebGPU, sans three.js, bibliothèque ni asset. Une vague se fige en cathédrale, les éclats deviennent des oiseaux, et la fin affiche « I'm Opus. What should we make? ». Le prompt et les résultats sont dans le dossier.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori : anime fan Dragon Ball de 118 secondes"></a><br>
+<b><a href="https://github.com/ChetasLua/go-satori">Go Satori : anime fan Dragon Ball de 118 secondes</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 652 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Vidéo</a></sub><br>
+<sub>L'auteur appelle le modèle « Opus Next ». Image dessinée en Python, musique et chant synthétisés en JavaScript sans dépendance ; le prompt est dans le dépôt.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up : la ville se lève"></a><br>
+<b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up : la ville se lève</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 265 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Vidéo</a></sub><br>
+<sub>En une seule fois, sans correction : une ville se lève en robot de 600 m et affronte un titan des mers. Un film 3D de 66 secondes et un combat jouable dans un seul HTML three.js ; prompt et code dans le dépôt.</sub>
+</td>
+</tr>
+</table>
+
+Autres sections : [🎮 Jeux](games.fr.md) · [🌍 Mondes et scènes 3D](3d-worlds.fr.md) · [🧰 Pages web et outils](web-and-tools.fr.md) · [📺 Démos vidéo](video-demos.fr.md)
+
+[← Retour à la liste](../README.fr.md)

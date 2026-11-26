@@ -1,0 +1,43 @@
+# 🌍 Mundos e cenas 3D · todos os 4
+
+[← Voltar à lista](../README.pt-BR.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · **Português** · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
+
+A página principal mostra no máximo as 24 entradas mais curtidas de cada seção (só as com 100+ curtidas); aqui estão todas as desta seção, por curtidas.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Navio pirata ao pôr do sol"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Navio pirata ao pôr do sol</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ Vídeo</a></sub><br>
+<sub>Uma cena 3D totalmente interativa de um navio pirata navegando ao pôr do sol, só código, sem assets externos.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="Pelicano de bicicleta"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">Pelicano de bicicleta</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Vídeo</a></sub><br>
+<sub>O clássico teste do pelicano de bicicleta, feito como cena 3D animada.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Campina aconchegante em primeira pessoa"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Campina aconchegante em primeira pessoa</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Vídeo</a></sub><br>
+<sub>Um pequeno mundo de campina para explorar em primeira pessoa. O autor diz que é a saída mais limpa que já viu de qualquer modelo.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="Relógio esqueleto em 3D"></a><br>
+<b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">Relógio esqueleto em 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 51 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ Vídeo</a></sub><br>
+<sub>Um relógio esqueleto em 3D com engrenagens, mola e acabamentos metálicos, mais uma animação que desmonta cada peça e monta de novo.</sub>
+</td>
+</tr>
+</table>
+
+Outras seções: [🎮 Jogos](games.pt-BR.md) · [🧰 Páginas e ferramentas](web-and-tools.pt-BR.md) · [🎬 Animação e filmes](animation.pt-BR.md) · [📺 Demos em vídeo](video-demos.pt-BR.md)
+
+[← Voltar à lista](../README.pt-BR.md)

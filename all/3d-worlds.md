@@ -1,0 +1,43 @@
+# 🌍 3D Worlds & Scenes · all 4
+
+[← Back to the main list](../README.md) · **English** · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
+
+The main page shows at most the top 24 posts with 100+ likes; this page has every entry in this section, sorted by likes.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Pirate ship at sunset"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Pirate ship at sunset</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ Video</a></sub><br>
+<sub>A fully interactive 3D scene of a pirate ship sailing at sunset, pure code with no external assets.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="Pelican riding a bicycle"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">Pelican riding a bicycle</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Video</a></sub><br>
+<sub>The classic pelican-on-a-bike test, built as an animated 3D scene.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Cozy first-person meadow"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Cozy first-person meadow</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Video</a></sub><br>
+<sub>A small meadow world you can walk through in first person. The creator calls it the cleanest output he has seen from any model.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D skeleton watch"></a><br>
+<b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D skeleton watch</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 51 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ Video</a></sub><br>
+<sub>A 3D skeleton watch with gears, mainspring and metal finishes, plus an animation that takes every part apart and puts it back together.</sub>
+</td>
+</tr>
+</table>
+
+Other sections: [🎮 Games](games.md) · [🧰 Web Pages & Tools](web-and-tools.md) · [🎬 Animation & Film (with source)](animation.md) · [📺 Video-only Demos](video-demos.md)
+
+[← Back to the main list](../README.md)

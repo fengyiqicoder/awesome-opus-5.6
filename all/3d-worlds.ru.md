@@ -1,0 +1,43 @@
+# 🌍 3D-миры и сцены · все 4
+
+[← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
+
+На главной странице в каждом разделе — не больше 24 самых популярных записей (только от 100 лайков); здесь все записи раздела, по числу лайков.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Пиратский корабль на закате"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Пиратский корабль на закате</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ Видео</a></sub><br>
+<sub>Полностью интерактивная 3D-сцена: пиратский корабль идёт под парусом на закате. Только код, без внешних ассетов.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="Пеликан на велосипеде"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">Пеликан на велосипеде</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 695 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ Видео</a></sub><br>
+<sub>Классический тест «пеликан на велосипеде» в виде анимированной 3D-сцены.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Уютный луг от первого лица"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Уютный луг от первого лица</a></b><br>
+<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 471 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Видео</a></sub><br>
+<sub>Небольшой мир-луг, по которому можно гулять от первого лица. Автор говорит, что это самый чистый результат, который он видел у моделей.</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D-часы-скелетон"></a><br>
+<b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D-часы-скелетон</a></b><br>
+<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 51 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ Видео</a></sub><br>
+<sub>3D-часы-скелетон с шестерёнками, заводной пружиной и металлической фактурой, плюс анимация, которая разбирает и снова собирает все детали.</sub>
+</td>
+</tr>
+</table>
+
+Другие разделы: [🎮 Игры](games.ru.md) · [🧰 Сайты и инструменты](web-and-tools.ru.md) · [🎬 Анимация и фильмы](animation.ru.md) · [📺 Видеодемо](video-demos.ru.md)
+
+[← Назад к списку](../README.ru.md)
