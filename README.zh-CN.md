@@ -12,8 +12,6 @@
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-**🌐 网页版：[opuslist.000ooo.ooo/zh](https://opuslist.000ooo.ooo/zh/)**（可搜索，每个作品有详情页）
-
 </div>
 
 15 个能直接打开的作品 + 7 个视频演示，都是用 Claude Opus 5.6 做的，链接 2026-11-26 实测过。每天更新，觉得有用就点个 ⭐。

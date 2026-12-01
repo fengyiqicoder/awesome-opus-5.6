@@ -12,8 +12,6 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-**🌐 Web 版：[opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/ja/)**（検索可、作品ごとの詳細ページあり）
-
 </div>
 
 Claude Opus 5.6 で作られた公開作品 15 件と動画デモ 7 件。リンクは 2026-11-26 に確認済み。毎日更新、役立ったら ⭐ を。

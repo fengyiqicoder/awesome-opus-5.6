@@ -12,8 +12,6 @@
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-**🌐 Browse on the web: [opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/)** (searchable, a page for every work)
-
 </div>
 
 15 live works and 7 video demos built with Claude Opus 5.6, every link checked 2026-11-26. Updated daily; a ⭐ keeps it coming.

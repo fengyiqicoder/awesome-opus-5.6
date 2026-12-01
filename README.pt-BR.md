@@ -12,8 +12,6 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-**🌐 Versão web: [opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/pt/)** (com busca e uma página por obra)
-
 </div>
 
 15 obras no ar e 7 demos em vídeo feitas com o Claude Opus 5.6, links conferidos em 2026-11-26. Atualizado todo dia; uma ⭐ ajuda.
