@@ -9,21 +9,21 @@
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="夕日の海賊船"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">夕日の海賊船</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 動画</a></sub><br>
 <sub>夕日の中を進む海賊船の、完全にインタラクティブな 3D シーン。純粋なコードで外部素材なし。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="自転車に乗るペリカン"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">自転車に乗るペリカン</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 696 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 711 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
 <sub>定番の「自転車に乗るペリカン」テストを 3D アニメーションのシーンにしたもの。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="一人称で歩ける草原"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">一人称で歩ける草原</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 477 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 527 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 動画</a></sub><br>
 <sub>一人称で歩き回れる小さな草原の世界。作者はどのモデルの出力よりもきれいだと言っています。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
@@ -32,14 +32,14 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D ショベルカー シミュレーター"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D ショベルカー シミュレーター</a></b><br>
-<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 232 · <a href="https://x.com/lucian__03/status/2125410894939111807">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 240 · <a href="https://x.com/lucian__03/status/2125410894939111807">▶ 動画</a></sub><br>
 <sub>外部モデルやテクスチャなしで HTML 1 ファイルに一発で作った three.js のショベルカーシミュレーター。照明・影・金属感は実写に近く、同じプロンプトの Opus 5.5 版も比較用に付いています。</sub><br>
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D スケルトン腕時計"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D スケルトン腕時計</a></b><br>
-<sub>🆕 · <a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 51 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 動画</a></sub><br>
 <sub>歯車、ゼンマイ、金属の質感まで作り込んだ 3D スケルトン腕時計。全部品が分解されて再び組み上がるアニメーション付き。</sub>
 </td>
 </tr>

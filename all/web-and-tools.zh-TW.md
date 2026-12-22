@@ -9,21 +9,21 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="../assets/gifs/001.gif" width="100%" alt="智慧爆炸：一條提示詞做出的簡報"></a><br>
 <b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">智慧爆炸：一條提示詞做出的簡報</a></b><br>
-<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.9k · <a href="https://x.com/fluxxrider/status/2125622238481371372">原文</a></sub><br>
+<sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 41.6k · <a href="https://x.com/fluxxrider/status/2125622238481371372">原文</a></sub><br>
 <sub>一條提示詞一次做成的「AI 未來與智慧爆炸」簡報，圖形、動效、轉場都由它自己決定；提示詞在作者自己的回覆裡。載入較慢，建議用電腦看。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling：開源的 Grammarly 替代品"></a><br>
-<b><a href="http://inkling-writer.vercel.app">Inkling：開源的 Grammarly 替代品</a></b><br>
-<sub>🆕 · <a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 28 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 影片</a></sub><br>
-<sub>57 分鐘做出的 Chrome 擴充功能，打字時就標出錯誤，可在 Gmail、Notion、LinkedIn 使用。約 100 KB 的純 JavaScript。</sub><br>
-<sub><a href="https://github.com/STARMEXXX/inkling">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles：磁磚拼成的 Opus 互動頁"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles：磁磚拼成的 Opus 互動頁</a></b><br>
-<sub>🆕 · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 25 · <a href="https://x.com/fluxxrider/status/2125189502700597647">原文</a></sub><br>
+<sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">原文</a></sub><br>
 <sub>一次生成的 Opus 5.6 粉絲互動頁：用一塊塊磁磚（token）講 Anthropic 和 Opus，可以輸入自己的詞、看它思考、切換推理檔位。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling：開源的 Grammarly 替代品"></a><br>
+<b><a href="http://inkling-writer.vercel.app">Inkling：開源的 Grammarly 替代品</a></b><br>
+<sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 影片</a></sub><br>
+<sub>57 分鐘做出的 Chrome 擴充功能，打字時就標出錯誤，可在 Gmail、Notion、LinkedIn 使用。約 100 KB 的純 JavaScript。</sub><br>
+<sub><a href="https://github.com/STARMEXXX/inkling">原始碼</a></sub>
 </td>
 </tr>
 </table>

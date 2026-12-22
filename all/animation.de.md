@@ -1,4 +1,4 @@
-# 🎬 Animation & Film · alle 7
+# 🎬 Animation & Film · alle 8
 
 [← Zurück zur Liste](../README.de.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · **Deutsch** · [Русский](animation.ru.md)
 
@@ -9,39 +9,39 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride – ein 81,6-Sekunden-Film"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride – ein 81,6-Sekunden-Film</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.5k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Video</a></sub><br>
 <sub>Ein 81,6-Sekunden-Film in einer HTML-Datei, in dem eine Partitur Synthesizer und Bild zugleich steuert. Reines three.js: jedes Mesh, jede Textur und jede Note ist Code, keine Assets.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai – ein 114-Sekunden-Anime"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai – ein 114-Sekunden-Anime</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Video</a></sub><br>
 <sub>Ein 114-sekündiger Anime-Fanfilm, komplett in Code gezeichnet, animiert, vertont und gesungen: Python fürs Bild, abhängigkeitsfreies JavaScript für den Ton. Der Prompt steht im Bild des Beitrags.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide – „Danny Boy“, gesungen von Code"></a><br>
-<b><a href="https://github.com/ChetasLua/bide">Bide – „Danny Boy“, gesungen von Code</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 947 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
-<sub>„Danny Boy“, gesungen von einer in reinem Python geschriebenen Stimme, das Bild per Code von Hand gezeichnet. Kein TTS, keine Samples, keine Bibliotheken, eine HTML-Datei; der Prompt liegt im Repo.</sub>
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates – eine Plansequenz auf eigenem WebGPU-Renderer"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates – eine Plansequenz auf eigenem WebGPU-Renderer</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Video</a></sub><br>
+<sub>Zwei Stunden Arbeit: Es schrieb seinen eigenen WebGPU-Renderer von Grund auf, ohne three.js, Bibliotheken oder Assets. Eine Welle erstarrt zur Kathedrale, Splitter werden zu Vögeln, am Ende steht „I'm Opus. What should we make?“. Prompt und Ergebnisse liegen im Ordner.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! – ein 106-Sekunden-One-Piece-Fanfilm"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON! – ein 106-Sekunden-One-Piece-Fanfilm</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 915 · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Video</a></sub><br>
 <sub>Ein Fanfilm, komplett in Code gezeichnet, vertont und gesungen. (Im Beitrag steht versehentlich One Punch Man; der Urheber hat es in einer Antwort korrigiert.)</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates – eine Plansequenz auf eigenem WebGPU-Renderer"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates – eine Plansequenz auf eigenem WebGPU-Renderer</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 835 · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Video</a></sub><br>
-<sub>Zwei Stunden Arbeit: Es schrieb seinen eigenen WebGPU-Renderer von Grund auf, ohne three.js, Bibliotheken oder Assets. Eine Welle erstarrt zur Kathedrale, Splitter werden zu Vögeln, am Ende steht „I'm Opus. What should we make?“. Prompt und Ergebnisse liegen im Ordner.</sub>
+<a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide – „Danny Boy“, gesungen von Code"></a><br>
+<b><a href="https://github.com/ChetasLua/bide">Bide – „Danny Boy“, gesungen von Code</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
+<sub>„Danny Boy“, gesungen von einer in reinem Python geschriebenen Stimme, das Bild per Code von Hand gezeichnet. Kein TTS, keine Samples, keine Bibliotheken, eine HTML-Datei; der Prompt liegt im Repo.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori – ein 118-Sekunden-Dragon-Ball-Fananime"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori – ein 118-Sekunden-Dragon-Ball-Fananime</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 655 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Video</a></sub><br>
 <sub>Der Urheber nennt das Modell „Opus Next“. Bild in Python gezeichnet, Musik und Gesang in abhängigkeitsfreiem JavaScript synthetisiert; der Prompt liegt im Repo.</sub>
 </td>
 </tr>
@@ -49,8 +49,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up – die Stadt steht auf"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up – die Stadt steht auf</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 270 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
 <sub>Ein Versuch, keine Korrekturen: Eine Stadt erhebt sich als 600-m-Roboter und kämpft gegen einen Meerestitanen. Ein 66-Sekunden-3D-Film plus spielbarer Kampf in einer three.js-HTML-Datei; Prompt und Quellcode im Repo.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 159 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
+<sub>In diesem 40 Sekunden langen three.js-Kurzfilm öffnet ein Kind den Reißverschluss des Himmels und entdeckt ein Korallenmeer.</sub>
 </td>
 </tr>
 </table>
