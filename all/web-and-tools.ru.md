@@ -15,13 +15,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.2k · <a href="https://x.com/theo/status/2135114423237067215">Пост</a></sub><br>
 <sub>Открытый эксперимент по переписыванию компилятора TypeScript 7 на Rattle.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 65 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 72 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Видео</a></sub><br>
 <sub>Следите в реальном времени за спутниками над головой и открывайте их карточки, чтобы посмотреть видео запуска ракеты.</sub>
 </td>
 </tr>
@@ -42,7 +42,7 @@
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
-<sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Видео</a></sub><br>
 <sub>Японская страница зонта в стиле киберпанк.</sub>
 </td>
 </tr>

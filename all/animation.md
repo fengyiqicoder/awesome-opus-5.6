@@ -1,4 +1,4 @@
-# 🎬 Animation & Film (with source) · all 8
+# 🎬 Animation & Film (with source) · all 10
 
 [← Back to the main list](../README.md) · **English** · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -39,13 +39,19 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>Danny Boy sung by a voice written in plain Python and drawn by hand in code. No TTS, no samples, no libraries, one HTML file; the prompt is in the repo.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
+<b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 844 · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ Video</a></sub><br>
+<sub>Download the Blender project for the nighttime roll call in this 58-second short. Code generated the trees, figures and fog.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori — a 118-second Dragon Ball fan anime"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori — a 118-second Dragon Ball fan anime</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Video</a></sub><br>
 <sub>The creator calls the model "Opus Next". Picture drawn in Python, score and singing synthesized in zero-dependency JavaScript; the prompt is in the repo.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up</a></b><br>
@@ -55,8 +61,17 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 162 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 163 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
 <sub>A child unzips the sky to reveal a coral sea in this 40-second three.js film.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 88 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ Video</a></sub><br>
+<sub>Fly over a floating city in cherry blossom season in 20 seconds. The Opus 5.6 version was modeled in code and rendered in Blender.</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">Source</a></sub>
 </td>
 </tr>
 </table>

@@ -1,4 +1,4 @@
-# 🎬 アニメーションと映像 · 全 8 件
+# 🎬 アニメーションと映像 · 全 10 件
 
 [← メインリストに戻る](../README.ja.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · **日本語** · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -39,13 +39,19 @@
 <sub>素の Python で書いた歌声が「Danny Boy」を歌い、映像もコードで手描き。TTS・サンプル・ライブラリなし、HTML 1 ファイル。プロンプトはリポジトリにあります。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
+<b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 844 · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 動画</a></sub><br>
+<sub>58秒の短編に登場する夜の点呼シーンのBlenderファイルを配布。木々や人物、霧はすべてコードで生成。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori：118 秒の『ドラゴンボール』ファンアニメ"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori：118 秒の『ドラゴンボール』ファンアニメ</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 動画</a></sub><br>
 <sub>作者はモデルを「Opus Next」と呼んでいます。映像は Python、音楽と歌は依存なしの JavaScript で合成。プロンプトはリポジトリにあります。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up：街が立ち上がる"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up：街が立ち上がる</a></b><br>
@@ -55,8 +61,17 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 162 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 163 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 動画</a></sub><br>
 <sub>子どもが空のファスナーを開けるとサンゴの海が広がる、three.js 製の40秒の短編。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 88 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 動画</a></sub><br>
+<sub>桜が咲く空中都市を20秒で飛び巡る。Opus 5.6版はコードでモデリングし、Blenderでレンダリング。</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">ソースコード</a></sub>
 </td>
 </tr>
 </table>

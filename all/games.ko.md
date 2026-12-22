@@ -1,4 +1,4 @@
-# 🎮 게임 · 전체 24개
+# 🎮 게임 · 전체 27개
 
 [← 메인 목록으로](../README.ko.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · **한국어** · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,19 +9,19 @@
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="../assets/gifs/026.gif" width="100%" alt="Ruhrside — 오픈 월드 샌드박스"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 오픈 월드 샌드박스</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.6k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 영상</a></sub><br>
 <sub>제작자가 공개 지도 데이터로 고향인 독일 뮐하임안데어루어를 재현했습니다. 걷거나 자동차, 배, 비행기로 도시를 탐험해 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="../assets/gifs/033.gif" width="100%" alt="동작 인식 스노보드"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">동작 인식 스노보드</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.1k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.2k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 영상</a></sub><br>
 <sub>카메라로 몸의 움직임을 감지해 스노보드 방향을 조절합니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="../assets/gifs/040.gif" width="100%" alt="네온 거리의 총격전"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">네온 거리의 총격전</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 832 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 852 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 영상</a></sub><br>
 <sub>새벽 2시, 물에 잠긴 거리에서 펼쳐지는 브라우저 슈팅 게임. 모델은 Blender 스크립트로 생성했습니다.</sub>
 </td>
 </tr>
@@ -29,43 +29,50 @@
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="../assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 483 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 535 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 영상</a></sub><br>
 <sub>등각 시점으로 횃불이 비추는 던전을 탐험하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="../assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 370 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 371 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ 영상</a></sub><br>
 <sub>Opus 5.6 에이전트 세 개가 48분 만에 만든 1인칭 슈팅 게임.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
 <b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 252 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 267 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 영상</a></sub><br>
 <sub>하나의 HTML 파일에 담은 3인칭 SF 생존 공포 게임.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — 시대와 장르 전환"></a><br>
-<b><a href="https://play-times-table.netlify.app/">Times Table — 시대와 장르 전환</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 155 · <a href="https://x.com/emollick/status/2135099327836024869">▶ 영상</a></sub><br>
-<sub>플레이 중 연도나 장르를 바꾸면 그래픽과 규칙도 바뀝니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="../assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 140 · <a href="https://x.com/danluu/status/2135251978267840560">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 224 · <a href="https://x.com/danluu/status/2135251978267840560">▶ 영상</a></sub><br>
 <sub>밴쿠버 도심에서 인라인스케이트 묘기로 연필로 그린 거리를 현실로 바꿔 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — 시대와 장르 전환"></a><br>
+<b><a href="https://play-times-table.netlify.app/">Times Table — 시대와 장르 전환</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 162 · <a href="https://x.com/emollick/status/2135099327836024869">▶ 영상</a></sub><br>
+<sub>플레이 중 연도나 장르를 바꾸면 그래픽과 규칙도 바뀝니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/kmya55wykd"><img src="../assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
 <b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 92 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 103 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ 영상</a></sub><br>
 <sub>게임 엔진 없이 만든 3D 자전거 모험 게임입니다. 모든 에셋과 소리를 처음부터 생성했습니다.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://flxrnc.github.io/black-ice/"><img src="../assets/gifs/057.gif" width="100%" alt="Black Ice"></a><br>
+<b><a href="https://flxrnc.github.io/black-ice/">Black Ice</a></b><br>
+<sub>🆕 · <a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 93 · <a href="https://x.com/flxrnc/status/2135162447145169323">▶ 영상</a></sub><br>
+<sub>오로라 여우를 따라 눈 덮인 마을에서 눈사람을 만들고 얼어붙은 호수를 쓸어 해를 되찾으세요.</sub><br>
+<sub><a href="https://github.com/flxrnc/black-ice">소스 코드</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://genkifine.com/play/amekiri/"><img src="../assets/gifs/034.gif" width="100%" alt="AMEKIRI — 리듬 액션"></a><br>
 <b><a href="https://genkifine.com/play/amekiri/">AMEKIRI — 리듬 액션</a></b><br>
@@ -73,16 +80,9 @@
 <sub>비 내리는 밤의 시부야에서 박자에 맞춰 검을 휘두르세요. 한 판은 81.6초이며 모바일과 PC 브라우저에서 즐길 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://flxrnc.github.io/black-ice/"><img src="../assets/gifs/057.gif" width="100%" alt="Black Ice"></a><br>
-<b><a href="https://flxrnc.github.io/black-ice/">Black Ice</a></b><br>
-<sub>🆕 · <a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 87 · <a href="https://x.com/flxrnc/status/2135162447145169323">▶ 영상</a></sub><br>
-<sub>오로라 여우를 따라 눈 덮인 마을에서 눈사람을 만들고 얼어붙은 호수를 쓸어 해를 되찾으세요.</sub><br>
-<sub><a href="https://github.com/flxrnc/black-ice">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/soulgate"><img src="../assets/gifs/045.gif" width="100%" alt="Soulgate"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 77 · <a href="https://x.com/Izkimar/status/2135164356388180388">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 80 · <a href="https://x.com/Izkimar/status/2135164356388180388">▶ 영상</a></sub><br>
 <sub>브라우저에서 다른 플레이어와 오픈 월드를 탐험하고 던전과 레이드에 도전하거나 PvP로 겨뤄 보세요.</sub>
 </td>
 </tr>
@@ -90,21 +90,21 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/instar/"><img src="../assets/gifs/050.gif" width="100%" alt="INSTAR"></a><br>
 <b><a href="https://samg-coder.github.io/instar/">INSTAR</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 54 · <a href="https://x.com/SamGCoder/status/2135236432642048454">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 66 · <a href="https://x.com/SamGCoder/status/2135236432642048454">▶ 영상</a></sub><br>
 <sub>2~8인 실시간 전략 게임에서 곤충 제국을 건설하세요.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/instar">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="우키요에 레이싱"></a><br>
+<b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">우키요에 레이싱</a></b><br>
+<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 38 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ 영상</a></sub><br>
+<sub>700 KB 크기의 3D 레이싱 게임으로 그래픽과 애니메이션, 음악을 코드로 생성합니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://chrisbmma.com/games/tidebreak-2040"><img src="../assets/gifs/036.gif" width="100%" alt="Tidebreak 2040"></a><br>
 <b><a href="https://chrisbmma.com/games/tidebreak-2040">Tidebreak 2040</a></b><br>
 <sub>🆕 · <a href="https://x.com/SPAC89">@SPAC89</a> · ♥ 37 · <a href="https://x.com/SPAC89/status/2135079545456017602">▶ 영상</a></sub><br>
 <sub>제작자가 Opus 5.6과 Sonnet 5.6으로 만든 첫 게임입니다. Windows 버전을 먼저 만든 뒤 브라우저로 이식했습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="우키요에 레이싱"></a><br>
-<b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">우키요에 레이싱</a></b><br>
-<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 36 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ 영상</a></sub><br>
-<sub>700 KB 크기의 3D 레이싱 게임으로 그래픽과 애니메이션, 음악을 코드로 생성합니다.</sub>
 </td>
 </tr>
 <tr>
@@ -115,39 +115,45 @@
 <sub>착륙하는 스타십을 잡아 보세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://a-place-to-fall.vercel.app/"><img src="../assets/gifs/073.gif" width="100%" alt="A Place to Fall"></a><br>
+<b><a href="https://a-place-to-fall.vercel.app/">A Place to Fall</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 27 · <a href="https://x.com/ZryMiller/status/2135149756439764995">▶ 영상</a></sub><br>
+<sub>제작자가 자신의 X 프로필 배너를 흑백 어드벤처 게임으로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1"><img src="../assets/gifs/024.gif" width="100%" alt="전술 FPS"></a><br>
 <b><a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1">전술 FPS</a></b><br>
 <sub>🆕 · <a href="https://x.com/adarshzpatel">@adarshzpatel</a> · ♥ 18 · <a href="https://x.com/adarshzpatel/status/2135143514380050941">▶ 영상</a></sub><br>
 <sub>three.js와 Blender로 만든 1인칭 전술 슈팅 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tire-money.vercel.app/"><img src="../assets/gifs/025.gif" width="100%" alt="TIRE MONEY — 드리프트 레이싱"></a><br>
 <b><a href="https://tire-money.vercel.app/">TIRE MONEY — 드리프트 레이싱</a></b><br>
 <sub>🆕 · <a href="https://x.com/MaybeFlorent">@MaybeFlorent</a> · ♥ 15 · <a href="https://x.com/MaybeFlorent/status/2135116987042824579">▶ 영상</a></sub><br>
 <sub>제작자가 프롬프트 하나로 만든 드리프트 게임.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://devinarcade.com/g/jenny-survives-a-frat-party"><img src="../assets/gifs/046.gif" width="100%" alt="Jenny Survives a Frat Party"></a><br>
 <b><a href="https://devinarcade.com/g/jenny-survives-a-frat-party">Jenny Survives a Frat Party</a></b><br>
-<sub>🆕 · <a href="https://x.com/xujennyc">@xujennyc</a> · ♥ 11 · <a href="https://x.com/xujennyc/status/2135249064426078284">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xujennyc">@xujennyc</a> · ♥ 13 · <a href="https://x.com/xujennyc/status/2135249064426078284">▶ 영상</a></sub><br>
 <sub>대학생 Jenny가 되어 파티에서 다양한 선택을 하고 여러 결말을 만나 보세요. 제작자는 Astra 6.3과 Opus 5.6을 함께 사용했습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kuangcao.zan-n3n.chatgpt.site"><img src="../assets/gifs/056.gif" width="100%" alt="狂草"></a><br>
 <b><a href="https://kuangcao.zan-n3n.chatgpt.site">狂草</a></b><br>
-<sub>🆕 · <a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · ♥ 11 · <a href="https://x.com/xiaozhang0218/status/2135239517540073578">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · ♥ 12 · <a href="https://x.com/xiaozhang0218/status/2135239517540073578">▶ 영상</a></sub><br>
 <sub>겨울 트랙에서 눈 덮인 마을을 질주하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/everwick"><img src="../assets/gifs/047.gif" width="100%" alt="Everwick"></a><br>
 <b><a href="https://remix.gg/g/everwick">Everwick</a></b><br>
 <sub>🆕 · <a href="https://x.com/Laytajor">@Laytajor</a> · ♥ 8 · <a href="https://x.com/Laytajor/status/2135183937479778382">▶ 영상</a></sub><br>
 <sub>브라우저용 3D 액션 로그라이크입니다. 코드는 Opus 5.6이, 모델은 Tripo가 만들었습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://quimmedes.github.io/threnody/"><img src="../assets/gifs/058.gif" width="100%" alt="THRENODY"></a><br>
 <b><a href="https://quimmedes.github.io/threnody/">THRENODY</a></b><br>
@@ -155,16 +161,30 @@
 <sub>JavaScript, CSS, HTML만으로 만든 우주 배경 생존 공포 게임입니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://water-boat-ride.vercel.app/"><img src="../assets/gifs/071.gif" width="100%" alt="What the Water Gives Back"></a><br>
+<b><a href="https://water-boat-ride.vercel.app/">What the Water Gives Back</a></b><br>
+<sub>🆕 · <a href="https://x.com/Densitylucky">@Densitylucky</a> · ♥ 7 · <a href="https://x.com/Densitylucky/status/2135258329379377168">▶ 영상</a></sub><br>
+<sub>배를 저어 여덟 개의 판타지 세계를 탐험하며 거꾸로 매달린 바다와 성을 만나 보세요. 제작에는 Opus 5.6, fal, Blender를 사용했습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tsuyatt.com/games/moji-race/"><img src="../assets/gifs/067.gif" width="100%" alt="ぷるぷる文字レース"></a><br>
+<b><a href="https://tsuyatt.com/games/moji-race/">ぷるぷる文字レース</a></b><br>
+<sub>🆕 · <a href="https://x.com/tsuyatsuyatt">@tsuyatsuyatt</a> · ♥ 6 · <a href="https://x.com/tsuyatsuyatt/status/2135245107645587618">▶ 영상</a></sub><br>
+<sub>글자 하나를 고르고 말랑말랑하게 흔들리는 글자가 10m를 달리는 모습을 지켜보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gullycricket.wahabshaikh.com"><img src="../assets/gifs/078.gif" width="100%" alt="Gully Cricket"></a><br>
+<b><a href="https://gullycricket.wahabshaikh.com">Gully Cricket</a></b><br>
+<sub>🆕 · <a href="https://x.com/wahabshaikh">@wahabshaikh</a> · ♥ 6 · <a href="https://x.com/wahabshaikh/status/2135260257236730002">게시물</a></sub><br>
+<sub>크리켓 팀을 꾸려 골목에서 경기하세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://quimmedes.github.io/tidebloom/"><img src="../assets/gifs/062.gif" width="100%" alt="Cookie Hunter"></a><br>
 <b><a href="https://quimmedes.github.io/tidebloom/">Cookie Hunter</a></b><br>
 <sub>🆕 · <a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 5 · <a href="https://x.com/quimedesu/status/2135150686715465897">▶ 영상</a></sub><br>
 <sub>3D 섬을 탐험하세요. 달리다가 몸을 낮추고 점프하면 더 멀리 뛸 수 있어요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tsuyatt.com/games/moji-race/"><img src="../assets/gifs/067.gif" width="100%" alt="ぷるぷる文字レース"></a><br>
-<b><a href="https://tsuyatt.com/games/moji-race/">ぷるぷる文字レース</a></b><br>
-<sub>🆕 · <a href="https://x.com/tsuyatsuyatt">@tsuyatsuyatt</a> · ♥ 5 · <a href="https://x.com/tsuyatsuyatt/status/2135245107645587618">▶ 영상</a></sub><br>
-<sub>글자 하나를 고르고 말랑말랑하게 흔들리는 글자가 10m를 달리는 모습을 지켜보세요.</sub>
 </td>
 </tr>
 </table>

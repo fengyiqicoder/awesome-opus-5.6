@@ -11,7 +11,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="../assets/gifs/061.gif" width="100%" alt="Simulación de carreras programada con una sola instrucción"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">Simulación de carreras programada con una sola instrucción</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 7.0k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 7.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -31,19 +31,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="Animación digital guiada por el movimiento de objetos reales"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">Animación digital guiada por el movimiento de objetos reales</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.6k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 3.0k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="500 ciudades en bolas de nieve anidadas"></a><br>
+<b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 ciudades en bolas de nieve anidadas</a></b><br>
+<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="../assets/gifs/016.gif" width="100%" alt="Cada fotograma dibujado en Python"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">Cada fotograma dibujado en Python</a></b><br>
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="500 ciudades en bolas de nieve anidadas"></a><br>
-<b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 ciudades en bolas de nieve anidadas</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.3k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -57,27 +57,27 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="Cortos creados con código y software 3D"></a><br>
 <b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Cortos creados con código y software 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 1.7k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 1.8k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="../assets/gifs/048.gif" width="100%" alt="Un juego de surf de olas gigantes creado en una hora"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">Un juego de surf de olas gigantes creado en una hora</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 1.1k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 1.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — Creado solo con código en 30 minutos"></a><br>
-<b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — Creado solo con código en 30 minutos</a></b><br>
-<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Video</a></sub><br>
+<a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="El picado de un halcón en primera persona con Three.js"></a><br>
+<b><a href="https://x.com/camperaigg/status/2135112396972949754">El picado de un halcón en primera persona con Three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 832 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="El picado de un halcón en primera persona con Three.js"></a><br>
-<b><a href="https://x.com/camperaigg/status/2135112396972949754">El picado de un halcón en primera persona con Three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 801 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Video</a></sub><br>
+<a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — Creado solo con código en 30 minutos"></a><br>
+<b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — Creado solo con código en 30 minutos</a></b><br>
+<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -97,7 +97,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="Un corto mudo de ciencia ficción dibujado fotograma a fotograma con código"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">Un corto mudo de ciencia ficción dibujado fotograma a fotograma con código</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 461 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 470 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

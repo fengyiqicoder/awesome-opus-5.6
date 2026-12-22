@@ -1,4 +1,4 @@
-# 🎬 Анимация и фильмы · все 8
+# 🎬 Анимация и фильмы · все 10
 
 [← Назад к списку](../README.ru.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · **Русский**
 
@@ -39,13 +39,19 @@
 <sub>«Danny Boy» поёт голос, написанный на чистом Python, картинка тоже нарисована кодом. Без TTS, сэмплов и библиотек, один HTML-файл; промпт в репозитории.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
+<b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 844 · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ Видео</a></sub><br>
+<sub>Скачайте проект Blender со сценой ночной переклички из 58-секундного фильма. Деревья, персонажи и туман созданы программно.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori — 118-секундное фан-аниме по Dragon Ball"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori — 118-секундное фан-аниме по Dragon Ball</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Видео</a></sub><br>
 <sub>Автор называет модель «Opus Next». Картинка нарисована на Python, музыка и пение синтезированы на JavaScript без зависимостей; промпт в репозитории.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up — город встаёт"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up — город встаёт</a></b><br>
@@ -55,8 +61,17 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 162 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 163 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Видео</a></sub><br>
 <sub>В этом 40-секундном фильме на three.js ребёнок расстёгивает молнию на небе и видит коралловое море.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 88 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ Видео</a></sub><br>
+<sub>Пролетите за 20 секунд над парящим городом среди цветущей сакуры. Версия Opus 5.6 создана с помощью кода и отрендерена в Blender.</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">Исходный код</a></sub>
 </td>
 </tr>
 </table>

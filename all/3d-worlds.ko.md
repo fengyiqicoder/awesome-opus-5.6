@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 10개
+# 🌍 3D 월드와 장면 · 전체 18개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="자전거로 뉴욕 둘러보기"></a><br>
 <b><a href="https://bikearoundnyc.com">자전거로 뉴욕 둘러보기</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 10.6k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
 <sub>Opus 5.6 에이전트 100개 이상이 코드로 재현한 맨해튼을 자전거로 둘러보세요. PC에서 즐기는 것을 추천합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -43,38 +43,90 @@
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="../assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
+<b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 104 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 영상</a></sub><br>
+<sub>해 질 녘 농장을 가로지르는 토네이도를 Opus 5.6과 5.5가 만든 두 장면으로 비교해 보세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
+<b><a href="https://floating-house-opus56.vercel.app">The Floating House</a></b><br>
+<sub>🆕 · <a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 62 · <a href="https://x.com/sshayahmet/status/2135120861292265940">▶ 영상</a></sub><br>
+<sub>바다 위의 집을 둘러보고 낮과 밤을 바꿔 보세요. 바람의 세기에 따라 풍차와 파도가 달라집니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D 스켈레톤 시계"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D 스켈레톤 시계</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 영상</a></sub><br>
 <sub>톱니바퀴, 태엽, 금속 질감까지 표현한 3D 스켈레톤 시계. 모든 부품이 분해됐다가 다시 조립되는 애니메이션이 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 27 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 36 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 영상</a></sub><br>
 <sub>같은 프롬프트로 Opus 5.6과 Gemini 4 Neon이 만든 수중 도시를 나란히 탐험하세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
+<b><a href="https://watch-santa.vercel.app/">Santa’s Midnight Route</a></b><br>
+<sub>🆕 · <a href="https://x.com/clairevo">@clairevo</a> · ♥ 23 · <a href="https://x.com/clairevo/status/2135150145041993887">▶ 영상</a></sub><br>
+<sub>3D 지구본에서 산타가 들를 90곳을 미리 보거나 썰매를 타고 도시를 내려다보세요. 실시간 추적은 크리스마스이브에 시작됩니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle"><img src="../assets/gifs/076.gif" width="100%" alt="Dragon over a Burning Castle"></a><br>
+<b><a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle">Dragon over a Burning Castle</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 21 · <a href="https://x.com/ZazaGDev/status/2135143374831456329">▶ 영상</a></sub><br>
+<sub>불타는 성 위로 용이 날아가는 밤 풍경을 Opus 5.6과 4.5 버전으로 나란히 감상하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
 <b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 16 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 20 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 영상</a></sub><br>
 <sub>오픈 소스 소프트아이스크림 시뮬레이션입니다. 제작자는 Opus 5.6으로 나선 모양과 윤기, 녹는 효과를 개선했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
 <b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
 <sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 14 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ 영상</a></sub><br>
 <sub>WebGL과 Three.js로 HTML 파일 하나에 금문교를 재현했습니다. 링크는 Opus 버전입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
 <b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
-<sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 5 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 9 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ 영상</a></sub><br>
 <sub>도시를 원통처럼 구부리고 옆면을 따라 운전하면 지나온 도로가 머리 위로 보입니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
+<b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 8 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 영상</a></sub><br>
+<sub>카운트다운부터 이륙까지 새벽 로켓 발사 장면을 Opus 5.6과 5.5 버전으로 나란히 감상하세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
+<b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 7 · <a href="https://x.com/ZazaGDev/status/2135108640746991818">▶ 영상</a></sub><br>
+<sub>벚꽃에 둘러싸인 일본 사찰 두 곳을 둘러보고 어느 쪽이 Opus 5.6의 작품인지 맞혀 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
+<b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 7 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 영상</a></sub><br>
+<sub>폭풍우 치는 밤에 두 전함이 포격을 주고받는 장면을 Opus 5.6과 5.5 버전으로 나란히 감상하세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html"><img src="../assets/gifs/080.gif" width="100%" alt="AETHERIA"></a><br>
+<b><a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html">AETHERIA</a></b><br>
+<sub>🆕 · <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 5 · <a href="https://x.com/srikanthvaluri/status/2135208258235429367">▶ 영상</a></sub><br>
+<sub>중력과 시간의 흐름, 파도의 속도를 조절하며 공중에 떠 있는 섬의 수면과 물체가 어떻게 달라지는지 살펴보세요.</sub>
 </td>
 </tr>
 </table>
