@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="실제 물체의 움직임으로 구동하는 디지털 애니메이션"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">실제 물체의 움직임으로 구동하는 디지털 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.5k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.6k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -77,7 +77,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="Three.js로 만든 매의 1인칭 급강하 장면"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">Three.js로 만든 매의 1인칭 급강하 장면</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 795 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 801 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="모든 프레임을 코드로 그린 무성 SF 단편"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">모든 프레임을 코드로 그린 무성 SF 단편</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 456 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 461 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

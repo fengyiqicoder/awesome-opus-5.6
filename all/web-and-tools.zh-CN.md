@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 5 个
+# 🧰 网页与工具 · 全部 8 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -19,13 +19,19 @@
 <sub>用 Rattle 重写 TypeScript 7 编译器的开源实验。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
+<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 65 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 视频</a></sub><br>
+<sub>实时查看头顶有哪些卫星，点开卫星还能回看运载火箭的发射视频。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles 瓷砖拼成的 Opus 互动页"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles 瓷砖拼成的 Opus 互动页</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">原帖</a></sub><br>
 <sub>一次生成的 Opus 5.6 粉丝互动页：用一块块瓷砖（token）讲 Anthropic 和 Opus，能输入自己的词、看它「思考」、切换推理档位</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling 开源写作助手（Grammarly 替代）"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling 开源写作助手（Grammarly 替代）</a></b><br>
@@ -38,6 +44,20 @@
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 视频</a></sub><br>
 <sub>一把雨伞的赛博朋克风日文产品页。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
+<b><a href="https://nshrab.app/">Nshrab</a></b><br>
+<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 10 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 视频</a></sub><br>
+<sub>用动画介绍一款咖啡日记应用，记录喝过的咖啡和一起喝咖啡的人。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
+<b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 5 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 视频</a></sub><br>
+<sub>拉动线头，拆开毛衣般的网页，再把输入的文字织进去。</sub>
 </td>
 </tr>
 </table>

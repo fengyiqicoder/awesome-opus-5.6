@@ -1,4 +1,4 @@
-# 🧰 Pages web et outils · les 5
+# 🧰 Pages web et outils · les 8
 
 [← Retour à la liste](../README.fr.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · **Français** · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -19,13 +19,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Une réécriture expérimentale et libre du compilateur TypeScript 7 en Rattle.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
+<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 65 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Vidéo</a></sub><br>
+<sub>Suivez en direct les satellites au-dessus de vous et ouvrez leur fiche pour revoir le lancement de la fusée.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Publication</a></sub><br>
 <sub>Une page de fan sur Anthropic et Opus, faite d'un seul coup et racontée en tuiles (tokens) : posez votre propre mot, regardez-le réfléchir et changez le niveau d'effort.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling : une alternative open source à Grammarly"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling : une alternative open source à Grammarly</a></b><br>
@@ -38,6 +44,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Vidéo</a></sub><br>
 <sub>Une page japonaise de style cyberpunk pour un parapluie.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
+<b><a href="https://nshrab.app/">Nshrab</a></b><br>
+<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 10 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Vidéo</a></sub><br>
+<sub>Une page animée présente un carnet où noter chaque café et les personnes qui l’ont partagé.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
+<b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 5 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Vidéo</a></sub><br>
+<sub>Tirez sur le fil pour détricoter cette page en forme de pull et y tricoter vos propres mots.</sub>
 </td>
 </tr>
 </table>

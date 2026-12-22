@@ -1,4 +1,4 @@
-# 🎮 Juegos · los 22
+# 🎮 Juegos · los 24
 
 [← Volver a la lista](../README.es.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · **Español** · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -21,7 +21,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="../assets/gifs/040.gif" width="100%" alt="Tiroteo bajo luces de neón"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">Tiroteo bajo luces de neón</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 828 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 832 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Video</a></sub><br>
 <sub>Un juego de disparos en el navegador ambientado en una calle inundada a las dos de la mañana. Los modelos se generaron con scripts de Blender.</sub>
 </td>
 </tr>
@@ -29,7 +29,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="../assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 468 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 483 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Video</a></sub><br>
 <sub>Explora una mazmorra iluminada por antorchas en vista isométrica.</sub>
 </td>
 <td width="33%" valign="top">
@@ -41,7 +41,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
 <b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 248 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 252 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Video</a></sub><br>
 <sub>Un juego de terror y supervivencia de ciencia ficción en tercera persona en un solo archivo HTML.</sub>
 </td>
 </tr>
@@ -49,19 +49,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — Cambia de época y género"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — Cambia de época y género</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 153 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 155 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Video</a></sub><br>
 <sub>Cambia el año o el género durante la partida para transformar los gráficos y las reglas.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="../assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 129 · <a href="https://x.com/danluu/status/2135251978267840560">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 140 · <a href="https://x.com/danluu/status/2135251978267840560">▶ Video</a></sub><br>
 <sub>Recorre el centro de Vancouver en patines y da vida a sus calles dibujadas a lápiz con tus trucos.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/kmya55wykd"><img src="../assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
 <b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 91 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 92 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ Video</a></sub><br>
 <sub>Una aventura ciclista en 3D creada sin motor de juego. Todos los recursos y sonidos se generaron desde cero.</sub>
 </td>
 </tr>
@@ -82,7 +82,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/soulgate"><img src="../assets/gifs/045.gif" width="100%" alt="Soulgate"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 76 · <a href="https://x.com/Izkimar/status/2135164356388180388">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 77 · <a href="https://x.com/Izkimar/status/2135164356388180388">▶ Video</a></sub><br>
 <sub>Explora un mundo abierto con otros jugadores en el navegador, supera mazmorras e incursiones o compite en PvP.</sub>
 </td>
 </tr>
@@ -90,7 +90,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/instar/"><img src="../assets/gifs/050.gif" width="100%" alt="INSTAR"></a><br>
 <b><a href="https://samg-coder.github.io/instar/">INSTAR</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 51 · <a href="https://x.com/SamGCoder/status/2135236432642048454">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 54 · <a href="https://x.com/SamGCoder/status/2135236432642048454">▶ Video</a></sub><br>
 <sub>Crea un imperio de insectos en este juego de estrategia en tiempo real para 2 a 8 jugadores.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/instar">Código fuente</a></sub>
 </td>
@@ -103,7 +103,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="Carreras ukiyo-e"></a><br>
 <b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">Carreras ukiyo-e</a></b><br>
-<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 35 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 36 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ Video</a></sub><br>
 <sub>El código genera los gráficos, las animaciones y la música de este juego de carreras 3D de 700 KB.</sub>
 </td>
 </tr>
@@ -111,7 +111,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://rocket.alexmichael.net"><img src="../assets/gifs/035.gif" width="100%" alt="Starship Catch"></a><br>
 <b><a href="https://rocket.alexmichael.net">Starship Catch</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 28 · <a href="https://x.com/alexmichael/status/2135182357816566016">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 29 · <a href="https://x.com/alexmichael/status/2135182357816566016">▶ Video</a></sub><br>
 <sub>Intenta atrapar la Starship durante el aterrizaje.</sub>
 </td>
 <td width="33%" valign="top">
@@ -153,6 +153,18 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <b><a href="https://quimmedes.github.io/threnody/">THRENODY</a></b><br>
 <sub>🆕 · <a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 7 · <a href="https://x.com/quimedesu/status/2135185464768504193">▶ Video</a></sub><br>
 <sub>Terror y supervivencia en el espacio con solo JavaScript, CSS y HTML.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://quimmedes.github.io/tidebloom/"><img src="../assets/gifs/062.gif" width="100%" alt="Cookie Hunter"></a><br>
+<b><a href="https://quimmedes.github.io/tidebloom/">Cookie Hunter</a></b><br>
+<sub>🆕 · <a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 5 · <a href="https://x.com/quimedesu/status/2135150686715465897">▶ Video</a></sub><br>
+<sub>Explora una isla en 3D. Agáchate en plena carrera y salta para llegar más lejos.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tsuyatt.com/games/moji-race/"><img src="../assets/gifs/067.gif" width="100%" alt="ぷるぷる文字レース"></a><br>
+<b><a href="https://tsuyatt.com/games/moji-race/">ぷるぷる文字レース</a></b><br>
+<sub>🆕 · <a href="https://x.com/tsuyatsuyatt">@tsuyatsuyatt</a> · ♥ 5 · <a href="https://x.com/tsuyatsuyatt/status/2135245107645587618">▶ Video</a></sub><br>
+<sub>Elige un carácter y mira cómo avanza tambaleándose en una carrera de 10 metros.</sub>
 </td>
 </tr>
 </table>

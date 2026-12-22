@@ -1,4 +1,4 @@
-# 🧰 Web Pages & Tools · all 5
+# 🧰 Web Pages & Tools · all 8
 
 [← Back to the main list](../README.md) · **English** · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -19,13 +19,19 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>An open-source experiment rebuilding the TypeScript 7 compiler in Rattle.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
+<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 65 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Video</a></sub><br>
+<sub>Track satellites overhead in real time and open a satellite’s details to watch its rocket launch.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Post</a></sub><br>
 <sub>A one-shot fan page about Anthropic and Opus told in tiles (tokens): lay down a word of your own, watch it think, and switch effort levels.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling — an open-source Grammarly alternative"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling — an open-source Grammarly alternative</a></b><br>
@@ -38,6 +44,20 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Video</a></sub><br>
 <sub>A Japanese cyberpunk product page for an umbrella.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
+<b><a href="https://nshrab.app/">Nshrab</a></b><br>
+<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 10 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Video</a></sub><br>
+<sub>An animated introduction to a coffee diary for recording each cup and the people you shared it with.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
+<b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 5 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Video</a></sub><br>
+<sub>Pull a loose thread to unravel this sweater of a website, then knit your own words into it.</sub>
 </td>
 </tr>
 </table>

@@ -5,7 +5,7 @@
 <h3>Was Leute mit Claude Opus 5.6 gebaut haben – zum Öffnen und Spielen</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/Werke-43-6b4eff)](#-spiele)
+[![Works](https://img.shields.io/badge/Werke-50-6b4eff)](#-spiele)
 [![Demos](https://img.shields.io/badge/Video-Demos-17-ff7a59)](#-video-demos)
 [![Links checked](https://img.shields.io/badge/Links_geprüft-2026--12--22-2ea44f)](#-mitmachen)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -14,13 +14,13 @@
 
 </div>
 
-43 direkt zugängliche Projekte und 17 Videodemos mit Claude Opus 5.6. Links geprüft am 2026-12-22. Wir suchen alle 12 Stunden nach neuen Projekten.
+50 direkt zugängliche Projekte und 17 Videodemos mit Claude Opus 5.6. Links geprüft am 2026-12-22. Wir suchen alle 12 Stunden nach neuen Projekten.
 
 > Anthropic hat [Claude Opus 5.6 am 21. Dezember 2026 veröffentlicht](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). Die Liste enthält auch Projekte aus der Testphase. Die Angaben zum Modell stammen von den Urhebern.
 
 ## 📑 Inhalt
 
-[⭐ Am beliebtesten](#-am-beliebtesten) · [🆕 Neu](#-neu) · [🎮 Spiele](#-spiele) 22 · [🌍 3D-Welten & Szenen](#-3d-welten--szenen) 8 · [🧰 Webseiten & Tools](#-webseiten--tools) 5 · [🎬 Animation & Film](#-animation--film) 8 · [📺 Video-Demos](#-video-demos) 17 · [🤝 Mitmachen](#-mitmachen)
+[⭐ Am beliebtesten](#-am-beliebtesten) · [🆕 Neu](#-neu) · [🎮 Spiele](#-spiele) 24 · [🌍 3D-Welten & Szenen](#-3d-welten--szenen) 10 · [🧰 Webseiten & Tools](#-webseiten--tools) 8 · [🎬 Animation & Film](#-animation--film) 8 · [📺 Video-Demos](#-video-demos) 17 · [🤝 Mitmachen](#-mitmachen)
 
 ## ⭐ Am beliebtesten
 
@@ -35,7 +35,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="Mit dem Fahrrad durch New York"></a><br>
 <b><a href="https://bikearoundnyc.com">Mit dem Fahrrad durch New York</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
 <sub>Erkunde Manhattan per Rad. Über 100 Opus-5.6-Agenten haben den Stadtteil in Code nachgebaut. Am besten am Computer spielen.</sub>
 </td>
 <td width="33%" valign="top">
@@ -76,7 +76,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="Mit dem Fahrrad durch New York"></a><br>
 <b><a href="https://bikearoundnyc.com">Mit dem Fahrrad durch New York</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
 <sub>Erkunde Manhattan per Rad. Über 100 Opus-5.6-Agenten haben den Stadtteil in Code nachgebaut. Am besten am Computer spielen.</sub>
 </td>
 <td width="33%" valign="top">
@@ -113,7 +113,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="Schießerei im Neonlicht"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">Schießerei im Neonlicht</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 828 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 832 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Video</a></sub><br>
 <sub>Ein Browser-Shooter in einer überfluteten Straße um zwei Uhr nachts. Blender-Skripte erzeugten die Modelle.</sub>
 </td>
 </tr>
@@ -121,7 +121,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 468 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 483 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Video</a></sub><br>
 <sub>Erkunde einen von Fackeln erhellten Dungeon aus isometrischer Sicht.</sub>
 </td>
 <td width="33%" valign="top">
@@ -133,7 +133,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
 <b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 248 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 252 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Video</a></sub><br>
 <sub>Ein Sci-Fi-Survival-Horrorspiel aus der Third-Person-Perspektive in einer einzigen HTML-Datei.</sub>
 </td>
 </tr>
@@ -141,19 +141,19 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="assets/gifs/037.gif" width="100%" alt="Times Table — Epochen und Genres wechseln"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — Epochen und Genres wechseln</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 153 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 155 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Video</a></sub><br>
 <sub>Ändere im Spiel das Jahr oder Genre und damit die Grafik und die Regeln.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 129 · <a href="https://x.com/danluu/status/2135251978267840560">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 140 · <a href="https://x.com/danluu/status/2135251978267840560">▶ Video</a></sub><br>
 <sub>Fahre auf Inlineskates durch Vancouvers Zentrum und erwecke die Bleistiftskizzen der Straßen mit Tricks zum Leben.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.de.md">Alle 22 ansehen →</a></b></p>
+<p align="center"><b><a href="all/games.de.md">Alle 24 ansehen →</a></b></p>
 
 <div align="right"><a href="#-inhalt">↑ Zurück zum Inhalt</a></div>
 
@@ -164,7 +164,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="Mit dem Fahrrad durch New York"></a><br>
 <b><a href="https://bikearoundnyc.com">Mit dem Fahrrad durch New York</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
 <sub>Erkunde Manhattan per Rad. Über 100 Opus-5.6-Agenten haben den Stadtteil in Code nachgebaut. Am besten am Computer spielen.</sub>
 </td>
 <td width="33%" valign="top">
@@ -200,7 +200,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.de.md">Alle 8 ansehen →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.de.md">Alle 10 ansehen →</a></b></p>
 
 <div align="right"><a href="#-inhalt">↑ Zurück zum Inhalt</a></div>
 
@@ -223,7 +223,7 @@ In den letzten 3 Tagen gepostet, nach Likes sortiert.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.de.md">Alle 5 ansehen →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.de.md">Alle 8 ansehen →</a></b></p>
 
 <div align="right"><a href="#-inhalt">↑ Zurück zum Inhalt</a></div>
 
@@ -317,7 +317,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="Digitale Animation nach den Bewegungen realer Objekte"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">Digitale Animation nach den Bewegungen realer Objekte</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.5k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.6k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -363,7 +363,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="assets/gifs/060.gif" width="100%" alt="Sturzflug aus der Sicht eines Falken mit Three.js"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">Sturzflug aus der Sicht eines Falken mit Three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 795 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 801 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="assets/gifs/031.gif" width="100%" alt="Ein stummer Science-Fiction-Kurzfilm, Bild für Bild programmiert"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">Ein stummer Science-Fiction-Kurzfilm, Bild für Bild programmiert</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 456 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 461 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -427,6 +427,6 @@ Alle Werke gehören ihren Creators. Dieses Repository indexiert sie nur, mit kur
 
 ## 📰 Neuigkeiten
 
-- **2026-12-22**: +28 Live-Werke und +10 Video-Demos.
+- **2026-12-22**: +35 Live-Werke und +10 Video-Demos.
 - **2026-11-26**: +2 Live-Werke und +0 Video-Demos.
 - **2026-11-26**: Erste Version – 13 Live-Werke + 7 Video-Demos, jeweils mit GIF-Vorschau.

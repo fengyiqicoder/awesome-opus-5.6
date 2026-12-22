@@ -1,4 +1,4 @@
-# 🌍 3D 世界与场景 · 全部 8 个
+# 🌍 3D 世界与场景 · 全部 10 个
 
 [← 回到首页](../README.zh-CN.md) · [English](3d-worlds.md) · **简体中文** · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
 </td>
 <td width="33%" valign="top">
@@ -53,14 +53,28 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 27 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 视频</a></sub><br>
 <sub>同一提示词生成的两座水下城市，可以并排探索 Opus 5.6 和 Gemini 4 Neon 的版本。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
+<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 16 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 视频</a></sub><br>
+<sub>开源的软冰淇淋模拟。作者用 Opus 5.6 改进了螺旋造型、光泽和融化效果。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
 <b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
 <sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 14 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ 视频</a></sub><br>
 <sub>用 WebGL 和 Three.js 在单个 HTML 文件里重建金门大桥。链接指向 Opus 版。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
+<b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
+<sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 5 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ 视频</a></sub><br>
+<sub>把城市弯成圆筒，沿着侧面开车，抬头就能看见刚驶过的街道。</sub>
 </td>
 </tr>
 </table>

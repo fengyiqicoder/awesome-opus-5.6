@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 5 件
+# 🧰 Web ページとツール · 全 8 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -19,13 +19,19 @@
 <sub>TypeScript 7のコンパイラをRattleで書き直すオープンソースの実験。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
+<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 65 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 動画</a></sub><br>
+<sub>頭上の衛星をリアルタイムで追跡し、詳細から打ち上げ時の映像を見られる。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles：タイルで語る Opus"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles：タイルで語る Opus</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">投稿</a></sub><br>
 <sub>一発生成の Opus 5.6 ファンページ。Anthropic と Opus をタイル（トークン）で紹介し、自分の言葉を置いたり、考える様子を見たり、推論レベルを切り替えたりできます。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling：オープンソースの Grammarly 代替"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling：オープンソースの Grammarly 代替</a></b><br>
@@ -38,6 +44,20 @@
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 動画</a></sub><br>
 <sub>傘をテーマにした日本語のサイバーパンク風製品ページ。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
+<b><a href="https://nshrab.app/">Nshrab</a></b><br>
+<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 10 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 動画</a></sub><br>
+<sub>飲んだコーヒーと一緒に過ごした人を記録する日記アプリをアニメーションで紹介。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
+<b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 5 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 動画</a></sub><br>
+<sub>糸を引いてセーターのようなページをほどき、好きな言葉を編み込もう。</sub>
 </td>
 </tr>
 </table>

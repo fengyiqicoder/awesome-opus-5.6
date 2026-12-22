@@ -1,4 +1,4 @@
-# 🌍 Mundos y escenas 3D · los 8
+# 🌍 Mundos y escenas 3D · los 10
 
 [← Volver a la lista](../README.es.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · **Español** · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="Nueva York en bicicleta"></a><br>
 <b><a href="https://bikearoundnyc.com">Nueva York en bicicleta</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
 <sub>Recorre en bicicleta el Manhattan que más de 100 agentes de Opus 5.6 recrearon con código. Se disfruta mejor en ordenador.</sub>
 </td>
 <td width="33%" valign="top">
@@ -53,14 +53,28 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 27 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ Video</a></sub><br>
 <sub>Explora en paralelo las ciudades submarinas que Opus 5.6 y Gemini 4 Neon crearon con la misma instrucción.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
+<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 16 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ Video</a></sub><br>
+<sub>Simulación de helado de código abierto. Su autor usó Opus 5.6 para mejorar la espiral, el brillo y el efecto de derretimiento.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
 <b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
 <sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 14 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ Video</a></sub><br>
 <sub>El Golden Gate en un solo archivo HTML con WebGL y Three.js. El enlace abre la versión de Opus.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
+<b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
+<sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 5 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ Video</a></sub><br>
+<sub>Dobla una ciudad hasta formar un cilindro y conduce por el lateral hasta ver la calle que dejaste sobre tu cabeza.</sub>
 </td>
 </tr>
 </table>
