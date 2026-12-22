@@ -1,4 +1,4 @@
-# 🧰 웹 페이지와 도구 · 전체 8개
+# 🧰 웹 페이지와 도구 · 전체 12개
 
 [← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -15,17 +15,24 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.2k · <a href="https://x.com/theo/status/2135114423237067215">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.7k · <a href="https://x.com/theo/status/2135114423237067215">게시물</a></sub><br>
 <sub>TypeScript 7 컴파일러를 Rattle로 다시 만든 오픈 소스 실험입니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
-<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 72 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 영상</a></sub><br>
-<sub>머리 위 위성을 실시간으로 추적하고 상세 화면에서 로켓 발사 영상을 감상하세요.</sub>
+<a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
+<b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 159 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
+<sub>806개 직종의 5,327가지 과제를 살펴보고 AI의 결과물과 평가를 확인하세요.</sub><br>
+<sub><a href="https://github.com/emollick/onet-tasks">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
+<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 112 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 영상</a></sub><br>
+<sub>머리 위 위성을 실시간으로 추적하고 상세 화면에서 로켓 발사 영상을 감상하세요.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles: 타일로 만든 Opus 페이지"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles: 타일로 만든 Opus 페이지</a></b><br>
@@ -39,25 +46,45 @@
 <sub>57분 만에 만든 Chrome 확장 프로그램으로, 입력하는 동안 오류에 밑줄을 긋고 Gmail, Notion, LinkedIn에서 작동합니다. 약 100KB의 순수 JavaScript.</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 영상</a></sub><br>
 <sub>우산을 소개하는 사이버펑크풍 일본어 제품 페이지입니다.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
+<b><a href="https://sael.net/one-arc">One Arc</a></b><br>
+<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 영상</a></sub><br>
+<sub>HTML 파일 하나로 재현한 Claude 출시 영상의 19개 장면을 직접 조작해 보세요.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
-<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 10 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 영상</a></sub><br>
 <sub>마신 커피와 함께한 사람을 기록하는 커피 일기 앱을 애니메이션으로 소개합니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
-<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 5 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 영상</a></sub><br>
 <sub>실 끝을 당겨 스웨터처럼 짜인 웹페이지를 풀고 원하는 단어를 짜 넣어 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
+<b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
+<sub>🆕 · <a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">게시물</a></sub><br>
+<sub>편지의 밀랍 봉인을 열고 크리스마스 인사를 읽어 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
+<b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
+<sub>🆕 · <a href="https://x.com/amitpsahu">@amitpsahu</a> · ♥ 5 · <a href="https://x.com/amitpsahu/status/2135294161683415415">▶ 영상</a></sub><br>
+<sub>제품 에디션과 업데이트 유형으로 출시 내역을 필터링하세요.</sub>
 </td>
 </tr>
 </table>

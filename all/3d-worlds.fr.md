@@ -1,4 +1,4 @@
-# 🌍 Mondes et scènes 3D · les 18
+# 🌍 Mondes et scènes 3D · les 24
 
 [← Retour à la liste](../README.fr.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · **Français** · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="New York à vélo"></a><br>
 <b><a href="https://bikearoundnyc.com">New York à vélo</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 10.6k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 19.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
 <sub>Parcourez à vélo Manhattan, recréé en code par plus de 100 agents Opus 5.6. À découvrir de préférence sur ordinateur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -29,12 +29,26 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
+<b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 657 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Vidéo</a></sub><br>
+<sub>Les terminaux de l’aéroport de San Francisco s’assemblent en un robot géant qui traverse les pistes à grands pas.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Prairie douillette à la première personne"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Prairie douillette à la première personne</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 527 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ Vidéo</a></sub><br>
 <sub>Un petit monde de prairie à parcourir à la première personne. L'auteur dit n'avoir jamais vu un rendu aussi propre, tous modèles confondus.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
+<b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 340 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Vidéo</a></sub><br>
+<sub>Suivez une aigrette d’un temple de montagne à la mer et explorez la scène 3D de son vol.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="Simulateur de pelleteuse en 3D"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">Simulateur de pelleteuse en 3D</a></b><br>
@@ -45,15 +59,21 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="../assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
 <b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 104 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 147 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ Vidéo</a></sub><br>
 <sub>Comparez les scènes créées par Opus 5.6 et 5.5 où une tornade traverse une ferme au couchant.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
+<b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 75 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ Vidéo</a></sub><br>
+<sub>Explorez côte à côte les cités sous-marines créées par Opus 5.6 et Gemini 4 Neon à partir de la même consigne.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
 <b><a href="https://floating-house-opus56.vercel.app">The Floating House</a></b><br>
-<sub>🆕 · <a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 62 · <a href="https://x.com/sshayahmet/status/2135120861292265940">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 64 · <a href="https://x.com/sshayahmet/status/2135120861292265940">▶ Vidéo</a></sub><br>
 <sub>Faites le tour de la maison flottante, passez du jour à la nuit et réglez le vent pour observer le moulin et les vagues.</sub>
 </td>
 <td width="33%" valign="top">
@@ -63,69 +83,91 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Une montre squelette en 3D avec engrenages, ressort et finitions métalliques, et une animation qui démonte chaque pièce puis la remonte.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
-<b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 36 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ Vidéo</a></sub><br>
-<sub>Explorez côte à côte les cités sous-marines créées par Opus 5.6 et Gemini 4 Neon à partir de la même consigne.</sub>
+<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
+<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 43 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ Vidéo</a></sub><br>
+<sub>Une simulation de glace à l’italienne en code ouvert. L’auteur a peaufiné la spirale, la brillance et la fonte avec Opus 5.6.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
+<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 40 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ Vidéo</a></sub><br>
+<sub>Cliquez pour faire tomber la nuit sur ce café créé avec Three.js.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
 <b><a href="https://watch-santa.vercel.app/">Santa’s Midnight Route</a></b><br>
-<sub>🆕 · <a href="https://x.com/clairevo">@clairevo</a> · ♥ 23 · <a href="https://x.com/clairevo/status/2135150145041993887">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/clairevo">@clairevo</a> · ♥ 35 · <a href="https://x.com/clairevo/status/2135150145041993887">▶ Vidéo</a></sub><br>
 <sub>Découvrez les 90 étapes du père Noël sur un globe en 3D ou survolez les villes à bord du traîneau. Le suivi en direct commence le soir du réveillon.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
+<b><a href="https://iamtechartist.github.io/threejs-neon-street/">Neon Street</a></b><br>
+<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 31 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ Vidéo</a></sub><br>
+<sub>Arpentez une rue de néons sous la pluie sur une boucle de 360 mètres.</sub><br>
+<sub><a href="https://github.com/iamtechartist/threejs-neon-street">Code source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle"><img src="../assets/gifs/076.gif" width="100%" alt="Dragon over a Burning Castle"></a><br>
 <b><a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle">Dragon over a Burning Castle</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 21 · <a href="https://x.com/ZazaGDev/status/2135143374831456329">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135143374831456329">▶ Vidéo</a></sub><br>
 <sub>Observez côte à côte les versions d’Opus 5.6 et 4.5 où un dragon survole un château en flammes la nuit.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
-<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 20 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ Vidéo</a></sub><br>
-<sub>Une simulation de glace à l’italienne en code ouvert. L’auteur a peaufiné la spirale, la brillance et la fonte avec Opus 5.6.</sub>
+<a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
+<b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 18 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ Vidéo</a></sub><br>
+<sub>Suivez le compte à rebours et le décollage à l’aube dans les simulations d’Opus 5.6 et 5.5.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
+<b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
+<sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 16 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ Vidéo</a></sub><br>
+<sub>Courbez la ville en cylindre et roulez sur le côté jusqu’à voir la rue que vous venez de quitter au-dessus de vous.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
 <b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
-<sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 14 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 15 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ Vidéo</a></sub><br>
 <sub>Le Golden Gate dans un seul fichier HTML avec WebGL et Three.js. Le lien ouvre la version Opus.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
-<b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
-<sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 9 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ Vidéo</a></sub><br>
-<sub>Courbez la ville en cylindre et roulez sur le côté jusqu’à voir la rue que vous venez de quitter au-dessus de vous.</sub>
+<a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
+<b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 11 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ Vidéo</a></sub><br>
+<sub>Comparez les scènes d’Opus 5.6 et 5.5 où deux navires de guerre échangent des tirs en pleine tempête nocturne.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
-<b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 8 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ Vidéo</a></sub><br>
-<sub>Suivez le compte à rebours et le décollage à l’aube dans les simulations d’Opus 5.6 et 5.5.</sub>
+<a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
+<b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
+<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 9 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ Vidéo</a></sub><br>
+<sub>Faites tourner la table pour voir comment des plats de différentes époques sont préparés puis se gâtent.</sub><br>
+<sub><a href="https://github.com/maxliebscher/FoodsJS">Code source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
 <b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 7 · <a href="https://x.com/ZazaGDev/status/2135108640746991818">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 8 · <a href="https://x.com/ZazaGDev/status/2135108640746991818">▶ Vidéo</a></sub><br>
 <sub>Explorez deux temples japonais entourés de cerisiers en fleurs et devinez lequel a été créé par Opus 5.6.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
-<b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 7 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ Vidéo</a></sub><br>
-<sub>Comparez les scènes d’Opus 5.6 et 5.5 où deux navires de guerre échangent des tirs en pleine tempête nocturne.</sub>
+<a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
+<b><a href="https://mykaeforrest.com/project.html">Hydrotherapy Public Clinic</a></b><br>
+<sub>🆕 · <a href="https://x.com/MarcForrest">@MarcForrest</a> · ♥ 8 · <a href="https://x.com/MarcForrest/status/2135292746285924569">Publication</a></sub><br>
+<sub>Visitez les salles d’une clinique d’hydrothérapie recréée à partir de plans en suivant le parcours guidé.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html"><img src="../assets/gifs/080.gif" width="100%" alt="AETHERIA"></a><br>
 <b><a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html">AETHERIA</a></b><br>
-<sub>🆕 · <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 5 · <a href="https://x.com/srikanthvaluri/status/2135208258235429367">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 6 · <a href="https://x.com/srikanthvaluri/status/2135208258235429367">▶ Vidéo</a></sub><br>
 <sub>Réglez la gravité, le rythme du temps et la vitesse des vagues pour observer les réactions de l’eau et des objets sur une île flottante.</sub>
 </td>
 </tr>

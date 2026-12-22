@@ -1,4 +1,4 @@
-# 🧰 Páginas e ferramentas · todos os 8
+# 🧰 Páginas e ferramentas · todos os 12
 
 [← Voltar à lista](../README.pt-BR.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · **Português** · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -15,17 +15,24 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.2k · <a href="https://x.com/theo/status/2135114423237067215">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.7k · <a href="https://x.com/theo/status/2135114423237067215">Post</a></sub><br>
 <sub>Experimento de código aberto que reescreve o compilador do TypeScript 7 em Rattle.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
-<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 72 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Vídeo</a></sub><br>
-<sub>Acompanhe os satélites sobre você em tempo real e abra os detalhes para assistir ao lançamento do foguete.</sub>
+<a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
+<b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 159 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vídeo</a></sub><br>
+<sub>Explore 5.327 tarefas de 806 profissões e veja os trabalhos da IA e suas notas.</sub><br>
+<sub><a href="https://github.com/emollick/onet-tasks">Código-fonte</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
+<b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 112 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Vídeo</a></sub><br>
+<sub>Acompanhe os satélites sobre você em tempo real e abra os detalhes para assistir ao lançamento do foguete.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
@@ -39,25 +46,45 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma extensão do Chrome feita em 57 minutos que sublinha erros enquanto você digita no Gmail, Notion e LinkedIn. Cerca de 100 KB de JavaScript puro.</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Vídeo</a></sub><br>
 <sub>Página japonesa de um guarda-chuva em estilo cyberpunk.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
+<b><a href="https://sael.net/one-arc">One Arc</a></b><br>
+<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Vídeo</a></sub><br>
+<sub>Explore 19 cenas interativas de uma recriação do vídeo de lançamento do Claude em um único arquivo HTML.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
-<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 10 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Vídeo</a></sub><br>
 <sub>Uma página animada apresenta um diário de café para registrar cada xícara e com quem você a compartilhou.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
-<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 5 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Vídeo</a></sub><br>
 <sub>Puxe a ponta do fio para desmanchar o site de tricô e teça suas próprias palavras.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
+<b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
+<sub>🆕 · <a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">Post</a></sub><br>
+<sub>Rompa o lacre de cera e leia uma mensagem de Natal.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
+<b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
+<sub>🆕 · <a href="https://x.com/amitpsahu">@amitpsahu</a> · ♥ 5 · <a href="https://x.com/amitpsahu/status/2135294161683415415">▶ Vídeo</a></sub><br>
+<sub>Filtre as notas de versão por edição do produto e tipo de atualização.</sub>
 </td>
 </tr>
 </table>

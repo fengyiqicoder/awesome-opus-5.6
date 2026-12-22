@@ -1,4 +1,4 @@
-# 📺 Demos em vídeo · todos os 17
+# 📺 Demos em vídeo · todos os 26
 
 [← Voltar à lista](../README.pt-BR.md) · [English](video-demos.md) · [简体中文](video-demos.zh-CN.md) · [繁體中文](video-demos.zh-TW.md) · [日本語](video-demos.ja.md) · [한국어](video-demos.ko.md) · [Español](video-demos.es.md) · **Português** · [Français](video-demos.fr.md) · [Deutsch](video-demos.de.md) · [Русский](video-demos.ru.md)
 
@@ -9,9 +9,29 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2135303038168686971"><img src="../assets/gifs/103.gif" width="100%" alt="A singularidade tecnológica em código, inclusive o som"></a><br>
+<b><a href="https://x.com/Avenoxai/status/2135303038168686971">A singularidade tecnológica em código, inclusive o som</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 24.4k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="../assets/gifs/061.gif" width="100%" alt="Simulação de corrida programada com um único comando"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">Simulação de corrida programada com um único comando</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 7.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.2k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="Animação digital guiada pelo movimento de objetos reais"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2135153900714160129">Animação digital guiada pelo movimento de objetos reais</a></b><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 4.9k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="../assets/gifs/048.gif" width="100%" alt="Um jogo de surfe de ondas gigantes feito em uma hora"></a><br>
+<b><a href="https://x.com/nikosolenne/status/2135162828592189906">Um jogo de surfe de ondas gigantes feito em uma hora</a></b><br>
+<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 3.8k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -29,15 +49,15 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="Animação digital guiada pelo movimento de objetos reais"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2135153900714160129">Animação digital guiada pelo movimento de objetos reais</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 3.0k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Vídeo</a></sub><br>
+<a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="500 cidades em globos de neve encaixados uns nos outros"></a><br>
+<b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 cidades em globos de neve encaixados uns nos outros</a></b><br>
+<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.2k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="500 cidades em globos de neve encaixados uns nos outros"></a><br>
-<b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 cidades em globos de neve encaixados uns nos outros</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Vídeo</a></sub><br>
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="Curtas criados com código e software 3D"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Curtas criados com código e software 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 2.6k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -51,33 +71,53 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2135105319038865833"><img src="../assets/gifs/028.gif" width="100%" alt="Simulação de uma colônia de formigas criada em uma noite"></a><br>
 <b><a href="https://x.com/ForwardEditor/status/2135105319038865833">Simulação de uma colônia de formigas criada em uma noite</a></b><br>
-<sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.0k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="Curtas criados com código e software 3D"></a><br>
-<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Curtas criados com código e software 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 1.8k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Vídeo</a></sub><br>
+<a href="https://x.com/MrAndy/status/2135294806850961468"><img src="../assets/gifs/104.gif" width="100%" alt="World of Claudecraft, um jogo criado em uma noite"></a><br>
+<b><a href="https://x.com/MrAndy/status/2135294806850961468">World of Claudecraft, um jogo criado em uma noite</a></b><br>
+<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 1.9k · <a href="https://x.com/MrAndy/status/2135294806850961468">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="../assets/gifs/048.gif" width="100%" alt="Um jogo de surfe de ondas gigantes feito em uma hora"></a><br>
-<b><a href="https://x.com/nikosolenne/status/2135162828592189906">Um jogo de surfe de ondas gigantes feito em uma hora</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 1.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Vídeo</a></sub><br>
+<a href="https://x.com/maymunakli/status/2135183081891836262"><img src="../assets/gifs/105.gif" width="100%" alt="Um curta de 2 minutos e 47 segundos com imagens e música criadas por código"></a><br>
+<b><a href="https://x.com/maymunakli/status/2135183081891836262">Um curta de 2 minutos e 47 segundos com imagens e música criadas por código</a></b><br>
+<sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.6k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/dottermon/status/2135141830748676309"><img src="../assets/gifs/106.gif" width="100%" alt="Um jardim em miniatura em vista isométrica"></a><br>
+<b><a href="https://x.com/dottermon/status/2135141830748676309">Um jardim em miniatura em vista isométrica</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.4k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lenny_enderle/status/2135125370705944919"><img src="../assets/gifs/107.gif" width="100%" alt="Um curta feito em 70 minutos"></a><br>
+<b><a href="https://x.com/lenny_enderle/status/2135125370705944919">Um curta feito em 70 minutos</a></b><br>
+<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="O mergulho de um falcão em primeira pessoa com Three.js"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">O mergulho de um falcão em primeira pessoa com Three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 832 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="../assets/gifs/108.gif" width="100%" alt="Cinco anos do Beşiktaş contados com um único número"></a><br>
+<b><a href="https://x.com/ekremdesign/status/2135294326783807689">Cinco anos do Beşiktaş contados com um único número</a></b><br>
+<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 949 · <a href="https://x.com/ekremdesign/status/2135294326783807689">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — Feito só com código em 30 minutos"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — Feito só com código em 30 minutos</a></b><br>
-<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 815 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -95,15 +135,35 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="Um jogo de direção em Nova York em um arquivo com 75 mil linhas de C++"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2135418218961354909">Um jogo de direção em Nova York em um arquivo com 75 mil linhas de C++</a></b><br>
+<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 548 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="../assets/gifs/111.gif" width="100%" alt="Três demonstrações de jogos de combate aéreo, tiro em primeira pessoa e uma cidade medieval"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2135440855800467541">Três demonstrações de jogos de combate aéreo, tiro em primeira pessoa e uma cidade medieval</a></b><br>
+<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 529 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="Curta mudo de ficção científica desenhado quadro a quadro com código"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">Curta mudo de ficção científica desenhado quadro a quadro com código</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 470 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 522 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/snicklink/status/2135140361592770932"><img src="../assets/gifs/109.gif" width="100%" alt="Uma serpente marinha ganha vida em um mapa antigo"></a><br>
+<b><a href="https://x.com/snicklink/status/2135140361592770932">Uma serpente marinha ganha vida em um mapa antigo</a></b><br>
+<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 491 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="../assets/gifs/018.gif" width="100%" alt="Um FPS em three.js feito em 3 horas"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125368341002924390">Um FPS em three.js feito em 3 horas</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 424 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 425 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -111,7 +171,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="Um mundo dentro de um relógio"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125285225769164985">Um mundo dentro de um relógio</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 355 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 356 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
