@@ -1,4 +1,4 @@
-# 🌍 3D 世界與場景 · 全部 5 個
+# 🌍 3D 世界與場景 · 全部 6 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · **繁體中文** · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="騎車逛曼哈頓"></a><br>
+<b><a href="https://bikearoundnyc.com">騎車逛曼哈頓</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 影片</a></sub><br>
+<sub>騎著單車探索由 100 多個 Opus 5.6 Agent 用程式碼重建的曼哈頓。建議用電腦體驗。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="夕陽下的海盜船"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">夕陽下的海盜船</a></b><br>
@@ -20,6 +26,8 @@
 <sub>經典的「鵜鶘騎腳踏車」測試，做成了 3D 動畫場景。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="第一人稱溫馨草地"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">第一人稱溫馨草地</a></b><br>
@@ -27,8 +35,6 @@
 <sub>可以用第一人稱走動的溫馨草地小世界。作者說這是他看過任何模型最乾淨的輸出。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D 挖土機模擬器"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D 挖土機模擬器</a></b><br>

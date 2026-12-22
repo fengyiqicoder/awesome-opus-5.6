@@ -55,7 +55,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 159 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 162 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
 <sub>Un niño abre la cremallera del cielo y descubre un mar de coral en este corto de 40 segundos hecho con three.js.</sub>
 </td>
 </tr>

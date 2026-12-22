@@ -1,4 +1,4 @@
-# 🌍 3D ワールドとシーン · 全 5 件
+# 🌍 3D ワールドとシーン · 全 6 件
 
 [← メインリストに戻る](../README.ja.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · **日本語** · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="ニューヨークを自転車で走る"></a><br>
+<b><a href="https://bikearoundnyc.com">ニューヨークを自転車で走る</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 動画</a></sub><br>
+<sub>100以上の Opus 5.6 エージェントがコードで再現したマンハッタンを自転車で探索。PCがおすすめです。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="夕日の海賊船"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">夕日の海賊船</a></b><br>
@@ -20,6 +26,8 @@
 <sub>定番の「自転車に乗るペリカン」テストを 3D アニメーションのシーンにしたもの。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="一人称で歩ける草原"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">一人称で歩ける草原</a></b><br>
@@ -27,8 +35,6 @@
 <sub>一人称で歩き回れる小さな草原の世界。作者はどのモデルの出力よりもきれいだと言っています。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D ショベルカー シミュレーター"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D ショベルカー シミュレーター</a></b><br>

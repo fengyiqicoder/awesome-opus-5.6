@@ -55,7 +55,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 159 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 162 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
 <sub>A child unzips the sky to reveal a coral sea in this 40-second three.js film.</sub>
 </td>
 </tr>

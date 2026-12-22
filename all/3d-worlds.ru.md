@@ -1,4 +1,4 @@
-# 🌍 3D-миры и сцены · все 5
+# 🌍 3D-миры и сцены · все 6
 
 [← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
 
@@ -6,6 +6,12 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="По Нью-Йорку на велосипеде"></a><br>
+<b><a href="https://bikearoundnyc.com">По Нью-Йорку на велосипеде</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
+<sub>Прокатитесь по Манхэттену, который более 100 агентов Opus 5.6 воссоздали в коде. Лучше открыть на компьютере.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Пиратский корабль на закате"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Пиратский корабль на закате</a></b><br>
@@ -20,6 +26,8 @@
 <sub>Классический тест «пеликан на велосипеде» в виде анимированной 3D-сцены.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Уютный луг от первого лица"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Уютный луг от первого лица</a></b><br>
@@ -27,8 +35,6 @@
 <sub>Небольшой мир-луг, по которому можно гулять от первого лица. Автор говорит, что это самый чистый результат, который он видел у моделей.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D-симулятор экскаватора"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D-симулятор экскаватора</a></b><br>

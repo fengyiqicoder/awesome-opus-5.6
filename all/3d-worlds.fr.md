@@ -1,4 +1,4 @@
-# 🌍 Mondes et scènes 3D · les 5
+# 🌍 Mondes et scènes 3D · les 6
 
 [← Retour à la liste](../README.fr.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · **Français** · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="New York à vélo"></a><br>
+<b><a href="https://bikearoundnyc.com">New York à vélo</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
+<sub>Parcourez à vélo Manhattan, recréé en code par plus de 100 agents Opus 5.6. À découvrir de préférence sur ordinateur.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Bateau pirate au coucher du soleil"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Bateau pirate au coucher du soleil</a></b><br>
@@ -20,6 +26,8 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Le test classique du pélican à vélo, sous forme de scène 3D animée.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Prairie douillette à la première personne"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Prairie douillette à la première personne</a></b><br>
@@ -27,8 +35,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un petit monde de prairie à parcourir à la première personne. L'auteur dit n'avoir jamais vu un rendu aussi propre, tous modèles confondus.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="Simulateur de pelleteuse en 3D"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">Simulateur de pelleteuse en 3D</a></b><br>

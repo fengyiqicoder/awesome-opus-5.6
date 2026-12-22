@@ -1,4 +1,4 @@
-# 🌍 Mundos y escenas 3D · los 5
+# 🌍 Mundos y escenas 3D · los 6
 
 [← Volver a la lista](../README.es.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · **Español** · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="Nueva York en bicicleta"></a><br>
+<b><a href="https://bikearoundnyc.com">Nueva York en bicicleta</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Video</a></sub><br>
+<sub>Recorre en bicicleta el Manhattan que más de 100 agentes de Opus 5.6 recrearon con código. Se disfruta mejor en ordenador.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Barco pirata al atardecer"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Barco pirata al atardecer</a></b><br>
@@ -20,6 +26,8 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>La clásica prueba del pelícano en bicicleta, convertida en una escena 3D animada.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Pradera acogedora en primera persona"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Pradera acogedora en primera persona</a></b><br>
@@ -27,8 +35,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un pequeño mundo de pradera para recorrer en primera persona. El autor dice que es la salida más limpia que ha visto de cualquier modelo.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="Simulador 3D de excavadora"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">Simulador 3D de excavadora</a></b><br>

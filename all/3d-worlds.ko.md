@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 5개
+# 🌍 3D 월드와 장면 · 전체 6개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="자전거로 뉴욕 둘러보기"></a><br>
+<b><a href="https://bikearoundnyc.com">자전거로 뉴욕 둘러보기</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
+<sub>Opus 5.6 에이전트 100개 이상이 코드로 재현한 맨해튼을 자전거로 둘러보세요. PC에서 즐기는 것을 추천합니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="노을 속 해적선"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">노을 속 해적선</a></b><br>
@@ -20,6 +26,8 @@
 <sub>고전적인 「자전거 타는 펠리컨」 테스트를 3D 애니메이션 장면으로 만들었습니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="1인칭 아늑한 초원"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">1인칭 아늑한 초원</a></b><br>
@@ -27,8 +35,6 @@
 <sub>1인칭으로 걸어 다닐 수 있는 작은 초원 세계. 제작자는 어떤 모델에서 본 것보다 깔끔한 결과물이라고 말합니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D 굴삭기 시뮬레이터"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">3D 굴삭기 시뮬레이터</a></b><br>

@@ -1,4 +1,4 @@
-# 🌍 Mundos e cenas 3D · todos os 5
+# 🌍 Mundos e cenas 3D · todos os 6
 
 [← Voltar à lista](../README.pt-BR.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · **Português** · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="Nova York de bicicleta"></a><br>
+<b><a href="https://bikearoundnyc.com">Nova York de bicicleta</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vídeo</a></sub><br>
+<sub>Pedale por Manhattan, recriada em código por mais de 100 agentes do Opus 5.6. A experiência é melhor no computador.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Navio pirata ao pôr do sol"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Navio pirata ao pôr do sol</a></b><br>
@@ -20,6 +26,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>O clássico teste do pelicano de bicicleta, feito como cena 3D animada.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="Campina aconchegante em primeira pessoa"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">Campina aconchegante em primeira pessoa</a></b><br>
@@ -27,8 +35,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um pequeno mundo de campina para explorar em primeira pessoa. O autor diz que é a saída mais limpa que já viu de qualquer modelo.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="Simulador 3D de escavadeira"></a><br>
 <b><a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1">Simulador 3D de escavadeira</a></b><br>

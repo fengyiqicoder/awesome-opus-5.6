@@ -1,4 +1,4 @@
-# 🎮 Jeux · les 12
+# 🎮 Jeux · les 16
 
 [← Retour à la liste](../README.fr.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · **Français** · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,19 +9,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="../assets/gifs/026.gif" width="100%" alt="Ruhrside — Bac à sable en monde ouvert"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — Bac à sable en monde ouvert</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.1k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
 <sub>Explorez Mülheim an der Ruhr à pied, en voiture, en bateau ou dans les airs. L’auteur a recréé sa ville natale allemande à partir de données cartographiques ouvertes.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="../assets/gifs/033.gif" width="100%" alt="Snowboard à détection de mouvements"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">Snowboard à détection de mouvements</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 835 · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Vidéo</a></sub><br>
 <sub>Utilisez la caméra pour piloter la planche avec votre corps.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="../assets/gifs/040.gif" width="100%" alt="Fusillade sous les néons"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">Fusillade sous les néons</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 762 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 818 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Vidéo</a></sub><br>
 <sub>Un jeu de tir sur navigateur dans une rue inondée à deux heures du matin. Des scripts Blender ont généré les modèles.</sub>
 </td>
 </tr>
@@ -29,20 +29,40 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="../assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 351 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 367 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ Vidéo</a></sub><br>
 <sub>Trois agents Opus 5.6 ont créé ce jeu de tir à la première personne en 48 minutes.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
+<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 224 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Vidéo</a></sub><br>
+<sub>Un jeu de survie et d’horreur de science-fiction à la troisième personne dans un seul fichier HTML.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — Changez d’époque et de genre"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — Changez d’époque et de genre</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 132 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 147 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Vidéo</a></sub><br>
 <sub>Modifiez l’année ou le genre en pleine partie pour changer les graphismes et les règles.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://genkifine.com/play/amekiri/"><img src="../assets/gifs/034.gif" width="100%" alt="AMEKIRI — Jeu de rythme"></a><br>
 <b><a href="https://genkifine.com/play/amekiri/">AMEKIRI — Jeu de rythme</a></b><br>
 <sub>🆕 · <a href="https://x.com/genkifine_hero">@genkifine_hero</a> · ♥ 87 · <a href="https://x.com/genkifine_hero/status/2126499640648568961">▶ Vidéo</a></sub><br>
 <sub>Frappez en rythme sous la pluie dans les rues de Shibuya la nuit. Chaque partie dure 81,6 secondes et se joue dans un navigateur sur mobile ou ordinateur.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/kmya55wykd"><img src="../assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
+<b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 84 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ Vidéo</a></sub><br>
+<sub>Une aventure à vélo en 3D créée sans moteur de jeu. Tous les éléments et sons ont été générés de zéro.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@izkimar/soulgate"><img src="../assets/gifs/045.gif" width="100%" alt="Soulgate"></a><br>
+<b><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></b><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 75 · <a href="https://x.com/Izkimar/status/2135164356388180388">▶ Vidéo</a></sub><br>
+<sub>Explorez un monde ouvert à plusieurs dans votre navigateur, participez à des donjons et des raids ou affrontez d’autres joueurs en JcJ.</sub>
 </td>
 </tr>
 <tr>
@@ -55,34 +75,42 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="Course en style ukiyo-e"></a><br>
 <b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">Course en style ukiyo-e</a></b><br>
-<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 31 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 35 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ Vidéo</a></sub><br>
 <sub>Dans ce jeu de course 3D de 700 Ko, le code génère les graphismes, les animations et la musique.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
-<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 22 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Vidéo</a></sub><br>
-<sub>Un jeu de survie et d’horreur de science-fiction à la troisième personne dans un seul fichier HTML.</sub>
+<a href="https://rocket.alexmichael.net"><img src="../assets/gifs/035.gif" width="100%" alt="Starship Catch"></a><br>
+<b><a href="https://rocket.alexmichael.net">Starship Catch</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 25 · <a href="https://x.com/alexmichael/status/2135182357816566016">▶ Vidéo</a></sub><br>
+<sub>Essayez de rattraper Starship à l’atterrissage.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://rocket.alexmichael.net"><img src="../assets/gifs/035.gif" width="100%" alt="Starship Catch"></a><br>
-<b><a href="https://rocket.alexmichael.net">Starship Catch</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 17 · <a href="https://x.com/alexmichael/status/2135182357816566016">▶ Vidéo</a></sub><br>
-<sub>Essayez de rattraper Starship à l’atterrissage.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1"><img src="../assets/gifs/024.gif" width="100%" alt="FPS tactique"></a><br>
 <b><a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1">FPS tactique</a></b><br>
-<sub>🆕 · <a href="https://x.com/adarshzpatel">@adarshzpatel</a> · ♥ 12 · <a href="https://x.com/adarshzpatel/status/2135143514380050941">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/adarshzpatel">@adarshzpatel</a> · ♥ 17 · <a href="https://x.com/adarshzpatel/status/2135143514380050941">▶ Vidéo</a></sub><br>
 <sub>Un jeu de tir tactique à la première personne créé avec three.js et Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tire-money.vercel.app/"><img src="../assets/gifs/025.gif" width="100%" alt="TIRE MONEY — Course de drift"></a><br>
 <b><a href="https://tire-money.vercel.app/">TIRE MONEY — Course de drift</a></b><br>
-<sub>🆕 · <a href="https://x.com/MaybeFlorent">@MaybeFlorent</a> · ♥ 11 · <a href="https://x.com/MaybeFlorent/status/2135116987042824579">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MaybeFlorent">@MaybeFlorent</a> · ♥ 14 · <a href="https://x.com/MaybeFlorent/status/2135116987042824579">▶ Vidéo</a></sub><br>
 <sub>L’auteur a créé ce jeu de drift avec un seul prompt.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://devinarcade.com/g/jenny-survives-a-frat-party"><img src="../assets/gifs/046.gif" width="100%" alt="Jenny Survives a Frat Party"></a><br>
+<b><a href="https://devinarcade.com/g/jenny-survives-a-frat-party">Jenny Survives a Frat Party</a></b><br>
+<sub>🆕 · <a href="https://x.com/xujennyc">@xujennyc</a> · ♥ 9 · <a href="https://x.com/xujennyc/status/2135249064426078284">▶ Vidéo</a></sub><br>
+<sub>Incarnez Jenny à l’université et faites des choix en soirée pour découvrir plusieurs fins. La créatrice a utilisé Astra 6.3 et Opus 5.6.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://remix.gg/g/everwick"><img src="../assets/gifs/047.gif" width="100%" alt="Everwick"></a><br>
+<b><a href="https://remix.gg/g/everwick">Everwick</a></b><br>
+<sub>🆕 · <a href="https://x.com/Laytajor">@Laytajor</a> · ♥ 8 · <a href="https://x.com/Laytajor/status/2135183937479778382">▶ Vidéo</a></sub><br>
+<sub>Un roguelike d’action en 3D sur navigateur, avec du code généré par Opus 5.6 et des modèles créés par Tripo.</sub>
 </td>
 </tr>
 </table>
