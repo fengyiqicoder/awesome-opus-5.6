@@ -5,8 +5,8 @@
 <h3>Ce que les gens ont créé avec Claude Opus 5.6, à ouvrir et à jouer</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/œuvres-33-6b4eff)](#-jeux)
-[![Demos](https://img.shields.io/badge/démos_vidéo-14-ff7a59)](#-démos-vidéo)
+[![Works](https://img.shields.io/badge/œuvres-43-6b4eff)](#-jeux)
+[![Demos](https://img.shields.io/badge/démos_vidéo-17-ff7a59)](#-démos-vidéo)
 [![Links checked](https://img.shields.io/badge/liens_vérifiés-2026--12--22-2ea44f)](#-contribuer)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,13 +14,13 @@
 
 </div>
 
-33 projets accessibles en ligne et 14 démos vidéo réalisés avec Claude Opus 5.6. Liens vérifiés le 2026-12-22. Nous recherchons de nouveaux projets toutes les 12 heures.
+43 projets accessibles en ligne et 17 démos vidéo réalisés avec Claude Opus 5.6. Liens vérifiés le 2026-12-22. Nous recherchons de nouveaux projets toutes les 12 heures.
 
 > Anthropic a [lancé Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) le 21 décembre 2026. Cette liste comprend aussi des projets réalisés pendant les premiers tests. Les créateurs indiquent eux-mêmes le modèle utilisé.
 
 ## 📑 Sommaire
 
-[⭐ Les plus aimés](#-les-plus-aimés) · [🆕 Récents](#-récents) · [🎮 Jeux](#-jeux) 16 · [🌍 Mondes et scènes 3D](#-mondes-et-scènes-3d) 6 · [🧰 Pages web et outils](#-pages-web-et-outils) 3 · [🎬 Animation et films](#-animation-et-films) 8 · [📺 Démos vidéo](#-démos-vidéo) 14 · [🤝 Contribuer](#-contribuer)
+[⭐ Les plus aimés](#-les-plus-aimés) · [🆕 Récents](#-récents) · [🎮 Jeux](#-jeux) 22 · [🌍 Mondes et scènes 3D](#-mondes-et-scènes-3d) 8 · [🧰 Pages web et outils](#-pages-web-et-outils) 5 · [🎬 Animation et films](#-animation-et-films) 8 · [📺 Démos vidéo](#-démos-vidéo) 17 · [🤝 Contribuer](#-contribuer)
 
 ## ⭐ Les plus aimés
 
@@ -35,7 +35,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="New York à vélo"></a><br>
 <b><a href="https://bikearoundnyc.com">New York à vélo</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
 <sub>Parcourez à vélo Manhattan, recréé en code par plus de 100 agents Opus 5.6. À découvrir de préférence sur ordinateur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -55,14 +55,14 @@
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — Bac à sable en monde ouvert"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — Bac à sable en monde ouvert</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
 <sub>Explorez Mülheim an der Ruhr à pied, en voiture, en bateau ou dans les airs. L’auteur a recréé sa ville natale allemande à partir de données cartographiques ouvertes.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="assets/gifs/007.gif" width="100%" alt="Opus Creates : un plan-séquence sur son propre moteur WebGPU"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates : un plan-séquence sur son propre moteur WebGPU</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Vidéo</a></sub><br>
-<sub>Deux heures de travail : il a écrit de zéro son propre moteur de rendu WebGPU, sans three.js, bibliothèque ni asset. Une vague se fige en cathédrale, les éclats deviennent des oiseaux, et la fin affiche « I'm Opus. What should we make? ». Le prompt et les résultats sont dans le dossier.</sub>
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">Publication</a></sub><br>
+<sub>Une réécriture expérimentale et libre du compilateur TypeScript 7 en Rattle.</sub>
 </td>
 </tr>
 </table>
@@ -76,20 +76,20 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="New York à vélo"></a><br>
 <b><a href="https://bikearoundnyc.com">New York à vélo</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
 <sub>Parcourez à vélo Manhattan, recréé en code par plus de 100 agents Opus 5.6. À découvrir de préférence sur ordinateur.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — Bac à sable en monde ouvert"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — Bac à sable en monde ouvert</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
 <sub>Explorez Mülheim an der Ruhr à pied, en voiture, en bateau ou dans les airs. L’auteur a recréé sa ville natale allemande à partir de données cartographiques ouvertes.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="Snowboard à détection de mouvements"></a><br>
-<b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">Snowboard à détection de mouvements</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Vidéo</a></sub><br>
-<sub>Utilisez la caméra pour piloter la planche avec votre corps.</sub>
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">Publication</a></sub><br>
+<sub>Une réécriture expérimentale et libre du compilateur TypeScript 7 en Rattle.</sub>
 </td>
 </tr>
 </table>
@@ -101,45 +101,59 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — Bac à sable en monde ouvert"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — Bac à sable en monde ouvert</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Vidéo</a></sub><br>
 <sub>Explorez Mülheim an der Ruhr à pied, en voiture, en bateau ou dans les airs. L’auteur a recréé sa ville natale allemande à partir de données cartographiques ouvertes.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="Snowboard à détection de mouvements"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">Snowboard à détection de mouvements</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.1k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Vidéo</a></sub><br>
 <sub>Utilisez la caméra pour piloter la planche avec votre corps.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="Fusillade sous les néons"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">Fusillade sous les néons</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 818 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 828 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Vidéo</a></sub><br>
 <sub>Un jeu de tir sur navigateur dans une rue inondée à deux heures du matin. Des scripts Blender ont généré les modèles.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
+<b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
+<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 468 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Vidéo</a></sub><br>
+<sub>Explorez un donjon éclairé aux torches en vue isométrique.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 367 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 370 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ Vidéo</a></sub><br>
 <sub>Trois agents Opus 5.6 ont créé ce jeu de tir à la première personne en 48 minutes.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
 <b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 224 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 248 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Vidéo</a></sub><br>
 <sub>Un jeu de survie et d’horreur de science-fiction à la troisième personne dans un seul fichier HTML.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="assets/gifs/037.gif" width="100%" alt="Times Table — Changez d’époque et de genre"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — Changez d’époque et de genre</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 147 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 153 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Vidéo</a></sub><br>
 <sub>Modifiez l’année ou le genre en pleine partie pour changer les graphismes et les règles.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
+<b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 129 · <a href="https://x.com/danluu/status/2135251978267840560">▶ Vidéo</a></sub><br>
+<sub>Parcourez le centre de Vancouver en rollers et donnez vie aux rues dessinées au crayon grâce à vos figures.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.fr.md">Voir les 16 →</a></b></p>
+<p align="center"><b><a href="all/games.fr.md">Voir les 22 →</a></b></p>
 
 <div align="right"><a href="#-sommaire">↑ Retour au sommaire</a></div>
 
@@ -150,7 +164,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="New York à vélo"></a><br>
 <b><a href="https://bikearoundnyc.com">New York à vélo</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
 <sub>Parcourez à vélo Manhattan, recréé en code par plus de 100 agents Opus 5.6. À découvrir de préférence sur ordinateur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -186,7 +200,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.fr.md">Voir les 6 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.fr.md">Voir les 8 →</a></b></p>
 
 <div align="right"><a href="#-sommaire">↑ Retour au sommaire</a></div>
 
@@ -200,10 +214,16 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 41.6k · <a href="https://x.com/fluxxrider/status/2125622238481371372">Publication</a></sub><br>
 <sub>Une présentation sur l'avenir de l'IA et l'explosion de l'intelligence, faite avec un seul prompt ; graphismes, animations et transitions sont des choix du modèle. Le prompt est dans la réponse de l'auteur. Chargement lent ; mieux sur ordinateur.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">Publication</a></sub><br>
+<sub>Une réécriture expérimentale et libre du compilateur TypeScript 7 en Rattle.</sub>
+</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.fr.md">Voir les 3 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.fr.md">Voir les 5 →</a></b></p>
 
 <div align="right"><a href="#-sommaire">↑ Retour au sommaire</a></div>
 
@@ -275,6 +295,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="assets/gifs/061.gif" width="100%" alt="Simulation de course programmée en une seule consigne"></a><br>
+<b><a href="https://x.com/alexalbert__/status/2135115179168072052">Simulation de course programmée en une seule consigne</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 7.0k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/014.gif" width="100%" alt="Un court métrage anime en code pur"></a><br>
 <b><a href="https://x.com/chetaslua/status/2125226204764733481">Un court métrage anime en code pur</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.8k · <a href="https://x.com/chetaslua/status/2125226204764733481">▶ Vidéo</a></sub><br>
@@ -286,44 +312,58 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="Animation numérique guidée par le mouvement d’objets réels"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2135153900714160129">Animation numérique guidée par le mouvement d’objets réels</a></b><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.5k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Vidéo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/016.gif" width="100%" alt="Chaque image dessinée en Python"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">Chaque image dessinée en Python</a></b><br>
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="Animation numérique guidée par le mouvement d’objets réels"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2135153900714160129">Animation numérique guidée par le mouvement d’objets réels</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.2k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Vidéo</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="500 villes dans des boules à neige imbriquées"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 villes dans des boules à neige imbriquées</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.1k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.3k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2135105319038865833"><img src="assets/gifs/028.gif" width="100%" alt="Une simulation de fourmilière créée en une nuit"></a><br>
 <b><a href="https://x.com/ForwardEditor/status/2135105319038865833">Une simulation de fourmilière créée en une nuit</a></b><br>
 <sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.0k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="Courts métrages réalisés avec du code et des logiciels 3D"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Courts métrages réalisés avec du code et des logiciels 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 1.7k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Vidéo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="Un jeu de surf de grosses vagues créé en une heure"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">Un jeu de surf de grosses vagues créé en une heure</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 868 · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 1.1k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="assets/gifs/030.gif" width="100%" alt="THE PORTAL — Créé en 30 minutes uniquement avec du code"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — Créé en 30 minutes uniquement avec du code</a></b><br>
 <sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/camperaigg/status/2135112396972949754"><img src="assets/gifs/060.gif" width="100%" alt="Le piqué d’un faucon à la première personne avec Three.js"></a><br>
+<b><a href="https://x.com/camperaigg/status/2135112396972949754">Le piqué d’un faucon à la première personne avec Three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 795 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -343,7 +383,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="assets/gifs/031.gif" width="100%" alt="Un court métrage de science-fiction muet dessiné image par image en code"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">Un court métrage de science-fiction muet dessiné image par image en code</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 441 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 456 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -387,6 +427,6 @@ Toutes les œuvres appartiennent à leurs créateurs. Ce dépôt se contente de 
 
 ## 📰 Nouveautés
 
-- **2026-12-22** : +18 œuvres et +7 démos vidéo.
+- **2026-12-22** : +28 œuvres et +10 démos vidéo.
 - **2026-11-26** : +2 œuvres et +0 démos vidéo.
 - **2026-11-26** : Première version : 13 œuvres + 7 démos vidéo, chacune avec un aperçu GIF.

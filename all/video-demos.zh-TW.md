@@ -1,4 +1,4 @@
-# 📺 影片展示 · 全部 14 個
+# 📺 影片展示 · 全部 17 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-demos.md) · [简体中文](video-demos.zh-CN.md) · **繁體中文** · [日本語](video-demos.ja.md) · [한국어](video-demos.ko.md) · [Español](video-demos.es.md) · [Português](video-demos.pt-BR.md) · [Français](video-demos.fr.md) · [Deutsch](video-demos.de.md) · [Русский](video-demos.ru.md)
 
@@ -8,6 +8,12 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="../assets/gifs/061.gif" width="100%" alt="一次提示生成的純程式碼賽車模擬"></a><br>
+<b><a href="https://x.com/alexalbert__/status/2135115179168072052">一次提示生成的純程式碼賽車模擬</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 7.0k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2125226204764733481"><img src="../assets/gifs/014.gif" width="100%" alt="純程式碼做的動漫短片"></a><br>
 <b><a href="https://x.com/chetaslua/status/2125226204764733481">純程式碼做的動漫短片</a></b><br>
@@ -20,44 +26,58 @@
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="以真實物體的運動驅動數位動畫"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2135153900714160129">以真實物體的運動驅動數位動畫</a></b><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.5k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="../assets/gifs/016.gif" width="100%" alt="每一幀都用 Python 畫出"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">每一幀都用 Python 畫出</a></b><br>
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="以真實物體的運動驅動數位動畫"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2135153900714160129">以真實物體的運動驅動數位動畫</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.2k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 影片</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="藏在層層雪花球裡的 500 座城市"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">藏在層層雪花球裡的 500 座城市</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.1k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.3k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2135105319038865833"><img src="../assets/gifs/028.gif" width="100%" alt="一夜完成的蟻群模擬"></a><br>
 <b><a href="https://x.com/ForwardEditor/status/2135105319038865833">一夜完成的蟻群模擬</a></b><br>
 <sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.0k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="程式碼與 3D 軟體製作的短片集"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">程式碼與 3D 軟體製作的短片集</a></b><br>
+<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 1.7k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="../assets/gifs/048.gif" width="100%" alt="一小時做出的巨浪衝浪遊戲"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">一小時做出的巨浪衝浪遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 868 · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 1.1k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — 30 分鐘完成的純程式碼作品"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — 30 分鐘完成的純程式碼作品</a></b><br>
 <sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="獵隼俯衝的第一視角，以 Three.js 製作"></a><br>
+<b><a href="https://x.com/camperaigg/status/2135112396972949754">獵隼俯衝的第一視角，以 Three.js 製作</a></b><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 795 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -77,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="逐格用程式碼繪製的無聲科幻短片"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">逐格用程式碼繪製的無聲科幻短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 441 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 456 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

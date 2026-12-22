@@ -1,4 +1,4 @@
-# 🧰 網頁與工具 · 全部 3 個
+# 🧰 網頁與工具 · 全部 5 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · **繁體中文** · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -13,17 +13,31 @@
 <sub>一條提示詞一次做成的「AI 未來與智慧爆炸」簡報，圖形、動效、轉場都由它自己決定；提示詞在作者自己的回覆裡。載入較慢，建議用電腦看。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">原文</a></sub><br>
+<sub>用 Rattle 重寫 TypeScript 7 編譯器的開源實驗。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles：磁磚拼成的 Opus 互動頁"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles：磁磚拼成的 Opus 互動頁</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">原文</a></sub><br>
 <sub>一次生成的 Opus 5.6 粉絲互動頁：用一塊塊磁磚（token）講 Anthropic 和 Opus，可以輸入自己的詞、看它思考、切換推理檔位。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling：開源的 Grammarly 替代品"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling：開源的 Grammarly 替代品</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 影片</a></sub><br>
 <sub>57 分鐘做出的 Chrome 擴充功能，打字時就標出錯誤，可在 Gmail、Notion、LinkedIn 使用。約 100 KB 的純 JavaScript。</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
+<b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
+<sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 影片</a></sub><br>
+<sub>一把雨傘的賽博龐克風日文產品頁。</sub>
 </td>
 </tr>
 </table>

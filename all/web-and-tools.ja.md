@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 3 件
+# 🧰 Web ページとツール · 全 5 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -13,17 +13,31 @@
 <sub>AI の未来と知能爆発についてのプレゼンを 1 つのプロンプトで作成。グラフィック、動き、トランジションはすべてモデル自身が決めました。プロンプトは作者の返信にあります。読み込みが遅いので PC 推奨。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">投稿</a></sub><br>
+<sub>TypeScript 7のコンパイラをRattleで書き直すオープンソースの実験。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles：タイルで語る Opus"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles：タイルで語る Opus</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">投稿</a></sub><br>
 <sub>一発生成の Opus 5.6 ファンページ。Anthropic と Opus をタイル（トークン）で紹介し、自分の言葉を置いたり、考える様子を見たり、推論レベルを切り替えたりできます。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling：オープンソースの Grammarly 代替"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling：オープンソースの Grammarly 代替</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 動画</a></sub><br>
 <sub>57 分で作られた Chrome 拡張。入力中に誤りへ下線を引き、Gmail・Notion・LinkedIn で使えます。約 100 KB の素の JavaScript。</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
+<b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
+<sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 動画</a></sub><br>
+<sub>傘をテーマにした日本語のサイバーパンク風製品ページ。</sub>
 </td>
 </tr>
 </table>

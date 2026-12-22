@@ -5,8 +5,8 @@
 <h3>用 Claude Opus 5.6 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-33-6b4eff)](#-游戏)
-[![Demos](https://img.shields.io/badge/视频演示-14-ff7a59)](#-只有视频)
+[![Works](https://img.shields.io/badge/可打开作品-43-6b4eff)](#-游戏)
+[![Demos](https://img.shields.io/badge/视频演示-17-ff7a59)](#-只有视频)
 [![Links checked](https://img.shields.io/badge/链接实测-2026--12--22-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,13 +14,13 @@
 
 </div>
 
-33 个可直接打开的作品和 14 个视频演示，均用 Claude Opus 5.6 制作。链接实测于 2026-12-22，每 12 小时查找一次新作品。
+43 个可直接打开的作品和 17 个视频演示，均用 Claude Opus 5.6 制作。链接实测于 2026-12-22，每 12 小时查找一次新作品。
 
 > Anthropic 于 2026 年 12 月 21 日[正式发布 Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)。清单也收录了早期测试作品，所用模型以作者自述为准。
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 16 · [🌍 3D 世界与场景](#-3d-世界与场景) 6 · [🧰 网页与工具](#-网页与工具) 3 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [📺 只有视频](#-只有视频) 14 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 22 · [🌍 3D 世界与场景](#-3d-世界与场景) 8 · [🧰 网页与工具](#-网页与工具) 5 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [📺 只有视频](#-只有视频) 17 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -35,7 +35,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
 </td>
 <td width="33%" valign="top">
@@ -55,14 +55,14 @@
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — 开放世界沙盒"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 开放世界沙盒</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
 <sub>作者用公开地图数据重建了家乡德国米尔海姆。你可以步行、开车、驾船或飞行，探索整座城市。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="assets/gifs/007.gif" width="100%" alt="Opus Creates：自写 WebGPU 渲染器的一镜到底"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates：自写 WebGPU 渲染器的一镜到底</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 视频</a></sub><br>
-<sub>跑了 2 小时，自己从零写了 WebGPU 渲染器，不用 three.js、不用库、不用素材，巨浪凝成教堂、碎片化作飞鸟，结尾打出「I'm Opus. What should we make?」；目录里有提示词和生成结果</sub>
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">原帖</a></sub><br>
+<sub>用 Rattle 重写 TypeScript 7 编译器的开源实验。</sub>
 </td>
 </tr>
 </table>
@@ -76,20 +76,20 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — 开放世界沙盒"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 开放世界沙盒</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
 <sub>作者用公开地图数据重建了家乡德国米尔海姆。你可以步行、开车、驾船或飞行，探索整座城市。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="体感单板滑雪"></a><br>
-<b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">体感单板滑雪</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 视频</a></sub><br>
-<sub>摄像头捕捉身体动作，让你用身体控制滑雪。</sub>
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">原帖</a></sub><br>
+<sub>用 Rattle 重写 TypeScript 7 编译器的开源实验。</sub>
 </td>
 </tr>
 </table>
@@ -101,45 +101,59 @@
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — 开放世界沙盒"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 开放世界沙盒</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.3k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 2.4k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
 <sub>作者用公开地图数据重建了家乡德国米尔海姆。你可以步行、开车、驾船或飞行，探索整座城市。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="体感单板滑雪"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">体感单板滑雪</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.1k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 视频</a></sub><br>
 <sub>摄像头捕捉身体动作，让你用身体控制滑雪。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="霓虹雨夜枪战"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">霓虹雨夜枪战</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 818 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 828 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 视频</a></sub><br>
 <sub>凌晨两点，在积水的霓虹街道上展开枪战。场景模型用 Blender 脚本生成。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
+<b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
+<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 468 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 视频</a></sub><br>
+<sub>从等距视角探索火把照亮的地下城。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 367 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 370 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ 视频</a></sub><br>
 <sub>三个 Opus 5.6 Agent 用 48 分钟做出的第一人称射击游戏。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
 <b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 224 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 248 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 视频</a></sub><br>
 <sub>一款装在单个 HTML 文件里的第三人称科幻生存恐怖游戏。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="assets/gifs/037.gif" width="100%" alt="Times Table — 切换年代与类型"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — 切换年代与类型</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 147 · <a href="https://x.com/emollick/status/2135099327836024869">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 153 · <a href="https://x.com/emollick/status/2135099327836024869">▶ 视频</a></sub><br>
 <sub>在游戏中更换年代或类型，画面和规则也会随之改变。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
+<b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 129 · <a href="https://x.com/danluu/status/2135251978267840560">▶ 视频</a></sub><br>
+<sub>在温哥华市中心滑轮滑，用特技让铅笔画里的街道变成现实。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 16 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 22 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -150,7 +164,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
 </td>
 <td width="33%" valign="top">
@@ -186,7 +200,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 6 个 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 8 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -200,10 +214,16 @@
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 41.6k · <a href="https://x.com/fluxxrider/status/2125622238481371372">原帖</a></sub><br>
 <sub>一条提示词一次做成的「AI 未来与智能爆炸」演示文稿，动效、图形、转场全由它自己决定；提示词在作者自己的跟帖里。加载慢，建议用电脑看</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">原帖</a></sub><br>
+<sub>用 Rattle 重写 TypeScript 7 编译器的开源实验。</sub>
+</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 3 个 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 5 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -275,6 +295,12 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="assets/gifs/061.gif" width="100%" alt="一次提示生成的纯代码赛车模拟"></a><br>
+<b><a href="https://x.com/alexalbert__/status/2135115179168072052">一次提示生成的纯代码赛车模拟</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 7.0k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/014.gif" width="100%" alt="纯代码做的动漫短片"></a><br>
 <b><a href="https://x.com/chetaslua/status/2125226204764733481">纯代码做的动漫短片</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.8k · <a href="https://x.com/chetaslua/status/2125226204764733481">▶ 视频</a></sub><br>
@@ -286,44 +312,58 @@
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="用真实物体的运动驱动数字动画"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2135153900714160129">用真实物体的运动驱动数字动画</a></b><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.5k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/016.gif" width="100%" alt="每一帧都用 Python 画出来的动画，没用任何图像或视频模型"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">每一帧都用 Python 画出来的动画，没用任何图像或视频模型</a></b><br>
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="用真实物体的运动驱动数字动画"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2135153900714160129">用真实物体的运动驱动数字动画</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 2.2k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="500 座藏在层层雪景球里的城市"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 座藏在层层雪景球里的城市</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.1k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 2.3k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2135105319038865833"><img src="assets/gifs/028.gif" width="100%" alt="一夜做出的蚁群模拟"></a><br>
 <b><a href="https://x.com/ForwardEditor/status/2135105319038865833">一夜做出的蚁群模拟</a></b><br>
 <sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.0k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="代码与 3D 软件生成的短片合集"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">代码与 3D 软件生成的短片合集</a></b><br>
+<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 1.7k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="一小时做出的巨浪冲浪游戏"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">一小时做出的巨浪冲浪游戏</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 868 · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 1.1k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="assets/gifs/030.gif" width="100%" alt="THE PORTAL — 30 分钟完成的纯代码作品"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — 30 分钟完成的纯代码作品</a></b><br>
 <sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/camperaigg/status/2135112396972949754"><img src="assets/gifs/060.gif" width="100%" alt="猎隼俯冲的第一视角，使用 Three.js 制作"></a><br>
+<b><a href="https://x.com/camperaigg/status/2135112396972949754">猎隼俯冲的第一视角，使用 Three.js 制作</a></b><br>
+<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 795 · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -343,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="assets/gifs/031.gif" width="100%" alt="逐帧用代码绘制的无声科幻短片"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">逐帧用代码绘制的无声科幻短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 441 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 456 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -387,7 +427,7 @@
 
 ## 📰 更新
 
-- **2026-12-22**：新增 18 个可打开作品和 7 个视频演示。
+- **2026-12-22**：新增 28 个可打开作品和 10 个视频演示。
 - **2026-11-26**：新增 2 个可打开作品和 0 个视频演示。
 - **2026-11-26**：每个作品都加上了动图预览。
 - **2026-11-26**：首版，13 个可打开作品 + 7 个视频演示。

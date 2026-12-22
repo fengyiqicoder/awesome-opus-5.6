@@ -1,4 +1,4 @@
-# 🌍 Mundos e cenas 3D · todos os 6
+# 🌍 Mundos e cenas 3D · todos os 8
 
 [← Voltar à lista](../README.pt-BR.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · **Português** · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="Nova York de bicicleta"></a><br>
 <b><a href="https://bikearoundnyc.com">Nova York de bicicleta</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 7.7k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 9.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vídeo</a></sub><br>
 <sub>Pedale por Manhattan, recriada em código por mais de 100 agentes do Opus 5.6. A experiência é melhor no computador.</sub>
 </td>
 <td width="33%" valign="top">
@@ -47,6 +47,20 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">Relógio esqueleto em 3D</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ Vídeo</a></sub><br>
 <sub>Um relógio esqueleto em 3D com engrenagens, mola e acabamentos metálicos, mais uma animação que desmonta cada peça e monta de novo.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
+<b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ Vídeo</a></sub><br>
+<sub>Explore lado a lado as cidades submersas criadas por Opus 5.6 e Gemini 4 Neon com o mesmo pedido.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
+<b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
+<sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 14 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ Vídeo</a></sub><br>
+<sub>A Golden Gate em um único HTML com WebGL e Three.js. O link abre a versão do Opus.</sub>
 </td>
 </tr>
 </table>

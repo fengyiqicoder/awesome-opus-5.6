@@ -1,4 +1,4 @@
-# 🧰 Páginas web y herramientas · los 3
+# 🧰 Páginas web y herramientas · los 5
 
 [← Volver a la lista](../README.es.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · **Español** · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -13,17 +13,31 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Una presentación sobre el futuro de la IA y la explosión de inteligencia, hecha con un solo prompt; los gráficos, el movimiento y las transiciones los eligió el modelo. El prompt está en la respuesta del autor. Carga lento; mejor en ordenador.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
+<b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.1k · <a href="https://x.com/theo/status/2135114423237067215">Publicación</a></sub><br>
+<sub>Experimento de código abierto para reescribir el compilador de TypeScript 7 en Rattle.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Publicación</a></sub><br>
 <sub>Una página de fan sobre Anthropic y Opus hecha de una vez y contada con fichas (tokens): pon una palabra tuya, mira cómo piensa y cambia el nivel de esfuerzo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling: alternativa de código abierto a Grammarly"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling: alternativa de código abierto a Grammarly</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ Video</a></sub><br>
 <sub>Una extensión de Chrome hecha en 57 minutos que subraya los errores mientras escribes en Gmail, Notion y LinkedIn. Unos 100 KB de JavaScript puro.</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">Código fuente</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
+<b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
+<sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 19 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Video</a></sub><br>
+<sub>Página japonesa de estilo ciberpunk para un paraguas.</sub>
 </td>
 </tr>
 </table>
