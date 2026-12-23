@@ -1,4 +1,4 @@
-# 📺 Démos vidéo · les 27
+# 📺 Démos vidéo · les 25
 
 [← Retour à la liste](../README.fr.md) · [English](video-demos.md) · [简体中文](video-demos.zh-CN.md) · [繁體中文](video-demos.zh-TW.md) · [日本語](video-demos.ja.md) · [한국어](video-demos.ko.md) · [Español](video-demos.es.md) · [Português](video-demos.pt-BR.md) · **Français** · [Deutsch](video-demos.de.md) · [Русский](video-demos.ru.md)
 
@@ -9,12 +9,6 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Avenoxai/status/2135303038168686971"><img src="../assets/gifs/103.gif" width="100%" alt="La singularité technologique en code, son compris"></a><br>
-<b><a href="https://x.com/Avenoxai/status/2135303038168686971">La singularité technologique en code, son compris</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 30.8k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="../assets/gifs/061.gif" width="100%" alt="Simulation de course programmée en une seule consigne"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">Simulation de course programmée en une seule consigne</a></b><br>
 <sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.3k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Vidéo</a></sub><br>
@@ -23,17 +17,17 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="Animation numérique guidée par le mouvement d’objets réels"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">Animation numérique guidée par le mouvement d’objets réels</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 5.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 5.8k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="../assets/gifs/048.gif" width="100%" alt="Un jeu de surf de grosses vagues créé en une heure"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">Un jeu de surf de grosses vagues créé en une heure</a></b><br>
 <sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.2k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2125226204764733481"><img src="../assets/gifs/014.gif" width="100%" alt="Un court métrage anime en code pur"></a><br>
 <b><a href="https://x.com/chetaslua/status/2125226204764733481">Un court métrage anime en code pur</a></b><br>
@@ -46,14 +40,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="500 villes dans des boules à neige imbriquées"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 villes dans des boules à neige imbriquées</a></b><br>
 <sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.3k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="Courts métrages réalisés avec du code et des logiciels 3D"></a><br>
 <b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Courts métrages réalisés avec du code et des logiciels 3D</a></b><br>
@@ -66,28 +60,20 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ForwardEditor/status/2135105319038865833"><img src="../assets/gifs/028.gif" width="100%" alt="Une simulation de fourmilière créée en une nuit"></a><br>
-<b><a href="https://x.com/ForwardEditor/status/2135105319038865833">Une simulation de fourmilière créée en une nuit</a></b><br>
-<sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ Vidéo</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrAndy/status/2135294806850961468"><img src="../assets/gifs/104.gif" width="100%" alt="World of Claudecraft, un jeu créé en une nuit"></a><br>
 <b><a href="https://x.com/MrAndy/status/2135294806850961468">World of Claudecraft, un jeu créé en une nuit</a></b><br>
 <sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 2.2k · <a href="https://x.com/MrAndy/status/2135294806850961468">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maymunakli/status/2135183081891836262"><img src="../assets/gifs/105.gif" width="100%" alt="Un court métrage de 2 min 47 s dont les images et la musique sont générées par du code"></a><br>
 <b><a href="https://x.com/maymunakli/status/2135183081891836262">Un court métrage de 2 min 47 s dont les images et la musique sont générées par du code</a></b><br>
 <sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.7k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dottermon/status/2135141830748676309"><img src="../assets/gifs/106.gif" width="100%" alt="Un jardin miniature en vue isométrique"></a><br>
 <b><a href="https://x.com/dottermon/status/2135141830748676309">Un jardin miniature en vue isométrique</a></b><br>
@@ -100,14 +86,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="Le piqué d’un faucon à la première personne avec Three.js"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">Le piqué d’un faucon à la première personne avec Three.js</a></b><br>
 <sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="../assets/gifs/108.gif" width="100%" alt="Cinq ans de football au Beşiktaş racontés en un seul nombre"></a><br>
 <b><a href="https://x.com/ekremdesign/status/2135294326783807689">Cinq ans de football au Beşiktaş racontés en un seul nombre</a></b><br>
@@ -120,18 +106,18 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 815 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Vidéo</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="Un jeu de conduite à New York en un fichier de 75 000 lignes de C++"></a><br>
-<b><a href="https://x.com/bijanbowen/status/2135418218961354909">Un jeu de conduite à New York en un fichier de 75 000 lignes de C++</a></b><br>
-<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 717 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Vidéo</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="Un jeu de conduite à New York en un fichier de 75 000 lignes de C++"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2135418218961354909">Un jeu de conduite à New York en un fichier de 75 000 lignes de C++</a></b><br>
+<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 784 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="../assets/gifs/111.gif" width="100%" alt="Trois démos de jeux mêlant combat aérien, tir à la première personne et ville médiévale"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2135440855800467541">Trois démos de jeux mêlant combat aérien, tir à la première personne et ville médiévale</a></b><br>
-<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 693 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 723 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -140,34 +126,34 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story? : un film de lancement conceptuel"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? : un film de lancement conceptuel</a></b><br>
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 549 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="Un court métrage de science-fiction muet dessiné image par image en code"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">Un court métrage de science-fiction muet dessiné image par image en code</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 523 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 525 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/snicklink/status/2135140361592770932"><img src="../assets/gifs/109.gif" width="100%" alt="Un serpent de mer prend vie sur une carte ancienne"></a><br>
 <b><a href="https://x.com/snicklink/status/2135140361592770932">Un serpent de mer prend vie sur une carte ancienne</a></b><br>
-<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 503 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 505 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="../assets/gifs/018.gif" width="100%" alt="Un FPS three.js fait en 3 heures"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125368341002924390">Un FPS three.js fait en 3 heures</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 425 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="Un monde dans une montre"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125285225769164985">Un monde dans une montre</a></b><br>
@@ -180,6 +166,8 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub>🆕 · <a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 336 · <a href="https://x.com/Jimosax/status/2130502729143587229">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2135141507258843486"><img src="../assets/gifs/124.gif" width="100%" alt="A Conversation in Threads — une animation de fils avec Three.js"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2135141507258843486">A Conversation in Threads — une animation de fils avec Three.js</a></b><br>

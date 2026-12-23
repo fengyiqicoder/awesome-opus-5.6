@@ -1,4 +1,4 @@
-# 🎬 动画与短片（附源码） · 全部 14 个
+# 🎬 动画与短片（附源码） · 全部 17 个
 
 [← 回到首页](../README.zh-CN.md) · [English](animation.md) · **简体中文** · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -7,29 +7,35 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
+<b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 33.1k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 视频</a></sub><br>
+<sub>一根粉笔在黑板上自己写起字来。这部讲述技术奇点的短片用代码生成画面和声音。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
+<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 6.2k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 视频</a></sub><br>
+<sub>从松鼠视角看世界，30 秒短片的画面和声音都由代码生成。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride 茶之旅 81.6 秒短片"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride 茶之旅 81.6 秒短片</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 视频</a></sub><br>
 <sub>一个 HTML 文件里的 81.6 秒短片，同一份乐谱同时驱动合成器和画面；纯 three.js，网格、贴图、音符全是代码，零素材</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
-<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 视频</a></sub><br>
-<sub>从松鼠视角看世界，30 秒短片的画面和声音都由代码生成。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai 114 秒动漫短片"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai 114 秒动漫短片</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 视频</a></sub><br>
 <sub>画面、动画、配乐和演唱全用代码完成的 114 秒动漫同人短片：画面用 Python 画，声音用零依赖的 JavaScript 合成；提示词在原帖图片里</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.7k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.8k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 视频</a></sub><br>
 <sub>下载这部 58 秒短片中夜间点名场景的 Blender 工程。林木、人物和雾气都由代码生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -38,14 +44,14 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 视频</a></sub><br>
 <sub>跑了 2 小时，自己从零写了 WebGPU 渲染器，不用 three.js、不用库、不用素材，巨浪凝成教堂、碎片化作飞鸟，结尾打出「I'm Opus. What should we make?」；目录里有提示词和生成结果</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.6k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.7k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 视频</a></sub><br>
 <sub>用 Blender 制作的第一人称后院短片，附源码。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! 106 秒《海贼王》同人动画"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON! 106 秒《海贼王》同人动画</a></b><br>
@@ -58,14 +64,14 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 视频</a></sub><br>
 <sub>用纯 Python 写出的人声唱《Danny Boy》，画面也是代码手绘；不用 TTS、不用采样、不用库，一个 HTML 文件，仓库附提示词</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori 118 秒《龙珠》同人动画"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori 118 秒《龙珠》同人动画</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 视频</a></sub><br>
 <sub>作者叫它「Opus Next」：118 秒同人动画，画面用 Python 画，配乐和演唱用零依赖 JavaScript 合成，仓库附提示词</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up 城市站起来"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up 城市站起来</a></b><br>
@@ -78,6 +84,8 @@
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 视频</a></sub><br>
 <sub>在这部 40 秒的 three.js 短片里，一个孩子拉开天空，露出一片珊瑚海。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
@@ -85,13 +93,25 @@
 <sub>20 秒飞越樱花盛开的浮空城。Opus 5.6 版用代码建模，在 Blender 中渲染。</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">源码</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="../assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
+<b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti">Ghosti</a></b><br>
+<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 101 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 视频</a></sub><br>
+<sub>一个机器人做了张双人长椅，把它搬到雪地里。附 Blender 场景和动画源码。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
 <b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 60 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 90 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 视频</a></sub><br>
 <sub>一个小生灵想摸到真正的雪。30 秒的短片，附 Blender 渲染脚本和源码。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 61 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 视频</a></sub><br>
+<sub>每敲一个字母，海面上就多浮现一部分手绘风小岛。附 Three.js 源码。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>

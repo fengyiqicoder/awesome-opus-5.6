@@ -1,4 +1,4 @@
-# 🎬 アニメーションと映像 · 全 14 件
+# 🎬 アニメーションと映像 · 全 17 件
 
 [← メインリストに戻る](../README.ja.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · **日本語** · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -7,29 +7,35 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
+<b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 33.1k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
+<sub>チョークがひとりでに文字を書き始める。技術的特異点を描いた短編で、映像も音もコードで生成。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
+<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 6.2k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 動画</a></sub><br>
+<sub>リスの目線で世界を眺める30秒の短編。映像も音もコードで生成。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride：81.6 秒の短編"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride：81.6 秒の短編</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 動画</a></sub><br>
 <sub>1 つの HTML ファイルに収まった 81.6 秒の短編。1 つの譜面がシンセと映像の両方を動かします。純粋な three.js で、メッシュ・テクスチャ・音符はすべてコード、素材ゼロ。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
-<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 動画</a></sub><br>
-<sub>リスの目線で世界を眺める30秒の短編。映像も音もコードで生成。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai：114 秒のアニメ短編"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai：114 秒のアニメ短編</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 動画</a></sub><br>
 <sub>作画・アニメーション・音楽・歌唱をすべてコードで作った 114 秒のファンアニメ。映像は Python、音は依存なしの JavaScript。プロンプトは元投稿の画像にあります。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.7k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.8k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 動画</a></sub><br>
 <sub>58秒の短編に登場する夜の点呼シーンのBlenderファイルを配布。木々や人物、霧はすべてコードで生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -38,14 +44,14 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 動画</a></sub><br>
 <sub>2 時間かけて WebGPU レンダラーをゼロから自作。three.js もライブラリも素材も使わず、大波が大聖堂に固まり、破片が鳥になり、最後に「I'm Opus. What should we make?」と表示されます。フォルダにプロンプトと生成物があります。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.6k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.7k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 動画</a></sub><br>
 <sub>一人称視点で裏庭を巡る Blender 短編。ソースコード付き。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!：106 秒の『ONE PIECE』ファンアニメ"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!：106 秒の『ONE PIECE』ファンアニメ</a></b><br>
@@ -58,14 +64,14 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 動画</a></sub><br>
 <sub>素の Python で書いた歌声が「Danny Boy」を歌い、映像もコードで手描き。TTS・サンプル・ライブラリなし、HTML 1 ファイル。プロンプトはリポジトリにあります。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori：118 秒の『ドラゴンボール』ファンアニメ"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori：118 秒の『ドラゴンボール』ファンアニメ</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 動画</a></sub><br>
 <sub>作者はモデルを「Opus Next」と呼んでいます。映像は Python、音楽と歌は依存なしの JavaScript で合成。プロンプトはリポジトリにあります。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up：街が立ち上がる"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up：街が立ち上がる</a></b><br>
@@ -78,6 +84,8 @@
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 動画</a></sub><br>
 <sub>子どもが空のファスナーを開けるとサンゴの海が広がる、three.js 製の40秒の短編。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
@@ -85,13 +93,25 @@
 <sub>桜が咲く空中都市を20秒で飛び巡る。Opus 5.6版はコードでモデリングし、Blenderでレンダリング。</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">ソースコード</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="../assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
+<b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti">Ghosti</a></b><br>
+<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 101 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 動画</a></sub><br>
+<sub>ロボットが二人掛けのベンチを作り、雪の中へ運ぶ。Blender のシーンとアニメーションのコード付き。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
 <b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 60 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 90 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 動画</a></sub><br>
 <sub>本物の雪に触れたい小さな生き物を描く30秒の短編。ソースコードと Blender のレンダリングスクリプト付き。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 61 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 動画</a></sub><br>
+<sub>文字を打つたびに絵画のような島が海から現れる。Three.js のソースコード付き。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>

@@ -1,4 +1,4 @@
-# 🧰 Сайты и инструменты · все 13
+# 🧰 Сайты и инструменты · все 20
 
 [← Назад к списку](../README.ru.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · **Русский**
 
@@ -21,17 +21,43 @@
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 334 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 401 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Видео</a></sub><br>
 <sub>Изучите 5 327 задач из 806 профессий, работы ИИ и их оценки.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Исходный код</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
+<b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 295 · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ Видео</a></sub><br>
+<sub>Создавайте и исследуйте миниатюрные планеты в редакторе, сделанном с помощью fal и Opus 5.6.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
+<b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
+<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 170 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Видео</a></sub><br>
+<sub>Следите за нагрузкой и обновлениями Arch Linux. Автор обновил интерфейс терминала с помощью Opus 5.6.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 122 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Видео</a></sub><br>
 <sub>Следите в реальном времени за спутниками над головой и открывайте их карточки, чтобы посмотреть видео запуска ракеты.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 55 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Видео</a></sub><br>
+<sub>Превратите город в бумажный макет и меняйте время года, погоду и время суток.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
+<b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
+<sub>🆕 · <a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 46 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ Видео</a></sub><br>
+<sub>Перемещайте лодку в двумерной физической песочнице и наблюдайте, как горение дерева влияет на плавучесть и равновесие.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
@@ -39,6 +65,8 @@
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Пост</a></sub><br>
 <sub>Фанатская страница об Anthropic и Opus, сделанная с одного раза и рассказанная плитками (токенами): выложите своё слово, посмотрите, как она думает, и переключите уровень усилия.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling — открытая альтернатива Grammarly"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling — открытая альтернатива Grammarly</a></b><br>
@@ -46,14 +74,20 @@
 <sub>Расширение Chrome, сделанное за 57 минут: подчёркивает ошибки прямо при наборе в Gmail, Notion и LinkedIn. Около 100 КБ чистого JavaScript.</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">Исходный код</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/"><img src="../assets/gifs/140.gif" width="100%" alt="Seo So-young"></a><br>
+<b><a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/">Seo So-young</a></b><br>
+<sub>🆕 · <a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 33 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ Видео</a></sub><br>
+<sub>Перетаскивайте многослойный 2D-портрет, чтобы поворачивать голову в девяти направлениях.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
+<b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
+<sub>🆕 · <a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 22 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ Видео</a></sub><br>
+<sub>Сочетайте шрифты, цвета и анимированные рамки в чатах на вкладке Code в настольном приложении Claude.</sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
-<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 29 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Видео</a></sub><br>
-<sub>Превратите город в бумажный макет и меняйте время года, погоду и время суток.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
@@ -66,13 +100,19 @@
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Видео</a></sub><br>
 <sub>Изучите 19 интерактивных сцен презентационного ролика Claude, воссозданного в одном HTML-файле.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
 <sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Видео</a></sub><br>
 <sub>Анимированная страница представляет дневник, в котором можно записать, какой кофе вы пили и с кем.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
+<b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
+<sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Видео</a></sub><br>
+<sub>Изучайте аппликатуры гитарных аккордов на трёхмерной модели руки, начиная с Am.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
@@ -93,6 +133,12 @@
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
 <sub>🆕 · <a href="https://x.com/amitpsahu">@amitpsahu</a> · ♥ 5 · <a href="https://x.com/amitpsahu/status/2135294161683415415">▶ Видео</a></sub><br>
 <sub>Фильтруйте заметки о выпусках по редакции продукта и типу обновления.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
+<b><a href="https://getsoz.com/smog">Söz</a></b><br>
+<sub>🆕 · <a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 5 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ Видео</a></sub><br>
+<sub>Изучите на интерактивной карте источники зимнего смога в Бишкеке.</sub>
 </td>
 </tr>
 </table>

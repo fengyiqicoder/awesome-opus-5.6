@@ -1,4 +1,4 @@
-# 🧰 웹 페이지와 도구 · 전체 13개
+# 🧰 웹 페이지와 도구 · 전체 20개
 
 [← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -21,17 +21,43 @@
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 334 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 401 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
 <sub>806개 직종의 5,327가지 과제를 살펴보고 AI의 결과물과 평가를 확인하세요.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
+<b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 295 · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ 영상</a></sub><br>
+<sub>fal과 Opus 5.6으로 만든 편집기에서 작은 행성을 만들고 탐험한다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
+<b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
+<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 170 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
+<sub>Arch Linux의 부하와 업데이트를 확인한다. 제작자가 Opus 5.6으로 터미널 화면을 새로 디자인했다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 122 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 영상</a></sub><br>
 <sub>머리 위 위성을 실시간으로 추적하고 상세 화면에서 로켓 발사 영상을 감상하세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 55 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
+<sub>도시를 종이 모형으로 만들고 계절과 날씨, 시간대를 바꿔 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
+<b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
+<sub>🆕 · <a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 46 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ 영상</a></sub><br>
+<sub>2D 물리 샌드박스에서 배를 끌어 보고 나무가 타면서 부력과 균형이 어떻게 바뀌는지 관찰한다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles: 타일로 만든 Opus 페이지"></a><br>
@@ -39,6 +65,8 @@
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">게시물</a></sub><br>
 <sub>한 번에 생성한 Opus 5.6 팬 페이지. 타일(토큰)로 Anthropic과 Opus를 소개하며, 직접 단어를 놓고 생각하는 과정을 보고 추론 단계를 바꿀 수 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling: 오픈소스 Grammarly 대안"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling: 오픈소스 Grammarly 대안</a></b><br>
@@ -46,14 +74,20 @@
 <sub>57분 만에 만든 Chrome 확장 프로그램으로, 입력하는 동안 오류에 밑줄을 긋고 Gmail, Notion, LinkedIn에서 작동합니다. 약 100KB의 순수 JavaScript.</sub><br>
 <sub><a href="https://github.com/STARMEXXX/inkling">소스 코드</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/"><img src="../assets/gifs/140.gif" width="100%" alt="Seo So-young"></a><br>
+<b><a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/">Seo So-young</a></b><br>
+<sub>🆕 · <a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 33 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ 영상</a></sub><br>
+<sub>레이어로 나눈 서소영의 2D 초상화를 드래그해 아홉 방향으로 고개를 돌려 본다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
+<b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
+<sub>🆕 · <a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 22 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ 영상</a></sub><br>
+<sub>Claude 데스크톱 앱의 Code 탭에서 채팅 글꼴과 색상, 움직이는 테두리를 조합한다.</sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
-<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 29 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
-<sub>도시를 종이 모형으로 만들고 계절과 날씨, 시간대를 바꿔 보세요.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
@@ -66,13 +100,19 @@
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 영상</a></sub><br>
 <sub>HTML 파일 하나로 재현한 Claude 출시 영상의 19개 장면을 직접 조작해 보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
 <sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 영상</a></sub><br>
 <sub>마신 커피와 함께한 사람을 기록하는 커피 일기 앱을 애니메이션으로 소개합니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
+<b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
+<sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ 영상</a></sub><br>
+<sub>Am부터 시작해 3D 손 모델로 기타 코드 운지법을 확인한다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
@@ -93,6 +133,12 @@
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
 <sub>🆕 · <a href="https://x.com/amitpsahu">@amitpsahu</a> · ♥ 5 · <a href="https://x.com/amitpsahu/status/2135294161683415415">▶ 영상</a></sub><br>
 <sub>제품 에디션과 업데이트 유형으로 출시 내역을 필터링하세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
+<b><a href="https://getsoz.com/smog">Söz</a></b><br>
+<sub>🆕 · <a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 5 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ 영상</a></sub><br>
+<sub>대화형 지도에서 비슈케크의 겨울철 스모그 발생원을 살펴본다.</sub>
 </td>
 </tr>
 </table>

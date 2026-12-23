@@ -1,4 +1,4 @@
-# 🌍 3D 世界与场景 · 全部 25 个
+# 🌍 3D 世界与场景 · 全部 32 个
 
 [← 回到首页](../README.zh-CN.md) · [English](3d-worlds.md) · **简体中文** · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,8 +9,14 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://soulful-quill-cgp7.here.now/"><img src="../assets/gifs/028.gif" width="100%" alt="Ant Terrarium"></a><br>
+<b><a href="https://soulful-quill-cgp7.here.now/">Ant Terrarium</a></b><br>
+<sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 视频</a></sub><br>
+<sub>在玻璃生态箱里观察蚁群活动，还可以调节模拟速度。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="海盗船日落航行"></a><br>
@@ -19,6 +25,8 @@
 <sub>可交互的 3D 海盗船日落航行场景，纯代码、无外部素材</sub><br>
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="骑自行车的鹈鹕"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">骑自行车的鹈鹕</a></b><br>
@@ -26,14 +34,20 @@
 <sub>经典的「鹈鹕骑自行车」测试，做成了 3D 动画场景</sub><br>
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 674 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 678 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
 <sub>旧金山机场的航站楼合体成巨型机器人，迈步穿过机场。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
+<b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 622 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 视频</a></sub><br>
+<sub>跟着白鹭从山寺飞向大海，查看这段飞行的 3D 场景。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="第一人称温馨草地世界"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">第一人称温馨草地世界</a></b><br>
@@ -42,10 +56,16 @@
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
-<b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 522 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 视频</a></sub><br>
-<sub>跟着白鹭从山寺飞向大海，查看这段飞行的 3D 场景。</sub>
+<a href="https://deadweight.arielnathan.com/"><img src="../assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
+<b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
+<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 366 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 视频</a></sub><br>
+<sub>在浏览器里切换手枪和左轮手枪，观察它们的物理模拟。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tupras-stadyumu.pages.dev/"><img src="../assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
+<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
+<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 295 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 视频</a></sub><br>
+<sub>从球场入口走上看台，调节灯光，还可以试着射门。</sub>
 </td>
 </tr>
 <tr>
@@ -63,37 +83,43 @@
 <sub>夕阳下，龙卷风横穿农场。并排观看 Opus 5.6 和 5.5 生成的两个场景。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://piano.colooooors.pages.dev/"><img src="../assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
+<b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
+<sub>🆕 · <a href="https://x.com/colooooors">@colooooors</a> · ♥ 95 · <a href="https://x.com/colooooors/status/2135285539339121084">▶ 视频</a></sub><br>
+<sub>选一首曲子或拖入 MIDI 文件，看虚拟钢琴家演奏。用 Astra 6.3 和 Opus 5.6 制作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
 <sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 80 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 视频</a></sub><br>
 <sub>同一提示词生成的两座水下城市，可以并排探索 Opus 5.6 和 Gemini 4 Neon 的版本。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
+<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 78 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 视频</a></sub><br>
+<sub>点击切换到夜景，看看这间用 Three.js 搭建的咖啡馆。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
 <b><a href="https://floating-house-opus56.vercel.app">The Floating House</a></b><br>
 <sub>🆕 · <a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 64 · <a href="https://x.com/sshayahmet/status/2135120861292265940">▶ 视频</a></sub><br>
 <sub>绕着海上的小屋转一圈，切换昼夜，调节风力，看看风车和海浪的变化。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
-<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 61 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 视频</a></sub><br>
-<sub>点击切换到夜景，看看这间用 Three.js 搭建的咖啡馆。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D 镂空机械表"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D 镂空机械表</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 视频</a></sub><br>
 <sub>3D 镂空机械表：齿轮、发条、金属质感，整块表拆开再装回去的动画</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
 <b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 48 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 49 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 视频</a></sub><br>
 <sub>开源的软冰淇淋模拟。作者用 Opus 5.6 改进了螺旋造型、光泽和融化效果。</sub>
 </td>
 <td width="33%" valign="top">
@@ -102,6 +128,8 @@
 <sub>🆕 · <a href="https://x.com/clairevo">@clairevo</a> · ♥ 35 · <a href="https://x.com/clairevo/status/2135150145041993887">▶ 视频</a></sub><br>
 <sub>在 3D 地球上预览圣诞老人的 90 站行程，也可以跟着雪橇看沿途城市。实时追踪于平安夜开启。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
 <b><a href="https://iamtechartist.github.io/threejs-neon-street/">Neon Street</a></b><br>
@@ -109,8 +137,6 @@
 <sub>沿着雨中的霓虹街漫步，360 米的街道首尾相连。</sub><br>
 <sub><a href="https://github.com/iamtechartist/threejs-neon-street">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle"><img src="../assets/gifs/076.gif" width="100%" alt="Dragon over a Burning Castle"></a><br>
 <b><a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle">Dragon over a Burning Castle</a></b><br>
@@ -123,19 +149,35 @@
 <sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 20 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 视频</a></sub><br>
 <sub>从倒计时看到火箭升空，并排观看 Opus 5.6 和 5.5 模拟的清晨发射。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
+<b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
+<sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 16 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ 视频</a></sub><br>
+<sub>用 WebGL 和 Three.js 在单个 HTML 文件里重建金门大桥。链接指向 Opus 版。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
 <b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
 <sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 16 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ 视频</a></sub><br>
 <sub>把城市弯成圆筒，沿着侧面开车，抬头就能看见刚驶过的街道。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html"><img src="../assets/gifs/153.gif" width="100%" alt="Petrichor"></a><br>
+<b><a href="https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html">Petrichor</a></b><br>
+<sub>🆕 · <a href="https://x.com/SammmAing">@SammmAing</a> · ♥ 16 · <a href="https://x.com/SammmAing/status/2135243132857971006">▶ 视频</a></sub><br>
+<sub>跟着山地车冲下泥泞的山坡，按住画面让雨滴悬停在半空。</sub><br>
+<sub><a href="https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3">源码</a></sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
-<b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
-<sub>🆕 · <a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 15 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ 视频</a></sub><br>
-<sub>用 WebGL 和 Three.js 在单个 HTML 文件里重建金门大桥。链接指向 Opus 版。</sub>
+<a href="https://kumi0708.github.io/itano-circus/"><img src="../assets/gifs/155.gif" width="100%" alt="Itano Circus"></a><br>
+<b><a href="https://kumi0708.github.io/itano-circus/">Itano Circus</a></b><br>
+<sub>🆕 · <a href="https://x.com/kumi0708">@kumi0708</a> · ♥ 16 · <a href="https://x.com/kumi0708/status/2135207711520460809">▶ 视频</a></sub><br>
+<sub>自由切换空战视角，暂停时间，观察空中交错的导弹尾迹。</sub><br>
+<sub><a href="https://github.com/kumi0708/itano-circus">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
@@ -177,6 +219,12 @@
 <b><a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html">AETHERIA</a></b><br>
 <sub>🆕 · <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 6 · <a href="https://x.com/srikanthvaluri/status/2135208258235429367">▶ 视频</a></sub><br>
 <sub>调节重力、时间流速和波速，观察浮空岛上的水面和物体如何变化。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://insideq3.pages.dev"><img src="../assets/gifs/156.gif" width="100%" alt="Inside the Leica Q3"></a><br>
+<b><a href="https://insideq3.pages.dev">Inside the Leica Q3</a></b><br>
+<sub>🆕 · <a href="https://x.com/SimbasJungles">@SimbasJungles</a> · ♥ 5 · <a href="https://x.com/SimbasJungles/status/2135215052622024706">▶ 视频</a></sub><br>
+<sub>拖动滑块，逐层拆开由 72 个零件组成的徕卡 Q3 相机模型。</sub>
 </td>
 </tr>
 </table>
