@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 32개
+# 🌍 3D 월드와 장면 · 전체 41개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="자전거로 뉴욕 둘러보기"></a><br>
 <b><a href="https://bikearoundnyc.com">자전거로 뉴욕 둘러보기</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.0k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
 <sub>Opus 5.6 에이전트 100개 이상이 코드로 재현한 맨해튼을 자전거로 둘러보세요. PC에서 즐기는 것을 추천합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -37,13 +37,13 @@
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 678 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 681 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 영상</a></sub><br>
 <sub>샌프란시스코 공항 터미널이 합체해 거대한 로봇으로 변하고 비행장을 가로지릅니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 622 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 644 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 영상</a></sub><br>
 <sub>산사에서 바다로 날아가는 백로를 따라가며 비행 장면의 3D 구조를 살펴보세요.</sub>
 </td>
 </tr>
@@ -58,13 +58,13 @@
 <td width="33%" valign="top">
 <a href="https://deadweight.arielnathan.com/"><img src="../assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
 <b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
-<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 366 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 367 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 영상</a></sub><br>
 <sub>브라우저 물리 시뮬레이션에서 권총과 리볼버를 전환해 본다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tupras-stadyumu.pages.dev/"><img src="../assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
 <b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
-<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 295 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 308 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 영상</a></sub><br>
 <sub>경기장 입구에서 관중석까지 걷고 조명을 바꾸거나 골문에 슛을 날려 보자.</sub>
 </td>
 </tr>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="../assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
 <b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 152 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 155 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 영상</a></sub><br>
 <sub>해 질 녘 농장을 가로지르는 토네이도를 Opus 5.6과 5.5가 만든 두 장면으로 비교해 보세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -91,16 +91,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
+<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 87 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 영상</a></sub><br>
+<sub>Three.js로 만든 카페를 클릭해 밤 풍경으로 바꿔 보세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
 <sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 80 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 영상</a></sub><br>
 <sub>같은 프롬프트로 Opus 5.6과 Gemini 4 Neon이 만든 수중 도시를 나란히 탐험하세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
-<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 78 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 영상</a></sub><br>
-<sub>Three.js로 만든 카페를 클릭해 밤 풍경으로 바꿔 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
@@ -119,8 +119,30 @@
 <td width="33%" valign="top">
 <a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
 <b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 49 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 50 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 영상</a></sub><br>
 <sub>오픈 소스 소프트아이스크림 시뮬레이션입니다. 제작자는 Opus 5.6으로 나선 모양과 윤기, 녹는 효과를 개선했습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomreilly.dev/watch/"><img src="../assets/gifs/168.gif" width="100%" alt="Mechanical Watch"></a><br>
+<b><a href="https://tomreilly.dev/watch/">Mechanical Watch</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 47 · <a href="https://x.com/tomreilly_ai/status/2135406439782908029">▶ 영상</a></sub><br>
+<sub>자동 기계식 시계의 톱니바퀴와 밸런스 휠이 맞물려 시간을 재는 모습을 본다.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/watch">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ovnl.matttimmermans.com"><img src="../assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
+<b><a href="https://ovnl.matttimmermans.com">OVNL</a></b><br>
+<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 42 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 영상</a></sub><br>
+<sub>네덜란드 3D 지도에서 기차, 트램, 버스, 페리를 실시간으로 추적한다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
+<b><a href="https://iamtechartist.github.io/threejs-neon-street/">Neon Street</a></b><br>
+<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 39 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ 영상</a></sub><br>
+<sub>비 내리는 네온 거리를 따라 360미터 길이의 순환로를 끝없이 걸어 보세요.</sub><br>
+<sub><a href="https://github.com/iamtechartist/threejs-neon-street">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
@@ -131,13 +153,6 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
-<b><a href="https://iamtechartist.github.io/threejs-neon-street/">Neon Street</a></b><br>
-<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 35 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ 영상</a></sub><br>
-<sub>비 내리는 네온 거리를 따라 360미터 길이의 순환로를 끝없이 걸어 보세요.</sub><br>
-<sub><a href="https://github.com/iamtechartist/threejs-neon-street">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle"><img src="../assets/gifs/076.gif" width="100%" alt="Dragon over a Burning Castle"></a><br>
 <b><a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle">Dragon over a Burning Castle</a></b><br>
 <sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135143374831456329">▶ 영상</a></sub><br>
@@ -146,11 +161,24 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
 <b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 20 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 21 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 영상</a></sub><br>
 <sub>카운트다운부터 이륙까지 새벽 로켓 발사 장면을 Opus 5.6과 5.5 버전으로 나란히 감상하세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://hanaakari.opus56.workers.dev/"><img src="../assets/gifs/174.gif" width="100%" alt="Hanaakari"></a><br>
+<b><a href="https://hanaakari.opus56.workers.dev/">Hanaakari</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alokkolala">@Alokkolala</a> · ♥ 21 · <a href="https://x.com/Alokkolala/status/2135728388992340206">▶ 영상</a></sub><br>
+<sub>밤벚꽃이 핀 정원을 거닐고 붉은 도리이가 늘어선 계단을 오른다.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://kumi0708.github.io/itano-circus/"><img src="../assets/gifs/155.gif" width="100%" alt="Itano Circus"></a><br>
+<b><a href="https://kumi0708.github.io/itano-circus/">Itano Circus</a></b><br>
+<sub>🆕 · <a href="https://x.com/kumi0708">@kumi0708</a> · ♥ 18 · <a href="https://x.com/kumi0708/status/2135207711520460809">▶ 영상</a></sub><br>
+<sub>공중전 장면에서 시점을 자유롭게 바꾸고 시간을 멈춰 교차하는 미사일 궤적을 살펴본다.</sub><br>
+<sub><a href="https://github.com/kumi0708/itano-circus">소스 코드</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
 <b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
@@ -163,6 +191,8 @@
 <sub>🆕 · <a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 16 · <a href="https://x.com/anujjtwts/status/2135249691885641876">▶ 영상</a></sub><br>
 <sub>도시를 원통처럼 구부리고 옆면을 따라 운전하면 지나온 도로가 머리 위로 보입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html"><img src="../assets/gifs/153.gif" width="100%" alt="Petrichor"></a><br>
 <b><a href="https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html">Petrichor</a></b><br>
@@ -170,36 +200,42 @@
 <sub>진흙길을 내려가는 산악자전거를 따라간다. 화면을 길게 누르면 빗방울이 공중에 멈춘다.</sub><br>
 <sub><a href="https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kumi0708.github.io/itano-circus/"><img src="../assets/gifs/155.gif" width="100%" alt="Itano Circus"></a><br>
-<b><a href="https://kumi0708.github.io/itano-circus/">Itano Circus</a></b><br>
-<sub>🆕 · <a href="https://x.com/kumi0708">@kumi0708</a> · ♥ 16 · <a href="https://x.com/kumi0708/status/2135207711520460809">▶ 영상</a></sub><br>
-<sub>공중전 장면에서 시점을 자유롭게 바꾸고 시간을 멈춰 교차하는 미사일 궤적을 살펴본다.</sub><br>
-<sub><a href="https://github.com/kumi0708/itano-circus">소스 코드</a></sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
 <b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 12 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 15 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ 영상</a></sub><br>
 <sub>식탁을 돌려 여러 시대의 음식이 조리되고 시간이 지나며 상하는 모습을 살펴보세요.</sub><br>
 <sub><a href="https://github.com/maxliebscher/FoodsJS">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
 <b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 11 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 13 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 영상</a></sub><br>
 <sub>폭풍우 치는 밤에 두 전함이 포격을 주고받는 장면을 Opus 5.6과 5.5 버전으로 나란히 감상하세요.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://tomreilly.dev/tornado/"><img src="../assets/gifs/178.gif" width="100%" alt="Tornado"></a><br>
+<b><a href="https://tomreilly.dev/tornado/">Tornado</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 11 · <a href="https://x.com/tomreilly_ai/status/2135506215073460710">▶ 영상</a></sub><br>
+<sub>토네이도를 농장 위로 끌고 풍속을 높이면 기와에 이어 지붕이 날아간다.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/tornado">소스 코드</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
 <b><a href="https://mykaeforrest.com/project.html">Hydrotherapy Public Clinic</a></b><br>
 <sub>🆕 · <a href="https://x.com/MarcForrest">@MarcForrest</a> · ♥ 10 · <a href="https://x.com/MarcForrest/status/2135292746285924569">게시물</a></sub><br>
 <sub>평면도로 재현한 수치료 클리닉을 가이드와 함께 둘러보세요.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://kani-island.vercel.app/"><img src="../assets/gifs/181.gif" width="100%" alt="Kani Island"></a><br>
+<b><a href="https://kani-island.vercel.app/">Kani Island</a></b><br>
+<sub>🆕 · <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · ♥ 9 · <a href="https://x.com/qingzhoucloud/status/2135666072514957546">▶ 영상</a></sub><br>
+<sub>몰디브 카니섬의 수상 빌라 사이로 얕은 바다를 헤엄친다.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
 <b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
@@ -209,8 +245,15 @@
 <td width="33%" valign="top">
 <a href="https://firstfinal.studio/media/demos/how-many/index.html"><img src="../assets/gifs/121.gif" width="100%" alt="How Many Does It Take?"></a><br>
 <b><a href="https://firstfinal.studio/media/demos/how-many/index.html">How Many Does It Take?</a></b><br>
-<sub>🆕 · <a href="https://x.com/mcnabbd">@mcnabbd</a> · ♥ 7 · <a href="https://x.com/mcnabbd/status/2135388623398895954">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mcnabbd">@mcnabbd</a> · ♥ 8 · <a href="https://x.com/mcnabbd/status/2135388623398895954">게시물</a></sub><br>
 <sub>룸메이트 세 명이 다락방 높은 천장의 전구를 갈아 끼우려 합니다. 55초짜리 3D 반복 영상을 브라우저나 VR로 감상하세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomreilly.dev/v8/"><img src="../assets/gifs/190.gif" width="100%" alt="Live V8 Engine"></a><br>
+<b><a href="https://tomreilly.dev/v8/">Live V8 Engine</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 8 · <a href="https://x.com/tomreilly_ai/status/2135854967000908154">게시물</a></sub><br>
+<sub>약 1,300개 부품으로 된 V8 엔진에 시동을 걸고 느리게 돌리거나 분해해 본다.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/v8-engine">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
@@ -221,10 +264,32 @@
 <sub>중력과 시간의 흐름, 파도의 속도를 조절하며 공중에 떠 있는 섬의 수면과 물체가 어떻게 달라지는지 살펴보세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tomreilly.dev/lock/"><img src="../assets/gifs/186.gif" width="100%" alt="Pickable Lock"></a><br>
+<b><a href="https://tomreilly.dev/lock/">Pickable Lock</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 6 · <a href="https://x.com/tomreilly_ai/status/2135814495050023075">▶ 영상</a></sub><br>
+<sub>자물쇠의 단면에서 스프링과 핀이 움직이는 모습을 본다.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/lock">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rickymetaverse.com/engine-vehicle-works?x=-33.9&y=-92.8&el=11.3&h=249"><img src="../assets/gifs/195.gif" width="100%" alt="Engine and Vehicle Works"></a><br>
+<b><a href="https://rickymetaverse.com/engine-vehicle-works?x=-33.9&y=-92.8&el=11.3&h=249">Engine and Vehicle Works</a></b><br>
+<sub>🆕 · <a href="https://x.com/rickydataa">@rickydataa</a> · ♥ 6 · <a href="https://x.com/rickydataa/status/2135555989554569468">게시물</a></sub><br>
+<sub>3D 작업장에서 엔진부터 오토바이를 조립한다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://insideq3.pages.dev"><img src="../assets/gifs/156.gif" width="100%" alt="Inside the Leica Q3"></a><br>
 <b><a href="https://insideq3.pages.dev">Inside the Leica Q3</a></b><br>
 <sub>🆕 · <a href="https://x.com/SimbasJungles">@SimbasJungles</a> · ♥ 5 · <a href="https://x.com/SimbasJungles/status/2135215052622024706">▶ 영상</a></sub><br>
 <sub>슬라이더를 움직여 부품 72개로 구성된 라이카 Q3 모형을 한 겹씩 분해한다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vsrikanth05.github.io/japanese-modern-house/"><img src="../assets/gifs/187.gif" width="100%" alt="Japanese Modern House"></a><br>
+<b><a href="https://vsrikanth05.github.io/japanese-modern-house/">Japanese Modern House</a></b><br>
+<sub>🆕 · <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 5 · <a href="https://x.com/srikanthvaluri/status/2135690034502349160">▶ 영상</a></sub><br>
+<sub>현대 일본식 주택을 거닐며 가구가 배치된 방들을 둘러본다.</sub><br>
+<sub><a href="https://github.com/VSrikanth05/japanese-modern-house">소스 코드</a></sub>
 </td>
 </tr>
 </table>

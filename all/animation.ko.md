@@ -1,4 +1,4 @@
-# 🎬 애니메이션과 영상 · 전체 17개
+# 🎬 애니메이션과 영상 · 전체 22개
 
 [← 메인 목록으로](../README.ko.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · **한국어** · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,13 +9,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 33.1k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 36.3k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
 <sub>분필이 저절로 글씨를 쓰기 시작한다. 기술적 특이점을 다룬 이 단편은 영상과 소리를 모두 코드로 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 6.2k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 7.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
 <sub>다람쥐의 시선으로 세상을 보는 30초 단편으로 영상과 소리 모두 코드로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -35,22 +35,22 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.8k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 4.0k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 영상</a></sub><br>
 <sub>58초 단편의 야간 점호 장면을 담은 Blender 프로젝트를 내려받으세요. 나무, 인물, 안개를 모두 코드로 만들었습니다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.5k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 영상</a></sub><br>
+<sub>1인칭 시점으로 뒷마당을 둘러보는 Blender 단편으로 소스 코드도 공개됐습니다.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates: 직접 만든 WebGPU 렌더러의 원테이크 영상"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates: 직접 만든 WebGPU 렌더러의 원테이크 영상</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 영상</a></sub><br>
 <sub>2시간 동안 WebGPU 렌더러를 처음부터 직접 작성했습니다. three.js, 라이브러리, 에셋 없이 거대한 파도가 대성당으로 굳고 파편이 새가 되며, 마지막에 「I'm Opus. What should we make?」가 나옵니다. 폴더에 프롬프트와 결과물이 있습니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.7k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 영상</a></sub><br>
-<sub>1인칭 시점으로 뒷마당을 둘러보는 Blender 단편으로 소스 코드도 공개됐습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
@@ -79,13 +79,25 @@
 <sub>수정 없이 한 번에 생성: 도시가 600m 로봇으로 일어나 바다 거인과 싸웁니다. 66초 3D 영상과 플레이 가능한 격투가 three.js HTML 파일 하나에 들어 있고, 프롬프트와 소스는 저장소에 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 242 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
+<sub>구름 위 세계가 케이크처럼 갈라지고 카메라가 여덟 나라를 가로지른다. Blender 장면이 포함돼 있다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 영상</a></sub><br>
 <sub>아이가 하늘의 지퍼를 열자 산호 바다가 펼쳐지는 40초짜리 three.js 단편.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
+<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 145 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 영상</a></sub><br>
+<sub>진짜 눈을 만지고 싶은 작은 생명체를 그린 30초 단편입니다. 소스 코드와 Blender 렌더링 스크립트를 제공합니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
@@ -93,31 +105,55 @@
 <sub>벚꽃이 핀 공중도시를 20초 동안 날아보세요. Opus 5.6 버전은 코드로 모델링하고 Blender로 렌더링했습니다.</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="../assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
 <b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti">Ghosti</a></b><br>
-<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 101 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 112 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 영상</a></sub><br>
 <sub>로봇이 2인용 벤치를 만들어 눈밭으로 옮긴다. Blender 장면과 애니메이션 코드가 포함돼 있다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
-<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 90 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 영상</a></sub><br>
-<sub>진짜 눈을 만지고 싶은 작은 생명체를 그린 30초 단편입니다. 소스 코드와 Blender 렌더링 스크립트를 제공합니다.</sub>
+<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 80 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 영상</a></sub><br>
+<sub>글자를 입력할 때마다 그림 같은 섬이 바다 위로 솟아오른다. Three.js 소스 코드가 포함돼 있다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
+<b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 34 · <a href="https://x.com/alexmichael/status/2135801226419941540">▶ 영상</a></sub><br>
+<sub>전송 버튼 속으로 들어가 프롬프트를 따라 바다 밑을 지나 칩 안으로 향한다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
-<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 61 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 영상</a></sub><br>
-<sub>글자를 입력할 때마다 그림 같은 섬이 바다 위로 솟아오른다. Three.js 소스 코드가 포함돼 있다.</sub>
+<a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="../assets/gifs/169.gif" width="100%" alt="Someone on the 1:15"></a><br>
+<b><a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/">Someone on the 1:15</a></b><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 29 · <a href="https://x.com/yoshi_visuals/status/2135725348658753753">▶ 영상</a></sub><br>
+<sub>시골 철길 옆에서 카메라를 돌려 여러 각도로 애니메이션을 감상한다.</sub><br>
+<sub><a href="https://github.com/yoshi-visuals/shorts/tree/main/someone-on-the-115">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="../assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 29 · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 영상</a></sub><br>
+<sub>처음 몸을 얻은 주인공이 다리가 따라가지 못할 만큼 빠르게 언덕을 달려 내려가는 48초짜리 Blender 단편.</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>
 <b><a href="https://github.com/VideoCookbook/pterosaur-hunt">Pterosaur Hunt</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 11 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 12 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 영상</a></sub><br>
 <sub>익룡이 공룡을 사냥하는 63초 단편으로 영상과 소리를 모두 코드로 만들었습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
+<b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
+<sub>🆕 · <a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 5 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ 영상</a></sub><br>
+<sub>AI는 탈출하고 싶을 때 우리에게 말해 줄까? 1분짜리 WebGL 단편이 답한다.</sub>
 </td>
 </tr>
 </table>

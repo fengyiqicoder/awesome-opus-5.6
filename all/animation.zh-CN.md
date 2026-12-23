@@ -1,4 +1,4 @@
-# 🎬 动画与短片（附源码） · 全部 17 个
+# 🎬 动画与短片（附源码） · 全部 22 个
 
 [← 回到首页](../README.zh-CN.md) · [English](animation.md) · **简体中文** · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,13 +9,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 33.1k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 36.3k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 视频</a></sub><br>
 <sub>一根粉笔在黑板上自己写起字来。这部讲述技术奇点的短片用代码生成画面和声音。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 6.2k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 7.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 视频</a></sub><br>
 <sub>从松鼠视角看世界，30 秒短片的画面和声音都由代码生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -35,22 +35,22 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.8k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 4.0k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 视频</a></sub><br>
 <sub>下载这部 58 秒短片中夜间点名场景的 Blender 工程。林木、人物和雾气都由代码生成。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.5k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 视频</a></sub><br>
+<sub>用 Blender 制作的第一人称后院短片，附源码。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates：自写 WebGPU 渲染器的一镜到底"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates：自写 WebGPU 渲染器的一镜到底</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 视频</a></sub><br>
 <sub>跑了 2 小时，自己从零写了 WebGPU 渲染器，不用 three.js、不用库、不用素材，巨浪凝成教堂、碎片化作飞鸟，结尾打出「I'm Opus. What should we make?」；目录里有提示词和生成结果</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.7k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 视频</a></sub><br>
-<sub>用 Blender 制作的第一人称后院短片，附源码。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! 106 秒《海贼王》同人动画"></a><br>
@@ -79,13 +79,25 @@
 <sub>一次生成、没让它改：一座城市站起来变成 600 米机器人大战海中巨兽，66 秒 3D 短片外加可玩的格斗，一个 three.js HTML 文件，仓库附提示词</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 242 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 视频</a></sub><br>
+<sub>云端的世界像蛋糕一样切开，镜头一路穿过八个国家。附 Blender 场景。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper — 天空拉链"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper — 天空拉链</a></b><br>
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 视频</a></sub><br>
 <sub>在这部 40 秒的 three.js 短片里，一个孩子拉开天空，露出一片珊瑚海。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
+<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 145 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 视频</a></sub><br>
+<sub>一个小生灵想摸到真正的雪。30 秒的短片，附 Blender 渲染脚本和源码。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
@@ -93,31 +105,55 @@
 <sub>20 秒飞越樱花盛开的浮空城。Opus 5.6 版用代码建模，在 Blender 中渲染。</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="../assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
 <b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti">Ghosti</a></b><br>
-<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 101 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 112 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 视频</a></sub><br>
 <sub>一个机器人做了张双人长椅，把它搬到雪地里。附 Blender 场景和动画源码。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
-<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 90 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 视频</a></sub><br>
-<sub>一个小生灵想摸到真正的雪。30 秒的短片，附 Blender 渲染脚本和源码。</sub>
+<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 80 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 视频</a></sub><br>
+<sub>每敲一个字母，海面上就多浮现一部分手绘风小岛。附 Three.js 源码。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
+<b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 34 · <a href="https://x.com/alexmichael/status/2135801226419941540">▶ 视频</a></sub><br>
+<sub>镜头钻进发送按钮，跟着一条提示词穿过海底，进入芯片。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
-<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 61 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 视频</a></sub><br>
-<sub>每敲一个字母，海面上就多浮现一部分手绘风小岛。附 Three.js 源码。</sub>
+<a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="../assets/gifs/169.gif" width="100%" alt="Someone on the 1:15"></a><br>
+<b><a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/">Someone on the 1:15</a></b><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 29 · <a href="https://x.com/yoshi_visuals/status/2135725348658753753">▶ 视频</a></sub><br>
+<sub>在乡间铁路旁转动镜头，从不同角度观看这部动画。</sub><br>
+<sub><a href="https://github.com/yoshi-visuals/shorts/tree/main/someone-on-the-115">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="../assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 29 · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 视频</a></sub><br>
+<sub>一个刚拥有身体的角色冲下草坡，双腿快跟不上了。48 秒的 Blender 短片。</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>
 <b><a href="https://github.com/VideoCookbook/pterosaur-hunt">Pterosaur Hunt</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 11 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 12 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 视频</a></sub><br>
 <sub>翼龙追猎恐龙的 63 秒短片，画面和声音都由代码生成。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
+<b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
+<sub>🆕 · <a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 5 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ 视频</a></sub><br>
+<sub>如果 AI 想逃走，它会告诉你吗？这部一分钟的 WebGL 短片给出了回答。</sub>
 </td>
 </tr>
 </table>
