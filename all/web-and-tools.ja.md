@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 12 件
+# 🧰 Web ページとツール · 全 13 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -15,13 +15,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.7k · <a href="https://x.com/theo/status/2135114423237067215">投稿</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.8k · <a href="https://x.com/theo/status/2135114423237067215">投稿</a></sub><br>
 <sub>TypeScript 7のコンパイラをRattleで書き直すオープンソースの実験。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 159 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 334 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 動画</a></sub><br>
 <sub>806職種の5,327タスクを探索し、AIの成果物と評価を確認できます。</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">ソースコード</a></sub>
 </td>
@@ -30,7 +30,7 @@
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 112 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 122 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 動画</a></sub><br>
 <sub>頭上の衛星をリアルタイムで追跡し、詳細から打ち上げ時の映像を見られる。</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,6 +49,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 29 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 動画</a></sub><br>
+<sub>街をペーパークラフトに変えて、季節や天気、時間帯を切り替えよう。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 動画</a></sub><br>
@@ -60,14 +66,14 @@
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 動画</a></sub><br>
 <sub>1つの HTML ファイルで再現した Claude の発表映像で、19のシーンを操作できます。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
 <sub>🆕 · <a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 動画</a></sub><br>
 <sub>飲んだコーヒーと一緒に過ごした人を記録する日記アプリをアニメーションで紹介。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
@@ -80,6 +86,8 @@
 <sub>🆕 · <a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">投稿</a></sub><br>
 <sub>封筒の封蝋を開けてクリスマスのメッセージを読もう。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>

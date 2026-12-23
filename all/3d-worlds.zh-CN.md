@@ -1,4 +1,4 @@
-# 🌍 3D 世界与场景 · 全部 24 个
+# 🌍 3D 世界与场景 · 全部 25 个
 
 [← 回到首页](../README.zh-CN.md) · [English](3d-worlds.md) · **简体中文** · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 19.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
 </td>
 <td width="33%" valign="top">
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 657 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 674 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
 <sub>旧金山机场的航站楼合体成巨型机器人，迈步穿过机场。</sub>
 </td>
 <td width="33%" valign="top">
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 340 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 522 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 视频</a></sub><br>
 <sub>跟着白鹭从山寺飞向大海，查看这段飞行的 3D 场景。</sub>
 </td>
 </tr>
@@ -59,13 +59,13 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="../assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
 <b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 147 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 152 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 视频</a></sub><br>
 <sub>夕阳下，龙卷风横穿农场。并排观看 Opus 5.6 和 5.5 生成的两个场景。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 75 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 80 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 视频</a></sub><br>
 <sub>同一提示词生成的两座水下城市，可以并排探索 Opus 5.6 和 Gemini 4 Neon 的版本。</sub>
 </td>
 </tr>
@@ -77,24 +77,24 @@
 <sub>绕着海上的小屋转一圈，切换昼夜，调节风力，看看风车和海浪的变化。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
+<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 61 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 视频</a></sub><br>
+<sub>点击切换到夜景，看看这间用 Three.js 搭建的咖啡馆。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D 镂空机械表"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D 镂空机械表</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 视频</a></sub><br>
 <sub>3D 镂空机械表：齿轮、发条、金属质感，整块表拆开再装回去的动画</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
-<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 43 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 视频</a></sub><br>
-<sub>开源的软冰淇淋模拟。作者用 Opus 5.6 改进了螺旋造型、光泽和融化效果。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
-<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 40 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 视频</a></sub><br>
-<sub>点击切换到夜景，看看这间用 Three.js 搭建的咖啡馆。</sub>
+<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
+<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 48 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 视频</a></sub><br>
+<sub>开源的软冰淇淋模拟。作者用 Opus 5.6 改进了螺旋造型、光泽和融化效果。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
@@ -105,7 +105,7 @@
 <td width="33%" valign="top">
 <a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
 <b><a href="https://iamtechartist.github.io/threejs-neon-street/">Neon Street</a></b><br>
-<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 31 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 35 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ 视频</a></sub><br>
 <sub>沿着雨中的霓虹街漫步，360 米的街道首尾相连。</sub><br>
 <sub><a href="https://github.com/iamtechartist/threejs-neon-street">源码</a></sub>
 </td>
@@ -120,7 +120,7 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
 <b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 18 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 20 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 视频</a></sub><br>
 <sub>从倒计时看到火箭升空，并排观看 Opus 5.6 和 5.5 模拟的清晨发射。</sub>
 </td>
 <td width="33%" valign="top">
@@ -138,20 +138,26 @@
 <sub>用 WebGL 和 Three.js 在单个 HTML 文件里重建金门大桥。链接指向 Opus 版。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
+<b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
+<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 12 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ 视频</a></sub><br>
+<sub>旋转餐桌，查看不同时代的菜肴如何烹制、变质。</sub><br>
+<sub><a href="https://github.com/maxliebscher/FoodsJS">源码</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
 <b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
 <sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 11 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 视频</a></sub><br>
 <sub>两艘战舰在暴风雨中交火，可并排观看 Opus 5.6 和 5.5 的夜战场景。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
-<b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 9 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ 视频</a></sub><br>
-<sub>旋转餐桌，查看不同时代的菜肴如何烹制、变质。</sub><br>
-<sub><a href="https://github.com/maxliebscher/FoodsJS">源码</a></sub>
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
+<b><a href="https://mykaeforrest.com/project.html">Hydrotherapy Public Clinic</a></b><br>
+<sub>🆕 · <a href="https://x.com/MarcForrest">@MarcForrest</a> · ♥ 10 · <a href="https://x.com/MarcForrest/status/2135292746285924569">原帖</a></sub><br>
+<sub>从平面图走进水疗诊所，跟随导览参观各个房间。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
 <b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
@@ -159,11 +165,13 @@
 <sub>并排游览两座樱花环绕的日式寺院，猜猜哪一座出自 Opus 5.6。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
-<b><a href="https://mykaeforrest.com/project.html">Hydrotherapy Public Clinic</a></b><br>
-<sub>🆕 · <a href="https://x.com/MarcForrest">@MarcForrest</a> · ♥ 8 · <a href="https://x.com/MarcForrest/status/2135292746285924569">原帖</a></sub><br>
-<sub>从平面图走进水疗诊所，跟随导览参观各个房间。</sub>
+<a href="https://firstfinal.studio/media/demos/how-many/index.html"><img src="../assets/gifs/121.gif" width="100%" alt="How Many Does It Take?"></a><br>
+<b><a href="https://firstfinal.studio/media/demos/how-many/index.html">How Many Does It Take?</a></b><br>
+<sub>🆕 · <a href="https://x.com/mcnabbd">@mcnabbd</a> · ♥ 7 · <a href="https://x.com/mcnabbd/status/2135388623398895954">原帖</a></sub><br>
+<sub>三个室友要给阁楼换灯泡，天花板却高得够不着。可在浏览器里观看这段 55 秒的 3D 循环短片，也可戴上 VR 头显。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html"><img src="../assets/gifs/080.gif" width="100%" alt="AETHERIA"></a><br>
 <b><a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html">AETHERIA</a></b><br>

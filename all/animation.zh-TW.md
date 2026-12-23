@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 13 個
+# 🎬 動畫與短片 · 全部 14 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -13,23 +13,23 @@
 <sub>一個 HTML 檔裡的 81.6 秒短片，同一份樂譜同時驅動合成器和畫面。純 three.js，網格、貼圖、音符全是程式碼，零素材。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
+<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
+<sub>從松鼠視角看世界，30 秒短片的畫面和聲音都由程式生成。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai：114 秒動漫短片"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai：114 秒動漫短片</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 影片</a></sub><br>
 <sub>畫面、動畫、配樂和演唱全用程式碼完成的 114 秒動漫同人短片：畫面用 Python 畫，聲音用零依賴的 JavaScript 合成。提示詞在原貼文圖片裡。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
-<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 3.7k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
-<sub>從松鼠視角看世界，30 秒短片的畫面和聲音都由程式生成。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.4k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.7k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 影片</a></sub><br>
 <sub>下載這部 58 秒短片中夜間點名場景的 Blender 專案。林木、人物和霧氣都由程式碼生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -41,7 +41,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.3k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.6k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 影片</a></sub><br>
 <sub>用 Blender 製作的第一人稱後院短片，附原始碼。</sub>
 </td>
 </tr>
@@ -81,16 +81,22 @@
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 129 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 影片</a></sub><br>
 <sub>20 秒飛越櫻花盛開的浮空城。Opus 5.6 版用程式碼建模，在 Blender 中渲染。</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">原始碼</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
+<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 60 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 影片</a></sub><br>
+<sub>一個小生靈想摸到真正的雪。30 秒的短片，附 Blender 算繪腳本與原始碼。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>
 <b><a href="https://github.com/VideoCookbook/pterosaur-hunt">Pterosaur Hunt</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 9 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 11 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 影片</a></sub><br>
 <sub>翼龍追獵恐龍的 63 秒短片，畫面和聲音都由程式生成。</sub>
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🎬 Animación y cine · los 13
+# 🎬 Animación y cine · los 14
 
 [← Volver a la lista](../README.es.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · **Español** · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -13,23 +13,23 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un corto de 81,6 segundos en un solo HTML donde una misma partitura mueve el sintetizador y la imagen. Three.js puro: cada malla, textura y nota es código, sin recursos externos.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
+<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Video</a></sub><br>
+<sub>Mira el mundo desde los ojos de una ardilla en un corto de 30 segundos con imagen y sonido generados por código.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai: un corto de anime de 114 segundos"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai: un corto de anime de 114 segundos</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Video</a></sub><br>
 <sub>Un fan film de anime de 114 segundos dibujado, animado, musicalizado y cantado solo con código: Python para la imagen y JavaScript sin dependencias para el sonido. El prompt está en la imagen del post.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
-<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 3.7k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Video</a></sub><br>
-<sub>Mira el mundo desde los ojos de una ardilla en un corto de 30 segundos con imagen y sonido generados por código.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="../assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.4k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.7k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ Video</a></sub><br>
 <sub>Descarga el proyecto de Blender de la escena nocturna de pase de lista de este corto de 58 segundos. Los árboles, las figuras y la niebla se generaron con código.</sub>
 </td>
 <td width="33%" valign="top">
@@ -41,7 +41,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.3k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.6k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ Video</a></sub><br>
 <sub>Un recorrido en primera persona por un patio, hecho en Blender con código fuente incluido.</sub>
 </td>
 </tr>
@@ -81,16 +81,22 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 129 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ Video</a></sub><br>
 <sub>Sobrevuela en 20 segundos una ciudad flotante entre cerezos en flor. La versión de Opus 5.6 se modeló con código y se renderizó en Blender.</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">Código fuente</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
+<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 60 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ Video</a></sub><br>
+<sub>Un pequeño ser quiere tocar nieve de verdad. El corto de 30 segundos incluye el código fuente y un script de renderizado para Blender.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>
 <b><a href="https://github.com/VideoCookbook/pterosaur-hunt">Pterosaur Hunt</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 9 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 11 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ Video</a></sub><br>
 <sub>Un corto de 63 segundos sobre un pterosaurio que caza dinosaurios, con imagen y sonido generados por código.</sub>
 </td>
 </tr>

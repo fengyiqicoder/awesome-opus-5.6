@@ -1,4 +1,4 @@
-# 🌍 3D ワールドとシーン · 全 24 件
+# 🌍 3D ワールドとシーン · 全 25 件
 
 [← メインリストに戻る](../README.ja.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · **日本語** · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="ニューヨークを自転車で走る"></a><br>
 <b><a href="https://bikearoundnyc.com">ニューヨークを自転車で走る</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 19.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 動画</a></sub><br>
 <sub>100以上の Opus 5.6 エージェントがコードで再現したマンハッタンを自転車で探索。PCがおすすめです。</sub>
 </td>
 <td width="33%" valign="top">
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 657 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 674 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 動画</a></sub><br>
 <sub>サンフランシスコ空港のターミナルが合体し、巨大ロボットになって空港を歩き回ります。</sub>
 </td>
 <td width="33%" valign="top">
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 340 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 522 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 動画</a></sub><br>
 <sub>山寺から海へ飛ぶシラサギを追い、飛行シーンの3D構造を見てみよう。</sub>
 </td>
 </tr>
@@ -59,13 +59,13 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="../assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
 <b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 147 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 152 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 動画</a></sub><br>
 <sub>夕暮れの農場を竜巻が横切る様子を、Opus 5.6 と 5.5 の作品で見比べよう。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 75 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 80 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 動画</a></sub><br>
 <sub>同じ指示でOpus 5.6とGemini 4 Neonが作った海底都市を並べて探索。</sub>
 </td>
 </tr>
@@ -77,24 +77,24 @@
 <sub>海に浮かぶ家をぐるりと眺め、昼夜や風の強さを変えて風車と波の動きを見てみよう。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
+<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 61 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 動画</a></sub><br>
+<sub>Three.js で作られたカフェをクリックして夜の風景に切り替えよう。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D スケルトン腕時計"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D スケルトン腕時計</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 動画</a></sub><br>
 <sub>歯車、ゼンマイ、金属の質感まで作り込んだ 3D スケルトン腕時計。全部品が分解されて再び組み上がるアニメーション付き。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
-<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 43 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 動画</a></sub><br>
-<sub>オープンソースのソフトクリームシミュレーション。Opus 5.6で巻き方、光沢、溶け方を改善。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
-<b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 40 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 動画</a></sub><br>
-<sub>Three.js で作られたカフェをクリックして夜の風景に切り替えよう。</sub>
+<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
+<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
+<sub>🆕 · <a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 48 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ 動画</a></sub><br>
+<sub>オープンソースのソフトクリームシミュレーション。Opus 5.6で巻き方、光沢、溶け方を改善。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
@@ -105,7 +105,7 @@
 <td width="33%" valign="top">
 <a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
 <b><a href="https://iamtechartist.github.io/threejs-neon-street/">Neon Street</a></b><br>
-<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 31 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/techartist_">@techartist_</a> · ♥ 35 · <a href="https://x.com/techartist_/status/2135285389959274650">▶ 動画</a></sub><br>
 <sub>雨のネオン街を、360メートルのループでどこまでも歩けます。</sub><br>
 <sub><a href="https://github.com/iamtechartist/threejs-neon-street">ソースコード</a></sub>
 </td>
@@ -120,7 +120,7 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
 <b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 18 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 20 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 動画</a></sub><br>
 <sub>夜明けのロケット発射を、カウントダウンから離陸まで Opus 5.6 と 5.5 のシミュレーションで見比べよう。</sub>
 </td>
 <td width="33%" valign="top">
@@ -138,20 +138,26 @@
 <sub>WebGLとThree.jsで金門橋を1つのHTMLに再現。リンクはOpus版。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
+<b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
+<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 12 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ 動画</a></sub><br>
+<sub>食卓を回して、さまざまな時代の料理が調理され、時間とともに傷んでいく様子を観察できます。</sub><br>
+<sub><a href="https://github.com/maxliebscher/FoodsJS">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
 <b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
 <sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 11 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 動画</a></sub><br>
 <sub>嵐の夜に二隻の軍艦が砲火を交える様子を、Opus 5.6 と 5.5 の作品で見比べよう。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
-<b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 9 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ 動画</a></sub><br>
-<sub>食卓を回して、さまざまな時代の料理が調理され、時間とともに傷んでいく様子を観察できます。</sub><br>
-<sub><a href="https://github.com/maxliebscher/FoodsJS">ソースコード</a></sub>
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
+<b><a href="https://mykaeforrest.com/project.html">Hydrotherapy Public Clinic</a></b><br>
+<sub>🆕 · <a href="https://x.com/MarcForrest">@MarcForrest</a> · ♥ 10 · <a href="https://x.com/MarcForrest/status/2135292746285924569">投稿</a></sub><br>
+<sub>平面図から再現した水治療クリニックの各部屋をガイド付きで見学できます。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
 <b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
@@ -159,11 +165,13 @@
 <sub>桜に囲まれた二つの寺を見比べて、どちらが Opus 5.6 の作品か当ててみよう。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
-<b><a href="https://mykaeforrest.com/project.html">Hydrotherapy Public Clinic</a></b><br>
-<sub>🆕 · <a href="https://x.com/MarcForrest">@MarcForrest</a> · ♥ 8 · <a href="https://x.com/MarcForrest/status/2135292746285924569">投稿</a></sub><br>
-<sub>平面図から再現した水治療クリニックの各部屋をガイド付きで見学できます。</sub>
+<a href="https://firstfinal.studio/media/demos/how-many/index.html"><img src="../assets/gifs/121.gif" width="100%" alt="How Many Does It Take?"></a><br>
+<b><a href="https://firstfinal.studio/media/demos/how-many/index.html">How Many Does It Take?</a></b><br>
+<sub>🆕 · <a href="https://x.com/mcnabbd">@mcnabbd</a> · ♥ 7 · <a href="https://x.com/mcnabbd/status/2135388623398895954">投稿</a></sub><br>
+<sub>屋根裏部屋の高い天井の電球を替えようとする3人の同居人。55秒の3Dループ映像をブラウザーやVRで楽しめます。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html"><img src="../assets/gifs/080.gif" width="100%" alt="AETHERIA"></a><br>
 <b><a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html">AETHERIA</a></b><br>

@@ -5,8 +5,8 @@
 <h3>Что люди сделали с Claude Opus 5.6 — открывай и играй</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/работы-84-6b4eff)](#-игры)
-[![Demos](https://img.shields.io/badge/видеодемо-26-ff7a59)](#-видеодемо)
+[![Works](https://img.shields.io/badge/работы-96-6b4eff)](#-игры)
+[![Demos](https://img.shields.io/badge/видеодемо-27-ff7a59)](#-видеодемо)
 [![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--12--23-2ea44f)](#-как-помочь)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,13 +14,13 @@
 
 </div>
 
-84 доступных по ссылке проектов и 26 видеодемонстраций, созданных с помощью Claude Opus 5.6. Ссылки проверены 2026-12-23. Ищем новые работы каждые 12 часов.
+96 доступных по ссылке проектов и 27 видеодемонстраций, созданных с помощью Claude Opus 5.6. Ссылки проверены 2026-12-23. Ищем новые работы каждые 12 часов.
 
 > 21 декабря 2026 года Anthropic [выпустила Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). В список вошли и проекты, созданные во время тестирования. Сведения о модели предоставили авторы.
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 35 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 24 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 12 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 13 · [📺 Видеодемо](#-видеодемо) 26 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 44 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 25 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 13 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 14 · [📺 Видеодемо](#-видеодемо) 27 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -35,7 +35,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="По Нью-Йорку на велосипеде"></a><br>
 <b><a href="https://bikearoundnyc.com">По Нью-Йорку на велосипеде</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 19.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
 <sub>Прокатитесь по Манхэттену, который более 100 агентов Opus 5.6 воссоздали в коде. Лучше открыть на компьютере.</sub>
 </td>
 <td width="33%" valign="top">
@@ -47,22 +47,22 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
+<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Видео</a></sub><br>
+<sub>Мир глазами белки в 30-секундном фильме с программно созданными изображением и звуком.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/003.gif" width="100%" alt="Noroi Iwai — аниме-короткометражка на 114 секунд"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai — аниме-короткометражка на 114 секунд</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Видео</a></sub><br>
 <sub>114-секундный фанатский аниме-фильм, нарисованный, анимированный, озвученный и спетый целиком кодом: картинка на Python, звук на JavaScript без зависимостей. Промпт — на картинке в посте.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
-<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 3.7k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Видео</a></sub><br>
-<sub>Мир глазами белки в 30-секундном фильме с программно созданными изображением и звуком.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — Песочница с открытым миром"></a><br>
-<b><a href="https://ruhrside.com/play/">Ruhrside — Песочница с открытым миром</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.7k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Видео</a></sub><br>
-<sub>Исследуйте Мюльхайм-ан-дер-Рур пешком, на машине, на лодке или с воздуха. Автор воссоздал родной город в Германии по открытым картографическим данным.</sub>
+<a href="https://games.tslop.org/slopwater-opus/"><img src="assets/gifs/112.gif" width="100%" alt="Slopwater"></a><br>
+<b><a href="https://games.tslop.org/slopwater-opus/">Slopwater</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 4.0k · <a href="https://x.com/theo/status/2135100311656366451">▶ Видео</a></sub><br>
+<sub>Запустите версию Opus 5.6 в браузере и посмотрите трейлер, записанный в этой же версии.</sub>
 </td>
 </tr>
 </table>
@@ -76,20 +76,20 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="По Нью-Йорку на велосипеде"></a><br>
 <b><a href="https://bikearoundnyc.com">По Нью-Йорку на велосипеде</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 19.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
 <sub>Прокатитесь по Манхэттену, который более 100 агентов Opus 5.6 воссоздали в коде. Лучше открыть на компьютере.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 3.7k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Видео</a></sub><br>
 <sub>Мир глазами белки в 30-секундном фильме с программно созданными изображением и звуком.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — Песочница с открытым миром"></a><br>
-<b><a href="https://ruhrside.com/play/">Ruhrside — Песочница с открытым миром</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.7k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Видео</a></sub><br>
-<sub>Исследуйте Мюльхайм-ан-дер-Рур пешком, на машине, на лодке или с воздуха. Автор воссоздал родной город в Германии по открытым картографическим данным.</sub>
+<a href="https://games.tslop.org/slopwater-opus/"><img src="assets/gifs/112.gif" width="100%" alt="Slopwater"></a><br>
+<b><a href="https://games.tslop.org/slopwater-opus/">Slopwater</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 4.0k · <a href="https://x.com/theo/status/2135100311656366451">▶ Видео</a></sub><br>
+<sub>Запустите версию Opus 5.6 в браузере и посмотрите трейлер, записанный в этой же версии.</sub>
 </td>
 </tr>
 </table>
@@ -99,6 +99,12 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://games.tslop.org/slopwater-opus/"><img src="assets/gifs/112.gif" width="100%" alt="Slopwater"></a><br>
+<b><a href="https://games.tslop.org/slopwater-opus/">Slopwater</a></b><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 4.0k · <a href="https://x.com/theo/status/2135100311656366451">▶ Видео</a></sub><br>
+<sub>Запустите версию Opus 5.6 в браузере и посмотрите трейлер, записанный в этой же версии.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — Песочница с открытым миром"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — Песочница с открытым миром</a></b><br>
 <sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.7k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ Видео</a></sub><br>
@@ -107,37 +113,58 @@
 <td width="33%" valign="top">
 <a href="https://rallybenchbymatthewabides.xyz"><img src="assets/gifs/083.gif" width="100%" alt="Trollvei 84"></a><br>
 <b><a href="https://rallybenchbymatthewabides.xyz">Trollvei 84</a></b><br>
-<sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 2.4k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 2.9k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ Видео</a></sub><br>
 <sub>Пройдите этап ралли под синтезированный кодом звук пятицилиндрового двигателя.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="Сноуборд с управлением движениями"></a><br>
-<b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">Сноуборд с управлением движениями</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.8k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Видео</a></sub><br>
-<sub>Камера отслеживает движения тела, чтобы вы могли управлять доской.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
-<b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 972 · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Видео</a></sub><br>
-<sub>Исследуйте освещённое факелами подземелье в изометрической проекции.</sub>
+<a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="Сноуборд с управлением движениями"></a><br>
+<b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">Сноуборд с управлением движениями</a></b><br>
+<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 1.9k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Видео</a></sub><br>
+<sub>Камера отслеживает движения тела, чтобы вы могли управлять доской.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="Перестрелка в свете неона"></a><br>
-<b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">Перестрелка в свете неона</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 952 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Видео</a></sub><br>
-<sub>Браузерный шутер на затопленной улице в два часа ночи. Модели созданы скриптами Blender.</sub>
+<a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
+<b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
+<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.2k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Видео</a></sub><br>
+<sub>Исследуйте освещённое факелами подземелье в изометрической проекции.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 951 · <a href="https://x.com/danluu/status/2135251978267840560">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 1.1k · <a href="https://x.com/danluu/status/2135251978267840560">▶ Видео</a></sub><br>
 <sub>Катайтесь на роликах по центру Ванкувера и оживляйте нарисованные карандашом улицы с помощью трюков.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://lateforclassgame.com"><img src="assets/gifs/115.gif" width="100%" alt="Late for Class"></a><br>
+<b><a href="https://lateforclassgame.com">Late for Class</a></b><br>
+<sub>🆕 · <a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.1k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ Видео</a></sub><br>
+<sub>Пересеките кампус Иллинойсского университета на скейтборде до начала занятий и зарабатывайте дополнительные очки за трюки.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="Перестрелка в свете неона"></a><br>
+<b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">Перестрелка в свете неона</a></b><br>
+<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 959 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Видео</a></sub><br>
+<sub>Браузерный шутер на затопленной улице в два часа ночи. Модели созданы скриптами Blender.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sael.net/long-way-down"><img src="assets/gifs/118.gif" width="100%" alt="The Long Way Down"></a><br>
+<b><a href="https://sael.net/long-way-down">The Long Way Down</a></b><br>
+<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 438 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ Видео</a></sub><br>
+<sub>Спускайтесь с орбиты на теплозащитном щите и догоните напарницу до столкновения с землёй.</sub><br>
+<sub><a href="https://sael.net/sundowner">Sundowner</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
+<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 419 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Видео</a></sub><br>
+<sub>Научно-фантастический хоррор на выживание от третьего лица в одном HTML-файле.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
@@ -145,57 +172,57 @@
 <sub>Три агента Opus 5.6 создали этот шутер от первого лица за 48 минут.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
-<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 403 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ Видео</a></sub><br>
-<sub>Научно-фантастический хоррор на выживание от третьего лица в одном HTML-файле.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://play-times-table.netlify.app/"><img src="assets/gifs/037.gif" width="100%" alt="Times Table — Смена эпох и жанров"></a><br>
-<b><a href="https://play-times-table.netlify.app/">Times Table — Смена эпох и жанров</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 277 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Видео</a></sub><br>
-<sub>Меняйте год или жанр прямо во время игры, и графика с правилами тоже изменятся.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://below-the-radar.mindblown.ai"><img src="assets/gifs/088.gif" width="100%" alt="Below the Radar"></a><br>
-<b><a href="https://below-the-radar.mindblown.ai">Below the Radar</a></b><br>
-<sub>🆕 · <a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 163 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ Видео</a></sub><br>
-<sub>Преследуйте НЛО на истребителе над Большим каньоном.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/g/kmya55wykd"><img src="assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
-<b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 159 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ Видео</a></sub><br>
-<sub>Трёхмерное велосипедное приключение без игрового движка. Все материалы и звуки созданы с нуля.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://playoverdeep.pages.dev"><img src="assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
 <b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
-<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 129 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 316 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ Видео</a></sub><br>
 <sub>Почините машину, удерживающую океан в небе над чужой планетой.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://play-times-table.netlify.app/"><img src="assets/gifs/037.gif" width="100%" alt="Times Table — Смена эпох и жанров"></a><br>
+<b><a href="https://play-times-table.netlify.app/">Times Table — Смена эпох и жанров</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 278 · <a href="https://x.com/emollick/status/2135099327836024869">▶ Видео</a></sub><br>
+<sub>Меняйте год или жанр прямо во время игры, и графика с правилами тоже изменятся.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rocket.alexmichael.net"><img src="assets/gifs/035.gif" width="100%" alt="Starship Catch"></a><br>
+<b><a href="https://rocket.alexmichael.net">Starship Catch</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 212 · <a href="https://x.com/alexmichael/status/2135182357816566016">▶ Видео</a></sub><br>
+<sub>Попробуйте поймать Starship при посадке.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://below-the-radar.mindblown.ai"><img src="assets/gifs/088.gif" width="100%" alt="Below the Radar"></a><br>
+<b><a href="https://below-the-radar.mindblown.ai">Below the Radar</a></b><br>
+<sub>🆕 · <a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 173 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ Видео</a></sub><br>
+<sub>Преследуйте НЛО на истребителе над Большим каньоном.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/kmya55wykd"><img src="assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
+<b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 167 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ Видео</a></sub><br>
+<sub>Трёхмерное велосипедное приключение без игрового движка. Все материалы и звуки созданы с нуля.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://flxrnc.github.io/black-ice/"><img src="assets/gifs/057.gif" width="100%" alt="Black Ice"></a><br>
 <b><a href="https://flxrnc.github.io/black-ice/">Black Ice</a></b><br>
-<sub>🆕 · <a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 109 · <a href="https://x.com/flxrnc/status/2135162447145169323">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 110 · <a href="https://x.com/flxrnc/status/2135162447145169323">▶ Видео</a></sub><br>
 <sub>Следуйте за лисой из северного сияния по снежной деревне, слепите снеговика и расчистите лёд на озере, чтобы вернуть солнце.</sub><br>
 <sub><a href="https://github.com/flxrnc/black-ice">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/instar/"><img src="assets/gifs/050.gif" width="100%" alt="INSTAR"></a><br>
 <b><a href="https://samg-coder.github.io/instar/">INSTAR</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 101 · <a href="https://x.com/SamGCoder/status/2135236432642048454">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 106 · <a href="https://x.com/SamGCoder/status/2135236432642048454">▶ Видео</a></sub><br>
 <sub>Постройте империю насекомых в стратегии в реальном времени для 2–8 игроков.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/instar">Исходный код</a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ru.md">Смотреть все 35 →</a></b></p>
+<p align="center"><b><a href="all/games.ru.md">Смотреть все 44 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -206,7 +233,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="По Нью-Йорку на велосипеде"></a><br>
 <b><a href="https://bikearoundnyc.com">По Нью-Йорку на велосипеде</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 19.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Видео</a></sub><br>
 <sub>Прокатитесь по Манхэттену, который более 100 агентов Opus 5.6 воссоздали в коде. Лучше открыть на компьютере.</sub>
 </td>
 <td width="33%" valign="top">
@@ -228,7 +255,7 @@
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 657 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 674 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Видео</a></sub><br>
 <sub>Терминалы аэропорта Сан-Франциско собираются в гигантского робота, который шагает по лётному полю.</sub>
 </td>
 <td width="33%" valign="top">
@@ -241,7 +268,7 @@
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 340 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 522 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Видео</a></sub><br>
 <sub>Проследите за полётом белой цапли от горного храма до моря и изучите трёхмерную сцену.</sub>
 </td>
 </tr>
@@ -256,13 +283,13 @@
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
 <b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 147 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 152 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ Видео</a></sub><br>
 <sub>Сравните, как Opus 5.6 и 5.5 показали смерч над фермой на закате.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 24 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 25 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -279,13 +306,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.7k · <a href="https://x.com/theo/status/2135114423237067215">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.8k · <a href="https://x.com/theo/status/2135114423237067215">Пост</a></sub><br>
 <sub>Открытый эксперимент по переписыванию компилятора TypeScript 7 на Rattle.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 159 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 334 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Видео</a></sub><br>
 <sub>Изучите 5 327 задач из 806 профессий, работы ИИ и их оценки.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Исходный код</a></sub>
 </td>
@@ -294,13 +321,13 @@
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 112 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 122 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Видео</a></sub><br>
 <sub>Следите в реальном времени за спутниками над головой и открывайте их карточки, чтобы посмотреть видео запуска ракеты.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ru.md">Смотреть все 12 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ru.md">Смотреть все 13 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -315,23 +342,23 @@
 <sub>Фильм на 81,6 секунды в одном HTML-файле: одна партитура управляет и синтезатором, и картинкой. Чистый three.js — каждая сетка, текстура и нота сделаны кодом, без ассетов.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
+<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 5.5k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Видео</a></sub><br>
+<sub>Мир глазами белки в 30-секундном фильме с программно созданными изображением и звуком.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/003.gif" width="100%" alt="Noroi Iwai — аниме-короткометражка на 114 секунд"></a><br>
 <b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai — аниме-короткометражка на 114 секунд</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.7k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ Видео</a></sub><br>
 <sub>114-секундный фанатский аниме-фильм, нарисованный, анимированный, озвученный и спетый целиком кодом: картинка на Python, звук на JavaScript без зависимостей. Промпт — на картинке в посте.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
-<b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 3.7k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Видео</a></sub><br>
-<sub>Мир глазами белки в 30-секундном фильме с программно созданными изображением и звуком.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.4k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 3.7k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ Видео</a></sub><br>
 <sub>Скачайте проект Blender со сценой ночной переклички из 58-секундного фильма. Деревья, персонажи и туман созданы программно.</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,7 +370,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.3k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.6k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ Видео</a></sub><br>
 <sub>Прогулка по заднему двору от первого лица. Короткометражка создана в Blender, исходный код доступен.</sub>
 </td>
 </tr>
@@ -383,14 +410,14 @@
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 129 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ Видео</a></sub><br>
 <sub>Пролетите за 20 секунд над парящим городом среди цветущей сакуры. Версия Opus 5.6 создана с помощью кода и отрендерена в Blender.</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">Исходный код</a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.ru.md">Смотреть все 13 →</a></b></p>
+<p align="center"><b><a href="all/animation.ru.md">Смотреть все 14 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -403,19 +430,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2135303038168686971"><img src="assets/gifs/103.gif" width="100%" alt="Технологическая сингулярность в коде, включая звук"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2135303038168686971">Технологическая сингулярность в коде, включая звук</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 24.4k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 30.8k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="assets/gifs/061.gif" width="100%" alt="Гоночный симулятор, написанный по одному запросу"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">Гоночный симулятор, написанный по одному запросу</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.2k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.3k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="Цифровая анимация на основе движения реальных предметов"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">Цифровая анимация на основе движения реальных предметов</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 4.9k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 5.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -423,7 +450,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="Сёрфинг на гигантских волнах, созданный за час"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">Сёрфинг на гигантских волнах, созданный за час</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 3.8k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.2k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -443,13 +470,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="500 городов в снежных шарах, вложенных друг в друга"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 городов в снежных шарах, вложенных друг в друга</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.2k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.3k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="Короткометражки, созданные с помощью кода и 3D-программ"></a><br>
 <b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Короткометражки, созданные с помощью кода и 3D-программ</a></b><br>
-<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 2.6k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 2.8k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -469,13 +496,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MrAndy/status/2135294806850961468"><img src="assets/gifs/104.gif" width="100%" alt="World of Claudecraft, игра за одну ночь"></a><br>
 <b><a href="https://x.com/MrAndy/status/2135294806850961468">World of Claudecraft, игра за одну ночь</a></b><br>
-<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 1.9k · <a href="https://x.com/MrAndy/status/2135294806850961468">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 2.2k · <a href="https://x.com/MrAndy/status/2135294806850961468">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/maymunakli/status/2135183081891836262"><img src="assets/gifs/105.gif" width="100%" alt="Фильм длиной 2 минуты 47 секунд с программно созданными кадрами и музыкой"></a><br>
 <b><a href="https://x.com/maymunakli/status/2135183081891836262">Фильм длиной 2 минуты 47 секунд с программно созданными кадрами и музыкой</a></b><br>
-<sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.6k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.7k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -483,7 +510,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/dottermon/status/2135141830748676309"><img src="assets/gifs/106.gif" width="100%" alt="Миниатюрный сад в изометрии"></a><br>
 <b><a href="https://x.com/dottermon/status/2135141830748676309">Миниатюрный сад в изометрии</a></b><br>
-<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.4k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.6k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -503,7 +530,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="assets/gifs/108.gif" width="100%" alt="Пять лет футбольного клуба «Бешикташ» в одном числе"></a><br>
 <b><a href="https://x.com/ekremdesign/status/2135294326783807689">Пять лет футбольного клуба «Бешикташ» в одном числе</a></b><br>
-<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 949 · <a href="https://x.com/ekremdesign/status/2135294326783807689">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 1.0k · <a href="https://x.com/ekremdesign/status/2135294326783807689">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -513,29 +540,29 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="assets/gifs/017.gif" width="100%" alt="Интерактивная 3D-сцена за 17 минут"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">Интерактивная 3D-сцена за 17 минут</a></b><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 645 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ Видео</a></sub><br>
+<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="assets/gifs/110.gif" width="100%" alt="Вождение по Нью-Йорку в одном файле из 75 000 строк C++"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2135418218961354909">Вождение по Нью-Йорку в одном файле из 75 000 строк C++</a></b><br>
+<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 717 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="assets/gifs/111.gif" width="100%" alt="Три игровые демоверсии с воздушным боем, шутером от первого лица и средневековым городом"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2135440855800467541">Три игровые демоверсии с воздушным боем, шутером от первого лица и средневековым городом</a></b><br>
+<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 693 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="assets/gifs/017.gif" width="100%" alt="Интерактивная 3D-сцена за 17 минут"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">Интерактивная 3D-сцена за 17 минут</a></b><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="assets/gifs/020.gif" width="100%" alt="What is Your Story? — концептуальный ролик запуска"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? — концептуальный ролик запуска</a></b><br>
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 549 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="assets/gifs/110.gif" width="100%" alt="Вождение по Нью-Йорку в одном файле из 75 000 строк C++"></a><br>
-<b><a href="https://x.com/bijanbowen/status/2135418218961354909">Вождение по Нью-Йорку в одном файле из 75 000 строк C++</a></b><br>
-<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 548 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="assets/gifs/111.gif" width="100%" alt="Три игровые демоверсии с воздушным боем, шутером от первого лица и средневековым городом"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2135440855800467541">Три игровые демоверсии с воздушным боем, шутером от первого лица и средневековым городом</a></b><br>
-<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 529 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -543,13 +570,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="assets/gifs/031.gif" width="100%" alt="Немой научно-фантастический короткометражный фильм, покадрово нарисованный кодом"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">Немой научно-фантастический короткометражный фильм, покадрово нарисованный кодом</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 522 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 523 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/snicklink/status/2135140361592770932"><img src="assets/gifs/109.gif" width="100%" alt="Морской змей оживает на старинной карте"></a><br>
 <b><a href="https://x.com/snicklink/status/2135140361592770932">Морской змей оживает на старинной карте</a></b><br>
-<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 491 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 503 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -561,7 +588,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ru.md">Смотреть все 26 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.ru.md">Смотреть все 27 →</a></b></p>
 
 ## 🤝 Как помочь
 
@@ -581,7 +608,7 @@
 
 ## 📰 Новости
 
-- **2026-12-23**: +21 работ и +9 видеодемо.
+- **2026-12-23**: +33 работ и +10 видеодемо.
 - **2026-12-22**: +48 работ и +10 видеодемо.
 - **2026-11-26**: +2 работ и +0 видеодемо.
 - **2026-11-26**: Первая версия — 13 работ + 7 видеодемо, у каждой GIF-превью.
