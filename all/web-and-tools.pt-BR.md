@@ -1,4 +1,4 @@
-# 🧰 Páginas e ferramentas · todos os 23
+# 🧰 Páginas e ferramentas · todos os 25
 
 [← Voltar à lista](../README.pt-BR.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · **Português** · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -21,7 +21,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
 <b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ Vídeo</a></sub><br>
 <sub>Crie e explore planetas em miniatura em um editor feito com fal e Opus 5.6.</sub>
 </td>
 </tr>
@@ -29,34 +29,34 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 472 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 478 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vídeo</a></sub><br>
 <sub>Explore 5.327 tarefas de 806 profissões e veja os trabalhos da IA e suas notas.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 196 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Vídeo</a></sub><br>
+<sub>Transforme uma cidade em uma maquete de papel e mude a estação, o clima e a hora do dia.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 174 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 175 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Vídeo</a></sub><br>
 <sub>Monitore a carga e as atualizações do Arch Linux. O autor redesenhou a interface do terminal com Opus 5.6.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 124 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Vídeo</a></sub><br>
 <sub>Acompanhe os satélites sobre você em tempo real e abra os detalhes para assistir ao lançamento do foguete.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
-<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 120 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Vídeo</a></sub><br>
-<sub>Transforme uma cidade em uma maquete de papel e mude a estação, o clima e a hora do dia.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
 <b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
-<sub>🆕 · <a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 47 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 48 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ Vídeo</a></sub><br>
 <sub>Arraste um barco no simulador de física 2D e veja como a madeira em chamas afeta a flutuação e o equilíbrio.</sub>
 </td>
 <td width="33%" valign="top">
@@ -83,11 +83,17 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
-<sub>🆕 · <a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 25 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 31 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Post</a></sub><br>
 <sub>Compare no mapa os dados de 39 distritos e 961 bairros de Istambul.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://li-evan.github.io/intelligence-explosion/"><img src="../assets/gifs/219.gif" width="100%" alt="The Intelligence Explosion"></a><br>
+<b><a href="https://li-evan.github.io/intelligence-explosion/">The Intelligence Explosion</a></b><br>
+<sub>🆕 · <a href="https://x.com/LiEvancool">@LiEvancool</a> · ♥ 26 · <a href="https://x.com/LiEvancool/status/2135607372911640628">▶ Vídeo</a></sub><br>
+<sub>28 slides contam a história do Big Bang à IA atual, em inglês e chinês.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
 <b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
@@ -100,11 +106,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Vídeo</a></sub><br>
 <sub>Página japonesa de um guarda-chuva em estilo cyberpunk.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/gurolcaydas/erpwithclaude"><img src="../assets/gifs/233.gif" width="100%" alt="erpwithclaude"></a><br>
+<b><a href="https://github.com/gurolcaydas/erpwithclaude">erpwithclaude</a></b><br>
+<sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 19 · <a href="https://x.com/gurolcaydas/status/2135813879930434047">Post</a></sub><br>
+<sub>Teste pedidos, programação da produção e contabilidade em um protótipo local de ERP com dados de uma fábrica fictícia de bicicletas.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Vídeo</a></sub><br>
 <sub>Explore 19 cenas interativas de uma recriação do vídeo de lançamento do Claude em um único arquivo HTML.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
+<b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
+<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Vídeo</a></sub><br>
+<sub>Dê zoom no jogo da cobrinha até ver a placa, o chip e as portas lógicas que fazem o jogo funcionar.</sub>
 </td>
 </tr>
 <tr>
@@ -115,24 +135,24 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma página animada apresenta um diário de café para registrar cada xícara e com quem você a compartilhou.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
-<b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
-<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 9 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Vídeo</a></sub><br>
-<sub>Dê zoom no jogo da cobrinha até ver a placa, o chip e as portas lógicas que fazem o jogo funcionar.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
 <b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
 <sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Vídeo</a></sub><br>
 <sub>Veja as posições dos acordes de violão em uma mão 3D, começando por Am.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Vídeo</a></sub><br>
 <sub>Puxe a ponta do fio para desmanchar o site de tricô e teça suas próprias palavras.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
+<b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
+<sub>🆕 · <a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Vídeo</a></sub><br>
+<sub>Arraste a linha do tempo para ver a mesma torre capturar o propulsor e depois a nave.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
@@ -153,12 +173,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
 <sub>🆕 · <a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 5 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ Vídeo</a></sub><br>
 <sub>Explore em um mapa interativo as origens da névoa de poluição no inverno de Bishkek.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
-<b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
-<sub>🆕 · <a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 5 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Vídeo</a></sub><br>
-<sub>Arraste a linha do tempo para ver a mesma torre capturar o propulsor e depois a nave.</sub>
 </td>
 </tr>
 </table>

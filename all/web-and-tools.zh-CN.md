@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 23 个
+# 🧰 网页与工具 · 全部 25 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -21,7 +21,7 @@
 <td width="33%" valign="top">
 <a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
 <b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ 视频</a></sub><br>
 <sub>用 fal 和 Opus 5.6 制作的迷你星球编辑器，可以造一颗星球，再上去逛逛。</sub>
 </td>
 </tr>
@@ -29,34 +29,34 @@
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 472 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 478 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 视频</a></sub><br>
 <sub>探索 806 种职业的 5,327 项任务，查看 AI 的作业和评分。</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">源码</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 196 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 视频</a></sub><br>
+<sub>输入城市名，把街区变成纸模型，再切换季节、天气和时间。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 174 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 175 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 视频</a></sub><br>
 <sub>查看 Arch Linux 的系统负载和更新。作者用 Opus 5.6 改版了终端界面。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 124 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 视频</a></sub><br>
 <sub>实时查看头顶有哪些卫星，点开卫星还能回看运载火箭的发射视频。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
-<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 120 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 视频</a></sub><br>
-<sub>输入城市名，把街区变成纸模型，再切换季节、天气和时间。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
 <b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
-<sub>🆕 · <a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 47 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 48 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ 视频</a></sub><br>
 <sub>在二维物理沙盒里拖动小船，观察木头燃烧后浮力和平衡的变化。</sub>
 </td>
 <td width="33%" valign="top">
@@ -83,11 +83,17 @@
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
-<sub>🆕 · <a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 25 · <a href="https://x.com/cihadilbas/status/2135696958274859021">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 31 · <a href="https://x.com/cihadilbas/status/2135696958274859021">原帖</a></sub><br>
 <sub>在地图上比较伊斯坦布尔 39 个区和 961 个街区的数据。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://li-evan.github.io/intelligence-explosion/"><img src="../assets/gifs/219.gif" width="100%" alt="The Intelligence Explosion"></a><br>
+<b><a href="https://li-evan.github.io/intelligence-explosion/">The Intelligence Explosion</a></b><br>
+<sub>🆕 · <a href="https://x.com/LiEvancool">@LiEvancool</a> · ♥ 26 · <a href="https://x.com/LiEvancool/status/2135607372911640628">▶ 视频</a></sub><br>
+<sub>用 28 张幻灯片从宇宙大爆炸讲到当今的 AI，支持中英文。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
 <b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
@@ -100,11 +106,25 @@
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 视频</a></sub><br>
 <sub>一把雨伞的赛博朋克风日文产品页。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/gurolcaydas/erpwithclaude"><img src="../assets/gifs/233.gif" width="100%" alt="erpwithclaude"></a><br>
+<b><a href="https://github.com/gurolcaydas/erpwithclaude">erpwithclaude</a></b><br>
+<sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 19 · <a href="https://x.com/gurolcaydas/status/2135813879930434047">原帖</a></sub><br>
+<sub>用虚构的自行车工厂数据，试用这个本地 ERP 原型的订单、排产和会计功能。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 视频</a></sub><br>
 <sub>用一个 HTML 文件重现 Claude 发布片，19 个场景都能互动。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
+<b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
+<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ 视频</a></sub><br>
+<sub>从贪吃蛇画面一路放大，看到运行游戏的电路板、芯片和逻辑门。</sub>
 </td>
 </tr>
 <tr>
@@ -115,24 +135,24 @@
 <sub>用动画介绍一款咖啡日记应用，记录喝过的咖啡和一起喝咖啡的人。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
-<b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
-<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 9 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ 视频</a></sub><br>
-<sub>从贪吃蛇画面一路放大，看到运行游戏的电路板、芯片和逻辑门。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
 <b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
 <sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ 视频</a></sub><br>
 <sub>用三维手部模型查看吉他和弦指法，打开的是 Am 和弦。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub>🆕 · <a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 视频</a></sub><br>
 <sub>拉动线头，拆开毛衣般的网页，再把输入的文字织进去。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
+<b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
+<sub>🆕 · <a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ 视频</a></sub><br>
+<sub>拖动时间轴，查看同一座发射塔如何先后接住助推器和飞船。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
@@ -153,12 +173,6 @@
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
 <sub>🆕 · <a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 5 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ 视频</a></sub><br>
 <sub>通过交互地图了解比什凯克冬季烟雾的来源。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
-<b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
-<sub>🆕 · <a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 5 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ 视频</a></sub><br>
-<sub>拖动时间轴，查看同一座发射塔如何先后接住助推器和飞船。</sub>
 </td>
 </tr>
 </table>
