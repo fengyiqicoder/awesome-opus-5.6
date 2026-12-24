@@ -5,22 +5,22 @@
 <h3>Claude Opus 5.6로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-206-6b4eff)](#-게임)
-[![Demos](https://img.shields.io/badge/영상_데모-31-ff7a59)](#-영상-데모)
-[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--24-2ea44f)](#-기여하기)
+[![Works](https://img.shields.io/badge/작품-242-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-39-ff7a59)](#-영상-데모)
+[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--25-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
 </div>
 
-Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습니다. 2026-12-24에 링크를 확인했으며 12시간마다 새 작품을 찾습니다.
+Claude Opus 5.6으로 만든 작품 242개와 데모 영상 39개를 모았습니다. 2026-12-25에 링크를 확인했으며 12시간마다 새 작품을 찾습니다.
 
 > Anthropic은 2026년 12월 21일 [Claude Opus 5.6을 정식 출시했습니다](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). 초기 테스트 작품도 포함하며, 사용 모델은 제작자가 밝힌 정보를 따릅니다.
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 102 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 49 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 25 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 30 · [📺 영상 데모](#-영상-데모) 31 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 122 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 59 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 26 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 35 · [📺 영상 데모](#-영상-데모) 39 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -35,13 +35,13 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
 <sub>분필이 저절로 글씨를 쓰기 시작한다. 기술적 특이점을 다룬 이 단편은 영상과 소리를 모두 코드로 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="자전거로 뉴욕 둘러보기"></a><br>
 <b><a href="https://bikearoundnyc.com">자전거로 뉴욕 둘러보기</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.1k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
 <sub>Opus 5.6 에이전트 100개 이상이 코드로 재현한 맨해튼을 자전거로 둘러보세요. PC에서 즐기는 것을 추천합니다.</sub>
 </td>
 </tr>
@@ -49,7 +49,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.3k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
 <sub>다람쥐의 시선으로 세상을 보는 30초 단편으로 영상과 소리 모두 코드로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -61,7 +61,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 4.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
 <sub>Blender로 재현한 장난의 옛집과 안뜰을 46초 동안 한 컷으로 둘러봅니다.</sub>
 </td>
 </tr>
@@ -76,20 +76,20 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
 <sub>분필이 저절로 글씨를 쓰기 시작한다. 기술적 특이점을 다룬 이 단편은 영상과 소리를 모두 코드로 만들었다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="자전거로 뉴욕 둘러보기"></a><br>
-<b><a href="https://bikearoundnyc.com">자전거로 뉴욕 둘러보기</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.1k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
-<sub>Opus 5.6 에이전트 100개 이상이 코드로 재현한 맨해튼을 자전거로 둘러보세요. PC에서 즐기는 것을 추천합니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.3k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
 <sub>다람쥐의 시선으로 세상을 보는 30초 단편으로 영상과 소리 모두 코드로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
+<b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
+<sub>Blender로 재현한 장난의 옛집과 안뜰을 46초 동안 한 컷으로 둘러봅니다.</sub>
 </td>
 </tr>
 </table>
@@ -107,14 +107,15 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — 오픈 월드 샌드박스"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 오픈 월드 샌드박스</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.8k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.8k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 영상</a></sub><br>
 <sub>제작자가 공개 지도 데이터로 고향인 독일 뮐하임안데어루어를 재현했습니다. 걷거나 자동차, 배, 비행기로 도시를 탐험해 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rallybenchbymatthewabides.xyz"><img src="assets/gifs/083.gif" width="100%" alt="Trollvei 84"></a><br>
 <b><a href="https://rallybenchbymatthewabides.xyz">Trollvei 84</a></b><br>
 <sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 3.5k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ 영상</a></sub><br>
-<sub>코드로 합성한 5기통 엔진 소리와 함께 랠리 코스를 달려 보세요.</sub>
+<sub>코드로 합성한 5기통 엔진 소리와 함께 랠리 코스를 달려 보세요.</sub><br>
+<sub><a href="https://github.com/matthewthedude/rallybench">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
@@ -127,13 +128,13 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
 <b><a href="https://tesana.com/game/hockey-online/play">Hockey Online</a></b><br>
-<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.2k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.3k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ 영상</a></sub><br>
 <sub>한 컴퓨터에서 두 사람이 아이스하키를 즐기거나 온라인 상대를 찾는다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="동작 인식 스노보드"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">동작 인식 스노보드</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 2.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 2.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 영상</a></sub><br>
 <sub>카메라로 몸의 움직임을 감지해 스노보드 방향을 조절합니다.</sub>
 </td>
 </tr>
@@ -141,19 +142,19 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://lateforclassgame.com"><img src="assets/gifs/115.gif" width="100%" alt="Late for Class"></a><br>
 <b><a href="https://lateforclassgame.com">Late for Class</a></b><br>
-<sub>🆕 · <a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.4k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 영상</a></sub><br>
 <sub>스케이트보드로 일리노이 대학교 캠퍼스를 가로질러 수업 시간에 맞춰 도착하세요. 트릭에 성공하면 추가 점수를 받습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 영상</a></sub><br>
 <sub>등각 시점으로 횃불이 비추는 던전을 탐험하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 1.2k · <a href="https://x.com/danluu/status/2135251978267840560">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/danluu">@danluu</a> · ♥ 1.2k · <a href="https://x.com/danluu/status/2135251978267840560">▶ 영상</a></sub><br>
 <sub>밴쿠버 도심에서 인라인스케이트 묘기로 연필로 그린 거리를 현실로 바꿔 보세요.</sub>
 </td>
 </tr>
@@ -161,7 +162,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="네온 거리의 총격전"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">네온 거리의 총격전</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 983 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 993 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 영상</a></sub><br>
 <sub>새벽 2시, 물에 잠긴 거리에서 펼쳐지는 브라우저 슈팅 게임. 모델은 Blender 스크립트로 생성했습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -174,94 +175,96 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://catsvsdogs.fun"><img src="assets/gifs/127.gif" width="100%" alt="Cats vs. Dogs"></a><br>
 <b><a href="https://catsvsdogs.fun">Cats vs. Dogs</a></b><br>
-<sub>🆕 · <a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 816 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 896 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ 영상</a></sub><br>
 <sub>@FaZeBloo와 @0xRishi가 만든 멀티플레이 FPS에서 고양이와 개 중 한 팀을 고른다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="http://aff.laurgrowth.com/night-cruise"><img src="assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
-<b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
-<sub>🆕 · <a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 772 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 영상</a></sub><br>
-<sub>밤에 절벽을 따라 달리며 게이트를 통과할 때마다 10초를 얻는다.</sub>
+<a href="http://secondreef.surf"><img src="assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
+<b><a href="http://secondreef.surf">Second Reef</a></b><br>
+<sub>🆕 · <a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 829 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 영상</a></sub><br>
+<sub>1인칭 시점으로 노를 저어 나가 일어서서 파도의 경사면을 탄다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://half-breath.kviskr.workers.dev"><img src="assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
 <b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
-<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 749 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 782 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 영상</a></sub><br>
 <sub>처음에 약 335 MB를 내려받는 1인칭 저격 게임. 컴퓨터와 헤드폰을 권장한다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="http://secondreef.surf"><img src="assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
-<b><a href="http://secondreef.surf">Second Reef</a></b><br>
-<sub>🆕 · <a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 689 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 영상</a></sub><br>
-<sub>1인칭 시점으로 노를 저어 나가 일어서서 파도의 경사면을 탄다.</sub>
+<a href="http://aff.laurgrowth.com/night-cruise"><img src="assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
+<b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
+<sub>🆕 · <a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 771 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 영상</a></sub><br>
+<sub>밤에 절벽을 따라 달리며 게이트를 통과할 때마다 10초를 얻는다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://borisbikes.terminum.ai"><img src="assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
+<b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
+<sub>🆕 · <a href="https://x.com/altantutar">@altantutar</a> · ♥ 725 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ 영상</a></sub><br>
+<sub>공유 자전거로 런던 도심을 달려 보세요.</sub><br>
+<sub><a href="https://github.com/terminum-labs/boris-bikes">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
+<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
+<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 647 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 영상</a></sub><br>
+<sub>1977년의 픽셀 화면에서 출발해 2077년을 향해 달린다. 충돌할 때마다 한 시대씩 후퇴한다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kerem-turhan.github.io/fall-up/"><img src="assets/gifs/230.gif" width="100%" alt="Fall Up"></a><br>
+<b><a href="https://kerem-turhan.github.io/fall-up/">Fall Up</a></b><br>
+<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 637 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ 영상</a></sub><br>
+<sub>다른 차에 바짝 붙어 에너지를 충전한 뒤 경사로를 타고 머리 위의 다음 세계로 떨어지세요.</sub><br>
+<sub><a href="https://github.com/kerem-turhan/fall-up">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://tokyo-night-ride.pages.dev"><img src="assets/gifs/125.gif" width="100%" alt="Tokyo Night Ride"></a><br>
 <b><a href="https://tokyo-night-ride.pages.dev">Tokyo Night Ride</a></b><br>
-<sub>🆕 · <a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 614 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 615 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ 영상</a></sub><br>
 <sub>밤에 도쿄 고속도로를 오토바이로 달린다. Astra 6.3과 Opus 5.6을 함께 사용했다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
-<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
-<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 597 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 영상</a></sub><br>
-<sub>1977년의 픽셀 화면에서 출발해 2077년을 향해 달린다. 충돌할 때마다 한 시대씩 후퇴한다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://elevencreative-windgate.pages.dev/"><img src="assets/gifs/165.gif" width="100%" alt="Windgate"></a><br>
 <b><a href="https://elevencreative-windgate.pages.dev/">Windgate</a></b><br>
-<sub>🆕 · <a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 576 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 597 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ 영상</a></sub><br>
 <sub>안개 낀 계곡을 날며 고리를 차례로 통과한다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://playoverdeep.pages.dev"><img src="assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
+<b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
+<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 568 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ 영상</a></sub><br>
+<sub>외계 행성의 하늘에 바다를 떠받치는 기계를 수리하세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://playoverdeep.pages.dev"><img src="assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
-<b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
-<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 567 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ 영상</a></sub><br>
-<sub>외계 행성의 하늘에 바다를 떠받치는 기계를 수리하세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sael.net/long-way-down"><img src="assets/gifs/118.gif" width="100%" alt="The Long Way Down"></a><br>
 <b><a href="https://sael.net/long-way-down">The Long Way Down</a></b><br>
-<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 538 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 540 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ 영상</a></sub><br>
 <sub>방열판을 타고 궤도에서 급강하해 동료가 땅에 떨어지기 전에 따라잡으세요.</sub><br>
 <sub><a href="https://sael.net/sundowner">Sundowner</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://borisbikes.terminum.ai"><img src="assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
-<b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
-<sub>🆕 · <a href="https://x.com/altantutar">@altantutar</a> · ♥ 495 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ 영상</a></sub><br>
-<sub>공유 자전거로 런던 도심을 달려 보세요.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://miettes.freudix.studio/"><img src="assets/gifs/164.gif" width="100%" alt="Miettes"></a><br>
 <b><a href="https://miettes.freudix.studio/">Miettes</a></b><br>
-<sub>🆕 · <a href="https://x.com/freudix_">@freudix_</a> · ♥ 447 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/freudix_">@freudix_</a> · ♥ 530 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ 영상</a></sub><br>
 <sub>식탁을 트랙 삼아 친구들과 미니카 경주를 벌인다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
-<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 437 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 영상</a></sub><br>
-<sub>하나의 HTML 파일에 담은 3인칭 SF 생존 공포 게임.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/komorebi"><img src="assets/gifs/163.gif" width="100%" alt="Komorebi"></a><br>
 <b><a href="https://github.com/Leonxlnx/komorebi">Komorebi</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 420 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 507 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 영상</a></sub><br>
 <sub>일본 숲길을 달린다. Releases에서 HTML 파일을 받으면 오프라인으로도 즐길 수 있다.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 102개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 122개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -272,29 +275,49 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="자전거로 뉴욕 둘러보기"></a><br>
 <b><a href="https://bikearoundnyc.com">자전거로 뉴욕 둘러보기</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.1k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 영상</a></sub><br>
 <sub>Opus 5.6 에이전트 100개 이상이 코드로 재현한 맨해튼을 자전거로 둘러보세요. PC에서 즐기는 것을 추천합니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/katana"><img src="assets/gifs/268.gif" width="100%" alt="Katana"></a><br>
+<b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/katana">Katana</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 2.9k · <a href="https://x.com/dottermon/status/2135845038697435379">▶ 영상</a></sub><br>
+<sub>벚꽃잎이 흩날리는 가운데 픽셀 아트로 만든 일본도를 돌려 보고 세 가지 렌더링 방식을 바꿔 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://soulful-quill-cgp7.here.now/"><img src="assets/gifs/028.gif" width="100%" alt="Ant Terrarium"></a><br>
 <b><a href="https://soulful-quill-cgp7.here.now/">Ant Terrarium</a></b><br>
-<sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 영상</a></sub><br>
 <sub>테라리움 속 개미 군집을 관찰하고 시뮬레이션 속도를 조절한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/hugosantanna/constantinople"><img src="assets/gifs/198.gif" width="100%" alt="Constantinople · 1150"></a><br>
 <b><a href="https://github.com/hugosantanna/constantinople">Constantinople · 1150</a></b><br>
 <sub>🆕 · <a href="https://x.com/hsantanna">@hsantanna</a> · ♥ 1.9k · <a href="https://x.com/hsantanna/status/2135470192905920652">▶ 영상</a></sub><br>
 <sub>Unreal Engine으로 1150년경의 콘스탄티노폴리스를 재현했습니다. Astra 6.3이 작업을 조율하고 Opus 5.6이 3D 배경을 만들었습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="assets/gifs/009.gif" width="100%" alt="노을 속 해적선"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">노을 속 해적선</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 영상</a></sub><br>
 <sub>노을 속을 항해하는 해적선의 완전히 상호작용 가능한 3D 장면. 순수 코드이며 외부 에셋이 없습니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rifle.allyoutpost.com/"><img src="assets/gifs/272.gif" width="100%" alt="Noveske / F556 QD"></a><br>
+<b><a href="https://rifle.allyoutpost.com/">Noveske / F556 QD</a></b><br>
+<sub>🆕 · <a href="https://x.com/allyoutpost">@allyoutpost</a> · ♥ 874 · <a href="https://x.com/allyoutpost/status/2135987654676365455">▶ 영상</a></sub><br>
+<sub>휴대폰으로 시점을 바꾸며 소총 모형의 발사 애니메이션을 볼 수 있습니다. Opus 5.6과 Astra 6.3으로 만들었습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hand.qwinty.my"><img src="assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
+<b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
+<sub>🆕 · <a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 739 · <a href="https://x.com/QwintyM/status/2135773988819288474">▶ 영상</a></sub><br>
+<sub>장갑을 돌려 레이스의 짜임과 진주의 반사광을 살펴보세요. 데스크톱 WebGPU가 필요합니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="자전거 타는 펠리컨"></a><br>
@@ -306,7 +329,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 683 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 684 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 영상</a></sub><br>
 <sub>샌프란시스코 공항 터미널이 합체해 거대한 로봇으로 변하고 비행장을 가로지릅니다.</sub>
 </td>
 </tr>
@@ -314,8 +337,14 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 648 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 650 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 영상</a></sub><br>
 <sub>산사에서 바다로 날아가는 백로를 따라가며 비행 장면의 3D 구조를 살펴보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
+<b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 619 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ 영상</a></sub><br>
+<sub>픽셀 아트 권총 모형을 돌리며 80개 부품으로 분해됐다가 다시 조립되는 모습을 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="assets/gifs/011.gif" width="100%" alt="1인칭 아늑한 초원"></a><br>
@@ -324,39 +353,33 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub>1인칭으로 걸어 다닐 수 있는 작은 초원 세계. 제작자는 어떤 모델에서 본 것보다 깔끔한 결과물이라고 말합니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://hand.qwinty.my"><img src="assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
-<b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
-<sub>🆕 · <a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 497 · <a href="https://x.com/QwintyM/status/2135773988819288474">▶ 영상</a></sub><br>
-<sub>장갑을 돌려 레이스의 짜임과 진주의 반사광을 살펴보세요. 데스크톱 WebGPU가 필요합니다.</sub>
-</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://deadweight.arielnathan.com/"><img src="assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
-<b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
-<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 368 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 영상</a></sub><br>
-<sub>브라우저 물리 시뮬레이션에서 권총과 리볼버를 전환해 본다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tupras-stadyumu.pages.dev/"><img src="assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
-<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
-<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 309 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 영상</a></sub><br>
-<sub>경기장 입구에서 관중석까지 걷고 조명을 바꾸거나 골문에 슛을 날려 보자.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://ovnl.matttimmermans.com"><img src="assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
 <b><a href="https://ovnl.matttimmermans.com">OVNL</a></b><br>
-<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 292 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 450 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 영상</a></sub><br>
 <sub>네덜란드 3D 지도에서 기차, 트램, 버스, 페리를 실시간으로 추적한다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://deadweight.arielnathan.com/"><img src="assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
+<b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
+<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 370 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 영상</a></sub><br>
+<sub>브라우저 물리 시뮬레이션에서 권총과 리볼버를 전환해 본다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://bukit-batok.vercel.app/"><img src="assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
+<b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
+<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 320 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ 영상</a></sub><br>
+<sub>싱가포르 부킷바톡의 주택 단지와 MRT 노선, 리틀 구이린을 따라 걸어 보세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://bukit-batok.vercel.app/"><img src="assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
-<b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
-<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 262 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ 영상</a></sub><br>
-<sub>싱가포르 부킷바톡의 주택 단지와 MRT 노선, 리틀 구이린을 따라 걸어 보세요.</sub>
+<a href="https://tupras-stadyumu.pages.dev/"><img src="assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
+<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
+<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 311 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 영상</a></sub><br>
+<sub>경기장 입구에서 관중석까지 걷고 조명을 바꾸거나 골문에 슛을 날려 보자.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="assets/gifs/023.gif" width="100%" alt="3D 굴삭기 시뮬레이터"></a><br>
@@ -366,29 +389,43 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
-<b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 158 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 영상</a></sub><br>
-<sub>해 질 녘 농장을 가로지르는 토네이도를 Opus 5.6과 5.5가 만든 두 장면으로 비교해 보세요.</sub>
+<a href="https://toronto.formandelement.com/"><img src="assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
+<b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
+<sub>🆕 · <a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 173 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 영상</a></sub><br>
+<sub>시청이나 유니언역에서 출발해 시간과 날씨를 바꾸며 토론토를 탐험하세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://toronto.formandelement.com/"><img src="assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
-<b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
-<sub>🆕 · <a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 105 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 영상</a></sub><br>
-<sub>시청이나 유니언역에서 출발해 시간과 날씨를 바꾸며 토론토를 탐험하세요.</sub>
+<a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
+<b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
+<sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 160 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 영상</a></sub><br>
+<sub>해 질 녘 농장을 가로지르는 토네이도를 Opus 5.6과 5.5가 만든 두 장면으로 비교해 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35"><img src="assets/gifs/270.gif" width="100%" alt="F-35"></a><br>
+<b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35">F-35</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 117 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ 영상</a></sub><br>
+<sub>픽셀 아트로 그린 밤하늘에서 두 대의 동료 기체와 편대 비행을 하며 기내 카메라 시점을 바꿔 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://yangin.ofd.works/"><img src="assets/gifs/237.gif" width="100%" alt="Türkiye Orman Yangını Riski"></a><br>
 <b><a href="https://yangin.ofd.works/">Türkiye Orman Yangını Riski</a></b><br>
-<sub>🆕 · <a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 103 · <a href="https://x.com/omerfrkdemiral/status/2135437036257489245">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 104 · <a href="https://x.com/omerfrkdemiral/status/2135437036257489245">▶ 영상</a></sub><br>
 <sub>NASA FIRMS의 열원 감지 기록을 바탕으로 튀르키예 3D 지도에서 산불 분포를 살펴보세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://piano.colooooors.pages.dev/"><img src="assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
+<b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
+<sub>🆕 · <a href="https://x.com/colooooors">@colooooors</a> · ♥ 100 · <a href="https://x.com/colooooors/status/2135285539339121084">▶ 영상</a></sub><br>
+<sub>곡을 고르거나 MIDI 파일을 끌어 놓으면 가상 피아니스트가 연주한다. Astra 6.3과 Opus 5.6으로 제작했다.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 49개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 59개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -405,7 +442,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">게시물</a></sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">게시물</a></sub><br>
 <sub>TypeScript 7 컴파일러를 Rattle로 다시 만든 오픈 소스 실험입니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,20 +456,20 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 478 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 481 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
 <sub>806개 직종의 5,327가지 과제를 살펴보고 AI의 결과물과 평가를 확인하세요.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 196 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 257 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
 <sub>도시를 종이 모형으로 만들고 계절과 날씨, 시간대를 바꿔 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 175 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 177 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
 <sub>Arch Linux의 부하와 업데이트를 확인한다. 제작자가 Opus 5.6으로 터미널 화면을 새로 디자인했다.</sub>
 </td>
 </tr>
@@ -440,13 +477,13 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 124 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 124 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 영상</a></sub><br>
 <sub>머리 위 위성을 실시간으로 추적하고 상세 화면에서 로켓 발사 영상을 감상하세요.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ko.md">전체 25개 보기 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ko.md">전체 26개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -457,13 +494,13 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
 <sub>분필이 저절로 글씨를 쓰기 시작한다. 기술적 특이점을 다룬 이 단편은 영상과 소리를 모두 코드로 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.3k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
 <sub>다람쥐의 시선으로 세상을 보는 30초 단편으로 영상과 소리 모두 코드로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -477,7 +514,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 4.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
 <sub>Blender로 재현한 장난의 옛집과 안뜰을 46초 동안 한 컷으로 둘러봅니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -489,7 +526,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 4.0k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 4.0k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 영상</a></sub><br>
 <sub>58초 단편의 야간 점호 장면을 담은 Blender 프로젝트를 내려받으세요. 나무, 인물, 안개를 모두 코드로 만들었습니다.</sub>
 </td>
 </tr>
@@ -497,7 +534,7 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.2k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.3k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 영상</a></sub><br>
 <sub>1인칭 시점으로 뒷마당을 둘러보는 Blender 단편으로 소스 코드도 공개됐습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -507,17 +544,24 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub>2시간 동안 WebGPU 렌더러를 처음부터 직접 작성했습니다. three.js, 라이브러리, 에셋 없이 거대한 파도가 대성당으로 굳고 파편이 새가 되며, 마지막에 「I'm Opus. What should we make?」가 나옵니다. 폴더에 프롬프트와 결과물이 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 1.5k · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 영상</a></sub><br>
+<sub>처음 몸을 얻은 주인공이 다리가 따라가지 못할 만큼 빠르게 언덕을 달려 내려가는 48초짜리 Blender 단편.</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!: 106초 「원피스」 팬 애니메이션</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
 <sub>그림, 음악, 노래를 모두 코드로 만든 팬 애니메이션입니다(원본 게시물에 원펀맨으로 잘못 적었고 제작자가 답글로 정정했습니다).</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide: 코드가 부르는 「Danny Boy」"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide: 코드가 부르는 「Danny Boy」</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 영상</a></sub><br>
 <sub>순수 Python으로 쓴 목소리가 「Danny Boy」를 부르고, 그림도 코드로 그렸습니다. TTS, 샘플, 라이브러리 없이 HTML 파일 하나이며 저장소에 프롬프트가 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -526,20 +570,28 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 영상</a></sub><br>
 <sub>제작자는 이 모델을 「Opus Next」라고 부릅니다. 화면은 Python으로 그리고 음악과 노래는 의존성 없는 JavaScript로 합성했으며, 저장소에 프롬프트가 있습니다.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
-<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 458 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 영상</a></sub><br>
-<sub>브라우저 탭이 닫히자 그림 속 펠리컨이 널 섬 상공의 폭풍 속으로 떨어집니다.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
+<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 472 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 영상</a></sub><br>
+<sub>브라우저 탭이 닫히자 그림 속 펠리컨이 널 섬 상공의 폭풍 속으로 떨어집니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 361 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 393 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
 <sub>구름 위 세계가 케이크처럼 갈라지고 카메라가 여덟 나라를 가로지른다. Blender 장면이 포함돼 있다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
+<b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 329 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 영상</a></sub><br>
+<sub>HyperFrames 코드로 재현한 Anthropic 영상과 원본을 나란히 보여 줍니다.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="assets/gifs/008.gif" width="100%" alt="The City Stands Up: 일어서는 도시"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up: 일어서는 도시</a></b><br>
@@ -547,40 +599,51 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub>수정 없이 한 번에 생성: 도시가 600m 로봇으로 일어나 바다 거인과 싸웁니다. 66초 3D 영상과 플레이 가능한 격투가 three.js HTML 파일 하나에 들어 있고, 프롬프트와 소스는 저장소에 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
-<b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 282 · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 영상</a></sub><br>
-<sub>처음 몸을 얻은 주인공이 다리가 따라가지 못할 만큼 빠르게 언덕을 달려 내려가는 48초짜리 Blender 단편.</sub><br>
-<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">소스 코드</a></sub>
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 영상</a></sub><br>
+<sub>아이가 하늘의 지퍼를 열자 산호 바다가 펼쳐지는 40초짜리 three.js 단편.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/three-swords"><img src="assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
+<b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 159 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 영상</a></sub><br>
+<sub>빗속 호수 위에서 세 자루의 검이 맞붙습니다. Three.js가 29초간의 결투를 실시간으로 그립니다.</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
-<b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 197 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 영상</a></sub><br>
-<sub>HyperFrames 코드로 재현한 Anthropic 영상과 원본을 나란히 보여 줍니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 영상</a></sub><br>
-<sub>아이가 하늘의 지퍼를 열자 산호 바다가 펼쳐지는 40초짜리 three.js 단편.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/snow-globe"><img src="assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
 <b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
 <sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 145 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 영상</a></sub><br>
 <sub>진짜 눈을 만지고 싶은 작은 생명체를 그린 30초 단편입니다. 소스 코드와 Blender 렌더링 스크립트를 제공합니다.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/nature-redrawn"><img src="assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
+<b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 142 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ 영상</a></sub><br>
+<sub>30초 동안 열 곳의 자연 풍경이 선과 색면으로 변했다가 원래 모습으로 돌아옵니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 영상</a></sub><br>
 <sub>벚꽃이 핀 공중도시를 20초 동안 날아보세요. Opus 5.6 버전은 코드로 모델링하고 Blender로 렌더링했습니다.</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
+<b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
+<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 130 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ 영상</a></sub><br>
+<sub>얼어붙은 호수에 회전목마가 불을 밝히고 목마들이 얼음 위로 뛰어내려 오로라 아래로 날아오릅니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge"><img src="assets/gifs/213.gif" width="100%" alt="Refuge"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge">Refuge</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 126 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 영상</a></sub><br>
+<sub>Opus 5.6과 Astra 6.3으로 만든 3D 단편으로, 로봇이 폐허를 가로지릅니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
@@ -588,16 +651,10 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 115 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 영상</a></sub><br>
 <sub>로봇이 2인용 벤치를 만들어 눈밭으로 옮긴다. Blender 장면과 애니메이션 코드가 포함돼 있다.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge"><img src="assets/gifs/213.gif" width="100%" alt="Refuge"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge">Refuge</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 111 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 영상</a></sub><br>
-<sub>Opus 5.6과 Astra 6.3으로 만든 3D 단편으로, 로봇이 폐허를 가로지릅니다.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.ko.md">전체 30개 보기 →</a></b></p>
+<p align="center"><b><a href="all/animation.ko.md">전체 35개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -610,27 +667,33 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="assets/gifs/061.gif" width="100%" alt="프롬프트 하나로 코딩한 레이싱 시뮬레이션"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">프롬프트 하나로 코딩한 레이싱 시뮬레이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="실제 물체의 움직임으로 구동하는 디지털 애니메이션"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">실제 물체의 움직임으로 구동하는 디지털 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.3k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="assets/gifs/196.gif" width="100%" alt="물에 잠긴 볼링장을 그린 Blender 애니메이션"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">물에 잠긴 볼링장을 그린 Blender 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 5.1k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 5.7k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/alexyz/status/2136026353879134719"><img src="assets/gifs/275.gif" width="100%" alt="걸어서 만나는 미술사"></a><br>
+<b><a href="https://x.com/alexyz/status/2136026353879134719">걸어서 만나는 미술사</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexyz">@alexyz</a> · ♥ 5.5k · <a href="https://x.com/alexyz/status/2136026353879134719">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="한 시간 만에 만든 빅웨이브 서핑 게임"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">한 시간 만에 만든 빅웨이브 서핑 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -639,34 +702,34 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.8k · <a href="https://x.com/chetaslua/status/2125226204764733481">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="assets/gifs/015.gif" width="100%" alt="재귀적 자기 개선에 관한 영상"></a><br>
 <b><a href="https://x.com/fluxxrider/status/2125639426416202093">재귀적 자기 개선에 관한 영상</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="겹겹이 포개진 스노우볼 속 500개 도시"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">겹겹이 포개진 스노우볼 속 500개 도시</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="코드와 3D 소프트웨어로 만든 단편 모음"></a><br>
-<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">코드와 3D 소프트웨어로 만든 단편 모음</a></b><br>
-<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.0k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Leo_Elory/status/2135818473142120490"><img src="assets/gifs/200.gif" width="100%" alt="5시간 만에 만든 오픈 월드 운전 게임"></a><br>
 <b><a href="https://x.com/Leo_Elory/status/2135818473142120490">5시간 만에 만든 오픈 월드 운전 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 2.8k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 3.1k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="코드와 3D 소프트웨어로 만든 단편 모음"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">코드와 3D 소프트웨어로 만든 단편 모음</a></b><br>
+<sub><a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.0k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/016.gif" width="100%" alt="모든 프레임을 Python으로 그린 영상"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">모든 프레임을 Python으로 그린 영상</a></b><br>
@@ -676,7 +739,15 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="assets/gifs/199.gif" width="100%" alt="인류 역사상 모든 사람 1,170억 명이 한곳에 모인다면"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2135619409486168065">인류 역사상 모든 사람 1,170억 명이 한곳에 모인다면</a></b><br>
-<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.9k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 2.1k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="assets/gifs/276.gif" width="100%" alt="인류의 역사와 자신의 발전 과정을 비교한 Claude"></a><br>
+<b><a href="https://x.com/haskologlu/status/2136195738828681468">인류의 역사와 자신의 발전 과정을 비교한 Claude</a></b><br>
+<sub>🆕 · <a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 1.9k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -685,12 +756,24 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.8k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dottermon/status/2135141830748676309"><img src="assets/gifs/106.gif" width="100%" alt="아이소메트릭 시점의 미니어처 정원"></a><br>
 <b><a href="https://x.com/dottermon/status/2135141830748676309">아이소메트릭 시점의 미니어처 정원</a></b><br>
 <sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.6k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상"></a><br>
+<b><a href="https://x.com/DRPC777/status/2136142348652613996">전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상</a></b><br>
+<sub>🆕 · <a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 1.6k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="assets/gifs/202.gif" width="100%" alt="코드로 만든 자장가 애니메이션에서 노래하는 달"></a><br>
+<b><a href="https://x.com/Avenoxai/status/2135760961625837733">코드로 만든 자장가 애니메이션에서 노래하는 달</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 1.3k · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -699,14 +782,14 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 <sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="assets/gifs/060.gif" width="100%" alt="Three.js로 만든 매의 1인칭 급강하 장면"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">Three.js로 만든 매의 1인칭 급강하 장면</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="assets/gifs/108.gif" width="100%" alt="숫자 하나로 돌아보는 베식타시 축구단의 5년"></a><br>
 <b><a href="https://x.com/ekremdesign/status/2135294326783807689">숫자 하나로 돌아보는 베식타시 축구단의 5년</a></b><br>
@@ -714,61 +797,35 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="assets/gifs/202.gif" width="100%" alt="코드로 만든 자장가 애니메이션에서 노래하는 달"></a><br>
-<b><a href="https://x.com/Avenoxai/status/2135760961625837733">코드로 만든 자장가 애니메이션에서 노래하는 달</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 971 · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 영상</a></sub><br>
+<a href="https://x.com/Jeremybtc/status/2136038503092023439"><img src="assets/gifs/278.gif" width="100%" alt="AI가 된다면 어떤 느낌일까?"></a><br>
+<b><a href="https://x.com/Jeremybtc/status/2136038503092023439">AI가 된다면 어떤 느낌일까?</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 1.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="assets/gifs/110.gif" width="100%" alt="C++ 파일 하나에 7만 5천 줄로 만든 뉴욕 운전 게임"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2135418218961354909">C++ 파일 하나에 7만 5천 줄로 만든 뉴욕 운전 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 914 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 920 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ARTiV3RSE/status/2135965617916190854"><img src="assets/gifs/279.gif" width="100%" alt="After Hours, 오래된 비디오테이프 질감으로 Blender에서 만든 심야 풍경"></a><br>
+<b><a href="https://x.com/ARTiV3RSE/status/2135965617916190854">After Hours, 오래된 비디오테이프 질감으로 Blender에서 만든 심야 풍경</a></b><br>
+<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 907 · <a href="https://x.com/ARTiV3RSE/status/2135965617916190854">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="assets/gifs/030.gif" width="100%" alt="THE PORTAL — 코드만으로 30분 만에 완성"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — 코드만으로 30분 만에 완성</a></b><br>
-<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 817 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="assets/gifs/111.gif" width="100%" alt="공중전, 1인칭 슈팅, 중세 도시를 담은 게임 시연 3편"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2135440855800467541">공중전, 1인칭 슈팅, 중세 도시를 담은 게임 시연 3편</a></b><br>
-<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 806 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="assets/gifs/017.gif" width="100%" alt="17분 만에 만든 인터랙티브 3D 장면"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">17분 만에 만든 인터랙티브 3D 장면</a></b><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ 영상</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="assets/gifs/020.gif" width="100%" alt="What is Your Story?: 콘셉트 런칭 영상"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?: 콘셉트 런칭 영상</a></b><br>
-<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 549 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="assets/gifs/031.gif" width="100%" alt="모든 프레임을 코드로 그린 무성 SF 단편"></a><br>
-<b><a href="https://x.com/devteamdrew/status/2135099011409629323">모든 프레임을 코드로 그린 무성 SF 단편</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 528 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/VanhDesign/status/2135595196280688690"><img src="assets/gifs/203.gif" width="100%" alt="차주가 쫓아오는 견인차 운전 게임"></a><br>
-<b><a href="https://x.com/VanhDesign/status/2135595196280688690">차주가 쫓아오는 견인차 운전 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 522 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ko.md">전체 31개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.ko.md">전체 39개 보기 →</a></b></p>
 
 ## 🤝 기여하기
 
@@ -788,8 +845,8 @@ Claude Opus 5.6으로 만든 작품 206개와 데모 영상 31개를 모았습�
 
 ## 📰 소식
 
+- **2026-12-25**: 작품 +36, 영상 데모 +8.
 - **2026-12-24**: 작품 +74, 영상 데모 +7.
 - **2026-12-23**: 작품 +68, 영상 데모 +8.
 - **2026-12-22**: 작품 +49, 영상 데모 +9.
-- **2026-11-26**: 작품 +2, 영상 데모 +0.
 - **2026-11-26**: 첫 공개 — 작품 13개 + 영상 데모 7개, 모두 GIF 미리보기 포함.

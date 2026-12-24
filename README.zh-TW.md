@@ -5,22 +5,22 @@
 <h3>用 Claude Opus 5.6 做出來、能直接打開玩的東西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/線上作品-206-6b4eff)](#-遊戲)
-[![Demos](https://img.shields.io/badge/影片展示-31-ff7a59)](#-影片展示)
-[![Links checked](https://img.shields.io/badge/連結實測-2026--12--24-2ea44f)](#-投稿)
+[![Works](https://img.shields.io/badge/線上作品-242-6b4eff)](#-遊戲)
+[![Demos](https://img.shields.io/badge/影片展示-39-ff7a59)](#-影片展示)
+[![Links checked](https://img.shields.io/badge/連結實測-2026--12--25-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
 </div>
 
-收錄 206 個可直接開啟的作品和 31 個影片展示，皆以 Claude Opus 5.6 製作。連結於 2026-12-24 測試，每 12 小時搜尋一次新作品。
+收錄 242 個可直接開啟的作品和 39 個影片展示，皆以 Claude Opus 5.6 製作。連結於 2026-12-25 測試，每 12 小時搜尋一次新作品。
 
 > Anthropic 於 2026 年 12 月 21 日[正式推出 Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)。清單也收錄早期測試作品，使用的模型以作者說明為準。
 
 ## 📑 目錄
 
-[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 102 · [🌍 3D 世界與場景](#-3d-世界與場景) 49 · [🧰 網頁與工具](#-網頁與工具) 25 · [🎬 動畫與短片](#-動畫與短片) 30 · [📺 影片展示](#-影片展示) 31 · [🤝 投稿](#-投稿)
+[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 122 · [🌍 3D 世界與場景](#-3d-世界與場景) 59 · [🧰 網頁與工具](#-網頁與工具) 26 · [🎬 動畫與短片](#-動畫與短片) 35 · [📺 影片展示](#-影片展示) 39 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受歡迎
 
@@ -35,13 +35,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
 <sub>一根粉筆在黑板上自己寫起字來。這部講述技術奇點的短片用程式碼生成畫面和聲音。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="騎車逛曼哈頓"></a><br>
 <b><a href="https://bikearoundnyc.com">騎車逛曼哈頓</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.1k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 影片</a></sub><br>
 <sub>騎著單車探索由 100 多個 Opus 5.6 Agent 用程式碼重建的曼哈頓。建議用電腦體驗。</sub>
 </td>
 </tr>
@@ -49,7 +49,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.3k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
 <sub>從松鼠視角看世界，30 秒短片的畫面和聲音都由程式生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -61,7 +61,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 4.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
 <sub>用 Blender 重建江南老屋與庭院，46 秒一鏡到底。</sub>
 </td>
 </tr>
@@ -76,20 +76,20 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
 <sub>一根粉筆在黑板上自己寫起字來。這部講述技術奇點的短片用程式碼生成畫面和聲音。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="騎車逛曼哈頓"></a><br>
-<b><a href="https://bikearoundnyc.com">騎車逛曼哈頓</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.1k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 影片</a></sub><br>
-<sub>騎著單車探索由 100 多個 Opus 5.6 Agent 用程式碼重建的曼哈頓。建議用電腦體驗。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.3k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
 <sub>從松鼠視角看世界，30 秒短片的畫面和聲音都由程式生成。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
+<b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
+<sub>用 Blender 重建江南老屋與庭院，46 秒一鏡到底。</sub>
 </td>
 </tr>
 </table>
@@ -107,14 +107,15 @@
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="assets/gifs/026.gif" width="100%" alt="Ruhrside — 開放世界沙盒"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 開放世界沙盒</a></b><br>
-<sub>🆕 · <a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.8k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.8k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 影片</a></sub><br>
 <sub>作者用開放地圖資料重建了家鄉德國米爾海姆。你可以步行、開車、駕船或飛行，探索整座城市。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rallybenchbymatthewabides.xyz"><img src="assets/gifs/083.gif" width="100%" alt="Trollvei 84"></a><br>
 <b><a href="https://rallybenchbymatthewabides.xyz">Trollvei 84</a></b><br>
 <sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 3.5k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ 影片</a></sub><br>
-<sub>在瀏覽器裡跑拉力賽，五缸引擎聲由程式合成。</sub>
+<sub>在瀏覽器裡跑拉力賽，五缸引擎聲由程式合成。</sub><br>
+<sub><a href="https://github.com/matthewthedude/rallybench">原始碼</a></sub>
 </td>
 </tr>
 <tr>
@@ -127,13 +128,13 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
 <b><a href="https://tesana.com/game/hockey-online/play">Hockey Online</a></b><br>
-<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.2k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.3k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ 影片</a></sub><br>
 <sub>在同一台電腦上雙人對戰，也能線上配對打冰球。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="assets/gifs/033.gif" width="100%" alt="體感單板滑雪"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">體感單板滑雪</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 2.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 2.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ 影片</a></sub><br>
 <sub>用攝影機捕捉身體動作，控制滑雪板方向。</sub>
 </td>
 </tr>
@@ -141,19 +142,19 @@
 <td width="33%" valign="top">
 <a href="https://lateforclassgame.com"><img src="assets/gifs/115.gif" width="100%" alt="Late for Class"></a><br>
 <b><a href="https://lateforclassgame.com">Late for Class</a></b><br>
-<sub>🆕 · <a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.4k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 影片</a></sub><br>
 <sub>踩著滑板穿過伊利諾大學校園，趕在上課前到教室，完成花式動作還能加分。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub>🆕 · <a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 影片</a></sub><br>
 <sub>從等角視角探索火把照亮的地下城。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 1.2k · <a href="https://x.com/danluu/status/2135251978267840560">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/danluu">@danluu</a> · ♥ 1.2k · <a href="https://x.com/danluu/status/2135251978267840560">▶ 影片</a></sub><br>
 <sub>在溫哥華市中心溜直排輪，用特技讓鉛筆畫裡的街道變成現實。</sub>
 </td>
 </tr>
@@ -161,7 +162,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="霓虹雨夜槍戰"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">霓虹雨夜槍戰</a></b><br>
-<sub>🆕 · <a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 983 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 993 · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 影片</a></sub><br>
 <sub>凌晨兩點，在積水的霓虹街道上展開槍戰。模型由 Blender 腳本生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -174,94 +175,96 @@
 <td width="33%" valign="top">
 <a href="https://catsvsdogs.fun"><img src="assets/gifs/127.gif" width="100%" alt="Cats vs. Dogs"></a><br>
 <b><a href="https://catsvsdogs.fun">Cats vs. Dogs</a></b><br>
-<sub>🆕 · <a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 816 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 896 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ 影片</a></sub><br>
 <sub>選邊加入貓狗對戰。這款多人第一人稱射擊遊戲由 @FaZeBloo 與 @0xRishi 合作製作。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="http://aff.laurgrowth.com/night-cruise"><img src="assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
-<b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
-<sub>🆕 · <a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 772 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 影片</a></sub><br>
-<sub>夜裡沿懸崖公路賽車，每通過一道門就多 10 秒。</sub>
+<a href="http://secondreef.surf"><img src="assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
+<b><a href="http://secondreef.surf">Second Reef</a></b><br>
+<sub>🆕 · <a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 829 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 影片</a></sub><br>
+<sub>以第一人稱視角划水、起身，在浪壁上衝浪。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://half-breath.kviskr.workers.dev"><img src="assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
 <b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
-<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 749 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 782 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 影片</a></sub><br>
 <sub>第一人稱狙擊遊戲，首次下載約 335 MB，建議使用電腦和耳機。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="http://secondreef.surf"><img src="assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
-<b><a href="http://secondreef.surf">Second Reef</a></b><br>
-<sub>🆕 · <a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 689 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 影片</a></sub><br>
-<sub>以第一人稱視角划水、起身，在浪壁上衝浪。</sub>
+<a href="http://aff.laurgrowth.com/night-cruise"><img src="assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
+<b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
+<sub>🆕 · <a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 771 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 影片</a></sub><br>
+<sub>夜裡沿懸崖公路賽車，每通過一道門就多 10 秒。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://borisbikes.terminum.ai"><img src="assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
+<b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
+<sub>🆕 · <a href="https://x.com/altantutar">@altantutar</a> · ♥ 725 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ 影片</a></sub><br>
+<sub>騎著共享單車穿過倫敦市中心。</sub><br>
+<sub><a href="https://github.com/terminum-labs/boris-bikes">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
+<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
+<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 647 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 影片</a></sub><br>
+<sub>從 1977 年的像素畫面一路開往 2077 年，每次撞車都會倒退一個時代。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kerem-turhan.github.io/fall-up/"><img src="assets/gifs/230.gif" width="100%" alt="Fall Up"></a><br>
+<b><a href="https://kerem-turhan.github.io/fall-up/">Fall Up</a></b><br>
+<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 637 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ 影片</a></sub><br>
+<sub>貼近車流蓄能，衝上跳台，向上墜入懸在頭頂的下一個世界。</sub><br>
+<sub><a href="https://github.com/kerem-turhan/fall-up">原始碼</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://tokyo-night-ride.pages.dev"><img src="assets/gifs/125.gif" width="100%" alt="Tokyo Night Ride"></a><br>
 <b><a href="https://tokyo-night-ride.pages.dev">Tokyo Night Ride</a></b><br>
-<sub>🆕 · <a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 614 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 615 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ 影片</a></sub><br>
 <sub>騎機車夜遊東京高速公路。作者同時用了 Astra 6.3 和 Opus 5.6。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
-<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
-<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 597 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 影片</a></sub><br>
-<sub>從 1977 年的像素畫面一路開往 2077 年，每次撞車都會倒退一個時代。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://elevencreative-windgate.pages.dev/"><img src="assets/gifs/165.gif" width="100%" alt="Windgate"></a><br>
 <b><a href="https://elevencreative-windgate.pages.dev/">Windgate</a></b><br>
-<sub>🆕 · <a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 576 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 597 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ 影片</a></sub><br>
 <sub>駕機穿越雲霧中的山谷，沿途飛過一道道圓環。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://playoverdeep.pages.dev"><img src="assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
+<b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
+<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 568 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ 影片</a></sub><br>
+<sub>在海洋懸於頭頂的星球上，修好托住海水的機器。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://playoverdeep.pages.dev"><img src="assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
-<b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
-<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 567 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ 影片</a></sub><br>
-<sub>在海洋懸於頭頂的星球上，修好托住海水的機器。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sael.net/long-way-down"><img src="assets/gifs/118.gif" width="100%" alt="The Long Way Down"></a><br>
 <b><a href="https://sael.net/long-way-down">The Long Way Down</a></b><br>
-<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 538 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 540 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ 影片</a></sub><br>
 <sub>踩著隔熱盾從軌道俯衝，在同伴落地前追上她。</sub><br>
 <sub><a href="https://sael.net/sundowner">Sundowner</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://borisbikes.terminum.ai"><img src="assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
-<b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
-<sub>🆕 · <a href="https://x.com/altantutar">@altantutar</a> · ♥ 495 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ 影片</a></sub><br>
-<sub>騎著共享單車穿過倫敦市中心。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://miettes.freudix.studio/"><img src="assets/gifs/164.gif" width="100%" alt="Miettes"></a><br>
 <b><a href="https://miettes.freudix.studio/">Miettes</a></b><br>
-<sub>🆕 · <a href="https://x.com/freudix_">@freudix_</a> · ♥ 447 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/freudix_">@freudix_</a> · ♥ 530 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ 影片</a></sub><br>
 <sub>把餐桌當賽道，開迷你賽車和朋友一較高下。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/g/z7fcke5zr5"><img src="assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
-<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 437 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 影片</a></sub><br>
-<sub>一款放在單一 HTML 檔案裡的第三人稱科幻生存恐怖遊戲。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/komorebi"><img src="assets/gifs/163.gif" width="100%" alt="Komorebi"></a><br>
 <b><a href="https://github.com/Leonxlnx/komorebi">Komorebi</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 420 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 507 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 影片</a></sub><br>
 <sub>駕車穿過日本森林。從 Releases 下載 HTML 檔即可離線遊玩。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-TW.md">查看全部 102 個 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-TW.md">查看全部 122 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -272,29 +275,49 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="assets/gifs/043.gif" width="100%" alt="騎車逛曼哈頓"></a><br>
 <b><a href="https://bikearoundnyc.com">騎車逛曼哈頓</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.1k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.2k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 影片</a></sub><br>
 <sub>騎著單車探索由 100 多個 Opus 5.6 Agent 用程式碼重建的曼哈頓。建議用電腦體驗。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/katana"><img src="assets/gifs/268.gif" width="100%" alt="Katana"></a><br>
+<b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/katana">Katana</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 2.9k · <a href="https://x.com/dottermon/status/2135845038697435379">▶ 影片</a></sub><br>
+<sub>轉動像素風武士刀，看花瓣飄過刀刃，切換三種算圖風格。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://soulful-quill-cgp7.here.now/"><img src="assets/gifs/028.gif" width="100%" alt="Ant Terrarium"></a><br>
 <b><a href="https://soulful-quill-cgp7.here.now/">Ant Terrarium</a></b><br>
-<sub>🆕 · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 2.3k · <a href="https://x.com/ForwardEditor/status/2135105319038865833">▶ 影片</a></sub><br>
 <sub>在玻璃生態箱裡觀察蟻群活動，還能調整模擬速度。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/hugosantanna/constantinople"><img src="assets/gifs/198.gif" width="100%" alt="Constantinople · 1150"></a><br>
 <b><a href="https://github.com/hugosantanna/constantinople">Constantinople · 1150</a></b><br>
 <sub>🆕 · <a href="https://x.com/hsantanna">@hsantanna</a> · ♥ 1.9k · <a href="https://x.com/hsantanna/status/2135470192905920652">▶ 影片</a></sub><br>
 <sub>在 Unreal Engine 中重建約 1150 年的君士坦丁堡，Astra 6.3 負責統籌，Opus 5.6 製作 3D 場景。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="assets/gifs/009.gif" width="100%" alt="夕陽下的海盜船"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">夕陽下的海盜船</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.6k · <a href="https://x.com/notjazii/status/2125249122685129131">▶ 影片</a></sub><br>
 <sub>可完全互動的 3D 海盜船夕陽航行場景，純程式碼、沒有外部素材。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rifle.allyoutpost.com/"><img src="assets/gifs/272.gif" width="100%" alt="Noveske / F556 QD"></a><br>
+<b><a href="https://rifle.allyoutpost.com/">Noveske / F556 QD</a></b><br>
+<sub>🆕 · <a href="https://x.com/allyoutpost">@allyoutpost</a> · ♥ 874 · <a href="https://x.com/allyoutpost/status/2135987654676365455">▶ 影片</a></sub><br>
+<sub>在手機上切換視角，觀看步槍模型的射擊動畫。使用 Opus 5.6 和 Astra 6.3 製作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hand.qwinty.my"><img src="assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
+<b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
+<sub>🆕 · <a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 739 · <a href="https://x.com/QwintyM/status/2135773988819288474">▶ 影片</a></sub><br>
+<sub>在電腦上用 WebGPU 旋轉手套，細看蕾絲針腳與珍珠反光。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="騎腳踏車的鵜鶘"></a><br>
@@ -306,7 +329,7 @@
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 683 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 684 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 影片</a></sub><br>
 <sub>舊金山機場的航廈合體成巨型機器人，大步穿過機場。</sub>
 </td>
 </tr>
@@ -314,8 +337,14 @@
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 648 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 650 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 影片</a></sub><br>
 <sub>跟著白鷺從山寺飛向大海，查看這段飛行的 3D 場景。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
+<b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 619 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ 影片</a></sub><br>
+<sub>旋轉像素風手槍模型，看它分解成 80 個零件再重新組合。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="assets/gifs/011.gif" width="100%" alt="第一人稱溫馨草地"></a><br>
@@ -324,39 +353,33 @@
 <sub>可以用第一人稱走動的溫馨草地小世界。作者說這是他看過任何模型最乾淨的輸出。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://hand.qwinty.my"><img src="assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
-<b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
-<sub>🆕 · <a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 497 · <a href="https://x.com/QwintyM/status/2135773988819288474">▶ 影片</a></sub><br>
-<sub>在電腦上用 WebGPU 旋轉手套，細看蕾絲針腳與珍珠反光。</sub>
-</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://deadweight.arielnathan.com/"><img src="assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
-<b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
-<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 368 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 影片</a></sub><br>
-<sub>在瀏覽器裡切換手槍和左輪手槍，觀察物理模擬效果。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tupras-stadyumu.pages.dev/"><img src="assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
-<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
-<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 309 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 影片</a></sub><br>
-<sub>從球場入口走上看台，調整燈光，還可以試著射門。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://ovnl.matttimmermans.com"><img src="assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
 <b><a href="https://ovnl.matttimmermans.com">OVNL</a></b><br>
-<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 292 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 450 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 影片</a></sub><br>
 <sub>在荷蘭 3D 地圖上即時追蹤火車、電車、公車和渡輪。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://deadweight.arielnathan.com/"><img src="assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
+<b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
+<sub>🆕 · <a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 370 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 影片</a></sub><br>
+<sub>在瀏覽器裡切換手槍和左輪手槍，觀察物理模擬效果。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://bukit-batok.vercel.app/"><img src="assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
+<b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
+<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 320 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ 影片</a></sub><br>
+<sub>漫步新加坡武吉巴督，沿途有組屋、地鐵和小桂林。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://bukit-batok.vercel.app/"><img src="assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
-<b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
-<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 262 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ 影片</a></sub><br>
-<sub>漫步新加坡武吉巴督，沿途有組屋、地鐵和小桂林。</sub>
+<a href="https://tupras-stadyumu.pages.dev/"><img src="assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
+<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
+<sub>🆕 · <a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 311 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 影片</a></sub><br>
+<sub>從球場入口走上看台，調整燈光，還可以試著射門。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="assets/gifs/023.gif" width="100%" alt="3D 挖土機模擬器"></a><br>
@@ -366,29 +389,43 @@
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
-<b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 158 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 影片</a></sub><br>
-<sub>夕陽下，龍捲風橫越農場。並排觀看 Opus 5.6 和 5.5 生成的兩個場景。</sub>
+<a href="https://toronto.formandelement.com/"><img src="assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
+<b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
+<sub>🆕 · <a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 173 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 影片</a></sub><br>
+<sub>從市政廳或聯合車站出發，切換時間和天氣，探索多倫多。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://toronto.formandelement.com/"><img src="assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
-<b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
-<sub>🆕 · <a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 105 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 影片</a></sub><br>
-<sub>從市政廳或聯合車站出發，切換時間和天氣，探索多倫多。</sub>
+<a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
+<b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
+<sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 160 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 影片</a></sub><br>
+<sub>夕陽下，龍捲風橫越農場。並排觀看 Opus 5.6 和 5.5 生成的兩個場景。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35"><img src="assets/gifs/270.gif" width="100%" alt="F-35"></a><br>
+<b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35">F-35</a></b><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 117 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ 影片</a></sub><br>
+<sub>在像素風夜空中與兩架僚機編隊飛行，切換機載視角。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://yangin.ofd.works/"><img src="assets/gifs/237.gif" width="100%" alt="Türkiye Orman Yangını Riski"></a><br>
 <b><a href="https://yangin.ofd.works/">Türkiye Orman Yangını Riski</a></b><br>
-<sub>🆕 · <a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 103 · <a href="https://x.com/omerfrkdemiral/status/2135437036257489245">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 104 · <a href="https://x.com/omerfrkdemiral/status/2135437036257489245">▶ 影片</a></sub><br>
 <sub>用 NASA FIRMS 的熱源紀錄，在土耳其 3D 地圖上查看森林火災分布。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://piano.colooooors.pages.dev/"><img src="assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
+<b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
+<sub>🆕 · <a href="https://x.com/colooooors">@colooooors</a> · ♥ 100 · <a href="https://x.com/colooooors/status/2135285539339121084">▶ 影片</a></sub><br>
+<sub>選一首曲子或拖入 MIDI 檔，看虛擬鋼琴家演奏。用 Astra 6.3 和 Opus 5.6 製作。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 49 個 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 59 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -405,7 +442,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">原文</a></sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">原文</a></sub><br>
 <sub>用 Rattle 重寫 TypeScript 7 編譯器的開源實驗。</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,20 +456,20 @@
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 478 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 481 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 影片</a></sub><br>
 <sub>探索 806 種職業的 5,327 項任務，查看 AI 的作業和評分。</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 196 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 257 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 影片</a></sub><br>
 <sub>輸入城市名稱，把街區變成紙模型，再切換季節、天氣和時間。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 175 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 177 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 影片</a></sub><br>
 <sub>查看 Arch Linux 的系統負載和更新。作者用 Opus 5.6 重新設計了終端機介面。</sub>
 </td>
 </tr>
@@ -440,13 +477,13 @@
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
-<sub>🆕 · <a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 124 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 124 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 影片</a></sub><br>
 <sub>即時查看頭頂有哪些衛星，點開衛星還能回看運載火箭的發射影片。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 25 個 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 26 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -457,13 +494,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
 <sub>一根粉筆在黑板上自己寫起字來。這部講述技術奇點的短片用程式碼生成畫面和聲音。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.3k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 影片</a></sub><br>
 <sub>從松鼠視角看世界，30 秒短片的畫面和聲音都由程式生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -477,7 +514,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 4.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
 <sub>用 Blender 重建江南老屋與庭院，46 秒一鏡到底。</sub>
 </td>
 <td width="33%" valign="top">
@@ -489,7 +526,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/kayip-adam"><img src="assets/gifs/070.gif" width="100%" alt="Kayıp Adam"></a><br>
 <b><a href="https://github.com/avenoxai/kayip-adam">Kayıp Adam</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 4.0k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 4.0k · <a href="https://x.com/Avenoxai/status/2135226062032498837">▶ 影片</a></sub><br>
 <sub>下載這部 58 秒短片中夜間點名場景的 Blender 專案。林木、人物和霧氣都由程式碼生成。</sub>
 </td>
 </tr>
@@ -497,7 +534,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.2k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.3k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 影片</a></sub><br>
 <sub>用 Blender 製作的第一人稱後院短片，附原始碼。</sub>
 </td>
 <td width="33%" valign="top">
@@ -507,17 +544,24 @@
 <sub>花了 2 小時，從零寫出自己的 WebGPU 渲染器，不用 three.js、函式庫或素材。巨浪凝成教堂、碎片化為飛鳥，最後打出「I'm Opus. What should we make?」。資料夾裡有提示詞和生成結果。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
+<b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 1.5k · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 影片</a></sub><br>
+<sub>一個剛擁有身體的角色衝下草坡，雙腿快跟不上了。48 秒的 Blender 短片。</sub><br>
+<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">原始碼</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON!：106 秒《航海王》同人動畫"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!：106 秒《航海王》同人動畫</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 影片</a></sub><br>
 <sub>畫面、配樂、演唱全用程式碼完成的同人動畫（原貼文誤寫成一拳超人，作者已在回覆中更正）。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide：程式碼唱的《Danny Boy》"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide：程式碼唱的《Danny Boy》</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 影片</a></sub><br>
 <sub>用純 Python 寫出的人聲唱《Danny Boy》，畫面也是程式碼手繪；不用 TTS、不用取樣、不用函式庫，一個 HTML 檔，儲存庫附提示詞。</sub>
 </td>
 <td width="33%" valign="top">
@@ -526,20 +570,28 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 影片</a></sub><br>
 <sub>作者稱這個模型為「Opus Next」。畫面用 Python 畫，配樂和演唱用零依賴 JavaScript 合成，儲存庫附提示詞。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
-<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 458 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 影片</a></sub><br>
-<sub>瀏覽器分頁一關，畫裡的鵜鶘就墜入零號島上空的風暴。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
+<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 472 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 影片</a></sub><br>
+<sub>瀏覽器分頁一關，畫裡的鵜鶘就墜入零號島上空的風暴。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 361 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 393 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 影片</a></sub><br>
 <sub>雲端的世界像蛋糕一樣切開，鏡頭一路穿過八個國家。附 Blender 場景。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
+<b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 329 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 影片</a></sub><br>
+<sub>用 HyperFrames 以程式碼重製 Anthropic 短片，附原片對照。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="assets/gifs/008.gif" width="100%" alt="The City Stands Up：城市站起來"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up：城市站起來</a></b><br>
@@ -547,40 +599,51 @@
 <sub>一次生成、沒有修改：城市站起來變成 600 公尺的機器人大戰海中巨獸。66 秒 3D 短片加可玩的格鬥，一個 three.js HTML 檔；提示詞和原始碼都在儲存庫。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
-<b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 282 · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 影片</a></sub><br>
-<sub>一個剛擁有身體的角色衝下草坡，雙腿快跟不上了。48 秒的 Blender 短片。</sub><br>
-<sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">原始碼</a></sub>
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="assets/gifs/039.gif" width="100%" alt="The Zipper — 天空拉鍊"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper — 天空拉鍊</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 影片</a></sub><br>
+<sub>在這部 40 秒的 three.js 短片中，一個孩子拉開天空，露出一片珊瑚海。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/three-swords"><img src="assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
+<b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 159 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 影片</a></sub><br>
+<sub>三把劍在雨夜的湖面交鋒，Three.js 即時繪製這場 29 秒的對決。</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
-<b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 197 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 影片</a></sub><br>
-<sub>用 HyperFrames 以程式碼重製 Anthropic 短片，附原片對照。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="assets/gifs/039.gif" width="100%" alt="The Zipper — 天空拉鍊"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper — 天空拉鍊</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 影片</a></sub><br>
-<sub>在這部 40 秒的 three.js 短片中，一個孩子拉開天空，露出一片珊瑚海。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/snow-globe"><img src="assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
 <b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
 <sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 145 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 影片</a></sub><br>
 <sub>一個小生靈想摸到真正的雪。30 秒的短片，附 Blender 算繪腳本與原始碼。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/nature-redrawn"><img src="assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
+<b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 142 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ 影片</a></sub><br>
+<sub>在這部 30 秒的短片裡，十處自然景觀化為線條和色塊，再變回原貌。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 131 · <a href="https://x.com/ZryMiller/status/2135213370483921091">▶ 影片</a></sub><br>
 <sub>20 秒飛越櫻花盛開的浮空城。Opus 5.6 版用程式碼建模，在 Blender 中渲染。</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/hanagasumi/generations/claude-opus-5-6-claude-code">原始碼</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
+<b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
+<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 130 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ 影片</a></sub><br>
+<sub>冰湖上的旋轉木馬亮起燈，木馬躍上冰面，在極光下飛向夜空。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge"><img src="assets/gifs/213.gif" width="100%" alt="Refuge"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge">Refuge</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 126 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 影片</a></sub><br>
+<sub>機器人穿過廢墟的 3D 短片，由 Opus 5.6 和 Astra 6.3 共同製作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
@@ -588,16 +651,10 @@
 <sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 115 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 影片</a></sub><br>
 <sub>機器人做了張雙人長椅，搬到雪地裡。附 Blender 場景和動畫原始碼。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge"><img src="assets/gifs/213.gif" width="100%" alt="Refuge"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge">Refuge</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 111 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 影片</a></sub><br>
-<sub>機器人穿過廢墟的 3D 短片，由 Opus 5.6 和 Astra 6.3 共同製作。</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.zh-TW.md">查看全部 30 個 →</a></b></p>
+<p align="center"><b><a href="all/animation.zh-TW.md">查看全部 35 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -610,27 +667,33 @@
 <td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="assets/gifs/061.gif" width="100%" alt="一次提示生成的純程式碼賽車模擬"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">一次提示生成的純程式碼賽車模擬</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="以真實物體的運動驅動數位動畫"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">以真實物體的運動驅動數位動畫</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.3k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="assets/gifs/196.gif" width="100%" alt="水淹保齡球館，Blender 動畫"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">水淹保齡球館，Blender 動畫</a></b><br>
-<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 5.1k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 5.7k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/alexyz/status/2136026353879134719"><img src="assets/gifs/275.gif" width="100%" alt="步行穿越藝術史"></a><br>
+<b><a href="https://x.com/alexyz/status/2136026353879134719">步行穿越藝術史</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexyz">@alexyz</a> · ♥ 5.5k · <a href="https://x.com/alexyz/status/2136026353879134719">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="一小時做出的巨浪衝浪遊戲"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">一小時做出的巨浪衝浪遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -639,34 +702,34 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.8k · <a href="https://x.com/chetaslua/status/2125226204764733481">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="assets/gifs/015.gif" width="100%" alt="一支講遞迴自我改進的影片"></a><br>
 <b><a href="https://x.com/fluxxrider/status/2125639426416202093">一支講遞迴自我改進的影片</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="藏在層層雪花球裡的 500 座城市"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">藏在層層雪花球裡的 500 座城市</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="程式碼與 3D 軟體製作的短片集"></a><br>
-<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">程式碼與 3D 軟體製作的短片集</a></b><br>
-<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.0k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Leo_Elory/status/2135818473142120490"><img src="assets/gifs/200.gif" width="100%" alt="五小時做出的開放世界駕駛遊戲"></a><br>
 <b><a href="https://x.com/Leo_Elory/status/2135818473142120490">五小時做出的開放世界駕駛遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 2.8k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 3.1k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="程式碼與 3D 軟體製作的短片集"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">程式碼與 3D 軟體製作的短片集</a></b><br>
+<sub><a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.0k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/016.gif" width="100%" alt="每一幀都用 Python 畫出"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">每一幀都用 Python 畫出</a></b><br>
@@ -676,7 +739,15 @@
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="assets/gifs/199.gif" width="100%" alt="如果古往今來的 1,170 億人都站在一起"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2135619409486168065">如果古往今來的 1,170 億人都站在一起</a></b><br>
-<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.9k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 2.1k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="assets/gifs/276.gif" width="100%" alt="Claude 把人類歷史和自身發展放在一起看"></a><br>
+<b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude 把人類歷史和自身發展放在一起看</a></b><br>
+<sub>🆕 · <a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 1.9k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -685,12 +756,24 @@
 <sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.8k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dottermon/status/2135141830748676309"><img src="assets/gifs/106.gif" width="100%" alt="等角視角下的迷你花園"></a><br>
 <b><a href="https://x.com/dottermon/status/2135141830748676309">等角視角下的迷你花園</a></b><br>
 <sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.6k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="耶穌面對戰神的攻擊紋絲不動，使用可靈 3.5 和 Opus 5.6 製作"></a><br>
+<b><a href="https://x.com/DRPC777/status/2136142348652613996">耶穌面對戰神的攻擊紋絲不動，使用可靈 3.5 和 Opus 5.6 製作</a></b><br>
+<sub>🆕 · <a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 1.6k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="assets/gifs/202.gif" width="100%" alt="用程式碼製作的搖籃曲動畫，月亮開口唱歌"></a><br>
+<b><a href="https://x.com/Avenoxai/status/2135760961625837733">用程式碼製作的搖籃曲動畫，月亮開口唱歌</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 1.3k · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -699,14 +782,14 @@
 <sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="assets/gifs/060.gif" width="100%" alt="獵隼俯衝的第一視角，以 Three.js 製作"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">獵隼俯衝的第一視角，以 Three.js 製作</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="assets/gifs/108.gif" width="100%" alt="用一個數字串起貝西克塔斯足球隊的五年"></a><br>
 <b><a href="https://x.com/ekremdesign/status/2135294326783807689">用一個數字串起貝西克塔斯足球隊的五年</a></b><br>
@@ -714,61 +797,35 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="assets/gifs/202.gif" width="100%" alt="用程式碼製作的搖籃曲動畫，月亮開口唱歌"></a><br>
-<b><a href="https://x.com/Avenoxai/status/2135760961625837733">用程式碼製作的搖籃曲動畫，月亮開口唱歌</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 971 · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 影片</a></sub><br>
+<a href="https://x.com/Jeremybtc/status/2136038503092023439"><img src="assets/gifs/278.gif" width="100%" alt="如果自己是 AI，會是什麼感覺？"></a><br>
+<b><a href="https://x.com/Jeremybtc/status/2136038503092023439">如果自己是 AI，會是什麼感覺？</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 1.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="assets/gifs/110.gif" width="100%" alt="用單一檔案的 7.5 萬行 C++ 寫出的紐約駕駛遊戲"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2135418218961354909">用單一檔案的 7.5 萬行 C++ 寫出的紐約駕駛遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 914 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 920 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ARTiV3RSE/status/2135965617916190854"><img src="assets/gifs/279.gif" width="100%" alt="After Hours，用 Blender 做出老錄影帶質感的深夜場景"></a><br>
+<b><a href="https://x.com/ARTiV3RSE/status/2135965617916190854">After Hours，用 Blender 做出老錄影帶質感的深夜場景</a></b><br>
+<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 907 · <a href="https://x.com/ARTiV3RSE/status/2135965617916190854">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="assets/gifs/030.gif" width="100%" alt="THE PORTAL — 30 分鐘完成的純程式碼作品"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — 30 分鐘完成的純程式碼作品</a></b><br>
-<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 817 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="assets/gifs/111.gif" width="100%" alt="空戰、第一人稱射擊與中世紀城市三款遊戲展示"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2135440855800467541">空戰、第一人稱射擊與中世紀城市三款遊戲展示</a></b><br>
-<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 806 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="assets/gifs/017.gif" width="100%" alt="17 分鐘做出的可互動 3D 場景"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">17 分鐘做出的可互動 3D 場景</a></b><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ 影片</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="assets/gifs/020.gif" width="100%" alt="What is Your Story?：概念發表影片"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?：概念發表影片</a></b><br>
-<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 549 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="assets/gifs/031.gif" width="100%" alt="逐格用程式碼繪製的無聲科幻短片"></a><br>
-<b><a href="https://x.com/devteamdrew/status/2135099011409629323">逐格用程式碼繪製的無聲科幻短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 528 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/VanhDesign/status/2135595196280688690"><img src="assets/gifs/203.gif" width="100%" alt="車主會追著拖吊車跑的駕駛遊戲"></a><br>
-<b><a href="https://x.com/VanhDesign/status/2135595196280688690">車主會追著拖吊車跑的駕駛遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 522 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.zh-TW.md">查看全部 31 個 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.zh-TW.md">查看全部 39 個 →</a></b></p>
 
 ## 🤝 投稿
 
@@ -788,8 +845,8 @@
 
 ## 📰 更新
 
+- **2026-12-25**：新增 36 個作品和 8 個影片展示。
 - **2026-12-24**：新增 74 個作品和 7 個影片展示。
 - **2026-12-23**：新增 68 個作品和 8 個影片展示。
 - **2026-12-22**：新增 49 個作品和 9 個影片展示。
-- **2026-11-26**：新增 2 個作品和 0 個影片展示。
 - **2026-11-26**：首版，13 個作品 + 7 個影片展示，每個都有動圖預覽。

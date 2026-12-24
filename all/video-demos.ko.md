@@ -1,4 +1,4 @@
-# 📺 영상 데모 · 전체 31개
+# 📺 영상 데모 · 전체 39개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-demos.md) · [简体中文](video-demos.zh-CN.md) · [繁體中文](video-demos.zh-TW.md) · [日本語](video-demos.ja.md) · **한국어** · [Español](video-demos.es.md) · [Português](video-demos.pt-BR.md) · [Français](video-demos.fr.md) · [Deutsch](video-demos.de.md) · [Русский](video-demos.ru.md)
 
@@ -11,27 +11,33 @@
 <td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="../assets/gifs/061.gif" width="100%" alt="프롬프트 하나로 코딩한 레이싱 시뮬레이션"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">프롬프트 하나로 코딩한 레이싱 시뮬레이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 9.4k · <a href="https://x.com/alexalbert__/status/2135115179168072052">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="../assets/gifs/029.gif" width="100%" alt="실제 물체의 움직임으로 구동하는 디지털 애니메이션"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">실제 물체의 움직임으로 구동하는 디지털 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.3k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="../assets/gifs/196.gif" width="100%" alt="물에 잠긴 볼링장을 그린 Blender 애니메이션"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">물에 잠긴 볼링장을 그린 Blender 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 5.1k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 5.7k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/alexyz/status/2136026353879134719"><img src="../assets/gifs/275.gif" width="100%" alt="걸어서 만나는 미술사"></a><br>
+<b><a href="https://x.com/alexyz/status/2136026353879134719">걸어서 만나는 미술사</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexyz">@alexyz</a> · ♥ 5.5k · <a href="https://x.com/alexyz/status/2136026353879134719">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="../assets/gifs/048.gif" width="100%" alt="한 시간 만에 만든 빅웨이브 서핑 게임"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">한 시간 만에 만든 빅웨이브 서핑 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.3k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -40,34 +46,34 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.8k · <a href="https://x.com/chetaslua/status/2125226204764733481">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="../assets/gifs/015.gif" width="100%" alt="재귀적 자기 개선에 관한 영상"></a><br>
 <b><a href="https://x.com/fluxxrider/status/2125639426416202093">재귀적 자기 개선에 관한 영상</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="겹겹이 포개진 스노우볼 속 500개 도시"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">겹겹이 포개진 스노우볼 속 500개 도시</a></b><br>
-<sub>🆕 · <a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="코드와 3D 소프트웨어로 만든 단편 모음"></a><br>
-<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">코드와 3D 소프트웨어로 만든 단편 모음</a></b><br>
-<sub>🆕 · <a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.0k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Leo_Elory/status/2135818473142120490"><img src="../assets/gifs/200.gif" width="100%" alt="5시간 만에 만든 오픈 월드 운전 게임"></a><br>
 <b><a href="https://x.com/Leo_Elory/status/2135818473142120490">5시간 만에 만든 오픈 월드 운전 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 2.8k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 3.1k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="코드와 3D 소프트웨어로 만든 단편 모음"></a><br>
+<b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">코드와 3D 소프트웨어로 만든 단편 모음</a></b><br>
+<sub><a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.0k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="../assets/gifs/016.gif" width="100%" alt="모든 프레임을 Python으로 그린 영상"></a><br>
 <b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">모든 프레임을 Python으로 그린 영상</a></b><br>
@@ -77,7 +83,15 @@
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="../assets/gifs/199.gif" width="100%" alt="인류 역사상 모든 사람 1,170억 명이 한곳에 모인다면"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2135619409486168065">인류 역사상 모든 사람 1,170억 명이 한곳에 모인다면</a></b><br>
-<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.9k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 2.1k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="../assets/gifs/276.gif" width="100%" alt="인류의 역사와 자신의 발전 과정을 비교한 Claude"></a><br>
+<b><a href="https://x.com/haskologlu/status/2136195738828681468">인류의 역사와 자신의 발전 과정을 비교한 Claude</a></b><br>
+<sub>🆕 · <a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 1.9k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -86,12 +100,24 @@
 <sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.8k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dottermon/status/2135141830748676309"><img src="../assets/gifs/106.gif" width="100%" alt="아이소메트릭 시점의 미니어처 정원"></a><br>
 <b><a href="https://x.com/dottermon/status/2135141830748676309">아이소메트릭 시점의 미니어처 정원</a></b><br>
 <sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.6k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="../assets/gifs/277.gif" width="100%" alt="전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상"></a><br>
+<b><a href="https://x.com/DRPC777/status/2136142348652613996">전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상</a></b><br>
+<sub>🆕 · <a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 1.6k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="../assets/gifs/202.gif" width="100%" alt="코드로 만든 자장가 애니메이션에서 노래하는 달"></a><br>
+<b><a href="https://x.com/Avenoxai/status/2135760961625837733">코드로 만든 자장가 애니메이션에서 노래하는 달</a></b><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 1.3k · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -100,14 +126,14 @@
 <sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="Three.js로 만든 매의 1인칭 급강하 장면"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">Three.js로 만든 매의 1인칭 급강하 장면</a></b><br>
-<sub>🆕 · <a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="../assets/gifs/108.gif" width="100%" alt="숫자 하나로 돌아보는 베식타시 축구단의 5년"></a><br>
 <b><a href="https://x.com/ekremdesign/status/2135294326783807689">숫자 하나로 돌아보는 베식타시 축구단의 5년</a></b><br>
@@ -115,39 +141,59 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="../assets/gifs/202.gif" width="100%" alt="코드로 만든 자장가 애니메이션에서 노래하는 달"></a><br>
-<b><a href="https://x.com/Avenoxai/status/2135760961625837733">코드로 만든 자장가 애니메이션에서 노래하는 달</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 971 · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="C++ 파일 하나에 7만 5천 줄로 만든 뉴욕 운전 게임"></a><br>
-<b><a href="https://x.com/bijanbowen/status/2135418218961354909">C++ 파일 하나에 7만 5천 줄로 만든 뉴욕 운전 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 914 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 영상</a></sub><br>
+<a href="https://x.com/Jeremybtc/status/2136038503092023439"><img src="../assets/gifs/278.gif" width="100%" alt="AI가 된다면 어떤 느낌일까?"></a><br>
+<b><a href="https://x.com/Jeremybtc/status/2136038503092023439">AI가 된다면 어떤 느낌일까?</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 1.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — 코드만으로 30분 만에 완성"></a><br>
-<b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — 코드만으로 30분 만에 완성</a></b><br>
-<sub>🆕 · <a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 817 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 영상</a></sub><br>
+<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="C++ 파일 하나에 7만 5천 줄로 만든 뉴욕 운전 게임"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2135418218961354909">C++ 파일 하나에 7만 5천 줄로 만든 뉴욕 운전 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 920 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ARTiV3RSE/status/2135965617916190854"><img src="../assets/gifs/279.gif" width="100%" alt="After Hours, 오래된 비디오테이프 질감으로 Blender에서 만든 심야 풍경"></a><br>
+<b><a href="https://x.com/ARTiV3RSE/status/2135965617916190854">After Hours, 오래된 비디오테이프 질감으로 Blender에서 만든 심야 풍경</a></b><br>
+<sub>🆕 · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 907 · <a href="https://x.com/ARTiV3RSE/status/2135965617916190854">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — 코드만으로 30분 만에 완성"></a><br>
+<b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — 코드만으로 30분 만에 완성</a></b><br>
+<sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 816 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="../assets/gifs/111.gif" width="100%" alt="공중전, 1인칭 슈팅, 중세 도시를 담은 게임 시연 3편"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2135440855800467541">공중전, 1인칭 슈팅, 중세 도시를 담은 게임 시연 3편</a></b><br>
-<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 806 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 808 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="../assets/gifs/017.gif" width="100%" alt="17분 만에 만든 인터랙티브 3D 장면"></a><br>
 <b><a href="https://x.com/pr0mptcat/status/2125301257439170740">17분 만에 만든 인터랙티브 3D 장면</a></b><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 645 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2135785875036307822"><img src="../assets/gifs/205.gif" width="100%" alt="White Lie — 코드로 만든 크리스마스 뮤직비디오"></a><br>
+<b><a href="https://x.com/anabology/status/2135785875036307822">White Lie — 코드로 만든 크리스마스 뮤직비디오</a></b><br>
+<sub>🆕 · <a href="https://x.com/anabology">@anabology</a> · ♥ 557 · <a href="https://x.com/anabology/status/2135785875036307822">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/VanhDesign/status/2135595196280688690"><img src="../assets/gifs/203.gif" width="100%" alt="차주가 쫓아오는 견인차 운전 게임"></a><br>
+<b><a href="https://x.com/VanhDesign/status/2135595196280688690">차주가 쫓아오는 견인차 운전 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 552 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story?: 콘셉트 런칭 영상"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?: 콘셉트 런칭 영상</a></b><br>
@@ -157,43 +203,51 @@
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="모든 프레임을 코드로 그린 무성 SF 단편"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">모든 프레임을 코드로 그린 무성 SF 단편</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 528 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/VanhDesign/status/2135595196280688690"><img src="../assets/gifs/203.gif" width="100%" alt="차주가 쫓아오는 견인차 운전 게임"></a><br>
-<b><a href="https://x.com/VanhDesign/status/2135595196280688690">차주가 쫓아오는 견인차 운전 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 522 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 532 · <a href="https://x.com/devteamdrew/status/2135099011409629323">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Leo_Elory/status/2136176405067223504"><img src="../assets/gifs/280.gif" width="100%" alt="HTML 파일 하나로 만든 지하철 지붕 위 파쿠르 게임"></a><br>
+<b><a href="https://x.com/Leo_Elory/status/2136176405067223504">HTML 파일 하나로 만든 지하철 지붕 위 파쿠르 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 510 · <a href="https://x.com/Leo_Elory/status/2136176405067223504">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kevin_t_ngo/status/2136180513711026574"><img src="../assets/gifs/282.gif" width="100%" alt="볼류메트릭 안개부터 천 시뮬레이션까지 애니메이션으로 보는 게임 개발 용어 10가지"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">볼류메트릭 안개부터 천 시뮬레이션까지 애니메이션으로 보는 게임 개발 용어 10가지</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 510 · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/snicklink/status/2135140361592770932"><img src="../assets/gifs/109.gif" width="100%" alt="옛 지도 위에서 살아 움직이는 바다뱀"></a><br>
 <b><a href="https://x.com/snicklink/status/2135140361592770932">옛 지도 위에서 살아 움직이는 바다뱀</a></b><br>
-<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 508 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DhruvvSaroha/status/2135432730058031590"><img src="../assets/gifs/201.gif" width="100%" alt="Blender로 만든 1인칭 안개 숲 오토바이 주행"></a><br>
-<b><a href="https://x.com/DhruvvSaroha/status/2135432730058031590">Blender로 만든 1인칭 안개 숲 오토바이 주행</a></b><br>
-<sub>🆕 · <a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 507 · <a href="https://x.com/DhruvvSaroha/status/2135432730058031590">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2135785875036307822"><img src="../assets/gifs/205.gif" width="100%" alt="White Lie — 코드로 만든 크리스마스 뮤직비디오"></a><br>
-<b><a href="https://x.com/anabology/status/2135785875036307822">White Lie — 코드로 만든 크리스마스 뮤직비디오</a></b><br>
-<sub>🆕 · <a href="https://x.com/anabology">@anabology</a> · ♥ 507 · <a href="https://x.com/anabology/status/2135785875036307822">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/snicklink">@snicklink</a> · ♥ 509 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DhruvvSaroha/status/2135432730058031590"><img src="../assets/gifs/201.gif" width="100%" alt="Blender로 만든 1인칭 안개 숲 오토바이 주행"></a><br>
+<b><a href="https://x.com/DhruvvSaroha/status/2135432730058031590">Blender로 만든 1인칭 안개 숲 오토바이 주행</a></b><br>
+<sub>🆕 · <a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 509 · <a href="https://x.com/DhruvvSaroha/status/2135432730058031590">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="../assets/gifs/018.gif" width="100%" alt="3시간 만에 만든 three.js FPS"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125368341002924390">3시간 만에 만든 three.js FPS</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 425 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ 영상</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/CiverTV/status/2135967577180672197"><img src="../assets/gifs/281.gif" width="100%" alt="네온사인 거리를 오토바이로 질주하는 야간 액션 장면"></a><br>
+<b><a href="https://x.com/CiverTV/status/2135967577180672197">네온사인 거리를 오토바이로 질주하는 야간 액션 장면</a></b><br>
+<sub>🆕 · <a href="https://x.com/CiverTV">@CiverTV</a> · ♥ 377 · <a href="https://x.com/CiverTV/status/2135967577180672197">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="시계 속 세상"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125285225769164985">시계 속 세상</a></b><br>
@@ -203,15 +257,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Jimosax/status/2130502729143587229"><img src="../assets/gifs/032.gif" width="100%" alt="3D 엔진 없이 14시간 만에 만든 경로 추적기와 합성 오디오"></a><br>
 <b><a href="https://x.com/Jimosax/status/2130502729143587229">3D 엔진 없이 14시간 만에 만든 경로 추적기와 합성 오디오</a></b><br>
-<sub>🆕 · <a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 337 · <a href="https://x.com/Jimosax/status/2130502729143587229">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 337 · <a href="https://x.com/Jimosax/status/2130502729143587229">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2135141507258843486"><img src="../assets/gifs/124.gif" width="100%" alt="A Conversation in Threads — Three.js로 만든 실 애니메이션"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2135141507258843486">A Conversation in Threads — Three.js로 만든 실 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 322 · <a href="https://x.com/pradeepXkapoor/status/2135141507258843486">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 323 · <a href="https://x.com/pradeepXkapoor/status/2135141507258843486">▶ 영상</a></sub><br>
 
 </td>
 </tr>
