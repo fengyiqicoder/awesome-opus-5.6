@@ -29,14 +29,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 481 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vidéo</a></sub><br>
 <sub>Explorez 5 327 tâches de 806 métiers et consultez les travaux de l’IA et leurs notes.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 257 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 263 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Vidéo</a></sub><br>
 <sub>Transformez une ville en maquette de papier et changez la saison, la météo et l’heure.</sub>
 </td>
 <td width="33%" valign="top">
@@ -109,17 +109,17 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
+<b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
+<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 22 · <a href="https://x.com/SouranyPhomhome/status/2136148336122237142">▶ Vidéo</a></sub><br>
+<sub>Secouez la fenêtre de la page. Elle réplique, se fissure et laisse échapper de l’eau de mer et des poissons.</sub><br>
+<sub><a href="https://github.com/souranyp-stack/escape-the-screen">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Vidéo</a></sub><br>
 <sub>Une page japonaise de style cyberpunk pour un parapluie.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
-<b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
-<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 15 · <a href="https://x.com/SouranyPhomhome/status/2136148336122237142">▶ Vidéo</a></sub><br>
-<sub>Secouez la fenêtre de la page. Elle réplique, se fissure et laisse échapper de l’eau de mer et des poissons.</sub><br>
-<sub><a href="https://github.com/souranyp-stack/escape-the-screen">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>

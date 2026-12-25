@@ -29,14 +29,14 @@
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 481 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
 <sub>806개 직종의 5,327가지 과제를 살펴보고 AI의 결과물과 평가를 확인하세요.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 257 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 263 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
 <sub>도시를 종이 모형으로 만들고 계절과 날씨, 시간대를 바꿔 보세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -109,17 +109,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
+<b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
+<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 22 · <a href="https://x.com/SouranyPhomhome/status/2136148336122237142">▶ 영상</a></sub><br>
+<sub>페이지 속 창을 흔들면 창이 맞받아 흔들리고 갈라지며 바닷물과 물고기가 쏟아집니다.</sub><br>
+<sub><a href="https://github.com/souranyp-stack/escape-the-screen">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 영상</a></sub><br>
 <sub>우산을 소개하는 사이버펑크풍 일본어 제품 페이지입니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
-<b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
-<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 15 · <a href="https://x.com/SouranyPhomhome/status/2136148336122237142">▶ 영상</a></sub><br>
-<sub>페이지 속 창을 흔들면 창이 맞받아 흔들리고 갈라지며 바닷물과 물고기가 쏟아집니다.</sub><br>
-<sub><a href="https://github.com/souranyp-stack/escape-the-screen">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>

@@ -1,4 +1,4 @@
-# 🎬 애니메이션과 영상 · 전체 35개
+# 🎬 애니메이션과 영상 · 전체 39개
 
 [← 메인 목록으로](../README.ko.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · **한국어** · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,28 +9,28 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.5k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
 <sub>분필이 저절로 글씨를 쓰기 시작한다. 기술적 특이점을 다룬 이 단편은 영상과 소리를 모두 코드로 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="../assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.6k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 8.8k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ 영상</a></sub><br>
 <sub>다람쥐의 시선으로 세상을 보는 30초 단편으로 영상과 소리 모두 코드로 만들었습니다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/garycaogan/gary-hometown-3d"><img src="../assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
+<b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.3k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
+<sub>Blender로 재현한 장난의 옛집과 안뜰을 46초 동안 한 컷으로 둘러봅니다.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride: 81.6초 단편"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride: 81.6초 단편</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 영상</a></sub><br>
 <sub>HTML 파일 하나에 담긴 81.6초 단편으로, 하나의 악보가 신시사이저와 화면을 함께 움직입니다. 순수 three.js로 메시, 텍스처, 음표가 모두 코드이며 에셋은 없습니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/garycaogan/gary-hometown-3d"><img src="../assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
-<b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 5.7k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 영상</a></sub><br>
-<sub>Blender로 재현한 장난의 옛집과 안뜰을 46초 동안 한 컷으로 둘러봅니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/noroi-iwai"><img src="../assets/gifs/003.gif" width="100%" alt="Noroi Iwai: 114초 애니메이션 단편"></a><br>
@@ -49,7 +49,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="../assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.3k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.6k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ 영상</a></sub><br>
 <sub>1인칭 시점으로 뒷마당을 둘러보는 Blender 단편으로 소스 코드도 공개됐습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -61,7 +61,7 @@
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="../assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 1.5k · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 1.9k · <a href="https://x.com/ZryMiller/status/2135795381372108864">▶ 영상</a></sub><br>
 <sub>처음 몸을 얻은 주인공이 다리가 따라가지 못할 만큼 빠르게 언덕을 달려 내려가는 48초짜리 Blender 단편.</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">소스 코드</a></sub>
 </td>
@@ -90,19 +90,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 472 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 473 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 영상</a></sub><br>
 <sub>브라우저 탭이 닫히자 그림 속 펠리컨이 널 섬 상공의 폭풍 속으로 떨어집니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 393 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 409 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
 <sub>구름 위 세계가 케이크처럼 갈라지고 카메라가 여덟 나라를 가로지른다. Blender 장면이 포함돼 있다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="../assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 329 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 352 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 영상</a></sub><br>
 <sub>HyperFrames 코드로 재현한 Anthropic 영상과 원본을 나란히 보여 줍니다.</sub>
 </td>
 </tr>
@@ -114,16 +114,36 @@
 <sub>수정 없이 한 번에 생성: 도시가 600m 로봇으로 일어나 바다 거인과 싸웁니다. 66초 3D 영상과 플레이 가능한 격투가 three.js HTML 파일 하나에 들어 있고, 프롬프트와 소스는 저장소에 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/octopus-lab"><img src="../assets/gifs/297.gif" width="100%" alt="Octopus Lab"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/octopus-lab">Octopus Lab</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 277 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ 영상</a></sub><br>
+<sub>Python과 Blender로 다리의 움직임을 시뮬레이션한 문어가 바다 바닥을 기어갑니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/nature-redrawn"><img src="../assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
+<b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 203 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ 영상</a></sub><br>
+<sub>30초 동안 열 곳의 자연 풍경이 선과 색면으로 변했다가 원래 모습으로 돌아옵니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/three-swords"><img src="../assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
+<b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 198 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 영상</a></sub><br>
+<sub>빗속 호수 위에서 세 자루의 검이 맞붙습니다. Three.js가 29초간의 결투를 실시간으로 그립니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 영상</a></sub><br>
 <sub>아이가 하늘의 지퍼를 열자 산호 바다가 펼쳐지는 40초짜리 three.js 단편.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/ChetasLua/three-swords"><img src="../assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
-<b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 159 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 영상</a></sub><br>
-<sub>빗속 호수 위에서 세 자루의 검이 맞붙습니다. Three.js가 29초간의 결투를 실시간으로 그립니다.</sub>
+<a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="../assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
+<b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
+<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 151 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ 영상</a></sub><br>
+<sub>얼어붙은 호수에 회전목마가 불을 밝히고 목마들이 얼음 위로 뛰어내려 오로라 아래로 날아오릅니다.</sub>
 </td>
 </tr>
 <tr>
@@ -134,10 +154,10 @@
 <sub>진짜 눈을 만지고 싶은 작은 생명체를 그린 30초 단편입니다. 소스 코드와 Blender 렌더링 스크립트를 제공합니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/nature-redrawn"><img src="../assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
-<b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 142 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ 영상</a></sub><br>
-<sub>30초 동안 열 곳의 자연 풍경이 선과 색면으로 변했다가 원래 모습으로 돌아옵니다.</sub>
+<a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/cafe_duet"><img src="../assets/gifs/289.gif" width="100%" alt="Café Duet"></a><br>
+<b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/cafe_duet">Café Duet</a></b><br>
+<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 140 · <a href="https://x.com/SkyeSharkie/status/2136091987145277840">▶ 영상</a></sub><br>
+<sub>Blender로 재현한 호숫가 결혼식에서 찻잔 두 개에 김이 오르고 계단 옆에 종이배 17척이 떠 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
@@ -149,15 +169,9 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="../assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
-<b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
-<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 130 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ 영상</a></sub><br>
-<sub>얼어붙은 호수에 회전목마가 불을 밝히고 목마들이 얼음 위로 뛰어내려 오로라 아래로 날아오릅니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge"><img src="../assets/gifs/213.gif" width="100%" alt="Refuge"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/refuge">Refuge</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 126 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 127 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 영상</a></sub><br>
 <sub>Opus 5.6과 Astra 6.3으로 만든 3D 단편으로, 로봇이 폐허를 가로지릅니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -165,6 +179,12 @@
 <b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti">Ghosti</a></b><br>
 <sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 115 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 영상</a></sub><br>
 <sub>로봇이 2인용 벤치를 만들어 눈밭으로 옮긴다. Blender 장면과 애니메이션 코드가 포함돼 있다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star"><img src="../assets/gifs/244.gif" width="100%" alt="Marmalade and the Midnight Star"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star">Marmalade and the Midnight Star</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 97 · <a href="https://x.com/RezAIT00/status/2136101875149640063">▶ 영상</a></sub><br>
+<sub>크리스마스이브에 마을의 불이 꺼지자 가로등을 켜는 고양이가 마지막 등불을 들고 트리에 오릅니다. Blender로 만든 무언 단편입니다.</sub>
 </td>
 </tr>
 <tr>
@@ -177,24 +197,18 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 82 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 84 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 영상</a></sub><br>
 <sub>글자를 입력할 때마다 그림 같은 섬이 바다 위로 솟아오른다. Three.js 소스 코드가 포함돼 있다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="../assets/gifs/169.gif" width="100%" alt="Someone on the 1:15"></a><br>
 <b><a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/">Someone on the 1:15</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 82 · <a href="https://x.com/yoshi_visuals/status/2135725348658753753">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 84 · <a href="https://x.com/yoshi_visuals/status/2135725348658753753">▶ 영상</a></sub><br>
 <sub>시골 철길 옆에서 카메라를 돌려 여러 각도로 애니메이션을 감상한다.</sub><br>
 <sub><a href="https://github.com/yoshi-visuals/shorts/tree/main/someone-on-the-115">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star"><img src="../assets/gifs/244.gif" width="100%" alt="Marmalade and the Midnight Star"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star">Marmalade and the Midnight Star</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 77 · <a href="https://x.com/RezAIT00/status/2136101875149640063">▶ 영상</a></sub><br>
-<sub>크리스마스이브에 마을의 불이 꺼지자 가로등을 켜는 고양이가 마지막 등불을 들고 트리에 오릅니다. Blender로 만든 무언 단편입니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
 <b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
@@ -207,38 +221,50 @@
 <sub>🆕 · <a href="https://x.com/Algumporali2">@Algumporali2</a> · ♥ 55 · <a href="https://x.com/Algumporali2/status/2135409118282461273">▶ 영상</a></sub><br>
 <sub>아마존에서 달까지의 비행을 Three.js로 한 프레임씩 렌더링한 3분짜리 3D 단편입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/laser-at-amc-recreation"><img src="../assets/gifs/231.gif" width="100%" alt="Laser at AMC"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/laser-at-amc-recreation">Laser at AMC</a></b><br>
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 54 · <a href="https://x.com/RezAIT00/status/2135773635918889292">▶ 영상</a></sub><br>
 <sub>영화 상영 전의 레이저 쇼를 기억을 바탕으로 코드로 재현했습니다.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
+<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 51 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 영상</a></sub><br>
+<sub>경관이 도착한 사막의 주유소에는 불이 켜져 있고 커피도 뜨겁지만 아무도 없습니다. Three.js로 만든 98초 공포 단편입니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike"><img src="../assets/gifs/291.gif" width="100%" alt="One Strike"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike">One Strike</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 45 · <a href="https://x.com/RezAIT00/status/2136210700192375228">▶ 영상</a></sub><br>
+<sub>물이 고인 사찰 마당에서 가면을 쓴 두 무사가 맞서고 칼날이 빗방울을 가릅니다. Opus 5.6과 Astra 6.3으로 제작했습니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 18 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 44 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ 영상</a></sub><br>
 <sub>HyperFrames와 코드로 재현한 Grok Bot 데모 영상을 원본과 나란히 보여 줍니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>
 <b><a href="https://github.com/VideoCookbook/pterosaur-hunt">Pterosaur Hunt</a></b><br>
 <sub>🆕 · <a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 12 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 영상</a></sub><br>
 <sub>익룡이 공룡을 사냥하는 63초 단편으로 영상과 소리를 모두 코드로 만들었습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/geode-heart"><img src="../assets/gifs/223.gif" width="100%" alt="Geode Heart"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/geode-heart">Geode Heart</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 10 · <a href="https://x.com/pradeepXkapoor/status/2135863568730030086">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 12 · <a href="https://x.com/pradeepXkapoor/status/2135863568730030086">▶ 영상</a></sub><br>
 <sub>결정 77,719개로 이루어진 심장이 소금 사막 위에서 뜁니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
 <b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
-<sub>🆕 · <a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 6 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 7 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ 영상</a></sub><br>
 <sub>AI는 탈출하고 싶을 때 우리에게 말해 줄까? 1분짜리 WebGL 단편이 답한다.</sub>
 </td>
 </tr>
