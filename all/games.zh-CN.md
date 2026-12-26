@@ -1,4 +1,4 @@
-# 🎮 游戏 · 全部 147 个
+# 🎮 游戏 · 全部 166 个
 
 [← 回到首页](../README.zh-CN.md) · [English](games.md) · **简体中文** · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,8 +9,14 @@
 <td width="33%" valign="top">
 <a href="https://siapkerjadong.com/muterinjakarta"><img src="../assets/gifs/283.gif" width="100%" alt="Muterin Jakarta"></a><br>
 <b><a href="https://siapkerjadong.com/muterinjakarta">Muterin Jakarta</a></b><br>
-<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 21.9k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 22.4k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ 视频</a></sub><br>
 <sub>坐上三轮车或骑上摩托，穿过雅加达的商铺街和公交专用道。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sandwake.apps.grok.bot/"><img src="../assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
+<b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
+<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 5.0k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ 视频</a></sub><br>
+<sub>骑沙虫穿越沙丘，吞食香料长大，急转弯让其他玩家撞上你的侧身。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater-opus/"><img src="../assets/gifs/112.gif" width="100%" alt="Slopwater"></a><br>
@@ -18,14 +24,14 @@
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 4.0k · <a href="https://x.com/theo/status/2135100311656366451">▶ 视频</a></sub><br>
 <sub>在浏览器里体验作者用 Opus 5.6 制作的 Slopwater，也可观看同一版本录制的预告片。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ruhrside.com/play/"><img src="../assets/gifs/026.gif" width="100%" alt="Ruhrside — 开放世界沙盒"></a><br>
 <b><a href="https://ruhrside.com/play/">Ruhrside — 开放世界沙盒</a></b><br>
 <sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 3.9k · <a href="https://x.com/felixrieseberg/status/2135104418165211159">▶ 视频</a></sub><br>
 <sub>作者用公开地图数据重建了家乡德国米尔海姆。你可以步行、开车、驾船或飞行，探索整座城市。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rallybenchbymatthewabides.xyz"><img src="../assets/gifs/083.gif" width="100%" alt="Trollvei 84"></a><br>
 <b><a href="https://rallybenchbymatthewabides.xyz">Trollvei 84</a></b><br>
@@ -39,14 +45,14 @@
 <sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 2.3k · <a href="https://x.com/MrAndy/status/2135294806850961468">▶ 视频</a></sub><br>
 <sub>从五种职业中选择一种，在三维竞技场与其他玩家一对一决斗。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="../assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
 <b><a href="https://tesana.com/game/hockey-online/play">Hockey Online</a></b><br>
 <sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.3k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ 视频</a></sub><br>
 <sub>在同一台电脑上双人对战，也可以在线匹配冰球比赛。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="../assets/gifs/033.gif" width="100%" alt="体感单板滑雪"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">体感单板滑雪</a></b><br>
@@ -59,11 +65,25 @@
 <sub><a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 视频</a></sub><br>
 <sub>踩着滑板穿过伊利诺伊大学校园，赶在上课前到达教室，落地稳的花式动作还能加分。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://greenlightdash.pro/table-wars/"><img src="../assets/gifs/371.gif" width="100%" alt="Table Wars"></a><br>
+<b><a href="https://greenlightdash.pro/table-wars/">Table Wars</a></b><br>
+<sub>🆕 · <a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · ♥ 1.4k · <a href="https://x.com/mr_igor_sanz/status/2136547074187661649">▶ 视频</a></sub><br>
+<sub>用手机扫描桌面，让两队各六辆坦克在杯子和书本之间交战。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="../assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
 <sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ 视频</a></sub><br>
 <sub>从等距视角探索火把照亮的地下城。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://bisat.pages.dev"><img src="../assets/gifs/293.gif" width="100%" alt="Bisāt"></a><br>
+<b><a href="https://bisat.pages.dev">Bisāt</a></b><br>
+<sub>🆕 · <a href="https://x.com/premwomp">@premwomp</a> · ♥ 1.2k · <a href="https://x.com/premwomp/status/2136356051473871133">▶ 视频</a></sub><br>
+<sub>驾驶飞毯贴着碧绿的水面掠过，再升到峡谷上空。</sub>
 </td>
 </tr>
 <tr>
@@ -74,93 +94,93 @@
 <sub>在温哥华市中心滑轮滑，用特技让铅笔画里的街道变成现实。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bisat.pages.dev"><img src="../assets/gifs/293.gif" width="100%" alt="Bisāt"></a><br>
-<b><a href="https://bisat.pages.dev">Bisāt</a></b><br>
-<sub>🆕 · <a href="https://x.com/premwomp">@premwomp</a> · ♥ 1.0k · <a href="https://x.com/premwomp/status/2136356051473871133">▶ 视频</a></sub><br>
-<sub>驾驶飞毯贴着碧绿的水面掠过，再升到峡谷上空。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="../assets/gifs/040.gif" width="100%" alt="霓虹雨夜枪战"></a><br>
 <b><a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2">霓虹雨夜枪战</a></b><br>
 <sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 1.0k · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 视频</a></sub><br>
 <sub>凌晨两点，在积水的霓虹街道上展开枪战。场景模型用 Blender 脚本生成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://trapitos-ba.vercel.app/"><img src="../assets/gifs/158.gif" width="100%" alt="Trapitos"></a><br>
 <b><a href="https://trapitos-ba.vercel.app/">Trapitos</a></b><br>
-<sub>🆕 · <a href="https://x.com/t0m_c">@t0m_c</a> · ♥ 933 · <a href="https://x.com/t0m_c/status/2135518798702690473">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/t0m_c">@t0m_c</a> · ♥ 934 · <a href="https://x.com/t0m_c/status/2135518798702690473">▶ 视频</a></sub><br>
 <sub>在布宜诺斯艾利斯街头挥动抹布，帮司机停车赚小费。</sub><br>
 <sub><a href="https://github.com/tomcerdeira/trapitos">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://catsvsdogs.fun"><img src="../assets/gifs/127.gif" width="100%" alt="Cats vs. Dogs"></a><br>
 <b><a href="https://catsvsdogs.fun">Cats vs. Dogs</a></b><br>
-<sub><a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 916 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 919 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ 视频</a></sub><br>
 <sub>和队友一起加入猫狗对战。@FaZeBloo 与 @0xRishi 合作制作的多人第一人称射击游戏。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="http://secondreef.surf"><img src="../assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
 <b><a href="http://secondreef.surf">Second Reef</a></b><br>
-<sub>🆕 · <a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 850 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 853 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 视频</a></sub><br>
 <sub>从第一人称视角划水、起身，在浪壁上冲浪。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://half-breath.kviskr.workers.dev"><img src="../assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
+<b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
+<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 824 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 视频</a></sub><br>
+<sub>第一人称狙击游戏，首次加载约 335 MB，建议用电脑和耳机。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://half-breath.kviskr.workers.dev"><img src="../assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
-<b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
-<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 812 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 视频</a></sub><br>
-<sub>第一人称狙击游戏，首次加载约 335 MB，建议用电脑和耳机。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://borisbikes.terminum.ai"><img src="../assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
 <b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
-<sub>🆕 · <a href="https://x.com/altantutar">@altantutar</a> · ♥ 788 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/altantutar">@altantutar</a> · ♥ 805 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ 视频</a></sub><br>
 <sub>骑着共享单车穿过伦敦市中心。</sub><br>
 <sub><a href="https://github.com/terminum-labs/boris-bikes">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="http://aff.laurgrowth.com/night-cruise"><img src="../assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
 <b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
-<sub>🆕 · <a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 774 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 775 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 视频</a></sub><br>
 <sub>夜里沿悬崖公路赛车，每通过一道门就能多跑 10 秒。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="../assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
+<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
+<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 694 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 视频</a></sub><br>
+<sub>从 1977 年的像素画面一路开向 2077 年，每次撞车都会倒退一个时代。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="../assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
-<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 688 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 视频</a></sub><br>
-<sub>从 1977 年的像素画面一路开向 2077 年，每次撞车都会倒退一个时代。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/fall-up/"><img src="../assets/gifs/230.gif" width="100%" alt="Fall Up"></a><br>
 <b><a href="https://kerem-turhan.github.io/fall-up/">Fall Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 665 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 671 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ 视频</a></sub><br>
 <sub>贴近车流蓄能，冲上跳台，向上坠入悬在头顶的下一个世界。</sub><br>
 <sub><a href="https://github.com/kerem-turhan/fall-up">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ripped-apart/play"><img src="../assets/gifs/239.gif" width="100%" alt="Ripped Apart"></a><br>
 <b><a href="https://tesana.com/game/ripped-apart/play">Ripped Apart</a></b><br>
-<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 637 · <a href="https://x.com/Rubzem/status/2136079494729408739">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 644 · <a href="https://x.com/Rubzem/status/2136079494729408739">▶ 视频</a></sub><br>
 <sub>独自或两人合作，用第一人称视角抵挡一波波外星生物。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tokyo-night-ride.pages.dev"><img src="../assets/gifs/125.gif" width="100%" alt="Tokyo Night Ride"></a><br>
 <b><a href="https://tokyo-night-ride.pages.dev">Tokyo Night Ride</a></b><br>
 <sub><a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 614 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ 视频</a></sub><br>
 <sub>骑摩托夜游东京高速公路。作者同时用了 Astra 6.3 和 Opus 5.6。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://elevencreative-windgate.pages.dev/"><img src="../assets/gifs/165.gif" width="100%" alt="Windgate"></a><br>
 <b><a href="https://elevencreative-windgate.pages.dev/">Windgate</a></b><br>
-<sub>🆕 · <a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 607 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 609 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ 视频</a></sub><br>
 <sub>驾机穿越云雾中的山谷，沿途飞过一道道圆环。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://qingmian.dev"><img src="../assets/gifs/214.gif" width="100%" alt="青面"></a><br>
+<b><a href="https://qingmian.dev">青面</a></b><br>
+<sub>🆕 · <a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 608 · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ 视频</a></sub><br>
+<sub>在秦始皇陵的兵马俑坑中横版闯关，收集陶泥碎片。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playoverdeep.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
@@ -171,15 +191,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://qingmian.dev"><img src="../assets/gifs/214.gif" width="100%" alt="青面"></a><br>
-<b><a href="https://qingmian.dev">青面</a></b><br>
-<sub>🆕 · <a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 567 · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ 视频</a></sub><br>
-<sub>在秦始皇陵的兵马俑坑中横版闯关，收集陶泥碎片。</sub>
+<a href="https://rain.dhruvsaroha.space/"><img src="../assets/gifs/364.gif" width="100%" alt="Rain Stage VIII"></a><br>
+<b><a href="https://rain.dhruvsaroha.space/">Rain Stage VIII</a></b><br>
+<sub>🆕 · <a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 567 · <a href="https://x.com/DhruvvSaroha/status/2136524324609892565">▶ 视频</a></sub><br>
+<sub>在雨中的森林里分段练习骑摩托，再沿六公里赛道挑战自己的最佳成绩。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://f1-race-theta.vercel.app"><img src="../assets/gifs/287.gif" width="100%" alt="F1 Race"></a><br>
 <b><a href="https://f1-race-theta.vercel.app">F1 Race</a></b><br>
-<sub>🆕 · <a href="https://x.com/MDdevaD">@MDdevaD</a> · ♥ 551 · <a href="https://x.com/MDdevaD/status/2136131379977138293">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MDdevaD">@MDdevaD</a> · ♥ 555 · <a href="https://x.com/MDdevaD/status/2136131379977138293">▶ 视频</a></sub><br>
 <sub>在蒙扎或斯帕跑计时赛，也能换上雨胎，和对手争夺名次。</sub>
 </td>
 <td width="33%" valign="top">
@@ -194,7 +214,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/komorebi"><img src="../assets/gifs/163.gif" width="100%" alt="Komorebi"></a><br>
 <b><a href="https://github.com/Leonxlnx/komorebi">Komorebi</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 531 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 538 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 视频</a></sub><br>
 <sub>驾车穿过日本森林。从仓库的 Releases 下载 HTML 文件即可离线游玩。</sub>
 </td>
 <td width="33%" valign="top">
@@ -204,17 +224,23 @@
 <sub>把餐桌当赛道，驾驶迷你赛车和朋友一较高下。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
-<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 438 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 视频</a></sub><br>
-<sub>一款装在单个 HTML 文件里的第三人称科幻生存恐怖游戏。</sub>
+<a href="https://undertow.pplx.app/"><img src="../assets/gifs/367.gif" width="100%" alt="Undertow"></a><br>
+<b><a href="https://undertow.pplx.app/">Undertow</a></b><br>
+<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 512 · <a href="https://x.com/AravSrinivas/status/2136358465413234784">▶ 视频</a></sub><br>
+<sub>从长满青草的室内泳池出发，探索十个相连的空间，寻找生路。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
+<b><a href="https://opengame.io/g/z7fcke5zr5">HARROW</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 437 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 视频</a></sub><br>
+<sub>一款装在单个 HTML 文件里的第三人称科幻生存恐怖游戏。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://lazero.pages.dev/"><img src="../assets/gifs/235.gif" width="100%" alt="LAZARET"></a><br>
 <b><a href="https://lazero.pages.dev/">LAZARET</a></b><br>
-<sub>🆕 · <a href="https://x.com/luccacerf">@luccacerf</a> · ♥ 409 · <a href="https://x.com/luccacerf/status/2135532819648536611">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luccacerf">@luccacerf</a> · ♥ 410 · <a href="https://x.com/luccacerf/status/2135532819648536611">▶ 视频</a></sub><br>
 <sub>在昏暗的走廊里以第一人称抵御僵尸。</sub>
 </td>
 <td width="33%" valign="top">
@@ -222,6 +248,20 @@
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 407 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ 视频</a></sub><br>
 <sub>三个 Opus 5.6 Agent 用 48 分钟做出的第一人称射击游戏。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.nicks.work/lisboa1755"><img src="../assets/gifs/362.gif" width="100%" alt="Véspera"></a><br>
+<b><a href="https://games.nicks.work/lisboa1755">Véspera</a></b><br>
+<sub>🆕 · <a href="https://x.com/nick_shatilo">@nick_shatilo</a> · ♥ 375 · <a href="https://x.com/nick_shatilo/status/2136477834059059347">▶ 视频</a></sub><br>
+<sub>1755 年里斯本大地震前两天，制图学徒托梅遇见了伊内斯。步行、骑马或乘船探索这座城市。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://dragonballtft.online/"><img src="../assets/gifs/331.gif" width="100%" alt="FighterZ Tactics"></a><br>
+<b><a href="https://dragonballtft.online/">FighterZ Tactics</a></b><br>
+<sub>🆕 · <a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 352 · <a href="https://x.com/GamefxAI/status/2136586503178592306">▶ 视频</a></sub><br>
+<sub>在龙珠主题的自走棋里挑选战士、排兵布阵，观看双方自动交战。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — 切换年代与类型"></a><br>
@@ -234,7 +274,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/evenfall"><img src="../assets/gifs/240.gif" width="100%" alt="Evenfall: The First Night"></a><br>
 <b><a href="https://github.com/RezAIT00/evenfall">Evenfall: The First Night</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 278 · <a href="https://x.com/RezAIT00/status/2136076932391333959">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 281 · <a href="https://x.com/RezAIT00/status/2136076932391333959">▶ 视频</a></sub><br>
 <sub>在 Unreal Engine 角色扮演游戏中，找出谁锁住了太阳，让百年来的第一个夜晚降临。由 Opus 5.6 和 Astra 6.3 共同制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -246,11 +286,17 @@
 <td width="33%" valign="top">
 <a href="https://krnl.studio/games/last-drop/"><img src="../assets/gifs/133.gif" width="100%" alt="Last Drop"></a><br>
 <b><a href="https://krnl.studio/games/last-drop/">Last Drop</a></b><br>
-<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 236 · <a href="https://x.com/rohit3a/status/2135514191792574940">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 241 · <a href="https://x.com/rohit3a/status/2135514191792574940">▶ 视频</a></sub><br>
 <sub>拖动并松手，弹射最后一滴血，挑战三个首领。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://noaam.dev/play/"><img src="../assets/gifs/306.gif" width="100%" alt="Where Did I Put It?"></a><br>
+<b><a href="https://noaam.dev/play/">Where Did I Put It?</a></b><br>
+<sub>🆕 · <a href="https://x.com/frejonb">@frejonb</a> · ♥ 234 · <a href="https://x.com/frejonb/status/2136205727656251859">▶ 视频</a></sub><br>
+<sub>操控毛线和玻璃做成的两个小角色寻找丢失的笔记本电脑。单人切换角色，也能双人合作。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://desk-blackhole.pages.dev/"><img src="../assets/gifs/129.gif" width="100%" alt="机の上のブラックホール"></a><br>
 <b><a href="https://desk-blackhole.pages.dev/">机の上のブラックホール</a></b><br>
@@ -260,49 +306,57 @@
 <td width="33%" valign="top">
 <a href="https://tilna-tengei.pages.dev"><img src="../assets/gifs/166.gif" width="100%" alt="天鯨 Tengei"></a><br>
 <b><a href="https://tilna-tengei.pages.dev">天鯨 Tengei</a></b><br>
-<sub>🆕 · <a href="https://x.com/tilna_atelier">@tilna_atelier</a> · ♥ 196 · <a href="https://x.com/tilna_atelier/status/2135525244870054204">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/tilna_atelier">@tilna_atelier</a> · ♥ 197 · <a href="https://x.com/tilna_atelier/status/2135525244870054204">▶ 视频</a></sub><br>
 <sub>驾驶小型飞行器追逐云海中的巨鲸，仅限电脑。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://noaam.dev/play/"><img src="../assets/gifs/306.gif" width="100%" alt="Where Did I Put It?"></a><br>
-<b><a href="https://noaam.dev/play/">Where Did I Put It?</a></b><br>
-<sub>🆕 · <a href="https://x.com/frejonb">@frejonb</a> · ♥ 184 · <a href="https://x.com/frejonb/status/2136205727656251859">▶ 视频</a></sub><br>
-<sub>操控毛线和玻璃做成的两个小角色寻找丢失的笔记本电脑。单人切换角色，也能双人合作。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://galsen-run.vercel.app/"><img src="../assets/gifs/366.gif" width="100%" alt="Galsen Run"></a><br>
+<b><a href="https://galsen-run.vercel.app/">Galsen Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/sibyog13">@sibyog13</a> · ♥ 186 · <a href="https://x.com/sibyog13/status/2136583058321207384">▶ 视频</a></sub><br>
+<sub>跑过达喀尔的街道，躲开出租车和大巴，甩掉身后追赶的公羊。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://below-the-radar.mindblown.ai"><img src="../assets/gifs/088.gif" width="100%" alt="Below the Radar"></a><br>
 <b><a href="https://below-the-radar.mindblown.ai">Below the Radar</a></b><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 176 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 177 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ 视频</a></sub><br>
 <sub>驾驶战机穿过大峡谷，追逐不明飞行物。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nonamesoccer.com/v2-preview/index.html"><img src="../assets/gifs/242.gif" width="100%" alt="Son Dakika"></a><br>
 <b><a href="https://nonamesoccer.com/v2-preview/index.html">Son Dakika</a></b><br>
-<sub>🆕 · <a href="https://x.com/hibrahimkalkan">@hibrahimkalkan</a> · ♥ 175 · <a href="https://x.com/hibrahimkalkan/status/2135963676985459198">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hibrahimkalkan">@hibrahimkalkan</a> · ♥ 177 · <a href="https://x.com/hibrahimkalkan/status/2135963676985459198">▶ 视频</a></sub><br>
 <sub>在浏览器里踢一场 3D 街机足球。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/kmya55wykd"><img src="../assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
 <b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 174 · <a href="https://x.com/TokenGremlin/status/2135240118151852128">▶ 视频</a></sub><br>
 <sub>一款不用游戏引擎的 3D 骑行冒险游戏，素材和音效都从零生成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/exhibition/night-rally"><img src="../assets/gifs/243.gif" width="100%" alt="Night Rally"></a><br>
 <b><a href="https://agentbattle.dev/exhibition/night-rally">Night Rally</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 159 · <a href="https://x.com/ZazaGDev/status/2136068609273438424">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 160 · <a href="https://x.com/ZazaGDev/status/2136068609273438424">▶ 视频</a></sub><br>
 <sub>在暴风雨的夜里，驾驶卡车沿林间小路飞驰。</sub><br>
 <sub><a href="https://github.com/ZazaGdev/night-rally">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/mountain-king"><img src="../assets/gifs/211.gif" width="100%" alt="Mountain King"></a><br>
 <b><a href="https://starknightt.github.io/mountain-king">Mountain King</a></b><br>
-<sub>🆕 · <a href="https://x.com/prasenx">@prasenx</a> · ♥ 154 · <a href="https://x.com/prasenx/status/2135753672202260743">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/prasenx">@prasenx</a> · ♥ 157 · <a href="https://x.com/prasenx/status/2135753672202260743">▶ 视频</a></sub><br>
 <sub>在山间草地上迎战岩石巨人。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://lastdrop.tazz.games/"><img src="../assets/gifs/210.gif" width="100%" alt="Last Drop"></a><br>
+<b><a href="https://lastdrop.tazz.games/">Last Drop</a></b><br>
+<sub>🆕 · <a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 154 · <a href="https://x.com/ItsMeTazzDev/status/2135774947419316557">▶ 视频</a></sub><br>
+<sub>按住加速，松开减速，赶在油耗尽前翻过山坡。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://memetuga.com"><img src="../assets/gifs/167.gif" width="100%" alt="Sai da frente, Guedes!"></a><br>
@@ -310,18 +364,18 @@
 <sub>🆕 · <a href="https://x.com/microchipgnu">@microchipgnu</a> · ♥ 150 · <a href="https://x.com/microchipgnu/status/2135462484123255100">▶ 视频</a></sub><br>
 <sub>用方向键改变自行车的路线，试着改写葡萄牙经典搞笑视频的结局。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/apex-aeterna/play"><img src="../assets/gifs/228.gif" width="100%" alt="Apex Aeterna"></a><br>
 <b><a href="https://tesana.com/game/apex-aeterna/play">Apex Aeterna</a></b><br>
 <sub>🆕 · <a href="https://x.com/xlfalcone">@xlfalcone</a> · ♥ 144 · <a href="https://x.com/xlfalcone/status/2135756702255608227">▶ 视频</a></sub><br>
 <sub>驾驶赛车穿过外星峡谷和冰封山脊，收集武器、改装座驾。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bluevelocity.vercel.app/"><img src="../assets/gifs/132.gif" width="100%" alt="Blue Velocity"></a><br>
 <b><a href="https://bluevelocity.vercel.app/">Blue Velocity</a></b><br>
-<sub><a href="https://x.com/ajay_2512x">@ajay_2512x</a> · ♥ 141 · <a href="https://x.com/ajay_2512x/status/2135283456213131576">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ajay_2512x">@ajay_2512x</a> · ♥ 142 · <a href="https://x.com/ajay_2512x/status/2135283456213131576">▶ 视频</a></sub><br>
 <sub>驾驶水上摩托穿过海湾，借浪起跳或加速冲刺。</sub>
 </td>
 <td width="33%" valign="top">
@@ -330,14 +384,14 @@
 <sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · ♥ 127 · <a href="https://x.com/0xRhinoX/status/2135371338156057003">▶ 视频</a></sub><br>
 <sub>乘雪橇滑下珠峰，穿过冰洞，甩开身后的雪崩。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wakefire.vercel.app/?c=fumetto"><img src="../assets/gifs/236.gif" width="100%" alt="Wakefire"></a><br>
 <b><a href="https://wakefire.vercel.app/?c=fumetto">Wakefire</a></b><br>
-<sub>🆕 · <a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 126 · <a href="https://x.com/Alexxcastlee/status/2135519285606859014">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 127 · <a href="https://x.com/Alexxcastlee/status/2135519285606859014">▶ 视频</a></sub><br>
 <sub>在水面上竞速，边开火边超越对手，支持多人第一人称模式。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bike-lisbon.vercel.app/"><img src="../assets/gifs/154.gif" width="100%" alt="Bike Lisbon"></a><br>
 <b><a href="https://bike-lisbon.vercel.app/">Bike Lisbon</a></b><br>
@@ -351,15 +405,15 @@
 <sub>🆕 · <a href="https://x.com/argofowl">@argofowl</a> · ♥ 111 · <a href="https://x.com/argofowl/status/2135783406533525662">▶ 视频</a></sub><br>
 <sub>操控土豆拳手，在线挑战朋友。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flxrnc.github.io/black-ice/"><img src="../assets/gifs/057.gif" width="100%" alt="Black Ice"></a><br>
 <b><a href="https://flxrnc.github.io/black-ice/">Black Ice</a></b><br>
-<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 110 · <a href="https://x.com/flxrnc/status/2135162447145169323">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 109 · <a href="https://x.com/flxrnc/status/2135162447145169323">▶ 视频</a></sub><br>
 <sub>跟着极光狐狸穿过雪村，堆雪人、清扫冰面，让太阳回来。</sub><br>
 <sub><a href="https://github.com/flxrnc/black-ice">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/instar/"><img src="../assets/gifs/050.gif" width="100%" alt="INSTAR"></a><br>
 <b><a href="https://samg-coder.github.io/instar/">INSTAR</a></b><br>
@@ -373,6 +427,12 @@
 <sub>🆕 · <a href="https://x.com/PSDWizzard">@PSDWizzard</a> · ♥ 105 · <a href="https://x.com/PSDWizzard/status/2136185626345312571">▶ 视频</a></sub><br>
 <sub>在八条赛道上展开四人单板滑雪竞速，可以独自挑战，也能和朋友一起滑。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://thinair.hridya.tech"><img src="../assets/gifs/370.gif" width="100%" alt="Thin Air"></a><br>
+<b><a href="https://thinair.hridya.tech">Thin Air</a></b><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 99 · <a href="https://x.com/hridyaagrawal/status/2136201081353121887">▶ 视频</a></sub><br>
+<sub>脚踩滑雪板，借助小型滑翔伞从山顶小屋一路飞滑到冰湖。</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -384,7 +444,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/aod-warlord/play"><img src="../assets/gifs/300.gif" width="100%" alt="AOD: Warlord"></a><br>
 <b><a href="https://tesana.com/game/aod-warlord/play">AOD: Warlord</a></b><br>
-<sub>🆕 · <a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 93 · <a href="https://x.com/M__Houser/status/2136239174030446727">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 94 · <a href="https://x.com/M__Houser/status/2136239174030446727">▶ 视频</a></sub><br>
 <sub>画出骑兵的冲锋路线，吹响号角，看上万名士兵在战场上交锋。</sub>
 </td>
 <td width="33%" valign="top">
@@ -396,6 +456,33 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://flxrnc.github.io/the-floor-is-lava/"><img src="../assets/gifs/374.gif" width="100%" alt="The Floor Is Lava"></a><br>
+<b><a href="https://flxrnc.github.io/the-floor-is-lava/">The Floor Is Lava</a></b><br>
+<sub>🆕 · <a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 92 · <a href="https://x.com/flxrnc/status/2136537555688464584">▶ 视频</a></sub><br>
+<sub>把客厅地板当成熔岩，跳上家具，在空中滑翔、荡绳，设法不落地。</sub><br>
+<sub><a href="https://github.com/flxrnc/the-floor-is-lava">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ride-manchester.vercel.app"><img src="../assets/gifs/316.gif" width="100%" alt="Ride Manchester"></a><br>
+<b><a href="https://ride-manchester.vercel.app">Ride Manchester</a></b><br>
+<sub>🆕 · <a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 91 · <a href="https://x.com/defisensei7/status/2136533892211294650">▶ 视频</a></sub><br>
+<sub>骑共享单车穿过雨中的曼彻斯特，自选路线探访八个地点，或随意兜风。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nightpines0.vercel.app/"><img src="../assets/gifs/372.gif" width="100%" alt="Night Pines"></a><br>
+<b><a href="https://nightpines0.vercel.app/">Night Pines</a></b><br>
+<sub>🆕 · <a href="https://x.com/thenuridev">@thenuridev</a> · ♥ 88 · <a href="https://x.com/thenuridev/status/2136198503231607135">▶ 视频</a></sub><br>
+<sub>从驾驶座出发，靠车灯照亮前方，沿没有尽头的林间公路夜行。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rally.ui8.dev"><img src="../assets/gifs/294.gif" width="100%" alt="Rally"></a><br>
+<b><a href="https://rally.ui8.dev">Rally</a></b><br>
+<sub>🆕 · <a href="https://x.com/creativedash">@creativedash</a> · ♥ 87 · <a href="https://x.com/creativedash/status/2136375486217650188">▶ 视频</a></sub><br>
+<sub>从驾驶座看着林间弯道迎面而来，也能切换视角，拉手刹过弯。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://genkifine.com/play/amekiri/"><img src="../assets/gifs/034.gif" width="100%" alt="AMEKIRI — 雨斩"></a><br>
 <b><a href="https://genkifine.com/play/amekiri/">AMEKIRI — 雨斩</a></b><br>
 <sub><a href="https://x.com/genkifine_hero">@genkifine_hero</a> · ♥ 86 · <a href="https://x.com/genkifine_hero/status/2126499640648568961">▶ 视频</a></sub><br>
@@ -404,8 +491,16 @@
 <td width="33%" valign="top">
 <a href="https://mumbai-auto.vercel.app"><img src="../assets/gifs/288.gif" width="100%" alt="Mumbai Auto"></a><br>
 <b><a href="https://mumbai-auto.vercel.app">Mumbai Auto</a></b><br>
-<sub>🆕 · <a href="https://x.com/nirmalp07">@nirmalp07</a> · ♥ 83 · <a href="https://x.com/nirmalp07/status/2136190854264205633">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nirmalp07">@nirmalp07</a> · ♥ 84 · <a href="https://x.com/nirmalp07/status/2136190854264205633">▶ 视频</a></sub><br>
 <sub>开着三轮出租车在孟买接送乘客，过跨海大桥还要付 50 卢比。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mud-wheels.mindblown.ai"><img src="../assets/gifs/350.gif" width="100%" alt="Mud Wheels"></a><br>
+<b><a href="https://mud-wheels.mindblown.ai">Mud Wheels</a></b><br>
+<sub>🆕 · <a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 82 · <a href="https://x.com/mindblown_ai/status/2136566013315747911">▶ 视频</a></sub><br>
+<sub>开着四驱车穿过雨后的森林，用绞盘脱离泥潭，涉水过河。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://blood.mormon.garden"><img src="../assets/gifs/254.gif" width="100%" alt="Blood"></a><br>
@@ -414,13 +509,19 @@
 <sub>在随机生成的 3D 地图上求生，派无人机探路，随时切换俯视和第一人称视角。</sub><br>
 <sub><a href="https://github.com/mormonnegro/blood-world">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://derekmeegan.com/fledge"><img src="../assets/gifs/090.gif" width="100%" alt="Fledge"></a><br>
 <b><a href="https://derekmeegan.com/fledge">Fledge</a></b><br>
 <sub><a href="https://x.com/derekmeegan">@derekmeegan</a> · ♥ 78 · <a href="https://x.com/derekmeegan/status/2135173248115773480">▶ 视频</a></sub><br>
 <sub>按空格让简历上的涂鸦小鸟起飞，飞得越远，画面越逼真。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://lch-games.itch.io/treeline-downhill"><img src="../assets/gifs/216.gif" width="100%" alt="Treeline Downhill"></a><br>
+<b><a href="https://lch-games.itch.io/treeline-downhill">Treeline Downhill</a></b><br>
+<sub>🆕 · <a href="https://x.com/rcrdrr">@rcrdrr</a> · ♥ 78 · <a href="https://x.com/rcrdrr/status/2135912622595719384">▶ 视频</a></sub><br>
+<sub>以第一人称骑山地车，沿法国比利牛斯山的真实林道速降。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://flow-pk.pages.dev/"><img src="../assets/gifs/171.gif" width="100%" alt="FlowPK"></a><br>
@@ -430,10 +531,10 @@
 <sub><a href="https://github.com/TKY-27/flow-pk">源码</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://lch-games.itch.io/treeline-downhill"><img src="../assets/gifs/216.gif" width="100%" alt="Treeline Downhill"></a><br>
-<b><a href="https://lch-games.itch.io/treeline-downhill">Treeline Downhill</a></b><br>
-<sub>🆕 · <a href="https://x.com/rcrdrr">@rcrdrr</a> · ♥ 77 · <a href="https://x.com/rcrdrr/status/2135912622595719384">▶ 视频</a></sub><br>
-<sub>以第一人称骑山地车，沿法国比利牛斯山的真实林道速降。</sub>
+<a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/"><img src="../assets/gifs/309.gif" width="100%" alt="Hard Shoulder"></a><br>
+<b><a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/">Hard Shoulder</a></b><br>
+<sub>🆕 · <a href="https://x.com/argofowl">@argofowl</a> · ♥ 70 · <a href="https://x.com/argofowl/status/2136441045751857510">▶ 视频</a></sub><br>
+<sub>最多八人在线竞速，在悬崖边挤开对手，争抢赛道。</sub>
 </td>
 </tr>
 <tr>
@@ -444,25 +545,11 @@
 <sub>骑摩托穿过雪山，在计时赛中依次通过 11 个检查点。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/"><img src="../assets/gifs/309.gif" width="100%" alt="Hard Shoulder"></a><br>
-<b><a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/">Hard Shoulder</a></b><br>
-<sub>🆕 · <a href="https://x.com/argofowl">@argofowl</a> · ♥ 66 · <a href="https://x.com/argofowl/status/2136441045751857510">▶ 视频</a></sub><br>
-<sub>最多八人在线竞速，在悬崖边挤开对手，争抢赛道。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://mauricioaugustobr.github.io/vento-sul/"><img src="../assets/gifs/267.gif" width="100%" alt="Vento Sul"></a><br>
 <b><a href="https://mauricioaugustobr.github.io/vento-sul/">Vento Sul</a></b><br>
-<sub>🆕 · <a href="https://x.com/mauriciouser">@mauriciouser</a> · ♥ 63 · <a href="https://x.com/mauriciouser/status/2136224892521513174">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mauriciouser">@mauriciouser</a> · ♥ 64 · <a href="https://x.com/mauriciouser/status/2136224892521513174">原帖</a></sub><br>
 <sub>在虚构的巴西城市里自由探索，留意突然停电的街区和骑自行车的马。</sub><br>
 <sub><a href="https://github.com/mauricioaugustobr/vento-sul">源码</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://ride-manchester.vercel.app"><img src="../assets/gifs/316.gif" width="100%" alt="Ride Manchester"></a><br>
-<b><a href="https://ride-manchester.vercel.app">Ride Manchester</a></b><br>
-<sub>🆕 · <a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 61 · <a href="https://x.com/defisensei7/status/2136533892211294650">▶ 视频</a></sub><br>
-<sub>骑共享单车穿过雨中的曼彻斯特，自选路线探访八个地点，或随意兜风。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aeroplaneta.ferminrp.workers.dev/"><img src="../assets/gifs/139.gif" width="100%" alt="Aeroplaneta"></a><br>
@@ -470,14 +557,14 @@
 <sub><a href="https://x.com/ferminrp">@ferminrp</a> · ♥ 59 · <a href="https://x.com/ferminrp/status/2135542421085712818">▶ 视频</a></sub><br>
 <sub>挑选枢纽机场，开辟航线，经营自己的航空公司。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="浮世绘赛车"></a><br>
 <b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">浮世绘赛车</a></b><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 53 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ 视频</a></sub><br>
 <sub>这款 700 KB 的 3D 赛车游戏用代码生成画面、动画和音乐。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://20000leagues.rionwu.com"><img src="../assets/gifs/137.gif" width="100%" alt="Twenty Thousand Leagues Under the Seas"></a><br>
 <b><a href="https://20000leagues.rionwu.com">Twenty Thousand Leagues Under the Seas</a></b><br>
@@ -490,32 +577,26 @@
 <sub>🆕 · <a href="https://x.com/oguzhankocakli">@oguzhankocakli</a> · ♥ 53 · <a href="https://x.com/oguzhankocakli/status/2135735543317381296">原帖</a></sub><br>
 <sub>当一回伊斯坦布尔的渡轮船长，驾驶客轮穿行博斯普鲁斯海峡。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://rally.ui8.dev"><img src="../assets/gifs/294.gif" width="100%" alt="Rally"></a><br>
-<b><a href="https://rally.ui8.dev">Rally</a></b><br>
-<sub>🆕 · <a href="https://x.com/creativedash">@creativedash</a> · ♥ 52 · <a href="https://x.com/creativedash/status/2136375486217650188">▶ 视频</a></sub><br>
-<sub>从驾驶座看着林间弯道迎面而来，也能切换视角，拉手刹过弯。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://room-307-6fz.pages.dev"><img src="../assets/gifs/351.gif" width="100%" alt="Room 307"></a><br>
+<b><a href="https://room-307-6fz.pages.dev">Room 307</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xKense1">@0xKense1</a> · ♥ 50 · <a href="https://x.com/0xKense1/status/2136196504914157792">▶ 视频</a></sub><br>
+<sub>夏末的海边旅馆里，307 号房的钥匙不见了。穿过积水和碎石寻找线索。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rising-tide-kestrel.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Rising Tide"></a><br>
 <b><a href="https://rising-tide-kestrel.vercel.app/">Rising Tide</a></b><br>
-<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 45 · <a href="https://x.com/N1njaCodex/status/2136043066116935906">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 47 · <a href="https://x.com/N1njaCodex/status/2136043066116935906">▶ 视频</a></sub><br>
 <sub>在海啸追上来之前驾车穿过城市，还能通过无线电和 AI 队友通话。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://drone-lisbon.vercel.app/?christmas"><img src="../assets/gifs/247.gif" width="100%" alt="Drone Lisbon"></a><br>
 <b><a href="https://drone-lisbon.vercel.app/?christmas">Drone Lisbon</a></b><br>
-<sub>🆕 · <a href="https://x.com/drcollect">@drcollect</a> · ♥ 45 · <a href="https://x.com/drcollect/status/2136120322961056133">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/drcollect">@drcollect</a> · ♥ 46 · <a href="https://x.com/drcollect/status/2136120322961056133">▶ 视频</a></sub><br>
 <sub>操控无人机飞过雪中的里斯本，寻找圣诞老人遗落的七件礼物，躲开屋顶上的巨魔。</sub><br>
 <sub><a href="https://github.com/drcollect/drone-lisbon">源码</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://dragonballtft.online/"><img src="../assets/gifs/331.gif" width="100%" alt="FighterZ Tactics"></a><br>
-<b><a href="https://dragonballtft.online/">FighterZ Tactics</a></b><br>
-<sub>🆕 · <a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 44 · <a href="https://x.com/GamefxAI/status/2136586503178592306">▶ 视频</a></sub><br>
-<sub>在龙珠主题的自走棋里挑选战士、排兵布阵，观看双方自动交战。</sub>
 </td>
 </tr>
 <tr>
@@ -526,16 +607,36 @@
 <sub>镜头从阳台俯冲进赛车座舱。你排在第四，剩两圈冲击领奖台。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tashkentdrive.com/en"><img src="../assets/gifs/360.gif" width="100%" alt="Tashkent Drive"></a><br>
+<b><a href="https://tashkentdrive.com/en">Tashkent Drive</a></b><br>
+<sub>🆕 · <a href="https://x.com/KhikmatPulatov">@KhikmatPulatov</a> · ♥ 43 · <a href="https://x.com/KhikmatPulatov/status/2136485560525127894">▶ 视频</a></sub><br>
+<sub>开车穿行塔什干街头，接载乘客、参加驾照考试，或和朋友比赛。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://chrisbmma.com/games/tidebreak-2040"><img src="../assets/gifs/036.gif" width="100%" alt="Tidebreak 2040"></a><br>
 <b><a href="https://chrisbmma.com/games/tidebreak-2040">Tidebreak 2040</a></b><br>
 <sub><a href="https://x.com/SPAC89">@SPAC89</a> · ♥ 39 · <a href="https://x.com/SPAC89/status/2135079545456017602">▶ 视频</a></sub><br>
 <sub>作者用 Opus 5.6 和 Sonnet 5.6 做的第一款游戏，先做了 Windows 版，再移植到浏览器。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://find-them-in-time.pages.dev/"><img src="../assets/gifs/218.gif" width="100%" alt="Find Them in Time"></a><br>
 <b><a href="https://find-them-in-time.pages.dev/">Find Them in Time</a></b><br>
 <sub>🆕 · <a href="https://x.com/sankitdev">@sankitdev</a> · ♥ 39 · <a href="https://x.com/sankitdev/status/2135746926553514217">▶ 视频</a></sub><br>
 <sub>穿越到过去，寻找历史上的知名人物。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://moongoons.app"><img src="../assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
+<b><a href="https://moongoons.app">Moongoons</a></b><br>
+<sub>🆕 · <a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 38 · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 视频</a></sub><br>
+<sub>从六艘飞船中挑选座驾，在地球上空与其他玩家展开轨道空战。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/pgd8kjhp7i?c=021268"><img src="../assets/gifs/375.gif" width="100%" alt="Cold Deck"></a><br>
+<b><a href="https://opengame.io/g/pgd8kjhp7i?c=021268">Cold Deck</a></b><br>
+<sub>🆕 · <a href="https://x.com/MeticulAi">@MeticulAi</a> · ♥ 38 · <a href="https://x.com/MeticulAi/status/2136288667127742677">▶ 视频</a></sub><br>
+<sub>在俯瞰地中海的泳池边，迎着暮色和三个机器人打扑克。</sub>
 </td>
 </tr>
 <tr>
@@ -566,10 +667,30 @@
 <sub>组建自己的板球队，在街巷里打比赛。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://game.nishiibe.com/ochibo2/"><img src="../assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
+<b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
+<sub>🆕 · <a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 30 · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ 视频</a></sub><br>
+<sub>带着米勒《拾穗者》里的农妇走出画框，到麦田、海面、水下和夜空中拾穗。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sparrowpalace.tazz.games/"><img src="../assets/gifs/353.gif" width="100%" alt="Sparrow Palace"></a><br>
+<b><a href="https://sparrowpalace.tazz.games/">Sparrow Palace</a></b><br>
+<sub>🆕 · <a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 29 · <a href="https://x.com/ItsMeTazzDev/status/2136585414735720841">▶ 视频</a></sub><br>
+<sub>带小麻雀穿过被水淹没的浴场，钻过管道间的空隙，回到五只雏鸟身边。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://engine-9wblxganu-playcanvas.vercel.app/#/demos/splash-one"><img src="../assets/gifs/251.gif" width="100%" alt="Splash One"></a><br>
 <b><a href="https://engine-9wblxganu-playcanvas.vercel.app/#/demos/splash-one">Splash One</a></b><br>
 <sub>🆕 · <a href="https://x.com/ValigurskyM">@ValigurskyM</a> · ♥ 27 · <a href="https://x.com/ValigurskyM/status/2136108185194746119">▶ 视频</a></sub><br>
 <sub>驾驶战机穿过体积云，在三个季节里飞越山地和海面。需要桌面端 WebGPU。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://skate.kumarpranav.com"><img src="../assets/gifs/312.gif" width="100%" alt="Skate in UCI"></a><br>
+<b><a href="https://skate.kumarpranav.com">Skate in UCI</a></b><br>
+<sub>🆕 · <a href="https://x.com/kumarpranav">@kumarpranav</a> · ♥ 27 · <a href="https://x.com/kumarpranav/status/2136269952156123515">▶ 视频</a></sub><br>
+<sub>在加州大学欧文分校的奥尔德里奇公园与三名滑手竞速，甩开追来的校警。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://archery.mindblown.ai"><img src="../assets/gifs/175.gif" width="100%" alt="Archery"></a><br>
@@ -586,6 +707,20 @@
 <sub>和好友在机房里对抗僵尸进程。作者用 Opus 5.5 和 5.6 扩建了这个街机游戏站。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://lull-xi.vercel.app/"><img src="../assets/gifs/184.gif" width="100%" alt="LULL"></a><br>
+<b><a href="https://lull-xi.vercel.app/">LULL</a></b><br>
+<sub>🆕 · <a href="https://x.com/insidethekumo">@insidethekumo</a> · ♥ 25 · <a href="https://x.com/insidethekumo/status/2135511156143816985">▶ 视频</a></sub><br>
+<sub>在阴暗的走廊里解谜，小心别掉进水里。支持手机和电脑。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lantern-goat.vercel.app"><img src="../assets/gifs/295.gif" width="100%" alt="小羊踩灯笼"></a><br>
+<b><a href="https://lantern-goat.vercel.app">小羊踩灯笼</a></b><br>
+<sub>🆕 · <a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 25 · <a href="https://x.com/KinGao476942/status/2136291575466709208">▶ 视频</a></sub><br>
+<sub>带着小羊在一排排红灯笼上跳跃，闯过五关，解锁新年祝福。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/red-light"><img src="../assets/gifs/299.gif" width="100%" alt="Red Light"></a><br>
 <b><a href="https://opengame.io/@ball-zee/red-light">Red Light</a></b><br>
 <sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 25 · <a href="https://x.com/KaladinOG/status/2135876735166247160">▶ 视频</a></sub><br>
@@ -597,28 +732,20 @@
 <sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · ♥ 24 · <a href="https://x.com/qingzhoucloud/status/2135370410460066010">▶ 视频</a></sub><br>
 <sub>在四种海浪之间切换，接管冲浪者的动作或换个镜头看他穿过管浪。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://lull-xi.vercel.app/"><img src="../assets/gifs/184.gif" width="100%" alt="LULL"></a><br>
-<b><a href="https://lull-xi.vercel.app/">LULL</a></b><br>
-<sub>🆕 · <a href="https://x.com/insidethekumo">@insidethekumo</a> · ♥ 24 · <a href="https://x.com/insidethekumo/status/2135511156143816985">▶ 视频</a></sub><br>
-<sub>在阴暗的走廊里解谜，小心别掉进水里。支持手机和电脑。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://sorakasumi.sitocha.cc/"><img src="../assets/gifs/250.gif" width="100%" alt="ソラカスミ · Sky Graze"></a><br>
 <b><a href="https://sorakasumi.sitocha.cc/">ソラカスミ · Sky Graze</a></b><br>
 <sub>🆕 · <a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 24 · <a href="https://x.com/nemumusitocha/status/2136080312606351380">▶ 视频</a></sub><br>
 <sub>在云海中的天文台群岛穿梭，越贴近障碍物飞，速度越快。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://megako.online"><img src="../assets/gifs/220.gif" width="100%" alt="MEGA K.O."></a><br>
 <b><a href="https://megako.online">MEGA K.O.</a></b><br>
 <sub>🆕 · <a href="https://x.com/madeitallback">@madeitallback</a> · ♥ 23 · <a href="https://x.com/madeitallback/status/2135760170143698965">▶ 视频</a></sub><br>
 <sub>戴上拳套，以第一人称在 3D 拳台上迎战对手。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1"><img src="../assets/gifs/024.gif" width="100%" alt="战术射击游戏"></a><br>
 <b><a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1">战术射击游戏</a></b><br>
@@ -630,12 +757,6 @@
 <b><a href="https://agentbattle.dev/match/37-pinball">Vesperwing</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 22 · <a href="https://x.com/ZazaGDev/status/2135526745977627020">▶ 视频</a></sub><br>
 <sub>在霓虹蝴蝶主题的 3D 弹球台上挑战高分，页面也可试玩同一提示词生成的另一张球台。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://lantern-goat.vercel.app"><img src="../assets/gifs/295.gif" width="100%" alt="小羊踩灯笼"></a><br>
-<b><a href="https://lantern-goat.vercel.app">小羊踩灯笼</a></b><br>
-<sub>🆕 · <a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 22 · <a href="https://x.com/KinGao476942/status/2136291575466709208">▶ 视频</a></sub><br>
-<sub>带着小羊在一排排红灯笼上跳跃，闯过五关，解锁新年祝福。</sub>
 </td>
 </tr>
 <tr>
@@ -652,24 +773,24 @@
 <sub>进货、补货、打包订单，再雇人接手仓库里的日常工作。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://microtools.online/minigames/drey/"><img src="../assets/gifs/313.gif" width="100%" alt="Drey"></a><br>
+<b><a href="https://microtools.online/minigames/drey/">Drey</a></b><br>
+<sub>🆕 · <a href="https://x.com/kasikp">@kasikp</a> · ♥ 21 · <a href="https://x.com/kasikp/status/2136426732508925957">原帖</a></sub><br>
+<sub>扮演一只松鼠，在树间跳跃滑翔，把坚果运回老红橡树上的窝。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://tramontane.freudix.studio"><img src="../assets/gifs/176.gif" width="100%" alt="Tramontane"></a><br>
 <b><a href="https://tramontane.freudix.studio">Tramontane</a></b><br>
 <sub>🆕 · <a href="https://x.com/freudix_">@freudix_</a> · ♥ 20 · <a href="https://x.com/freudix_/status/2135679830847099107">▶ 视频</a></sub><br>
 <sub>骑山地车冲下林间赛道，可以单人计时或和朋友联机。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://splash-gp.netlify.app/christmas"><img src="../assets/gifs/252.gif" width="100%" alt="Splash GP: The Christmas Race"></a><br>
 <b><a href="https://splash-gp.netlify.app/christmas">Splash GP: The Christmas Race</a></b><br>
 <sub>🆕 · <a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 20 · <a href="https://x.com/defisensei7/status/2136155500425465961">▶ 视频</a></sub><br>
 <sub>在圣诞水上赛道使用涡轮加速，腾空后做后空翻。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://skate.kumarpranav.com"><img src="../assets/gifs/312.gif" width="100%" alt="Skate in UCI"></a><br>
-<b><a href="https://skate.kumarpranav.com">Skate in UCI</a></b><br>
-<sub>🆕 · <a href="https://x.com/kumarpranav">@kumarpranav</a> · ♥ 20 · <a href="https://x.com/kumarpranav/status/2136269952156123515">▶ 视频</a></sub><br>
-<sub>在加州大学欧文分校的奥尔德里奇公园与三名滑手竞速，甩开追来的校警。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tire-money.vercel.app/"><img src="../assets/gifs/025.gif" width="100%" alt="TIRE MONEY — 漂移赛车"></a><br>
@@ -700,10 +821,10 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://game.nishiibe.com/ochibo2/"><img src="../assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
-<b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
-<sub>🆕 · <a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 18 · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ 视频</a></sub><br>
-<sub>带着米勒《拾穗者》里的农妇走出画框，到麦田、海面、水下和夜空中拾穗。</sub>
+<a href="https://www.astrocade.com/s/3cyLpWpaDz"><img src="../assets/gifs/298.gif" width="100%" alt="Ragdoll Hero: City Breaker"></a><br>
+<b><a href="https://www.astrocade.com/s/3cyLpWpaDz">Ragdoll Hero: City Breaker</a></b><br>
+<sub>🆕 · <a href="https://x.com/VibeCreAI">@VibeCreAI</a> · ♥ 18 · <a href="https://x.com/VibeCreAI/status/2136179467353722938">▶ 视频</a></sub><br>
+<sub>操控四肢摇摆的英雄，在漫画风城市里打出连击。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://col-des-brumes.freudix.studio"><img src="../assets/gifs/145.gif" width="100%" alt="Col des Brumes"></a><br>
@@ -712,24 +833,18 @@
 <sub>挑选一条山间拉力赛道，独自挑战计时或与朋友联机。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.astrocade.com/s/3cyLpWpaDz"><img src="../assets/gifs/298.gif" width="100%" alt="Ragdoll Hero: City Breaker"></a><br>
-<b><a href="https://www.astrocade.com/s/3cyLpWpaDz">Ragdoll Hero: City Breaker</a></b><br>
-<sub>🆕 · <a href="https://x.com/VibeCreAI">@VibeCreAI</a> · ♥ 17 · <a href="https://x.com/VibeCreAI/status/2136179467353722938">▶ 视频</a></sub><br>
-<sub>操控四肢摇摆的英雄，在漫画风城市里打出连击。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://microtools.online/minigames/drey/"><img src="../assets/gifs/313.gif" width="100%" alt="Drey"></a><br>
-<b><a href="https://microtools.online/minigames/drey/">Drey</a></b><br>
-<sub>🆕 · <a href="https://x.com/kasikp">@kasikp</a> · ♥ 17 · <a href="https://x.com/kasikp/status/2136426732508925957">原帖</a></sub><br>
-<sub>扮演一只松鼠，在树间跳跃滑翔，把坚果运回老红橡树上的窝。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://engine-k6z5abmlp-playcanvas.vercel.app/#/demos/dune-runner"><img src="../assets/gifs/253.gif" width="100%" alt="Dune Runner"></a><br>
 <b><a href="https://engine-k6z5abmlp-playcanvas.vercel.app/#/demos/dune-runner">Dune Runner</a></b><br>
 <sub>🆕 · <a href="https://x.com/ValigurskyM">@ValigurskyM</a> · ♥ 16 · <a href="https://x.com/ValigurskyM/status/2136062872203501599">▶ 视频</a></sub><br>
 <sub>驾驶喷气越野车穿越撒哈拉沙丘，看车轮卷起沙尘。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://quench-fight.pages.dev"><img src="../assets/gifs/318.gif" width="100%" alt="Quench"></a><br>
+<b><a href="https://quench-fight.pages.dev">Quench</a></b><br>
+<sub>🆕 · <a href="https://x.com/Turner_exe">@Turner_exe</a> · ♥ 16 · <a href="https://x.com/Turner_exe/status/2136519348412166177">▶ 视频</a></sub><br>
+<sub>组队上场，轮换格斗角色，和朋友或随机对手对战。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kuangcao.zan-n3n.chatgpt.site"><img src="../assets/gifs/056.gif" width="100%" alt="狂草"></a><br>
@@ -737,14 +852,14 @@
 <sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · ♥ 15 · <a href="https://x.com/xiaozhang0218/status/2135239517540073578">▶ 视频</a></sub><br>
 <sub>在雪地赛道上驾驶赛车，穿过积雪覆盖的村庄。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ritikramuka/roadrash-bangalore"><img src="../assets/gifs/256.gif" width="100%" alt="Swalpa Adjust"></a><br>
 <b><a href="https://github.com/ritikramuka/roadrash-bangalore">Swalpa Adjust</a></b><br>
 <sub>🆕 · <a href="https://x.com/ritik_ramuka16">@ritik_ramuka16</a> · ♥ 15 · <a href="https://x.com/ritik_ramuka16/status/2136065761630446033">▶ 视频</a></sub><br>
 <sub>驾驶机动三轮车沿班加罗尔的 MG 路竞速，穿梭于地铁桥墩之间。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tiny-wild.mindblown.ai"><img src="../assets/gifs/113.gif" width="100%" alt="Tiny Wild"></a><br>
 <b><a href="https://tiny-wild.mindblown.ai">Tiny Wild</a></b><br>
@@ -758,8 +873,6 @@
 <sub>驾驶黄色潜艇潜入海沟，寻找五个信号的来源。</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/submarine">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lag1r.github.io/verano-bay/"><img src="../assets/gifs/262.gif" width="100%" alt="Verano Bay"></a><br>
 <b><a href="https://lag1r.github.io/verano-bay/">Verano Bay</a></b><br>
@@ -767,11 +880,19 @@
 <sub>驾驶直升机穿过九道空中关卡，飞越车流，降落在任意屋顶。</sub><br>
 <sub><a href="https://github.com/lag1r/verano-bay">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://quench-fight.pages.dev"><img src="../assets/gifs/318.gif" width="100%" alt="Quench"></a><br>
-<b><a href="https://quench-fight.pages.dev">Quench</a></b><br>
-<sub>🆕 · <a href="https://x.com/Turner_exe">@Turner_exe</a> · ♥ 14 · <a href="https://x.com/Turner_exe/status/2136519348412166177">▶ 视频</a></sub><br>
-<sub>组队上场，轮换格斗角色，和朋友或随机对手对战。</sub>
+<a href="https://vendors-weapon-plymouth-born.trycloudflare.com/"><img src="../assets/gifs/273.gif" width="100%" alt="斩龙 · ONE CUT"></a><br>
+<b><a href="https://vendors-weapon-plymouth-born.trycloudflare.com/">斩龙 · ONE CUT</a></b><br>
+<sub>🆕 · <a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 14 · <a href="https://x.com/FuSheng_0306/status/2136097769337278654">▶ 视频</a></sub><br>
+<sub>骑摩托穿过赛博都市的四个街区，拔刀迎战机甲龙。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://marmo-downhill.pages.dev"><img src="../assets/gifs/356.gif" width="100%" alt="Marmo"></a><br>
+<b><a href="https://marmo-downhill.pages.dev">Marmo</a></b><br>
+<sub>🆕 · <a href="https://x.com/premwomp">@premwomp</a> · ♥ 14 · <a href="https://x.com/premwomp/status/2136718112259203401">▶ 视频</a></sub><br>
+<sub>骑山地车沿着 3,450 级古老石阶一路下坡。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tsuyatt.com/games/moji-race/"><img src="../assets/gifs/067.gif" width="100%" alt="ぷるぷる文字レース"></a><br>
@@ -794,13 +915,19 @@
 <sub>在水墨风格的游戏里试用作者用 Opus 5.6 设计的角色皮肤。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vendors-weapon-plymouth-born.trycloudflare.com/"><img src="../assets/gifs/273.gif" width="100%" alt="斩龙 · ONE CUT"></a><br>
-<b><a href="https://vendors-weapon-plymouth-born.trycloudflare.com/">斩龙 · ONE CUT</a></b><br>
-<sub>🆕 · <a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 13 · <a href="https://x.com/FuSheng_0306/status/2136097769337278654">▶ 视频</a></sub><br>
-<sub>骑摩托穿过赛博都市的四个街区，拔刀迎战机甲龙。</sub>
+<a href="https://kerem-turhan.github.io/back-of-the-head/"><img src="../assets/gifs/319.gif" width="100%" alt="Back of the Head"></a><br>
+<b><a href="https://kerem-turhan.github.io/back-of-the-head/">Back of the Head</a></b><br>
+<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 13 · <a href="https://x.com/mkeremturhan/status/2136477603162648771">▶ 视频</a></sub><br>
+<sub>把球扔出手，让它绕地球一圈，正中自己的后脑勺。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://three-cities.vercel.app"><img src="../assets/gifs/354.gif" width="100%" alt="Gangster City"></a><br>
+<b><a href="https://three-cities.vercel.app">Gangster City</a></b><br>
+<sub>🆕 · <a href="https://x.com/daisyblossom575">@daisyblossom575</a> · ♥ 13 · <a href="https://x.com/daisyblossom575/status/2136231988830892369">▶ 视频</a></sub><br>
+<sub>在三座相连的城市间自由穿梭，开跑车、驾驶直升机，或跳上一列疾驰的火车。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://apptor.at/wien"><img src="../assets/gifs/148.gif" width="100%" alt="Wien Freifahrt"></a><br>
 <b><a href="https://apptor.at/wien">Wien Freifahrt</a></b><br>
@@ -813,14 +940,14 @@
 <sub>🆕 · <a href="https://x.com/nicoproducto">@nicoproducto</a> · ♥ 11 · <a href="https://x.com/nicoproducto/status/2135876847728505145">▶ 视频</a></sub><br>
 <sub>在四个房间里守住奖牌，点掉逼近的威胁，还要应付摇晃的游戏板。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.astrocade.com/s/5KnIfPVSb8"><img src="../assets/gifs/227.gif" width="100%" alt="One Blade vs 1000"></a><br>
 <b><a href="https://www.astrocade.com/s/5KnIfPVSb8">One Blade vs 1000</a></b><br>
 <sub>🆕 · <a href="https://x.com/VibeCreAI">@VibeCreAI</a> · ♥ 11 · <a href="https://x.com/VibeCreAI/status/2135950572394053877">▶ 视频</a></sub><br>
 <sub>挥动手中的剑，独自迎战一千名敌人。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/out-on-a-limb/"><img src="../assets/gifs/232.gif" width="100%" alt="Out on a Limb"></a><br>
 <b><a href="https://tomreilly.dev/out-on-a-limb/">Out on a Limb</a></b><br>
@@ -833,12 +960,6 @@
 <b><a href="https://dillionwheels.pages.dev">Dilli on Wheels</a></b><br>
 <sub>🆕 · <a href="https://x.com/magneto__19">@magneto__19</a> · ♥ 11 · <a href="https://x.com/magneto__19/status/2135965359513739484">▶ 视频</a></sub><br>
 <sub>在德里地图上点选起点，骑车逛印度门、红堡和莲花寺。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/back-of-the-head/"><img src="../assets/gifs/319.gif" width="100%" alt="Back of the Head"></a><br>
-<b><a href="https://kerem-turhan.github.io/back-of-the-head/">Back of the Head</a></b><br>
-<sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 11 · <a href="https://x.com/mkeremturhan/status/2136477603162648771">▶ 视频</a></sub><br>
-<sub>把球扔出手，让它绕地球一圈，正中自己的后脑勺。</sub>
 </td>
 </tr>
 <tr>
@@ -890,20 +1011,26 @@
 <sub>在两分钟内完成冲浪花式动作，最后迎接巨浪。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://databallr.com/iso/explore/swish-kringle"><img src="../assets/gifs/326.gif" width="100%" alt="Swish Kringle"></a><br>
+<b><a href="https://databallr.com/iso/explore/swish-kringle">Swish Kringle</a></b><br>
+<sub>🆕 · <a href="https://x.com/databallr">@databallr</a> · ♥ 9 · <a href="https://x.com/databallr/status/2136595520772780383">▶ 视频</a></sub><br>
+<sub>往圣诞树上的篮筐投球，累计 25 次空心命中就能解锁雪球。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://glas.freudix.studio/"><img src="../assets/gifs/194.gif" width="100%" alt="Glas"></a><br>
 <b><a href="https://glas.freudix.studio/">Glas</a></b><br>
 <sub>🆕 · <a href="https://x.com/freudix_">@freudix_</a> · ♥ 8 · <a href="https://x.com/freudix_/status/2135833522497843249">▶ 视频</a></sub><br>
 <sub>独自或与最多三位朋友一起，在医院走廊抵挡僵尸。原帖还展示了 Nacre 和 Roux。</sub><br>
 <sub><a href="https://freudix.games/jouer/nacre">Nacre</a> · <a href="https://freudix.games/jouer/roux">Roux</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lucecita.mauroproto.com"><img src="../assets/gifs/264.gif" width="100%" alt="Little Light"></a><br>
 <b><a href="https://lucecita.mauroproto.com">Little Light</a></b><br>
 <sub>🆕 · <a href="https://x.com/ProtoMauro">@ProtoMauro</a> · ♥ 8 · <a href="https://x.com/ProtoMauro/status/2136215978048716818">▶ 视频</a></sub><br>
 <sub>带着一束微光穿过纸做的森林和村庄，度过圣诞夜。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/dream-city/"><img src="../assets/gifs/327.gif" width="100%" alt="Fall Up: Dream City"></a><br>
 <b><a href="https://kerem-turhan.github.io/dream-city/">Fall Up: Dream City</a></b><br>
@@ -916,14 +1043,14 @@
 <sub><a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 7 · <a href="https://x.com/quimedesu/status/2135185464768504193">▶ 视频</a></sub><br>
 <sub>在太空中求生的恐怖游戏，只用 JavaScript、CSS 和 HTML 编写。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shenxian-dajia.zan-n3n.chatgpt.site"><img src="../assets/gifs/102.gif" width="100%" alt="神仙打架"></a><br>
 <b><a href="https://shenxian-dajia.zan-n3n.chatgpt.site">神仙打架</a></b><br>
 <sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · ♥ 7 · <a href="https://x.com/xiaozhang0218/status/2135369693791916341">▶ 视频</a></sub><br>
 <sub>用 Three.js 制作的神仙格斗游戏。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://game-production-0825b1ed.up.railway.app/"><img src="../assets/gifs/150.gif" width="100%" alt="World of Wrapcraft"></a><br>
 <b><a href="https://game-production-0825b1ed.up.railway.app/">World of Wrapcraft</a></b><br>
@@ -936,14 +1063,14 @@
 <sub>🆕 · <a href="https://x.com/BrunoF566">@BrunoF566</a> · ♥ 7 · <a href="https://x.com/BrunoF566/status/2135480369663344718">▶ 视频</a></sub><br>
 <sub>踩着单板逃离雪崩，在下坡途中跳跃和翻转。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/9efsn7mtx6?c=a879c7"><img src="../assets/gifs/260.gif" width="100%" alt="Lotus"></a><br>
 <b><a href="https://opengame.io/g/9efsn7mtx6?c=a879c7">Lotus</a></b><br>
 <sub>🆕 · <a href="https://x.com/MeticulAi">@MeticulAi</a> · ♥ 7 · <a href="https://x.com/MeticulAi/status/2135790896620650998">▶ 视频</a></sub><br>
 <sub>从头盔摄像机的视角，绕着空间站进行舱外漫步。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.fluffandtumble.workers.dev"><img src="../assets/gifs/322.gif" width="100%" alt="Fluff & Tumble"></a><br>
 <b><a href="https://play.fluffandtumble.workers.dev">Fluff & Tumble</a></b><br>
@@ -957,20 +1084,29 @@
 <sub>一只猫在纸箱里睡着，连箱子一起掉下搬家车。带它穿过像素城市回家。</sub><br>
 <sub><a href="https://github.com/StarKnightt/nine-lives-home">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dimension11.pages.dev"><img src="../assets/gifs/324.gif" width="100%" alt="ONZE"></a><br>
 <b><a href="https://dimension11.pages.dev">ONZE</a></b><br>
 <sub>🆕 · <a href="https://x.com/Csium7">@Csium7</a> · ♥ 7 · <a href="https://x.com/Csium7/status/2136466552924840130">▶ 视频</a></sub><br>
 <sub>从一条线出发，闯过 26 关，逐步进入十一维空间。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://samdunn.org/santa"><img src="../assets/gifs/357.gif" width="100%" alt="Christmas Abundance"></a><br>
+<b><a href="https://samdunn.org/santa">Christmas Abundance</a></b><br>
+<sub>🆕 · <a href="https://x.com/sdunn">@sdunn</a> · ♥ 7 · <a href="https://x.com/sdunn/status/2136234399955829173">▶ 视频</a></sub><br>
+<sub>挑选圣诞老人，驾着雪橇掠过街区，瞄准每一户人家投送礼物。</sub><br>
+<sub><a href="https://github.com/samdunn/christmas-abundance-game">源码</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://quimmedes.github.io/tidebloom/"><img src="../assets/gifs/062.gif" width="100%" alt="Cookie Hunter"></a><br>
 <b><a href="https://quimmedes.github.io/tidebloom/">Cookie Hunter</a></b><br>
 <sub><a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 6 · <a href="https://x.com/quimedesu/status/2135150686715465897">▶ 视频</a></sub><br>
 <sub>在海岛上探索和跳跃，奔跑时蹲下再起跳就能跳得更远。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://drakesmoor.vercel.app"><img src="../assets/gifs/238.gif" width="100%" alt="Drakesmoor"></a><br>
 <b><a href="https://drakesmoor.vercel.app">Drakesmoor</a></b><br>
@@ -983,25 +1119,19 @@
 <sub>🆕 · <a href="https://x.com/fuckscales">@fuckscales</a> · ♥ 6 · <a href="https://x.com/fuckscales/status/2136464852692402678">▶ 视频</a></sub><br>
 <sub>在湿滑的山路上甩开警车，贴着其他车辆擦身而过来积攒加速能量。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://popup-war.wespeaky.workers.dev"><img src="../assets/gifs/122.gif" width="100%" alt="Popup War"></a><br>
 <b><a href="https://popup-war.wespeaky.workers.dev">Popup War</a></b><br>
 <sub><a href="https://x.com/thegenioo">@thegenioo</a> · ♥ 5 · <a href="https://x.com/thegenioo/status/2135409953326457166">▶ 视频</a></sub><br>
 <sub>关掉桌面上的弹窗，把它们丢给对手。谁的电脑先撑不住谁就输。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://uestc-nad.github.io/last-light/"><img src="../assets/gifs/229.gif" width="100%" alt="Last Light"></a><br>
 <b><a href="https://uestc-nad.github.io/last-light/">Last Light</a></b><br>
 <sub>🆕 · <a href="https://x.com/AiHubMix">@AiHubMix</a> · ♥ 5 · <a href="https://x.com/AiHubMix/status/2135689312587169913">▶ 视频</a></sub><br>
 <sub>从雪山之巅滑向山村，飞跃悬崖，躲过雪崩。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://databallr.com/iso/explore/swish-kringle"><img src="../assets/gifs/326.gif" width="100%" alt="Swish Kringle"></a><br>
-<b><a href="https://databallr.com/iso/explore/swish-kringle">Swish Kringle</a></b><br>
-<sub>🆕 · <a href="https://x.com/databallr">@databallr</a> · ♥ 5 · <a href="https://x.com/databallr/status/2136595520772780383">▶ 视频</a></sub><br>
-<sub>往圣诞树上的篮筐投球，累计 25 次空心命中就能解锁雪球。</sub>
 </td>
 </tr>
 </table>

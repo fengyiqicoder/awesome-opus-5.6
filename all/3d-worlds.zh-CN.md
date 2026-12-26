@@ -1,4 +1,4 @@
-# 🌍 3D 世界与场景 · 全部 73 个
+# 🌍 3D 世界与场景 · 全部 81 个
 
 [← 回到首页](../README.zh-CN.md) · [English](3d-worlds.md) · **简体中文** · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="骑车逛曼哈顿"></a><br>
 <b><a href="https://bikearoundnyc.com">骑车逛曼哈顿</a></b><br>
-<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.3k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.4k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ 视频</a></sub><br>
 <sub>骑上自行车，探索 100 多个 Opus 5.6 Agent 用代码重建的曼哈顿。建议用电脑体验。</sub>
 </td>
 <td width="33%" valign="top">
@@ -27,17 +27,25 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://rifle.allyoutpost.com/"><img src="../assets/gifs/272.gif" width="100%" alt="Noveske / F556 QD"></a><br>
+<b><a href="https://rifle.allyoutpost.com/">Noveske / F556 QD</a></b><br>
+<sub>🆕 · <a href="https://x.com/allyoutpost">@allyoutpost</a> · ♥ 2.0k · <a href="https://x.com/allyoutpost/status/2135987654676365455">▶ 视频</a></sub><br>
+<sub>在手机上切换视角，观看步枪模型的射击动画。使用 Opus 5.6 和 Astra 6.3 制作。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://manxlab.com/excelsior"><img src="../assets/gifs/315.gif" width="100%" alt="Excelsior"></a><br>
+<b><a href="https://manxlab.com/excelsior">Excelsior</a></b><br>
+<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 1.9k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ 视频</a></sub><br>
+<sub>沿着 94 扇彩窗走过九千年发明史，在尽头点亮自己的窗。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/hugosantanna/constantinople"><img src="../assets/gifs/198.gif" width="100%" alt="Constantinople · 1150"></a><br>
 <b><a href="https://github.com/hugosantanna/constantinople">Constantinople · 1150</a></b><br>
 <sub>🆕 · <a href="https://x.com/hsantanna">@hsantanna</a> · ♥ 1.9k · <a href="https://x.com/hsantanna/status/2135470192905920652">▶ 视频</a></sub><br>
 <sub>在 Unreal Engine 中重建约 1150 年的君士坦丁堡，Astra 6.3 负责统筹，Opus 5.6 制作 3D 场景。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://rifle.allyoutpost.com/"><img src="../assets/gifs/272.gif" width="100%" alt="Noveske / F556 QD"></a><br>
-<b><a href="https://rifle.allyoutpost.com/">Noveske / F556 QD</a></b><br>
-<sub>🆕 · <a href="https://x.com/allyoutpost">@allyoutpost</a> · ♥ 1.7k · <a href="https://x.com/allyoutpost/status/2135987654676365455">▶ 视频</a></sub><br>
-<sub>在手机上切换视角，观看步枪模型的射击动画。使用 Opus 5.6 和 Astra 6.3 制作。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="海盗船日落航行"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">海盗船日落航行</a></b><br>
@@ -45,8 +53,6 @@
 <sub>可交互的 3D 海盗船日落航行场景，纯代码、无外部素材</sub><br>
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hand.qwinty.my"><img src="../assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
 <b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
@@ -56,8 +62,16 @@
 <td width="33%" valign="top">
 <a href="https://tidetown.chirostudio.xyz"><img src="../assets/gifs/286.gif" width="100%" alt="Tidetown"></a><br>
 <b><a href="https://tidetown.chirostudio.xyz">Tidetown</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 813 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 865 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ 视频</a></sub><br>
 <sub>在地球仪上选一座城市，看它从海面升起，再为屋顶和墙面重新配色。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://piano.colooooors.pages.dev/"><img src="../assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
+<b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
+<sub><a href="https://x.com/colooooors">@colooooors</a> · ♥ 802 · <a href="https://x.com/colooooors/status/2135285539339121084">▶ 视频</a></sub><br>
+<sub>选一首曲子或拖入 MIDI 文件，看虚拟钢琴家演奏。用 Astra 6.3 和 Opus 5.6 制作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="../assets/gifs/010.gif" width="100%" alt="骑自行车的鹈鹕"></a><br>
@@ -66,34 +80,34 @@
 <sub>经典的「鹈鹕骑自行车」测试，做成了 3D 动画场景</sub><br>
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="../assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
 <sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 687 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ 视频</a></sub><br>
 <sub>旋转像素风手枪模型，看它分解成 80 个零件再重新组合。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 684 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 685 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
 <sub>旧金山机场的航站楼合体成巨型机器人，迈步穿过机场。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 655 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 654 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 视频</a></sub><br>
 <sub>跟着白鹭从山寺飞向大海，查看这段飞行的 3D 场景。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude-rome.surge.sh/opus/"><img src="../assets/gifs/284.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://claude-rome.surge.sh/opus/">Rome, AD 320</a></b><br>
-<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 644 · <a href="https://x.com/petergostev/status/2135869246626230732">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 647 · <a href="https://x.com/petergostev/status/2135869246626230732">▶ 视频</a></sub><br>
 <sub>漫游公元 320 年的罗马，从斗兽场走到万神殿，或去大竞技场看战车赛。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="../assets/gifs/011.gif" width="100%" alt="第一人称温馨草地世界"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html">第一人称温馨草地世界</a></b><br>
@@ -102,24 +116,24 @@
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://ovnl.matttimmermans.com"><img src="../assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
-<b><a href="https://ovnl.matttimmermans.com">OVNL</a></b><br>
-<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 488 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 视频</a></sub><br>
+<a href="https://ovnl.app/"><img src="../assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
+<b><a href="https://ovnl.app/">OVNL</a></b><br>
+<sub>🆕 · <a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 491 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 视频</a></sub><br>
 <sub>在荷兰三维地图上追踪实时运行的火车、电车、公交车和渡轮。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://umberto-eco-library-3d.netlify.app/"><img src="../assets/gifs/305.gif" width="100%" alt="Umberto Eco’s Library"></a><br>
+<b><a href="https://umberto-eco-library-3d.netlify.app/">Umberto Eco’s Library</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 427 · <a href="https://x.com/emollick/status/2136522121220120739">▶ 视频</a></sub><br>
+<sub>走进根据影像和档案重建的米兰私人藏书室，按语言或主题给书架上的书着色。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://piano.colooooors.pages.dev/"><img src="../assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
-<b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
-<sub><a href="https://x.com/colooooors">@colooooors</a> · ♥ 469 · <a href="https://x.com/colooooors/status/2135285539339121084">▶ 视频</a></sub><br>
-<sub>选一首曲子或拖入 MIDI 文件，看虚拟钢琴家演奏。用 Astra 6.3 和 Opus 5.6 制作。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://manxlab.com/excelsior"><img src="../assets/gifs/315.gif" width="100%" alt="Excelsior"></a><br>
-<b><a href="https://manxlab.com/excelsior">Excelsior</a></b><br>
-<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 392 · <a href="https://x.com/manxlab/status/2136554321739477293">▶ 视频</a></sub><br>
-<sub>沿着 94 扇彩窗走过九千年发明史，在尽头点亮自己的窗。</sub>
+<a href="https://absheron.pages.dev/"><img src="../assets/gifs/361.gif" width="100%" alt="Absheron 1:1"></a><br>
+<b><a href="https://absheron.pages.dev/">Absheron 1:1</a></b><br>
+<sub>🆕 · <a href="https://x.com/baktiyargasanov">@baktiyargasanov</a> · ♥ 387 · <a href="https://x.com/baktiyargasanov/status/2136441570278920395">▶ 视频</a></sub><br>
+<sub>飞越按真实比例重建的阿布歇隆半岛，降落后开车穿过巴库街头。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://deadweight.arielnathan.com/"><img src="../assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
@@ -127,14 +141,14 @@
 <sub><a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 370 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ 视频</a></sub><br>
 <sub>在浏览器里切换手枪和左轮手枪，观察它们的物理模拟。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bukit-batok.vercel.app/"><img src="../assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
 <b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
 <sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 331 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ 视频</a></sub><br>
 <sub>漫步新加坡武吉巴督，沿途有组屋、地铁和小桂林。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tupras-stadyumu.pages.dev/"><img src="../assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
 <b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
@@ -142,18 +156,30 @@
 <sub>从球场入口走上看台，调节灯光，还可以试着射门。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://umberto-eco-library-3d.netlify.app/"><img src="../assets/gifs/305.gif" width="100%" alt="Umberto Eco’s Library"></a><br>
-<b><a href="https://umberto-eco-library-3d.netlify.app/">Umberto Eco’s Library</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 297 · <a href="https://x.com/emollick/status/2136522121220120739">▶ 视频</a></sub><br>
-<sub>走进根据影像和档案重建的米兰私人藏书室，按语言或主题给书架上的书着色。</sub>
+<a href="https://mac-magic.surge.sh/"><img src="../assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
+<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 298 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ 视频</a></sub><br>
+<sub>从模拟的 Mac 桌面走进默认壁纸背后，探索藏在里面的奇幻世界。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff"><img src="../assets/gifs/347.gif" width="100%" alt="Winter Wood"></a><br>
+<b><a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff">Winter Wood</a></b><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 280 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ 视频</a></sub><br>
+<sub>从一张冬日照片重建的树林出发，沿小径走到河边，涉水游泳。附 Rust 和 Vulkan 引擎源码。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://her.lookmom.art"><img src="../assets/gifs/301.gif" width="100%" alt="Her"></a><br>
 <b><a href="https://her.lookmom.art">Her</a></b><br>
-<sub>🆕 · <a href="https://x.com/LOOKMOM">@LOOKMOM</a> · ♥ 257 · <a href="https://x.com/LOOKMOM/status/2136128120248033323">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LOOKMOM">@LOOKMOM</a> · ♥ 259 · <a href="https://x.com/LOOKMOM/status/2136128120248033323">▶ 视频</a></sub><br>
 <sub>在浏览器里并排查看表演视频和实时驱动的 3D 面孔，观察表情变化。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://zaragoza.arbyswift.com/"><img src="../assets/gifs/358.gif" width="100%" alt="Zaragoza en bici"></a><br>
+<b><a href="https://zaragoza.arbyswift.com/">Zaragoza en bici</a></b><br>
+<sub>🆕 · <a href="https://x.com/arafo93">@arafo93</a> · ♥ 246 · <a href="https://x.com/arafo93/status/2136166117680857137">▶ 视频</a></sub><br>
+<sub>从皮拉尔圣母大教堂出发，骑车穿过萨拉戈萨老城和埃布罗河上的桥梁，切换晴天、黄昏和雨夜。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="3D 挖掘机模拟器"></a><br>
@@ -162,11 +188,25 @@
 <sub>不用外部模型和贴图，一个 HTML 文件一次做出的 three.js 3D 挖掘机模拟器，灯光、阴影、金属质感接近实拍；附同一提示词的 Opus 5.5 版对比</sub><br>
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 版</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://toronto.formandelement.com/"><img src="../assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
 <b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
-<sub>🆕 · <a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 212 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 214 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 视频</a></sub><br>
 <sub>从市政厅或联合车站出发，切换时间和天气，探索多伦多。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/ak47-christmas"><img src="../assets/gifs/373.gif" width="100%" alt="AK-47 Christmas"></a><br>
+<b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/ak47-christmas">AK-47 Christmas</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 183 · <a href="https://x.com/wtfdivyanshh/status/2136477645940437093">▶ 视频</a></sub><br>
+<sub>带圣诞彩灯和拐杖糖弹匣的立体像素模型，发射的是雪球。附源码。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ucsdsimulator.com/"><img src="../assets/gifs/348.gif" width="100%" alt="UC San Diego Campus Simulator"></a><br>
+<b><a href="https://ucsdsimulator.com/">UC San Diego Campus Simulator</a></b><br>
+<sub>🆕 · <a href="https://x.com/brianzliu">@brianzliu</a> · ♥ 161 · <a href="https://x.com/brianzliu/status/2136450559460966770">▶ 视频</a></sub><br>
+<sub>自由漫游加州大学圣迭戈分校，或跟随一盘旧磁带的线索探索校园。</sub>
 </td>
 </tr>
 <tr>
@@ -179,17 +219,23 @@
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35"><img src="../assets/gifs/270.gif" width="100%" alt="F-35"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35">F-35</a></b><br>
-<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 153 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 157 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ 视频</a></sub><br>
 <sub>在像素风夜空中与两架僚机编队飞行，切换机载视角。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noosa.tongesy.com"><img src="../assets/gifs/285.gif" width="100%" alt="Noosa Heads"></a><br>
 <b><a href="https://noosa.tongesy.com">Noosa Heads</a></b><br>
-<sub>🆕 · <a href="https://x.com/Tongesy">@Tongesy</a> · ♥ 131 · <a href="https://x.com/Tongesy/status/2136339173527396554">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Tongesy">@Tongesy</a> · ♥ 148 · <a href="https://x.com/Tongesy/status/2136339173527396554">▶ 视频</a></sub><br>
 <sub>挑个时间抵达澳大利亚的努萨角，沿黑斯廷斯街散步，再下海冲浪。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/cosmos-cube"><img src="../assets/gifs/328.gif" width="100%" alt="Cosmos Cube"></a><br>
+<b><a href="https://sael.net/cosmos-cube">Cosmos Cube</a></b><br>
+<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 127 · <a href="https://x.com/RyanSael/status/2136397553013072046">▶ 视频</a></sub><br>
+<sub>在 WebXR 中转动立方体，近看横跨五光年的创生之柱。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://yangin.ofd.works/"><img src="../assets/gifs/237.gif" width="100%" alt="Türkiye Orman Yangını Riski"></a><br>
 <b><a href="https://yangin.ofd.works/">Türkiye Orman Yangını Riski</a></b><br>
@@ -202,31 +248,25 @@
 <sub><a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 90 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 视频</a></sub><br>
 <sub>点击切换到夜景，看看这间用 Three.js 搭建的咖啡馆。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
 <b><a href="https://agentbattle.dev/match/31-the-sunken-city">The Sunken City</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 80 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 视频</a></sub><br>
 <sub>同一提示词生成的两座水下城市，可以并排探索 Opus 5.6 和 Gemini 4 Neon 的版本。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://sael.net/cosmos-cube"><img src="../assets/gifs/328.gif" width="100%" alt="Cosmos Cube"></a><br>
-<b><a href="https://sael.net/cosmos-cube">Cosmos Cube</a></b><br>
-<sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 73 · <a href="https://x.com/RyanSael/status/2136397553013072046">▶ 视频</a></sub><br>
-<sub>在 WebXR 中转动立方体，近看横跨五光年的创生之柱。</sub>
+<a href="https://singaride.com/"><img src="../assets/gifs/363.gif" width="100%" alt="Ride Around Singapore"></a><br>
+<b><a href="https://singaride.com/">Ride Around Singapore</a></b><br>
+<sub>🆕 · <a href="https://x.com/rajivjc">@rajivjc</a> · ♥ 67 · <a href="https://x.com/rajivjc/status/2136379671256375568">▶ 视频</a></sub><br>
+<sub>车把上挂着一杯南洋咖啡，骑过滨海湾、牛车水、小印度和大巴窑。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
 <b><a href="https://floating-house-opus56.vercel.app">The Floating House</a></b><br>
 <sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 64 · <a href="https://x.com/sshayahmet/status/2135120861292265940">▶ 视频</a></sub><br>
 <sub>绕着海上的小屋转一圈，切换昼夜，调节风力，看看风车和海浪的变化。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://mac-magic.surge.sh/"><img src="../assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
-<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
-<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 59 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ 视频</a></sub><br>
-<sub>从模拟的 Mac 桌面走进默认壁纸背后，探索藏在里面的奇幻世界。</sub>
 </td>
 </tr>
 <tr>
@@ -260,7 +300,7 @@
 <td width="33%" valign="top">
 <a href="https://ododo1981-crypto.github.io/ike-no-nushi/"><img src="../assets/gifs/249.gif" width="100%" alt="池の主"></a><br>
 <b><a href="https://ododo1981-crypto.github.io/ike-no-nushi/">池の主</a></b><br>
-<sub>🆕 · <a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 45 · <a href="https://x.com/akakuma0219/status/2136021773821075961">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 47 · <a href="https://x.com/akakuma0219/status/2136021773821075961">▶ 视频</a></sub><br>
 <sub>从五种生物的视角体验池塘食物链。每次被吃掉，你就变成刚才的捕食者。</sub>
 </td>
 <td width="33%" valign="top">
@@ -286,18 +326,45 @@
 <sub>班加罗尔的街道向天空折起，连同 4,795 栋建筑一起卷成圆筒。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://angkor-city.vercel.app/"><img src="../assets/gifs/320.gif" width="100%" alt="Angkor, King by King"></a><br>
+<b><a href="https://angkor-city.vercel.app/">Angkor, King by King</a></b><br>
+<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 37 · <a href="https://x.com/SatvikSinh1572/status/2136448377512714323">▶ 视频</a></sub><br>
+<sub>拖动年份，看历代高棉国王修建的寺庙在吴哥原址上逐座升起。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
 <b><a href="https://watch-santa.vercel.app/">Santa’s Midnight Route</a></b><br>
 <sub><a href="https://x.com/clairevo">@clairevo</a> · ♥ 35 · <a href="https://x.com/clairevo/status/2135150145041993887">▶ 视频</a></sub><br>
 <sub>在 3D 地球上预览圣诞老人的 90 站行程，也可以跟着雪橇看沿途城市。实时追踪于平安夜开启。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://agentbattle.dev/exhibition/the-tsunami"><img src="../assets/gifs/311.gif" width="100%" alt="The Tsunami"></a><br>
+<b><a href="https://agentbattle.dev/exhibition/the-tsunami">The Tsunami</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 35 · <a href="https://x.com/ZazaGDev/status/2136483043653410997">▶ 视频</a></sub><br>
+<sub>自由移动镜头，观察海啸冲进城市的过程，随时暂停查看街道上的细节。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://t9t9.github.io/H2O"><img src="../assets/gifs/259.gif" width="100%" alt="H2O"></a><br>
 <b><a href="https://t9t9.github.io/H2O">H2O</a></b><br>
 <sub>🆕 · <a href="https://x.com/xyzpixels">@xyzpixels</a> · ♥ 31 · <a href="https://x.com/xyzpixels/status/2136127006605783481">▶ 视频</a></sub><br>
 <sub>在浏览器里实时观看海浪卷起、河水绕过岩石，以及冰层下凝固的气泡。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dukecampus.augiebarr.com/"><img src="../assets/gifs/329.gif" width="100%" alt="Duke, on Foot"></a><br>
+<b><a href="https://dukecampus.augiebarr.com/">Duke, on Foot</a></b><br>
+<sub>🆕 · <a href="https://x.com/augiebarr">@augiebarr</a> · ♥ 31 · <a href="https://x.com/augiebarr/status/2136581273107771565">▶ 视频</a></sub><br>
+<sub>步行或踩着悬浮滑板穿梭在杜克大学东西校区，探访礼拜堂和卡梅伦球馆。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://moelsaka01.github.io/dubai-in-code/"><img src="../assets/gifs/302.gif" width="100%" alt="Dubai in Code"></a><br>
+<b><a href="https://moelsaka01.github.io/dubai-in-code/">Dubai in Code</a></b><br>
+<sub>🆕 · <a href="https://x.com/moelsaka01">@moelsaka01</a> · ♥ 29 · <a href="https://x.com/moelsaka01/status/2136318523974549762">▶ 视频</a></sub><br>
+<sub>沿着喷泉湖游览迪拜市中心，拖动滑块，看哈利法塔从正午到夜晚的光影变化。</sub><br>
+<sub><a href="https://github.com/moelsaka01/dubai-in-code">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/32-dragon-over-a-burning-castle"><img src="../assets/gifs/076.gif" width="100%" alt="Dragon over a Burning Castle"></a><br>
@@ -305,20 +372,14 @@
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135143374831456329">▶ 视频</a></sub><br>
 <sub>夜色中，巨龙掠过燃烧的城堡。可并排观看 Opus 5.6 和 4.5 的版本。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://moelsaka01.github.io/dubai-in-code/"><img src="../assets/gifs/302.gif" width="100%" alt="Dubai in Code"></a><br>
-<b><a href="https://moelsaka01.github.io/dubai-in-code/">Dubai in Code</a></b><br>
-<sub>🆕 · <a href="https://x.com/moelsaka01">@moelsaka01</a> · ♥ 26 · <a href="https://x.com/moelsaka01/status/2136318523974549762">▶ 视频</a></sub><br>
-<sub>沿着喷泉湖游览迪拜市中心，拖动滑块，看哈利法塔从正午到夜晚的光影变化。</sub><br>
-<sub><a href="https://github.com/moelsaka01/dubai-in-code">源码</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/exhibition/the-tsunami"><img src="../assets/gifs/311.gif" width="100%" alt="The Tsunami"></a><br>
-<b><a href="https://agentbattle.dev/exhibition/the-tsunami">The Tsunami</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2136483043653410997">▶ 视频</a></sub><br>
-<sub>自由移动镜头，观察海啸冲进城市的过程，随时暂停查看街道上的细节。</sub>
+<a href="https://vedant-sdaworld.pages.dev/"><img src="../assets/gifs/365.gif" width="100%" alt="SDA World"></a><br>
+<b><a href="https://vedant-sdaworld.pages.dev/">SDA World</a></b><br>
+<sub>🆕 · <a href="https://x.com/vedantsomw4nshi">@vedantsomw4nshi</a> · ♥ 25 · <a href="https://x.com/vedantsomw4nshi/status/2136476158934016257">▶ 视频</a></sub><br>
+<sub>从印度理工学院德里校区正门出发，沿地下通道步行到马路对面的 SDA 市场。</sub><br>
+<sub><a href="https://github.com/vedantsomwanshi2712-stack/sda-market-3d">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://hanaakari.opus56.workers.dev/"><img src="../assets/gifs/174.gif" width="100%" alt="Hanaakari"></a><br>
@@ -335,16 +396,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://bangalore-metro.pages.dev/"><img src="../assets/gifs/333.gif" width="100%" alt="Bengaluru Metro in 3D"></a><br>
+<b><a href="https://bangalore-metro.pages.dev/">Bengaluru Metro in 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/prabhat_pgp">@prabhat_pgp</a> · ♥ 22 · <a href="https://x.com/prabhat_pgp/status/2136390744055402662">▶ 视频</a></sub><br>
+<sub>在班加罗尔地铁的三维线路图上规划出行，查看车站和换乘路线。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
 <b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 21 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ 视频</a></sub><br>
 <sub>从倒计时看到火箭升空，并排观看 Opus 5.6 和 5.5 模拟的清晨发射。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bangalore-metro.pages.dev/"><img src="../assets/gifs/333.gif" width="100%" alt="Bengaluru Metro in 3D"></a><br>
-<b><a href="https://bangalore-metro.pages.dev/">Bengaluru Metro in 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/prabhat_pgp">@prabhat_pgp</a> · ♥ 19 · <a href="https://x.com/prabhat_pgp/status/2136390744055402662">▶ 视频</a></sub><br>
-<sub>在班加罗尔地铁的三维线路图上规划出行，查看车站和换乘路线。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kumi0708.github.io/itano-circus/"><img src="../assets/gifs/155.gif" width="100%" alt="Itano Circus"></a><br>
@@ -391,18 +452,18 @@
 <sub><a href="https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3">源码</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
-<b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
-<sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 13 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 视频</a></sub><br>
-<sub>两艘战舰在暴风雨中交火，可并排观看 Opus 5.6 和 5.5 的夜战场景。</sub>
+<a href="https://reef.onyro.com"><img src="../assets/gifs/317.gif" width="100%" alt="Organic World"></a><br>
+<b><a href="https://reef.onyro.com">Organic World</a></b><br>
+<sub>🆕 · <a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 14 · <a href="https://x.com/Onyro_Crypto/status/2136356135468679583">▶ 视频</a></sub><br>
+<sub>在 WebGPU 渲染的发光珊瑚礁间穿游，点击让光波向四周扩散。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://reef.onyro.com"><img src="../assets/gifs/317.gif" width="100%" alt="Organic World"></a><br>
-<b><a href="https://reef.onyro.com">Organic World</a></b><br>
-<sub>🆕 · <a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 12 · <a href="https://x.com/Onyro_Crypto/status/2136356135468679583">▶ 视频</a></sub><br>
-<sub>在 WebGPU 渲染的发光珊瑚礁间穿游，点击让光波向四周扩散。</sub>
+<a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
+<b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
+<sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 13 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ 视频</a></sub><br>
+<sub>两艘战舰在暴风雨中交火，可并排观看 Opus 5.6 和 5.5 的夜战场景。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/tornado/"><img src="../assets/gifs/178.gif" width="100%" alt="Tornado"></a><br>
@@ -426,10 +487,10 @@
 <sub>在马尔代夫卡尼岛的浅海里游泳，穿过一排排水上屋。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://angkor-city.vercel.app/"><img src="../assets/gifs/320.gif" width="100%" alt="Angkor, King by King"></a><br>
-<b><a href="https://angkor-city.vercel.app/">Angkor, King by King</a></b><br>
-<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 10 · <a href="https://x.com/SatvikSinh1572/status/2136448377512714323">▶ 视频</a></sub><br>
-<sub>拖动年份，看历代高棉国王修建的寺庙在吴哥原址上逐座升起。</sub>
+<a href="https://toronto-explorer.vercel.app/"><img src="../assets/gifs/359.gif" width="100%" alt="Toronto Explorer"></a><br>
+<b><a href="https://toronto-explorer.vercel.app/">Toronto Explorer</a></b><br>
+<sub>🆕 · <a href="https://x.com/div8k">@div8k</a> · ♥ 10 · <a href="https://x.com/div8k/status/2136133494786982051">▶ 视频</a></sub><br>
+<sub>沿着九条有轨电车线路探索多伦多市中心，也能开车、驾船或从空中俯瞰。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://calibre-01-gamma.vercel.app"><img src="../assets/gifs/224.gif" width="100%" alt="Calibre 01"></a><br>
@@ -498,14 +559,6 @@
 <sub>🆕 · <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 5 · <a href="https://x.com/srikanthvaluri/status/2135690034502349160">▶ 视频</a></sub><br>
 <sub>走进一栋现代日式住宅，逐间参观布置好的房间。</sub><br>
 <sub><a href="https://github.com/VSrikanth05/japanese-modern-house">源码</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://dukecampus.augiebarr.com/"><img src="../assets/gifs/329.gif" width="100%" alt="Duke, on Foot"></a><br>
-<b><a href="https://dukecampus.augiebarr.com/">Duke, on Foot</a></b><br>
-<sub>🆕 · <a href="https://x.com/augiebarr">@augiebarr</a> · ♥ 5 · <a href="https://x.com/augiebarr/status/2136581273107771565">▶ 视频</a></sub><br>
-<sub>步行或踩着悬浮滑板穿梭在杜克大学东西校区，探访礼拜堂和卡梅伦球馆。</sub>
 </td>
 </tr>
 </table>

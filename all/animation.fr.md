@@ -1,4 +1,4 @@
-# 🎬 Animation et films · les 41
+# 🎬 Animation et films · les 44
 
 [← Retour à la liste](../README.fr.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · **Français** · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,7 +9,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.8k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 37.9k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Vidéo</a></sub><br>
 <sub>Une craie se met à écrire toute seule dans ce court métrage sur la singularité technologique. Le code génère les images et le son.</sub>
 </td>
 <td width="33%" valign="top">
@@ -21,7 +21,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="../assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.3k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.4k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ Vidéo</a></sub><br>
 <sub>Un plan-séquence de 46 secondes traverse une maison familiale et sa cour à Jiangnan, reconstituées dans Blender.</sub>
 </td>
 </tr>
@@ -76,13 +76,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide : « Danny Boy » chantée par du code"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide : « Danny Boy » chantée par du code</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Vidéo</a></sub><br>
 <sub>« Danny Boy » chantée par une voix écrite en Python pur et dessinée à la main en code. Sans TTS, sans samples, sans bibliothèque, un seul HTML ; le prompt est dans le dépôt.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori : anime fan Dragon Ball de 118 secondes"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori : anime fan Dragon Ball de 118 secondes</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Vidéo</a></sub><br>
 <sub>L'auteur appelle le modèle « Opus Next ». Image dessinée en Python, musique et chant synthétisés en JavaScript sans dépendance ; le prompt est dans le dépôt.</sub>
 </td>
 </tr>
@@ -90,8 +90,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 473 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Vidéo</a></sub><br>
 <sub>Quand un onglet du navigateur se ferme, un pélican tombe du dessin dans une tempête au-dessus de l’île Null.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 434 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Vidéo</a></sub><br>
+<sub>Une petite machine s’éveille sur le sable et se reconstruit à chaque obstacle. Code Python et Slang inclus.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
@@ -99,54 +105,54 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 412 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Vidéo</a></sub><br>
 <sub>Un monde au-dessus des nuages se découpe comme un gâteau. La caméra traverse huit pays. Scène Blender incluse.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
+<b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
+<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 401 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Vidéo</a></sub><br>
+<sub>Dévalez la piste en vue subjective parmi les arbres, les flocons et la buée du souffle générés en Python et rendus dans Blender.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="../assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 365 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 370 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ Vidéo</a></sub><br>
 <sub>Un court film d’Anthropic recréé en code avec HyperFrames, présenté à côté de l’original.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up : la ville se lève"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up : la ville se lève</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Vidéo</a></sub><br>
 <sub>En une seule fois, sans correction : une ville se lève en robot de 600 m et affronte un titan des mers. Un film 3D de 66 secondes et un combat jouable dans un seul HTML three.js ; prompt et code dans le dépôt.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/pradeepxkapoor/octopus-lab"><img src="../assets/gifs/297.gif" width="100%" alt="Octopus Lab"></a><br>
-<b><a href="https://github.com/pradeepxkapoor/octopus-lab">Octopus Lab</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 285 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ Vidéo</a></sub><br>
-<sub>Observez un poulpe avancer sur le fond marin grâce aux mouvements de ses bras simulés avec Python et Blender.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
-<b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 227 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Vidéo</a></sub><br>
-<sub>Dévalez la piste en vue subjective parmi les arbres, les flocons et la buée du souffle générés en Python et rendus dans Blender.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/octopus-lab"><img src="../assets/gifs/297.gif" width="100%" alt="Octopus Lab"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/octopus-lab">Octopus Lab</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 287 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ Vidéo</a></sub><br>
+<sub>Observez un poulpe avancer sur le fond marin grâce aux mouvements de ses bras simulés avec Python et Blender.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/nature-redrawn"><img src="../assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 218 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 222 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ Vidéo</a></sub><br>
 <sub>En 30 secondes, dix paysages se transforment en lignes et en aplats de couleur avant de reprendre leur aspect initial.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/three-swords"><img src="../assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
 <b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 201 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 202 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ Vidéo</a></sub><br>
 <sub>Trois épées s’affrontent au-dessus d’un lac sous la pluie. Three.js affiche ce duel de 29 secondes en temps réel.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Vidéo</a></sub><br>
 <sub>Un enfant ouvre la fermeture éclair du ciel et découvre une mer de corail dans ce court métrage de 40 secondes réalisé avec three.js.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="../assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
@@ -156,17 +162,17 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/cafe_duet"><img src="../assets/gifs/289.gif" width="100%" alt="Café Duet"></a><br>
 <b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/cafe_duet">Café Duet</a></b><br>
-<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 147 · <a href="https://x.com/SkyeSharkie/status/2136091987145277840">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 150 · <a href="https://x.com/SkyeSharkie/status/2136091987145277840">▶ Vidéo</a></sub><br>
 <sub>Un mariage au bord du lac recréé dans Blender, avec deux tasses de thé fumant et 17 bateaux en papier au pied des marches.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
-<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 144 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ Vidéo</a></sub><br>
-<sub>Une petite créature rêve de toucher de la vraie neige. Ce court métrage de 30 secondes est accompagné du code source et d’un script de rendu pour Blender.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
+<b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 145 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ Vidéo</a></sub><br>
+<sub>Une petite créature rêve de toucher de la vraie neige. Ce court métrage de 30 secondes est accompagné du code source et d’un script de rendu pour Blender.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
@@ -180,14 +186,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 127 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ Vidéo</a></sub><br>
 <sub>Un robot traverse des ruines dans ce court métrage 3D réalisé avec Opus 5.6 et Astra 6.3.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti"><img src="../assets/gifs/135.gif" width="100%" alt="Ghosti"></a><br>
 <b><a href="https://github.com/SkyeShark/eidoverse-video/tree/blender/blender/films/ghosti">Ghosti</a></b><br>
 <sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 115 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ Vidéo</a></sub><br>
 <sub>Un robot fabrique un banc pour deux et le transporte dans la neige. Scènes Blender et code d’animation inclus.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star"><img src="../assets/gifs/244.gif" width="100%" alt="Marmalade and the Midnight Star"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star">Marmalade and the Midnight Star</a></b><br>
@@ -197,8 +203,22 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open"><img src="../assets/gifs/215.gif" width="100%" alt="Wide Open"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open">Wide Open</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 92 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 93 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ Vidéo</a></sub><br>
 <sub>Un plan-séquence de 107 secondes à la première personne traverse l’espace, le temps et sept mondes.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/city-after-dark"><img src="../assets/gifs/349.gif" width="100%" alt="City After Dark"></a><br>
+<b><a href="https://github.com/Leonxlnx/city-after-dark">City After Dark</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 90 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ Vidéo</a></sub><br>
+<sub>En une minute, une ville de 30 000 bâtiments générés par le code passe du crépuscule rouge à l’aube.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 85 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ Vidéo</a></sub><br>
+<sub>À chaque touche, une île peinte émerge de la mer. Code source Three.js inclus.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="../assets/gifs/169.gif" width="100%" alt="Someone on the 1:15"></a><br>
@@ -210,10 +230,10 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
-<b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 84 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ Vidéo</a></sub><br>
-<sub>À chaque touche, une île peinte émerge de la mer. Code source Three.js inclus.</sub>
+<a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
+<b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
+<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 68 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ Vidéo</a></sub><br>
+<sub>Une démo de Grok Bot recréée en code avec HyperFrames et présentée à côté de l’original.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
@@ -222,24 +242,24 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Plongez dans le bouton d’envoi et suivez une requête sous l’océan jusque dans une puce.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
-<b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 64 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ Vidéo</a></sub><br>
-<sub>Une démo de Grok Bot recréée en code avec HyperFrames et présentée à côté de l’original.</sub>
+<a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
+<b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 58 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Vidéo</a></sub><br>
+<sub>Un robot porte un astronaute en tissu vers un vaisseau tandis qu’une vague de 1,2 km se dresse derrière eux. Court métrage en Three.js.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
+<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 57 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ Vidéo</a></sub><br>
+<sub>Un policier arrive dans une station-service du désert. Les lumières sont allumées, le café est chaud, mais il n’y a personne. Un court métrage d’horreur de 98 secondes en Three.js.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
 <b><a href="https://github.com/Andretuta/carcara">Carcará</a></b><br>
 <sub>🆕 · <a href="https://x.com/Algumporali2">@Algumporali2</a> · ♥ 55 · <a href="https://x.com/Algumporali2/status/2135409118282461273">▶ Vidéo</a></sub><br>
 <sub>Un vol en 3D de trois minutes de l’Amazonie à la Lune, rendu image par image avec Three.js.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
-<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 55 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ Vidéo</a></sub><br>
-<sub>Un policier arrive dans une station-service du désert. Les lumières sont allumées, le café est chaud, mais il n’y a personne. Un court métrage d’horreur de 98 secondes en Three.js.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/laser-at-amc-recreation"><img src="../assets/gifs/231.gif" width="100%" alt="Laser at AMC"></a><br>
@@ -256,24 +276,24 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Deux samouraïs masqués s’affrontent dans la cour inondée d’un temple. Une lame fend une goutte de pluie. Réalisé avec Opus 5.6 et Astra 6.3.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
-<b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 48 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Vidéo</a></sub><br>
-<sub>Un robot porte un astronaute en tissu vers un vaisseau tandis qu’une vague de 1,2 km se dresse derrière eux. Court métrage en Three.js.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/geode-heart"><img src="../assets/gifs/223.gif" width="100%" alt="Geode Heart"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/geode-heart">Geode Heart</a></b><br>
 <sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 13 · <a href="https://x.com/pradeepXkapoor/status/2135863568730030086">▶ Vidéo</a></sub><br>
 <sub>Un cœur de 77 719 cristaux bat au-dessus d’un désert de sel.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/VideoCookbook/pterosaur-hunt"><img src="../assets/gifs/098.gif" width="100%" alt="Pterosaur Hunt"></a><br>
 <b><a href="https://github.com/VideoCookbook/pterosaur-hunt">Pterosaur Hunt</a></b><br>
 <sub><a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 12 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ Vidéo</a></sub><br>
 <sub>Un film de 63 secondes où un ptérosaure chasse des dinosaures, avec des images et un son générés par du code.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/matthewthedude/anime-playbook"><img src="../assets/gifs/355.gif" width="100%" alt="The History of AI"></a><br>
+<b><a href="https://github.com/matthewthedude/anime-playbook">The History of AI</a></b><br>
+<sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 10 · <a href="https://x.com/matthewabides/status/2136715396191261150">▶ Vidéo</a></sub><br>
+<sub>Une brève histoire de l’IA en anime dessinée par le code, avec storyboard, scénario et sources.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
