@@ -1,4 +1,4 @@
-# 🧰 Webseiten & Tools · alle 31
+# 🧰 Webseiten & Tools · alle 32
 
 [← Zurück zur Liste](../README.de.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · **Deutsch** · [Русский](web-and-tools.ru.md)
 
@@ -29,7 +29,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
 <b><a href="https://water-balloon.aidenier.workers.dev">Water Balloons 2.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 957 · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.0k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ Video</a></sub><br>
 <sub>Passe Größe und Weichheit zweier Wasserballons an und beobachte in Zeitlupe, wie sie sich beim Zusammenstoß verformen.</sub>
 </td>
 <td width="33%" valign="top">
@@ -42,7 +42,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 300 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 320 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
 <sub>Prüfe Materialien und Drahtgitter von 66 CC0-Objekten und lade einzelne Modelle oder ganze Kategorien herunter.</sub>
 </td>
 </tr>
@@ -54,19 +54,25 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Verwandle eine Stadt in ein Papiermodell und ändere Jahreszeit, Wetter und Tageszeit.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
+<b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 257 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
+<sub>Sieh ein 3D-Herz schlagen und erfahre, wie jede EKG-Welle entsteht.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 178 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
 <sub>Beobachte Systemlast und Updates unter Arch Linux. Der Entwickler hat die Terminaloberfläche mit Opus 5.6 überarbeitet.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 125 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Video</a></sub><br>
 <sub>Verfolge Satelliten über dir in Echtzeit und sieh dir in den Details den jeweiligen Raketenstart an.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
 <b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
@@ -79,14 +85,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 44 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ Video</a></sub><br>
 <sub>Ziehe am mehrschichtigen 2D-Porträt, um den Kopf in neun Richtungen zu drehen.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Post</a></sub><br>
 <sub>Eine in einem Zug erstellte Fanseite über Anthropic und Opus, erzählt in Kacheln (Tokens): eigenes Wort legen, beim Denken zusehen und die Effort-Stufe wechseln.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://inkling-writer.vercel.app"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling – eine Open-Source-Alternative zu Grammarly"></a><br>
 <b><a href="http://inkling-writer.vercel.app">Inkling – eine Open-Source-Alternative zu Grammarly</a></b><br>
@@ -97,9 +103,11 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
-<sub>🆕 · <a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 34 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Post</a></sub><br>
+<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 34 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Post</a></sub><br>
 <sub>Vergleiche auf einer Karte Daten zu 39 Bezirken und 961 Vierteln Istanbuls.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
 <b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
@@ -107,28 +115,26 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Schüttle das Fenster auf der Seite. Es rüttelt zurück, bricht auf und lässt Meerwasser und Fische herausströmen.</sub><br>
 <sub><a href="https://github.com/souranyp-stack/escape-the-screen">Quellcode</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://li-evan.github.io/intelligence-explosion/"><img src="../assets/gifs/219.gif" width="100%" alt="The Intelligence Explosion"></a><br>
 <b><a href="https://li-evan.github.io/intelligence-explosion/">The Intelligence Explosion</a></b><br>
-<sub>🆕 · <a href="https://x.com/LiEvancool">@LiEvancool</a> · ♥ 26 · <a href="https://x.com/LiEvancool/status/2135607372911640628">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LiEvancool">@LiEvancool</a> · ♥ 26 · <a href="https://x.com/LiEvancool/status/2135607372911640628">▶ Video</a></sub><br>
 <sub>28 Folien führen vom Urknall bis zur heutigen KI, auf Englisch und Chinesisch.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gurolcaydas/erpwithclaude"><img src="../assets/gifs/233.gif" width="100%" alt="erpwithclaude"></a><br>
 <b><a href="https://github.com/gurolcaydas/erpwithclaude">erpwithclaude</a></b><br>
-<sub>🆕 · <a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 24 · <a href="https://x.com/gurolcaydas/status/2135813879930434047">Post</a></sub><br>
+<sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 24 · <a href="https://x.com/gurolcaydas/status/2135813879930434047">Post</a></sub><br>
 <sub>Teste Aufträge, Produktionsplanung und Buchhaltung in einem lokalen ERP-Prototyp mit Beispieldaten einer fiktiven Fahrradfabrik.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
-<b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
-<sub><a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 22 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ Video</a></sub><br>
-<sub>Kombiniere im Tab Code der Claude-Desktop-App Schriften, Farben und animierte Rahmen für deine Chats.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
+<b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
+<sub><a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 23 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ Video</a></sub><br>
+<sub>Kombiniere im Tab Code der Claude-Desktop-App Schriften, Farben und animierte Rahmen für deine Chats.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
@@ -138,8 +144,17 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
 <b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
-<sub>🆕 · <a href="https://x.com/fplamana">@fplamana</a> · ♥ 18 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ Video</a></sub><br>
 <sub>Vergleiche den gemalten Mond mit dem Nachthimmel und schätze so das Datum der Szenen auf 78 Gemälden.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
+<b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
+<sub>🆕 · <a href="https://x.com/KilledByAPixel">@KilledByAPixel</a> · ♥ 17 · <a href="https://x.com/KilledByAPixel/status/2136566831876026761">Post</a></sub><br>
+<sub>Verstecke eine Gummiente, Zahnräder oder eigene Formen in einem Muster und erstelle ein Stereogramm.</sub><br>
+<sub><a href="https://github.com/KilledByAPixel/stereogram">Quellcode</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
@@ -147,29 +162,20 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Video</a></sub><br>
 <sub>Erkunde 19 interaktive Szenen des in einer einzigen HTML-Datei nachgebauten Claude-Launchfilms.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
-<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Video</a></sub><br>
 <sub>Zoome in ein Snake-Spiel hinein, bis du die Platine, den Chip und die Logikgatter siehst, die es antreiben.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
-<b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
-<sub>🆕 · <a href="https://x.com/KilledByAPixel">@KilledByAPixel</a> · ♥ 14 · <a href="https://x.com/KilledByAPixel/status/2136566831876026761">Post</a></sub><br>
-<sub>Verstecke eine Gummiente, Zahnräder oder eigene Formen in einem Muster und erstelle ein Stereogramm.</sub><br>
-<sub><a href="https://github.com/KilledByAPixel/stereogram">Quellcode</a></sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
 <sub><a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Video</a></sub><br>
 <sub>Eine animierte Seite stellt ein Kaffeetagebuch vor, in dem du jede Tasse und deine Begleitung festhältst.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://love-hate-ai.gruberbuilds.com/"><img src="../assets/gifs/369.gif" width="100%" alt="Love, Hate & AI"></a><br>
 <b><a href="https://love-hate-ai.gruberbuilds.com/">Love, Hate & AI</a></b><br>
@@ -182,18 +188,18 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Video</a></sub><br>
 <sub>Sieh dir Gitarrengriffe an einem 3D-Handmodell an, beginnend mit Am.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Video</a></sub><br>
 <sub>Zieh am Faden, um die gestrickte Website aufzuribbeln, und stricke deine eigenen Wörter hinein.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
-<sub>🆕 · <a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Video</a></sub><br>
+<sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Video</a></sub><br>
 <sub>Bewege den Zeitregler und sieh, wie ein Turm erst die Raketenstufe und dann das Raumschiff auffängt.</sub>
 </td>
 <td width="33%" valign="top">
@@ -202,14 +208,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">Post</a></sub><br>
 <sub>Öffne das Wachssiegel und lies einen Weihnachtsgruß.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
 <sub><a href="https://x.com/amitpsahu">@amitpsahu</a> · ♥ 5 · <a href="https://x.com/amitpsahu/status/2135294161683415415">▶ Video</a></sub><br>
 <sub>Filtere Versionshinweise nach Produktedition und Art der Änderung.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
