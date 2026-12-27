@@ -5,8 +5,8 @@
 <h3>Things people built with Claude Opus 5.6 that you can actually open and play</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/live_works-353-6b4eff)](#-games)
-[![Demos](https://img.shields.io/badge/video_demos-59-ff7a59)](#-video-only-demos)
+[![Works](https://img.shields.io/badge/live_works-380-6b4eff)](#-games)
+[![Demos](https://img.shields.io/badge/video_demos-61-ff7a59)](#-video-only-demos)
 [![Links checked](https://img.shields.io/badge/links_checked-2026--12--27-2ea44f)](#-contributing)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,13 +14,13 @@
 
 </div>
 
-353 live works and 59 video demos built with Claude Opus 5.6. Links checked on 2026-12-27. We check for new projects every 12 hours.
+380 live works and 61 video demos built with Claude Opus 5.6. Links checked on 2026-12-27. We check for new projects every 12 hours.
 
 > Anthropic [released Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) on December 21, 2026. This list includes earlier test projects. Model credits come from the creators.
 
 ## 📑 Contents
 
-[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 181 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 90 · [🧰 Web Pages & Tools](#-web-pages--tools) 32 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 50 · [📺 Video-only Demos](#-video-only-demos) 59 · [🤝 Contributing](#-contributing)
+[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 197 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 97 · [🧰 Web Pages & Tools](#-web-pages--tools) 34 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 52 · [📺 Video-only Demos](#-video-only-demos) 61 · [🤝 Contributing](#-contributing)
 
 ## ⭐ Most Loved
 
@@ -35,7 +35,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.1k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
 <sub>A piece of chalk starts writing on its own in this short about the technological singularity. Code generates both images and sound.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,13 +49,13 @@
 <td width="33%" valign="top">
 <a href="https://siapkerjadong.com/muterinjakarta"><img src="assets/gifs/283.gif" width="100%" alt="Muterin Jakarta"></a><br>
 <b><a href="https://siapkerjadong.com/muterinjakarta">Muterin Jakarta</a></b><br>
-<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 22.5k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 22.7k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ Video</a></sub><br>
 <sub>Explore Jakarta by motorbike or three-wheeler, past rows of shops and dedicated bus lanes.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 9.0k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 9.1k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Video</a></sub><br>
 <sub>See the world through a squirrel’s eyes in a 30-second film with code-generated visuals and sound.</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,22 +74,22 @@ Posted in the last 3 days, sorted by likes.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://siapkerjadong.com/muterinjakarta"><img src="assets/gifs/283.gif" width="100%" alt="Muterin Jakarta"></a><br>
-<b><a href="https://siapkerjadong.com/muterinjakarta">Muterin Jakarta</a></b><br>
-<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 22.5k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ Video</a></sub><br>
-<sub>Explore Jakarta by motorbike or three-wheeler, past rows of shops and dedicated bus lanes.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sandwake.apps.grok.bot/"><img src="assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
 <b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
-<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 5.9k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.1k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ Video</a></sub><br>
 <sub>Ride a sandworm, eat spice to grow and drift across the dunes to cut off rival riders.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://manxlab.com/excelsior"><img src="assets/gifs/315.gif" width="100%" alt="Excelsior"></a><br>
 <b><a href="https://manxlab.com/excelsior">Excelsior</a></b><br>
-<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 2.8k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 3.0k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ Video</a></sub><br>
 <sub>Trace 9,000 years of inventions through 94 stained-glass windows, then light one of your own.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://game.nishiibe.com/ochibo2/"><img src="assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
+<b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
+<sub>🆕 · <a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 2.7k · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ Video</a></sub><br>
+<sub>Lead a gleaner out of Millet’s painting to gather wheat in the fields, on the waves, underwater and in the night sky.</sub>
 </td>
 </tr>
 </table>
@@ -101,13 +101,13 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://siapkerjadong.com/muterinjakarta"><img src="assets/gifs/283.gif" width="100%" alt="Muterin Jakarta"></a><br>
 <b><a href="https://siapkerjadong.com/muterinjakarta">Muterin Jakarta</a></b><br>
-<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 22.5k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/rsngprad">@rsngprad</a> · ♥ 22.7k · <a href="https://x.com/rsngprad/status/2136033866892841407">▶ Video</a></sub><br>
 <sub>Explore Jakarta by motorbike or three-wheeler, past rows of shops and dedicated bus lanes.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sandwake.apps.grok.bot/"><img src="assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
 <b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
-<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 5.9k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.1k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ Video</a></sub><br>
 <sub>Ride a sandworm, eat spice to grow and drift across the dunes to cut off rival riders.</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,13 +132,19 @@ Posted in the last 3 days, sorted by likes.
 <sub><a href="https://github.com/matthewthedude/rallybench">Source</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://game.nishiibe.com/ochibo2/"><img src="assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
+<b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
+<sub>🆕 · <a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 2.7k · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ Video</a></sub><br>
+<sub>Lead a gleaner out of Millet’s painting to gather wheat in the fields, on the waves, underwater and in the night sky.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
 <b><a href="https://tesana.com/game/hockey-online/play">Hockey Online</a></b><br>
 <sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.3k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ Video</a></sub><br>
 <sub>Play hockey head-to-head on one computer or find a match online.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claudecraft-arena.pages.dev/"><img src="assets/gifs/104.gif" width="100%" alt="World of Claudecraft"></a><br>
 <b><a href="https://claudecraft-arena.pages.dev/">World of Claudecraft</a></b><br>
@@ -151,18 +157,18 @@ Posted in the last 3 days, sorted by likes.
 <sub><a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 2.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Video</a></sub><br>
 <sub>Use your camera to steer the snowboard with your body.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://greenlightdash.pro/table-wars/"><img src="assets/gifs/371.gif" width="100%" alt="Table Wars"></a><br>
-<b><a href="https://greenlightdash.pro/table-wars/">Table Wars</a></b><br>
-<sub>🆕 · <a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · ♥ 1.7k · <a href="https://x.com/mr_igor_sanz/status/2136547074187661649">▶ Video</a></sub><br>
-<sub>Scan your table with a phone and stage a six-on-six AR tank battle between mugs and books.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://greenlightdash.pro/table-wars/"><img src="assets/gifs/371.gif" width="100%" alt="Table Wars"></a><br>
+<b><a href="https://greenlightdash.pro/table-wars/">Table Wars</a></b><br>
+<sub>🆕 · <a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · ♥ 1.9k · <a href="https://x.com/mr_igor_sanz/status/2136547074187661649">▶ Video</a></sub><br>
+<sub>Scan your table with a phone and stage a six-on-six AR tank battle between mugs and books.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
-<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.6k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Video</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.7k · <a href="https://x.com/loktar00/status/2135188099550601454">▶ Video</a></sub><br>
 <sub>Explore a torchlit dungeon from an isometric perspective.</sub>
 </td>
 <td width="33%" valign="top">
@@ -171,14 +177,14 @@ Posted in the last 3 days, sorted by likes.
 <sub><a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ Video</a></sub><br>
 <sub>Skate across the University of Illinois campus before class starts and land tricks for extra points.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bisat.pages.dev"><img src="assets/gifs/293.gif" width="100%" alt="Bisāt"></a><br>
 <b><a href="https://bisat.pages.dev">Bisāt</a></b><br>
 <sub>🆕 · <a href="https://x.com/premwomp">@premwomp</a> · ♥ 1.3k · <a href="https://x.com/premwomp/status/2136356051473871133">▶ Video</a></sub><br>
 <sub>Skim emerald water on a flying carpet, then soar above the canyon.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
@@ -186,10 +192,25 @@ Posted in the last 3 days, sorted by likes.
 <sub>Skate through downtown Vancouver and turn pencil sketches of its streets into reality with tricks.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://moongoons.app"><img src="assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
+<b><a href="https://moongoons.app">Moongoons</a></b><br>
+<sub>🆕 · <a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 1.2k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ Video</a></sub><br>
+<sub>Choose one of six ships and dogfight other players in orbit above Earth.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://rain.dhruvsaroha.space/"><img src="assets/gifs/364.gif" width="100%" alt="Rain Stage VIII"></a><br>
 <b><a href="https://rain.dhruvsaroha.space/">Rain Stage VIII</a></b><br>
 <sub>🆕 · <a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 1.1k · <a href="https://x.com/DhruvvSaroha/status/2136524324609892565">▶ Video</a></sub><br>
 <sub>Practice seven sections of a wet forest rally course, then race your best ghost over six kilometers by motorbike.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rezait00.github.io/backyard/"><img src="assets/gifs/377.gif" width="100%" alt="Backyard"></a><br>
+<b><a href="https://rezait00.github.io/backyard/">Backyard</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.1k · <a href="https://x.com/RezAIT00/status/2136837820169773061">▶ Video</a></sub><br>
+<sub>Open the back door and wander through a small town in spring.</sub><br>
+<sub><a href="https://github.com/RezAIT00/backyard">Source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="Neon street firefight"></a><br>
@@ -209,13 +230,13 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://catsvsdogs.fun"><img src="assets/gifs/127.gif" width="100%" alt="Cats vs. Dogs"></a><br>
 <b><a href="https://catsvsdogs.fun">Cats vs. Dogs</a></b><br>
-<sub><a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 924 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ Video</a></sub><br>
+<sub><a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 923 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ Video</a></sub><br>
 <sub>Pick a side in a multiplayer first-person shooter by @FaZeBloo and @0xRishi.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="http://secondreef.surf"><img src="assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
 <b><a href="http://secondreef.surf">Second Reef</a></b><br>
-<sub><a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 857 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ Video</a></sub><br>
+<sub><a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 859 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ Video</a></sub><br>
 <sub>Paddle out, stand up and ride the face of a wave in first person.</sub>
 </td>
 </tr>
@@ -223,47 +244,26 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://half-breath.kviskr.workers.dev"><img src="assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
 <b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
-<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 833 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 851 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ Video</a></sub><br>
 <sub>A first-person sniper game with a 335 MB initial download. Best on a computer with headphones.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://borisbikes.terminum.ai"><img src="assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
 <b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
-<sub><a href="https://x.com/altantutar">@altantutar</a> · ♥ 822 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ Video</a></sub><br>
+<sub><a href="https://x.com/altantutar">@altantutar</a> · ♥ 833 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ Video</a></sub><br>
 <sub>Ride a hire bike through central London.</sub><br>
 <sub><a href="https://github.com/terminum-labs/boris-bikes">Source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="http://aff.laurgrowth.com/night-cruise"><img src="assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
 <b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
-<sub><a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 777 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ Video</a></sub><br>
+<sub><a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 779 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ Video</a></sub><br>
 <sub>Race down a cliffside road at night. Each gate adds 10 seconds to the clock.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
-<b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 703 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ Video</a></sub><br>
-<sub>Drive from the pixels of 1977 toward 2077. Each crash sends you back an era.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/fall-up/"><img src="assets/gifs/230.gif" width="100%" alt="Fall Up"></a><br>
-<b><a href="https://kerem-turhan.github.io/fall-up/">Fall Up</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 676 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ Video</a></sub><br>
-<sub>Drive close to traffic to charge up, then hit the ramp and fall upward into the next world.</sub><br>
-<sub><a href="https://github.com/kerem-turhan/fall-up">Source</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://qingmian.dev"><img src="assets/gifs/214.gif" width="100%" alt="青面"></a><br>
-<b><a href="https://qingmian.dev">青面</a></b><br>
-<sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 665 · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ Video</a></sub><br>
-<sub>Explore the terracotta army pits in Qin Shi Huang’s mausoleum and collect clay fragments in this side-scroller.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.md">See all 181 →</a></b></p>
+<p align="center"><b><a href="all/games.md">See all 197 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -286,7 +286,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://manxlab.com/excelsior"><img src="assets/gifs/315.gif" width="100%" alt="Excelsior"></a><br>
 <b><a href="https://manxlab.com/excelsior">Excelsior</a></b><br>
-<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 2.8k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 3.0k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ Video</a></sub><br>
 <sub>Trace 9,000 years of inventions through 94 stained-glass windows, then light one of your own.</sub>
 </td>
 </tr>
@@ -321,7 +321,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://piano.colooooors.pages.dev/"><img src="assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
 <b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
-<sub><a href="https://x.com/colooooors">@colooooors</a> · ♥ 1.2k · <a href="https://x.com/colooooors/status/2135285539339121084">▶ Video</a></sub><br>
+<sub><a href="https://x.com/colooooors">@colooooors</a> · ♥ 1.3k · <a href="https://x.com/colooooors/status/2135285539339121084">▶ Video</a></sub><br>
 <sub>Pick a piece or drop in a MIDI file to watch a virtual pianist play. Built with Astra 6.3 and Opus 5.6.</sub>
 </td>
 <td width="33%" valign="top">
@@ -335,7 +335,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://tidetown.chirostudio.xyz"><img src="assets/gifs/286.gif" width="100%" alt="Tidetown"></a><br>
 <b><a href="https://tidetown.chirostudio.xyz">Tidetown</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 881 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 883 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ Video</a></sub><br>
 <sub>Pick a city on the globe, watch it rise from the sea and recolor its roofs and walls.</sub>
 </td>
 <td width="33%" valign="top">
@@ -348,7 +348,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
-<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 690 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dottermon">@dottermon</a> · ♥ 691 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ Video</a></sub><br>
 <sub>Rotate a pixel art pistol model and watch it split into 80 pieces and reassemble.</sub>
 </td>
 </tr>
@@ -356,13 +356,13 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 685 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Video</a></sub><br>
+<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 684 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Video</a></sub><br>
 <sub>Watch San Francisco’s airport terminals assemble into a giant robot and stomp across the airfield.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 656 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Video</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 657 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Video</a></sub><br>
 <sub>Follow an egret from a mountain temple to the sea and explore the 3D scene behind its flight.</sub>
 </td>
 <td width="33%" valign="top">
@@ -376,7 +376,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff"><img src="assets/gifs/347.gif" width="100%" alt="Winter Wood"></a><br>
 <b><a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff">Winter Wood</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 558 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 598 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ Video</a></sub><br>
 <sub>Walk through woods reconstructed from a winter photo, then wade into the river and swim. Includes Rust and Vulkan engine code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -389,7 +389,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://umberto-eco-library-3d.netlify.app/"><img src="assets/gifs/305.gif" width="100%" alt="Umberto Eco’s Library"></a><br>
 <b><a href="https://umberto-eco-library-3d.netlify.app/">Umberto Eco’s Library</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 507 · <a href="https://x.com/emollick/status/2136522121220120739">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 526 · <a href="https://x.com/emollick/status/2136522121220120739">▶ Video</a></sub><br>
 <sub>Walk through a reconstruction of Umberto Eco’s library in Milan and color the books by language or subject.</sub>
 </td>
 </tr>
@@ -401,41 +401,41 @@ Posted in the last 3 days, sorted by likes.
 <sub>Track live trains, trams, buses and ferries on a 3D map of the Netherlands.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mac-magic.surge.sh/"><img src="assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
-<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
-<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 447 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ Video</a></sub><br>
-<sub>Step through the wallpaper of a simulated Mac desktop and explore the world hidden behind it.</sub>
+<a href="https://grease.booth.pm/items/9526862"><img src="assets/gifs/378.gif" width="100%" alt="SALT RUSH"></a><br>
+<b><a href="https://grease.booth.pm/items/9526862">SALT RUSH</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 467 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ Video</a></sub><br>
+<sub>Two houses that run, with free Blender models.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://absheron.pages.dev/"><img src="assets/gifs/361.gif" width="100%" alt="Absheron 1:1"></a><br>
-<b><a href="https://absheron.pages.dev/">Absheron 1:1</a></b><br>
-<sub>🆕 · <a href="https://x.com/baktiyargasanov">@baktiyargasanov</a> · ♥ 400 · <a href="https://x.com/baktiyargasanov/status/2136441570278920395">▶ Video</a></sub><br>
-<sub>Fly over a full-scale reconstruction of the Absheron Peninsula, then land and drive through Baku.</sub>
+<a href="https://mac-magic.surge.sh/"><img src="assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
+<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 460 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ Video</a></sub><br>
+<sub>Step through the wallpaper of a simulated Mac desktop and explore the world hidden behind it.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://absheron.pages.dev/"><img src="assets/gifs/361.gif" width="100%" alt="Absheron 1:1"></a><br>
+<b><a href="https://absheron.pages.dev/">Absheron 1:1</a></b><br>
+<sub>🆕 · <a href="https://x.com/baktiyargasanov">@baktiyargasanov</a> · ♥ 405 · <a href="https://x.com/baktiyargasanov/status/2136441570278920395">▶ Video</a></sub><br>
+<sub>Fly over a full-scale reconstruction of the Absheron Peninsula, then land and drive through Baku.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://deadweight.arielnathan.com/"><img src="assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
 <b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
-<sub><a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 369 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ Video</a></sub><br>
+<sub><a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 370 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ Video</a></sub><br>
 <sub>Switch between a pistol and a revolver in a browser physics simulation.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bukit-batok.vercel.app/"><img src="assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
 <b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
-<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 330 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 333 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ Video</a></sub><br>
 <sub>Walk through Singapore’s Bukit Batok past housing blocks, the MRT line and Little Guilin.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tupras-stadyumu.pages.dev/"><img src="assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
-<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
-<sub><a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 313 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ Video</a></sub><br>
-<sub>Walk from the stadium gates to the stands, adjust the lights and take a shot at goal.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.md">See all 90 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.md">See all 97 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -472,18 +472,24 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 482 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Video</a></sub><br>
 <sub>Explore 5,327 tasks across 806 occupations and inspect the AI’s work and grades.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Source</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://nayuengin.github.io/cc0-props/"><img src="assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
-<b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 320 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
-<sub>Inspect the materials and wireframes of 66 CC0 props, then download individual models or whole categories.</sub>
+<a href="https://mq1995.github.io/ecg-study-tool/"><img src="assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
+<b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 366 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
+<sub>Watch a 3D heart beat and see what produces each ECG wave.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://nayuengin.github.io/cc0-props/"><img src="assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
+<b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
+<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 329 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
+<sub>Inspect the materials and wireframes of 66 CC0 props, then download individual models or whole categories.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
@@ -491,19 +497,19 @@ Posted in the last 3 days, sorted by likes.
 <sub>Turn a city into a paper model and change the season, weather and time of day.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mq1995.github.io/ecg-study-tool/"><img src="assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
-<b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 257 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
-<sub>Watch a 3D heart beat and see what produces each ECG wave.</sub>
+<a href="https://icomo-ten.vercel.app/"><img src="assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
+<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 227 · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
+<sub>Customize colors, strokes and animation for over 8,000 icons. Export SVG or PNG.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
 <sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
 <sub>Monitor system load and updates on Arch Linux. The author redesigned the terminal interface with Opus 5.6.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
@@ -513,7 +519,7 @@ Posted in the last 3 days, sorted by likes.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.md">See all 32 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.md">See all 34 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -524,13 +530,13 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.0k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.1k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
 <sub>A piece of chalk starts writing on its own in this short about the technological singularity. Code generates both images and sound.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Zambrini/squirrel-view-opus-5-6"><img src="assets/gifs/087.gif" width="100%" alt="Squirrel View"></a><br>
 <b><a href="https://github.com/Zambrini/squirrel-view-opus-5-6">Squirrel View</a></b><br>
-<sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 9.0k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 9.1k · <a href="https://x.com/DanielZambrini/status/2135352552531108343">▶ Video</a></sub><br>
 <sub>See the world through a squirrel’s eyes in a 30-second film with code-generated visuals and sound.</sub>
 </td>
 <td width="33%" valign="top">
@@ -564,7 +570,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"><img src="assets/gifs/084.gif" width="100%" alt="Backyard POV"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov">Backyard POV</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 3.9k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 4.0k · <a href="https://x.com/RezAIT00/status/2135379666839933154">▶ Video</a></sub><br>
 <sub>A first-person trip through a backyard, made in Blender with source code included.</sub>
 </td>
 <td width="33%" valign="top">
@@ -583,6 +589,12 @@ Posted in the last 3 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/trenbolone1122/the-life-of-a-bee"><img src="assets/gifs/376.gif" width="100%" alt="The Life of a Bee"></a><br>
+<b><a href="https://github.com/trenbolone1122/the-life-of-a-bee">The Life of a Bee</a></b><br>
+<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 1.5k · <a href="https://x.com/AravSrinivas/status/2136854512023507365">▶ Video</a></sub><br>
+<sub>Follow a worker bee out of the hive and back with nectar.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON! — a 106-second One Piece fan film"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON! — a 106-second One Piece fan film</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Video</a></sub><br>
@@ -594,25 +606,19 @@ Posted in the last 3 days, sorted by likes.
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
 <sub>Danny Boy sung by a voice written in plain Python and drawn by hand in code. No TTS, no samples, no libraries, one HTML file; the prompt is in the repo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 787 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 823 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Video</a></sub><br>
 <sub>A tiny machine wakes in the sand and rebuilds itself to clear each obstacle. Includes Python and Slang source code.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="assets/gifs/006.gif" width="100%" alt="Go Satori — a 118-second Dragon Ball fan anime"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori — a 118-second Dragon Ball fan anime</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Video</a></sub><br>
 <sub>The creator calls the model "Opus Next". Picture drawn in Python, score and singing synthesized in zero-dependency JavaScript; the prompt is in the repo.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/trenbolone1122/the-life-of-a-bee"><img src="assets/gifs/376.gif" width="100%" alt="The Life of a Bee"></a><br>
-<b><a href="https://github.com/trenbolone1122/the-life-of-a-bee">The Life of a Bee</a></b><br>
-<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 679 · <a href="https://x.com/AravSrinivas/status/2136854512023507365">▶ Video</a></sub><br>
-<sub>Follow a worker bee out of the hive and back with nectar.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
@@ -625,19 +631,19 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 421 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 430 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Video</a></sub><br>
 <sub>Ski downhill in first person through trees, snowflakes and clouds of breath generated in Python and rendered in Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 414 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 416 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Video</a></sub><br>
 <sub>A world above the clouds splits like a cake as the camera flies through eight countries. Includes the Blender scene.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 371 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 373 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ Video</a></sub><br>
 <sub>A coded remake of an Anthropic clip in HyperFrames, shown alongside the original.</sub>
 </td>
 </tr>
@@ -651,17 +657,23 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/octopus-lab"><img src="assets/gifs/297.gif" width="100%" alt="Octopus Lab"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/octopus-lab">Octopus Lab</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 287 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 288 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ Video</a></sub><br>
 <sub>Watch an octopus crawl along the seabed with arm movements simulated in Python and Blender.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/nature-redrawn"><img src="assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
-<b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 226 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ Video</a></sub><br>
-<sub>In 30 seconds, ten landscapes turn into lines and blocks of color, then back again.</sub>
+<a href="https://github.com/sarpstar/anything-anywhere"><img src="assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
+<b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
+<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 228 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ Video</a></sub><br>
+<sub>A four-minute coded film about a sheet of paper that can become anything and the woman who folded it.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/nature-redrawn"><img src="assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
+<b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 227 · <a href="https://x.com/LexnLin/status/2136132926387704224">▶ Video</a></sub><br>
+<sub>In 30 seconds, ten landscapes turn into lines and blocks of color, then back again.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/three-swords"><img src="assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
 <b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
@@ -674,16 +686,10 @@ Posted in the last 3 days, sorted by likes.
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
 <sub>A child unzips the sky to reveal a coral sea in this 40-second three.js film.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
-<b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
-<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 153 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ Video</a></sub><br>
-<sub>A carousel lights up on a frozen lake. Its horses leap onto the ice and take flight under the aurora.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.md">See all 50 →</a></b></p>
+<p align="center"><b><a href="all/animation.md">See all 52 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -696,13 +702,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136543010812997968"><img src="assets/gifs/335.gif" width="100%" alt="An anime retelling of Bible stories made with Opus 5.6 and Higgsfield"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136543010812997968">An anime retelling of Bible stories made with Opus 5.6 and Higgsfield</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 109.4k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 117.8k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alexyz/status/2136026353879134719"><img src="assets/gifs/275.gif" width="100%" alt="A walk through the history of art"></a><br>
 <b><a href="https://x.com/alexyz/status/2136026353879134719">A walk through the history of art</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexyz">@alexyz</a> · ♥ 10.2k · <a href="https://x.com/alexyz/status/2136026353879134719">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexyz">@alexyz</a> · ♥ 10.3k · <a href="https://x.com/alexyz/status/2136026353879134719">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -714,25 +720,31 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="Digital animation driven by the motion of physical objects"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2135153900714160129">Digital animation driven by the motion of physical objects</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Video</a></sub><br>
+<a href="https://x.com/emberclips_ai/status/2136980189309485546"><img src="assets/gifs/442.gif" width="100%" alt="The Iliad — Homer’s epic retold as an anime with Opus 5.6 and Higgsfield"></a><br>
+<b><a href="https://x.com/emberclips_ai/status/2136980189309485546">The Iliad — Homer’s epic retold as an anime with Opus 5.6 and Higgsfield</a></b><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 8.0k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="assets/gifs/196.gif" width="100%" alt="Liminal Bowling — a flooded bowling alley in Blender"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">Liminal Bowling — a flooded bowling alley in Blender</a></b><br>
-<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.4k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.5k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="Digital animation driven by the motion of physical objects"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2135153900714160129">Digital animation driven by the motion of physical objects</a></b><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 6.4k · <a href="https://x.com/AmirMushich/status/2135153900714160129">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="A big-wave surfing game built in one hour"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">A big-wave surfing game built in one hour</a></b><br>
 <sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.4k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/haskologlu/status/2136195738828681468"><img src="assets/gifs/276.gif" width="100%" alt="Claude compares human history with its own development"></a><br>
 <b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude compares human history with its own development</a></b><br>
@@ -742,17 +754,17 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="Jesus stands his ground against a god of war, made with Kling 3.5 and Opus 5.6"></a><br>
 <b><a href="https://x.com/DRPC777/status/2136142348652613996">Jesus stands his ground against a god of war, made with Kling 3.5 and Opus 5.6</a></b><br>
-<sub>🆕 · <a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 3.9k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Leo_Elory/status/2136176405067223504"><img src="assets/gifs/280.gif" width="100%" alt="Running across subway train roofs in a game built as a single HTML file"></a><br>
-<b><a href="https://x.com/Leo_Elory/status/2136176405067223504">Running across subway train roofs in a game built as a single HTML file</a></b><br>
-<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 3.9k · <a href="https://x.com/Leo_Elory/status/2136176405067223504">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.0k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Leo_Elory/status/2136176405067223504"><img src="assets/gifs/280.gif" width="100%" alt="Running across subway train roofs in a game built as a single HTML file"></a><br>
+<b><a href="https://x.com/Leo_Elory/status/2136176405067223504">Running across subway train roofs in a game built as a single HTML file</a></b><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 4.0k · <a href="https://x.com/Leo_Elory/status/2136176405067223504">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/014.gif" width="100%" alt="An anime short in pure code"></a><br>
 <b><a href="https://x.com/chetaslua/status/2125226204764733481">An anime short in pure code</a></b><br>
@@ -765,14 +777,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="500 cities inside nested snow globes"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 cities inside nested snow globes</a></b><br>
 <sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="assets/gifs/059.gif" width="100%" alt="Short films made with code and 3D software"></a><br>
 <b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">Short films made with code and 3D software</a></b><br>
@@ -785,14 +797,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 3.2k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="assets/gifs/199.gif" width="100%" alt="What if all 117 billion people who ever lived stood together?"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2135619409486168065">What if all 117 billion people who ever lived stood together?</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 2.6k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ Video</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 2.7k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2136258125313548640"><img src="assets/gifs/303.gif" width="100%" alt="The Orchard of Moons, a gardener harvests ripe moons at night"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2136258125313548640">The Orchard of Moons, a gardener harvests ripe moons at night</a></b><br>
@@ -805,18 +817,32 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/miyayu_jp/status/2136980480818069751"><img src="assets/gifs/443.gif" width="100%" alt="A CG short inspired by the early Heisei era"></a><br>
+<b><a href="https://x.com/miyayu_jp/status/2136980480818069751">A CG short inspired by the early Heisei era</a></b><br>
+<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 2.3k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2136180513711026574"><img src="assets/gifs/282.gif" width="100%" alt="Ten game development terms illustrated in motion, from volumetric fog to cloth simulation"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">Ten game development terms illustrated in motion, from volumetric fog to cloth simulation</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.0k · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.1k · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Jeremybtc/status/2136038503092023439"><img src="assets/gifs/278.gif" width="100%" alt="What would it feel like to be an AI?"></a><br>
+<b><a href="https://x.com/Jeremybtc/status/2136038503092023439">What would it feel like to be an AI?</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 2.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Jeremybtc/status/2136038503092023439"><img src="assets/gifs/278.gif" width="100%" alt="What would it feel like to be an AI?"></a><br>
-<b><a href="https://x.com/Jeremybtc/status/2136038503092023439">What would it feel like to be an AI?</a></b><br>
-<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 1.9k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ Video</a></sub><br>
+<a href="https://x.com/AdityaUmale17/status/2136492625138233522"><img src="assets/gifs/339.gif" width="100%" alt="Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data"></a><br>
+<b><a href="https://x.com/AdityaUmale17/status/2136492625138233522">Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data</a></b><br>
+<sub>🆕 · <a href="https://x.com/AdityaUmale17">@AdityaUmale17</a> · ♥ 1.8k · <a href="https://x.com/AdityaUmale17/status/2136492625138233522">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -832,29 +858,9 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AdityaUmale17/status/2136492625138233522"><img src="assets/gifs/339.gif" width="100%" alt="Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data"></a><br>
-<b><a href="https://x.com/AdityaUmale17/status/2136492625138233522">Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data</a></b><br>
-<sub>🆕 · <a href="https://x.com/AdityaUmale17">@AdityaUmale17</a> · ♥ 1.8k · <a href="https://x.com/AdityaUmale17/status/2136492625138233522">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dottermon/status/2135141830748676309"><img src="assets/gifs/106.gif" width="100%" alt="A miniature garden in isometric view"></a><br>
-<b><a href="https://x.com/dottermon/status/2135141830748676309">A miniature garden in isometric view</a></b><br>
-<sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.6k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2136492708415889422"><img src="assets/gifs/342.gif" width="100%" alt="Freeze an explosion and rewind a collapsing city in Unreal Engine 5"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2136492708415889422">Freeze an explosion and rewind a collapsing city in Unreal Engine 5</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 1.5k · <a href="https://x.com/Haruk9an/status/2136492708415889422">▶ Video</a></sub><br>
-
-</td>
-</tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.md">See all 59 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.md">See all 61 →</a></b></p>
 
 ## 🤝 Contributing
 
@@ -874,9 +880,9 @@ All works belong to their creators. This repository only indexes them, keeping s
 
 ## 📰 News
 
-- **2026-12-27**: +31 live works and +8 video demos.
+- **2026-12-27**: +58 live works and +10 video demos.
 - **2026-12-26**: +61 live works and +10 video demos.
-- **2026-12-25**: +56 live works and +10 video demos.
+- **2026-12-25**: +55 live works and +10 video demos.
 - **2026-12-24**: +74 live works and +7 video demos.
 - **2026-11-26**: Every entry now has a GIF preview.
 - **2026-11-26**: First release — 13 live works + 7 video demos.
