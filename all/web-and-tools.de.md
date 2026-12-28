@@ -1,4 +1,4 @@
-# 🧰 Webseiten & Tools · alle 40
+# 🧰 Webseiten & Tools · alle 42
 
 [← Zurück zur Liste](../README.de.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · **Deutsch** · [Русский](web-and-tools.ru.md)
 
@@ -19,18 +19,18 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Ein Open-Source-Experiment, das den TypeScript-7-Compiler in Rattle neu schreibt.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
-<b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ Video</a></sub><br>
-<sub>Baue und erkunde Miniaturplaneten in einem mit fal und Opus 5.6 erstellten Editor.</sub>
+<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
+<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 2.5k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
+<sub>Passe Farben, Strichstärken und Animationen von über 8.000 Icons an und exportiere sie als SVG oder PNG.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 1.2k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
-<sub>Passe Farben, Strichstärken und Animationen von über 8.000 Icons an und exportiere sie als SVG oder PNG.</sub>
+<a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
+<b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ Video</a></sub><br>
+<sub>Baue und erkunde Miniaturplaneten in einem mit fal und Opus 5.6 erstellten Editor.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
@@ -41,7 +41,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 816 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 845 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Video</a></sub><br>
 <sub>Scrolle durch die Seite einer erfundenen Marke und entdecke mit Code gezeichnete Lippenstifte und Farbproben.</sub>
 </td>
 </tr>
@@ -56,13 +56,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 390 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 393 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
 <sub>Sieh ein 3D-Herz schlagen und erfahre, wie jede EKG-Welle entsteht.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 331 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 332 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
 <sub>Prüfe Materialien und Drahtgitter von 66 CC0-Objekten und lade einzelne Modelle oder ganze Kategorien herunter.</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 209 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 258 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
 <sub>Forme das Gelände, baue Burgen und wechsle in Echtzeit zwischen 40 Grafikstilen.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">Quellcode</a></sub>
 </td>
@@ -97,7 +97,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 67 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 87 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
 <sub>Drehe den Globus, wähle eine Hauptstadt und baue Stockwerk für Stockwerk im örtlichen Stil.</sub>
 </td>
 <td width="33%" valign="top">
@@ -117,28 +117,28 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 43 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Video</a></sub><br>
 <sub>Ein quelloffenes WebGPU-Toolkit, das animierte Oberflächen auf Texten, Formen und 3D-Modellen wachsen lässt.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
+<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
+<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 44 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ Video</a></sub><br>
+<sub>Spring in ein Kaninchenloch mit 82 kuriosen Websites in Bilderrahmen.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Post</a></sub><br>
 <sub>Eine in einem Zug erstellte Fanseite über Anthropic und Opus, erzählt in Kacheln (Tokens): eigenes Wort legen, beim Denken zusehen und die Effort-Stufe wechseln.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/STARMEXXX/inkling"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling – eine Open-Source-Alternative zu Grammarly"></a><br>
 <b><a href="https://github.com/STARMEXXX/inkling">Inkling – eine Open-Source-Alternative zu Grammarly</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ Video</a></sub><br>
 <sub>Eine in 57 Minuten gebaute Chrome-Erweiterung, die beim Tippen in Gmail, Notion und LinkedIn Fehler unterstreicht. Rund 100 KB reines JavaScript.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
-<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
-<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 38 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ Video</a></sub><br>
-<sub>Spring in ein Kaninchenloch mit 82 kuriosen Websites in Bilderrahmen.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
@@ -199,28 +199,28 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
 <b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
-<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 16 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Video</a></sub><br>
 <sub>Eine mit Opus 5.6 entwickelte iPhone-Tastatur. Sie nutzt die OpenAI-APIs zum Korrigieren, Umformulieren und Diktieren.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
+<b><a href="https://rajupp.com">Raju PP</a></b><br>
+<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 16 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ Video</a></sub><br>
+<sub>Nach zehn Jahren Pause kehrt eine persönliche Website mit einem Cricketfeld als Startseite zurück.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Video</a></sub><br>
 <sub>Erkunde 19 interaktive Szenen des in einer einzigen HTML-Datei nachgebauten Claude-Launchfilms.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Video</a></sub><br>
 <sub>Zoome in ein Snake-Spiel hinein, bis du die Platine, den Chip und die Logikgatter siehst, die es antreiben.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
-<b><a href="https://rajupp.com">Raju PP</a></b><br>
-<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 14 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ Video</a></sub><br>
-<sub>Nach zehn Jahren Pause kehrt eine persönliche Website mit einem Cricketfeld als Startseite zurück.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
@@ -263,13 +263,26 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Bewege den Zeitregler und sieh, wie ein Turm erst die Raketenstufe und dann das Raumschiff auffängt.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
+<b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
+<sub>🆕 · <a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 6 · <a href="https://x.com/Onyro_Crypto/status/2137106313209651414">▶ Video</a></sub><br>
+<sub>Passe die Generatoren an und lass eigene Seeanemonen und Pflanzen wachsen.</sub><br>
+<sub><a href="https://github.com/Onyro/onyro-tools">Quellcode</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
+<b><a href="https://dan.dev">dan.dev</a></b><br>
+<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 6 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Video</a></sub><br>
+<sub>Auf der persönlichen Website des Entwicklers kommen Fotos aus mehreren Ebenen durch den Parallaxeneffekt in Bewegung.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">Post</a></sub><br>
 <sub>Öffne das Wachssiegel und lies einen Weihnachtsgruß.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>

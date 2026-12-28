@@ -1,4 +1,4 @@
-# 🧰 網頁與工具 · 全部 40 個
+# 🧰 網頁與工具 · 全部 42 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · **繁體中文** · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -19,18 +19,18 @@
 <sub>用 Rattle 重寫 TypeScript 7 編譯器的開源實驗。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
-<b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ 影片</a></sub><br>
-<sub>用 fal 和 Opus 5.6 製作的迷你星球編輯器，可以打造星球再上去逛逛。</sub>
+<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
+<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 2.5k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 影片</a></sub><br>
+<sub>自訂 8000 多個圖示的顏色、線寬和動畫，匯出 SVG 或 PNG。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 1.2k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 影片</a></sub><br>
-<sub>自訂 8000 多個圖示的顏色、線寬和動畫，匯出 SVG 或 PNG。</sub>
+<a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
+<b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ 影片</a></sub><br>
+<sub>用 fal 和 Opus 5.6 製作的迷你星球編輯器，可以打造星球再上去逛逛。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
@@ -41,7 +41,7 @@
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 816 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 845 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 影片</a></sub><br>
 <sub>捲動虛構口紅品牌的網頁，看看程式碼畫出的口紅和試色。</sub>
 </td>
 </tr>
@@ -56,13 +56,13 @@
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 390 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 393 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 影片</a></sub><br>
 <sub>觀察 3D 心臟跳動，了解心電圖的每個波形從何而來。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 331 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 332 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡查看 66 個 CC0 道具模型的材質與線框，單獨下載或依類別打包。</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 209 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 258 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 影片</a></sub><br>
 <sub>塑造地形、搭建城堡，即時切換 40 種畫風。</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">原始碼</a></sub>
 </td>
@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 67 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 87 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 影片</a></sub><br>
 <sub>轉動地球儀，選一座首都，依當地建築風格逐層蓋樓。</sub>
 </td>
 <td width="33%" valign="top">
@@ -117,28 +117,28 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 43 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ 影片</a></sub><br>
 <sub>開源 WebGPU 工具包，為文字、形狀和 3D 模型加上會生長的動態材質。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
+<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
+<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 44 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ 影片</a></sub><br>
+<sub>跳進兔子洞，探索畫框裡的 82 個奇趣網站。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles：磁磚拼成的 Opus 互動頁"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles：磁磚拼成的 Opus 互動頁</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">原文</a></sub><br>
 <sub>一次生成的 Opus 5.6 粉絲互動頁：用一塊塊磁磚（token）講 Anthropic 和 Opus，可以輸入自己的詞、看它思考、切換推理檔位。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/STARMEXXX/inkling"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling：開源的 Grammarly 替代品"></a><br>
 <b><a href="https://github.com/STARMEXXX/inkling">Inkling：開源的 Grammarly 替代品</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 影片</a></sub><br>
 <sub>57 分鐘做出的 Chrome 擴充功能，打字時就標出錯誤，可在 Gmail、Notion、LinkedIn 使用。約 100 KB 的純 JavaScript。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
-<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
-<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 38 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ 影片</a></sub><br>
-<sub>跳進兔子洞，探索畫框裡的 82 個奇趣網站。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
@@ -199,28 +199,28 @@
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
 <b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
-<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 16 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ 影片</a></sub><br>
 <sub>以 Opus 5.6 開發的 iPhone 鍵盤，透過 OpenAI API 校對、改寫和聽寫。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
+<b><a href="https://rajupp.com">Raju PP</a></b><br>
+<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 16 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ 影片</a></sub><br>
+<sub>沉寂十年的個人網站改版，首頁變成了板球場。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 影片</a></sub><br>
 <sub>用一個 HTML 檔案重現 Claude 發表影片，19 個場景都能互動。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ 影片</a></sub><br>
 <sub>從貪食蛇畫面一路放大，看到執行遊戲的電路板、晶片和邏輯閘。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
-<b><a href="https://rajupp.com">Raju PP</a></b><br>
-<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 14 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ 影片</a></sub><br>
-<sub>沉寂十年的個人網站改版，首頁變成了板球場。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
@@ -263,13 +263,26 @@
 <sub>拖曳時間軸，查看同一座發射塔如何先後接住助推器和飛船。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
+<b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
+<sub>🆕 · <a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 6 · <a href="https://x.com/Onyro_Crypto/status/2137106313209651414">▶ 影片</a></sub><br>
+<sub>調整產生器的參數，創造各種造型的海葵與植物。</sub><br>
+<sub><a href="https://github.com/Onyro/onyro-tools">原始碼</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
+<b><a href="https://dan.dev">dan.dev</a></b><br>
+<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 6 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ 影片</a></sub><br>
+<sub>在作者的個人網站上，看分層照片如何透過視差動起來。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">原文</a></sub><br>
 <sub>揭開信封上的蠟封，讀一份聖誕祝福。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>

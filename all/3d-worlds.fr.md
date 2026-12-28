@@ -1,4 +1,4 @@
-# 🌍 Mondes et scènes 3D · les 108
+# 🌍 Mondes et scènes 3D · les 112
 
 [← Retour à la liste](../README.fr.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · **Français** · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,8 +9,15 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://bikearoundnyc.com"><img src="../assets/gifs/043.gif" width="100%" alt="New York à vélo"></a><br>
 <b><a href="https://bikearoundnyc.com">New York à vélo</a></b><br>
-<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.4k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 23.5k · <a href="https://x.com/anmoltukrel/status/2135147978532737435">▶ Vidéo</a></sub><br>
 <sub>Parcourez à vélo Manhattan, recréé en code par plus de 100 agents Opus 5.6. À découvrir de préférence sur ordinateur.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lab.edizegemercan.com/play/nobody/"><img src="../assets/gifs/490.gif" width="100%" alt="Nobody"></a><br>
+<b><a href="https://lab.edizegemercan.com/play/nobody/">Nobody</a></b><br>
+<sub>🆕 · <a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 4.3k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ Vidéo</a></sub><br>
+<sub>Pincez un visage animé en temps réel ou faites glisser le curseur pour passer de 8 à 90 ans.</sub><br>
+<sub><a href="https://github.com/EddizEge/nobody">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/katana"><img src="../assets/gifs/268.gif" width="100%" alt="Katana"></a><br>
@@ -18,14 +25,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 3.2k · <a href="https://x.com/dottermon/status/2135845038697435379">▶ Vidéo</a></sub><br>
 <sub>Faites pivoter un katana en pixel art parmi les pétales de cerisier et passez d’un rendu à l’autre parmi trois styles.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://manxlab.com/excelsior"><img src="../assets/gifs/315.gif" width="100%" alt="Excelsior"></a><br>
 <b><a href="https://manxlab.com/excelsior">Excelsior</a></b><br>
 <sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 3.1k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ Vidéo</a></sub><br>
 <sub>Parcourez 9 000 ans d’inventions à travers 94 vitraux et illuminez le vôtre.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://soulful-quill-cgp7.here.now/"><img src="../assets/gifs/028.gif" width="100%" alt="Ant Terrarium"></a><br>
 <b><a href="https://soulful-quill-cgp7.here.now/">Ant Terrarium</a></b><br>
@@ -35,17 +42,17 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://rifle.allyoutpost.com/"><img src="../assets/gifs/272.gif" width="100%" alt="Noveske / F556 QD"></a><br>
 <b><a href="https://rifle.allyoutpost.com/">Noveske / F556 QD</a></b><br>
-<sub><a href="https://x.com/allyoutpost">@allyoutpost</a> · ♥ 2.1k · <a href="https://x.com/allyoutpost/status/2135987654676365455">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/allyoutpost">@allyoutpost</a> · ♥ 2.2k · <a href="https://x.com/allyoutpost/status/2135987654676365455">▶ Vidéo</a></sub><br>
 <sub>Sur mobile, changez d’angle pour voir l’animation de tir d’une maquette de fusil réalisée avec Opus 5.6 et Astra 6.3.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/hugosantanna/constantinople"><img src="../assets/gifs/198.gif" width="100%" alt="Constantinople · 1150"></a><br>
 <b><a href="https://github.com/hugosantanna/constantinople">Constantinople · 1150</a></b><br>
 <sub><a href="https://x.com/hsantanna">@hsantanna</a> · ♥ 1.9k · <a href="https://x.com/hsantanna/status/2135470192905920652">▶ Vidéo</a></sub><br>
 <sub>Constantinople vers 1150, reconstituée dans Unreal Engine avec Astra 6.3 à la coordination et Opus 5.6 aux décors 3D.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html"><img src="../assets/gifs/009.gif" width="100%" alt="Bateau pirate au coucher du soleil"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html">Bateau pirate au coucher du soleil</a></b><br>
@@ -59,14 +66,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/colooooors">@colooooors</a> · ♥ 1.4k · <a href="https://x.com/colooooors/status/2135285539339121084">▶ Vidéo</a></sub><br>
 <sub>Choisissez un morceau ou déposez un fichier MIDI pour voir jouer un pianiste virtuel. Réalisé avec Astra 6.3 et Opus 5.6.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://hand.qwinty.my"><img src="../assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
 <b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
 <sub><a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 1.0k · <a href="https://x.com/QwintyM/status/2135773988819288474">▶ Vidéo</a></sub><br>
 <sub>Faites tourner le gant pour voir les mailles de la dentelle et les reflets des perles. Nécessite WebGPU sur ordinateur.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tidetown.chirostudio.xyz"><img src="../assets/gifs/286.gif" width="100%" alt="Tidetown"></a><br>
 <b><a href="https://tidetown.chirostudio.xyz">Tidetown</a></b><br>
@@ -80,44 +87,52 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Le test classique du pélican à vélo, sous forme de scène 3D animée.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="../assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
 <sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 692 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ Vidéo</a></sub><br>
 <sub>Faites pivoter une maquette de pistolet en pixel art et regardez ses 80 pièces se séparer puis se réassembler.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="../assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 682 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 683 · <a href="https://x.com/simonw/status/2135105357316071447">▶ Vidéo</a></sub><br>
 <sub>Les terminaux de l’aéroport de San Francisco s’assemblent en un robot géant qui traverse les pistes à grands pas.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 659 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 662 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ Vidéo</a></sub><br>
 <sub>Suivez une aigrette d’un temple de montagne à la mer et explorez la scène 3D de son vol.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude-rome.surge.sh/opus/"><img src="../assets/gifs/284.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://claude-rome.surge.sh/opus/">Rome, AD 320</a></b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 648 · <a href="https://x.com/petergostev/status/2135869246626230732">▶ Vidéo</a></sub><br>
 <sub>Dans la Rome de l’an 320, marchez du Colisée au Panthéon ou regardez une course de chars au Circus Maximus.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff"><img src="../assets/gifs/347.gif" width="100%" alt="Winter Wood"></a><br>
 <b><a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff">Winter Wood</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 604 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 605 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ Vidéo</a></sub><br>
 <sub>Traversez une forêt recréée à partir d’une photo d’hiver et nagez dans la rivière. Code du moteur en Rust et Vulkan inclus.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://grease.booth.pm/items/9526862"><img src="../assets/gifs/378.gif" width="100%" alt="SALT RUSH"></a><br>
+<b><a href="https://grease.booth.pm/items/9526862">SALT RUSH</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 549 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ Vidéo</a></sub><br>
+<sub>Deux maisons qui courent, avec leurs modèles Blender gratuits.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://umberto-eco-library-3d.netlify.app/"><img src="../assets/gifs/305.gif" width="100%" alt="Umberto Eco’s Library"></a><br>
 <b><a href="https://umberto-eco-library-3d.netlify.app/">Umberto Eco’s Library</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 532 · <a href="https://x.com/emollick/status/2136522121220120739">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 537 · <a href="https://x.com/emollick/status/2136522121220120739">▶ Vidéo</a></sub><br>
 <sub>Parcourez la reconstitution de la bibliothèque milanaise d’Umberto Eco et colorez les livres par langue ou par thème.</sub>
 </td>
 <td width="33%" valign="top">
@@ -127,79 +142,79 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un petit monde de prairie à parcourir à la première personne. L'auteur dit n'avoir jamais vu un rendu aussi propre, tous modèles confondus.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ovnl.app/"><img src="../assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
 <b><a href="https://ovnl.app/">OVNL</a></b><br>
 <sub><a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 496 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ Vidéo</a></sub><br>
 <sub>Suivez en direct trains, trams, bus et ferries sur une carte 3D des Pays-Bas.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://grease.booth.pm/items/9526862"><img src="../assets/gifs/378.gif" width="100%" alt="SALT RUSH"></a><br>
-<b><a href="https://grease.booth.pm/items/9526862">SALT RUSH</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 495 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ Vidéo</a></sub><br>
-<sub>Deux maisons qui courent, avec leurs modèles Blender gratuits.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://mac-magic.surge.sh/"><img src="../assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
-<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
-<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 460 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ Vidéo</a></sub><br>
-<sub>Traversez le fond d’écran d’un Mac virtuel pour explorer le monde qui se cache derrière.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://fka.view.fast"><img src="../assets/gifs/446.gif" width="100%" alt="Head Portrait"></a><br>
 <b><a href="https://fka.view.fast">Head Portrait</a></b><br>
-<sub>🆕 · <a href="https://x.com/fkadev">@fkadev</a> · ♥ 445 · <a href="https://x.com/fkadev/status/2137116399155941780">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fkadev">@fkadev</a> · ♥ 481 · <a href="https://x.com/fkadev/status/2137116399155941780">▶ Vidéo</a></sub><br>
 <sub>Explorez le portrait 3D de l’auteur reconstitué à partir de 15 vidéos et 7 photos.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mac-magic.surge.sh/"><img src="../assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
+<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 461 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ Vidéo</a></sub><br>
+<sub>Traversez le fond d’écran d’un Mac virtuel pour explorer le monde qui se cache derrière.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://absheron.pages.dev/"><img src="../assets/gifs/361.gif" width="100%" alt="Absheron 1:1"></a><br>
 <b><a href="https://absheron.pages.dev/">Absheron 1:1</a></b><br>
-<sub>🆕 · <a href="https://x.com/baktiyargasanov">@baktiyargasanov</a> · ♥ 406 · <a href="https://x.com/baktiyargasanov/status/2136441570278920395">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/baktiyargasanov">@baktiyargasanov</a> · ♥ 408 · <a href="https://x.com/baktiyargasanov/status/2136441570278920395">▶ Vidéo</a></sub><br>
 <sub>Survolez la péninsule d’Apchéron à l’échelle réelle, puis atterrissez et roulez dans Bakou.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://deadweight.arielnathan.com/"><img src="../assets/gifs/126.gif" width="100%" alt="Deadweight"></a><br>
 <b><a href="https://deadweight.arielnathan.com/">Deadweight</a></b><br>
 <sub><a href="https://x.com/arielnathan_">@arielnathan_</a> · ♥ 370 · <a href="https://x.com/arielnathan_/status/2135297204197687579">▶ Vidéo</a></sub><br>
 <sub>Passez du pistolet au revolver dans une simulation physique sur navigateur.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://bukit-batok.vercel.app/"><img src="../assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
-<b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
-<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 333 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ Vidéo</a></sub><br>
-<sub>Promenez-vous à Bukit Batok, à Singapour, entre les immeubles, la ligne de métro et Little Guilin.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://zaragoza.arbyswift.com/"><img src="../assets/gifs/358.gif" width="100%" alt="Zaragoza en bici"></a><br>
 <b><a href="https://zaragoza.arbyswift.com/">Zaragoza en bici</a></b><br>
-<sub>🆕 · <a href="https://x.com/arafo93">@arafo93</a> · ♥ 327 · <a href="https://x.com/arafo93/status/2136166117680857137">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/arafo93">@arafo93</a> · ♥ 339 · <a href="https://x.com/arafo93/status/2136166117680857137">▶ Vidéo</a></sub><br>
 <sub>Partez du Pilar à vélo, parcourez la vieille ville de Saragosse et traversez l’Èbre de jour, au couchant ou sous la pluie de nuit.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://tupras-stadyumu.pages.dev/"><img src="../assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
-<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
-<sub><a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 315 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ Vidéo</a></sub><br>
-<sub>Marchez des portes du stade aux tribunes, réglez l’éclairage et tirez au but.</sub>
+<a href="https://bukit-batok.vercel.app/"><img src="../assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
+<b><a href="https://bukit-batok.vercel.app/">Bukit Batok</a></b><br>
+<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 335 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ Vidéo</a></sub><br>
+<sub>Promenez-vous à Bukit Batok, à Singapour, entre les immeubles, la ligne de métro et Little Guilin.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://tupras-stadyumu.pages.dev/"><img src="../assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
+<b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
+<sub><a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 314 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ Vidéo</a></sub><br>
+<sub>Marchez des portes du stade aux tribunes, réglez l’éclairage et tirez au but.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://ridearoundahmedabad.vercel.app/"><img src="../assets/gifs/415.gif" width="100%" alt="Ride Around Ahmedabad"></a><br>
 <b><a href="https://ridearoundahmedabad.vercel.app/">Ride Around Ahmedabad</a></b><br>
-<sub>🆕 · <a href="https://x.com/CAG_aurav">@CAG_aurav</a> · ♥ 298 · <a href="https://x.com/CAG_aurav/status/2136676313037693229">Publication</a></sub><br>
+<sub>🆕 · <a href="https://x.com/CAG_aurav">@CAG_aurav</a> · ♥ 299 · <a href="https://x.com/CAG_aurav/status/2136676313037693229">Publication</a></sub><br>
 <sub>Partez du pont Atal et explorez Ahmedabad à partir de données cartographiques réelles.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://her.lookmom.art"><img src="../assets/gifs/301.gif" width="100%" alt="Her"></a><br>
 <b><a href="https://her.lookmom.art">Her</a></b><br>
-<sub><a href="https://x.com/LOOKMOM">@LOOKMOM</a> · ♥ 280 · <a href="https://x.com/LOOKMOM/status/2136128120248033323">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LOOKMOM">@LOOKMOM</a> · ♥ 282 · <a href="https://x.com/LOOKMOM/status/2136128120248033323">▶ Vidéo</a></sub><br>
 <sub>Comparez côte à côte dans le navigateur les expressions d’une interprétation en vidéo et celles d’un visage animé en 3D.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/petergpt/physics-tower"><img src="../assets/gifs/453.gif" width="100%" alt="Physics Tower"></a><br>
+<b><a href="https://github.com/petergpt/physics-tower">Physics Tower</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 267 · <a href="https://x.com/petergostev/status/2137226058793451736">▶ Vidéo</a></sub><br>
+<sub>Revoyez la chute d’une tour de cubes simulée par Opus 5.6 en 60 lignes de code.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1"><img src="../assets/gifs/023.gif" width="100%" alt="Simulateur de pelleteuse en 3D"></a><br>
@@ -208,14 +223,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un simulateur de pelleteuse three.js dans un seul HTML, fait d'un seul coup sans modèle ni texture externe ; lumière, ombres et métal presque réalistes. La version Opus 5.5 du même prompt est jointe pour comparer.</sub><br>
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/ak47-christmas"><img src="../assets/gifs/373.gif" width="100%" alt="AK-47 Christmas"></a><br>
 <b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/ak47-christmas">AK-47 Christmas</a></b><br>
 <sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 231 · <a href="https://x.com/wtfdivyanshh/status/2136477645940437093">▶ Vidéo</a></sub><br>
 <sub>Un modèle en pixel art 3D avec guirlandes et chargeur en sucre d’orge qui tire des boules de neige. Code fourni.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://toronto.formandelement.com/"><img src="../assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
 <b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
@@ -223,17 +238,25 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Explorez Toronto depuis l’hôtel de ville ou la gare Union et modifiez l’heure et la météo.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/petergpt/physics-tower"><img src="../assets/gifs/453.gif" width="100%" alt="Physics Tower"></a><br>
-<b><a href="https://github.com/petergpt/physics-tower">Physics Tower</a></b><br>
-<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 195 · <a href="https://x.com/petergostev/status/2137226058793451736">▶ Vidéo</a></sub><br>
-<sub>Revoyez la chute d’une tour de cubes simulée par Opus 5.6 en 60 lignes de code.</sub>
+<a href="https://sg-mrt-3d.vercel.app/"><img src="../assets/gifs/434.gif" width="100%" alt="Singapore’s MRT in 3D"></a><br>
+<b><a href="https://sg-mrt-3d.vercel.app/">Singapore’s MRT in 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 198 · <a href="https://x.com/SatvikSinh1572/status/2136991617634746608">▶ Vidéo</a></sub><br>
+<sub>Explorez 187 stations et parcourez Singapour à bord du MRT.</sub><br>
+<sub><a href="https://github.com/satviksinha/sg-mrt">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://jeantimex.github.io/Intertidal/"><img src="../assets/gifs/451.gif" width="100%" alt="Intertidal"></a><br>
+<b><a href="https://jeantimex.github.io/Intertidal/">Intertidal</a></b><br>
+<sub>🆕 · <a href="https://x.com/jeantimex">@jeantimex</a> · ♥ 171 · <a href="https://x.com/jeantimex/status/2137002722973171827">▶ Vidéo</a></sub><br>
+<sub>Observez les vagues, l’écume et les embruns simulés en temps réel avec WebGPU.</sub><br>
+<sub><a href="https://github.com/jeantimex/Intertidal">Code source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35"><img src="../assets/gifs/270.gif" width="100%" alt="F-35"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35">F-35</a></b><br>
-<sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 164 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 165 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ Vidéo</a></sub><br>
 <sub>Volez en formation avec deux ailiers dans un ciel nocturne en pixel art et changez de caméra embarquée.</sub>
 </td>
 <td width="33%" valign="top">
@@ -251,27 +274,11 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://jeantimex.github.io/Intertidal/"><img src="../assets/gifs/451.gif" width="100%" alt="Intertidal"></a><br>
-<b><a href="https://jeantimex.github.io/Intertidal/">Intertidal</a></b><br>
-<sub>🆕 · <a href="https://x.com/jeantimex">@jeantimex</a> · ♥ 157 · <a href="https://x.com/jeantimex/status/2137002722973171827">▶ Vidéo</a></sub><br>
-<sub>Observez les vagues, l’écume et les embruns simulés en temps réel avec WebGPU.</sub><br>
-<sub><a href="https://github.com/jeantimex/Intertidal">Code source</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sg-mrt-3d.vercel.app/"><img src="../assets/gifs/434.gif" width="100%" alt="Singapore’s MRT in 3D"></a><br>
-<b><a href="https://sg-mrt-3d.vercel.app/">Singapore’s MRT in 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 150 · <a href="https://x.com/SatvikSinh1572/status/2136991617634746608">▶ Vidéo</a></sub><br>
-<sub>Explorez 187 stations et parcourez Singapour à bord du MRT.</sub><br>
-<sub><a href="https://github.com/satviksinha/sg-mrt">Code source</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://noosa.tongesy.com"><img src="../assets/gifs/285.gif" width="100%" alt="Noosa Heads"></a><br>
 <b><a href="https://noosa.tongesy.com">Noosa Heads</a></b><br>
 <sub><a href="https://x.com/Tongesy">@Tongesy</a> · ♥ 147 · <a href="https://x.com/Tongesy/status/2136339173527396554">▶ Vidéo</a></sub><br>
 <sub>Choisissez l’heure de votre visite à Noosa Heads, en Australie, flânez sur Hastings Street et surfez à Main Beach.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/cosmos-cube"><img src="../assets/gifs/328.gif" width="100%" alt="Cosmos Cube"></a><br>
 <b><a href="https://sael.net/cosmos-cube">Cosmos Cube</a></b><br>
@@ -281,8 +288,17 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://meje-realism.vercel.app"><img src="../assets/gifs/440.gif" width="100%" alt="Meje"></a><br>
 <b><a href="https://meje-realism.vercel.app">Meje</a></b><br>
-<sub>🆕 · <a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · ♥ 109 · <a href="https://x.com/Bhavani_00007/status/2137162831963312133">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · ♥ 142 · <a href="https://x.com/Bhavani_00007/status/2137162831963312133">▶ Vidéo</a></sub><br>
 <sub>Parcourez le quartier de Meje à Split, en Croatie, recréé avec Three.js.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sam1983aing.github.io/minamo-house/opus-5-6/"><img src="../assets/gifs/494.gif" width="100%" alt="Minamo House"></a><br>
+<b><a href="https://sam1983aing.github.io/minamo-house/opus-5-6/">Minamo House</a></b><br>
+<sub>🆕 · <a href="https://x.com/SammmAing">@SammmAing</a> · ♥ 120 · <a href="https://x.com/SammmAing/status/2137313801598857529">▶ Vidéo</a></sub><br>
+<sub>Passez du plan à la visite d’une maison japonaise. Astra 6.3 l’a construite et Opus 5.6 a peaufiné les détails.</sub><br>
+<sub><a href="https://github.com/sam1983aing/minamo-house">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://yangin.ofd.works/"><img src="../assets/gifs/237.gif" width="100%" alt="Türkiye Orman Yangını Riski"></a><br>
@@ -290,19 +306,25 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 104 · <a href="https://x.com/omerfrkdemiral/status/2135437036257489245">▶ Vidéo</a></sub><br>
 <sub>Explorez la répartition des feux de forêt en Turquie sur une carte 3D à partir des détections thermiques de NASA FIRMS.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html"><img src="../assets/gifs/093.gif" width="100%" alt="L’Heure Bleue"></a><br>
 <b><a href="https://yatofix.com/api/lab/fichiers/coffee-shop-claude-opus-5-6-max-20261221/scene.html">L’Heure Bleue</a></b><br>
 <sub><a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 91 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ Vidéo</a></sub><br>
 <sub>Cliquez pour faire tomber la nuit sur ce café créé avec Three.js.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://singaride.com/"><img src="../assets/gifs/363.gif" width="100%" alt="Ride Around Singapore"></a><br>
 <b><a href="https://singaride.com/">Ride Around Singapore</a></b><br>
 <sub>🆕 · <a href="https://x.com/rajivjc">@rajivjc</a> · ♥ 87 · <a href="https://x.com/rajivjc/status/2136379671256375568">▶ Vidéo</a></sub><br>
 <sub>Un café au guidon, parcourez Marina Bay, Chinatown, Little India et Toa Payoh à vélo.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/voidblade-katana"><img src="../assets/gifs/431.gif" width="100%" alt="Voidblade"></a><br>
+<b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/voidblade-katana">Voidblade</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 83 · <a href="https://x.com/wtfdivyanshh/status/2136785697596129305">▶ Vidéo</a></sub><br>
+<sub>Un katana en pixel art 3D entouré d’éclairs violets, avec son code source.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/31-the-sunken-city"><img src="../assets/gifs/054.gif" width="100%" alt="The Sunken City"></a><br>
@@ -313,12 +335,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/voidblade-katana"><img src="../assets/gifs/431.gif" width="100%" alt="Voidblade"></a><br>
-<b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/voidblade-katana">Voidblade</a></b><br>
-<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 80 · <a href="https://x.com/wtfdivyanshh/status/2136785697596129305">▶ Vidéo</a></sub><br>
-<sub>Un katana en pixel art 3D entouré d’éclairs violets, avec son code source.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
 <b><a href="https://floating-house-opus56.vercel.app">The Floating House</a></b><br>
 <sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 65 · <a href="https://x.com/sshayahmet/status/2135120861292265940">▶ Vidéo</a></sub><br>
@@ -327,8 +343,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://istanbul.ofd.works"><img src="../assets/gifs/385.gif" width="100%" alt="İstanbul Toplu Taşıma"></a><br>
 <b><a href="https://istanbul.ofd.works">İstanbul Toplu Taşıma</a></b><br>
-<sub>🆕 · <a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 57 · <a href="https://x.com/omerfrkdemiral/status/2136811900998431149">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/omerfrkdemiral">@omerfrkdemiral</a> · ♥ 58 · <a href="https://x.com/omerfrkdemiral/status/2136811900998431149">▶ Vidéo</a></sub><br>
 <sub>Faites défiler la journée des bus et ferries sur une carte 3D d’Istanbul.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://flight-16.apps.grok.bot"><img src="../assets/gifs/463.gif" width="100%" alt="Starship Flight 16"></a><br>
+<b><a href="https://flight-16.apps.grok.bot">Starship Flight 16</a></b><br>
+<sub>🆕 · <a href="https://x.com/dongerino_">@dongerino_</a> · ♥ 58 · <a href="https://x.com/dongerino_/status/2137160271546479056">▶ Vidéo</a></sub><br>
+<sub>Faites pivoter le globe et accédez à n’importe quel instant du 16e vol de Starship.</sub>
 </td>
 </tr>
 <tr>
@@ -345,18 +367,18 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Une montre squelette en 3D avec engrenages, ressort et finitions métalliques, et une animation qui démonte chaque pièce puis la remonte.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
-<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
-<sub><a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 52 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ Vidéo</a></sub><br>
-<sub>Une simulation de glace à l’italienne en code ouvert. L’auteur a peaufiné la spirale, la brillance et la fonte avec Opus 5.6.</sub>
+<a href="https://fenlight-chi.vercel.app"><img src="../assets/gifs/389.gif" width="100%" alt="Fenlight"></a><br>
+<b><a href="https://fenlight-chi.vercel.app">Fenlight</a></b><br>
+<sub>🆕 · <a href="https://x.com/emilykelt06">@emilykelt06</a> · ♥ 53 · <a href="https://x.com/emilykelt06/status/2136878540041711998">▶ Vidéo</a></sub><br>
+<sub>Parcourez Cambridge à pied, à vélo ou en barque à perche un après-midi d’automne.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://fenlight-chi.vercel.app"><img src="../assets/gifs/389.gif" width="100%" alt="Fenlight"></a><br>
-<b><a href="https://fenlight-chi.vercel.app">Fenlight</a></b><br>
-<sub>🆕 · <a href="https://x.com/emilykelt06">@emilykelt06</a> · ♥ 52 · <a href="https://x.com/emilykelt06/status/2136878540041711998">▶ Vidéo</a></sub><br>
-<sub>Parcourez Cambridge à pied, à vélo ou en barque à perche un après-midi d’automne.</sub>
+<a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
+<b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
+<sub><a href="https://x.com/spade3yasu">@spade3yasu</a> · ♥ 52 · <a href="https://x.com/spade3yasu/status/2135211645937000746">▶ Vidéo</a></sub><br>
+<sub>Une simulation de glace à l’italienne en code ouvert. L’auteur a peaufiné la spirale, la brillance et la fonte avec Opus 5.6.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rishabhjaiz.github.io/indiranagar-on-a-yulu/"><img src="../assets/gifs/384.gif" width="100%" alt="Ride Around Indiranagar"></a><br>
@@ -388,7 +410,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/exhibition/the-tsunami"><img src="../assets/gifs/311.gif" width="100%" alt="The Tsunami"></a><br>
 <b><a href="https://agentbattle.dev/exhibition/the-tsunami">The Tsunami</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 45 · <a href="https://x.com/ZazaGDev/status/2136483043653410997">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 44 · <a href="https://x.com/ZazaGDev/status/2136483043653410997">▶ Vidéo</a></sub><br>
 <sub>Déplacez librement la caméra pendant qu’un tsunami envahit la ville et faites une pause pour examiner les rues.</sub>
 </td>
 </tr>
@@ -400,10 +422,32 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Explorez à pied ou en hoverboard les deux campus de Duke, de la chapelle au stade couvert Cameron.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tomreilly.dev/break-the-dam/"><img src="../assets/gifs/460.gif" width="100%" alt="Break the Dam"></a><br>
+<b><a href="https://tomreilly.dev/break-the-dam/">Break the Dam</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 44 · <a href="https://x.com/tomreilly_ai/status/2137197920810086766">▶ Vidéo</a></sub><br>
+<sub>Réglez le niveau de l’eau, cliquez sur le barrage et observez sa rupture au ralenti.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/break-the-dam">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://prague-by-bike.pages.dev"><img src="../assets/gifs/507.gif" width="100%" alt="Prague by Bike"></a><br>
+<b><a href="https://prague-by-bike.pages.dev">Prague by Bike</a></b><br>
+<sub>🆕 · <a href="https://x.com/sebpravda">@sebpravda</a> · ♥ 44 · <a href="https://x.com/sebpravda/status/2137221302838861908">▶ Vidéo</a></sub><br>
+<sub>Parcourez le centre de Prague et le pont Charles à vélo. Les tramways suivent leurs horaires réels.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://angkor-city.vercel.app/"><img src="../assets/gifs/320.gif" width="100%" alt="Angkor, King by King"></a><br>
 <b><a href="https://angkor-city.vercel.app/">Angkor, King by King</a></b><br>
 <sub>🆕 · <a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 42 · <a href="https://x.com/SatvikSinh1572/status/2136448377512714323">▶ Vidéo</a></sub><br>
 <sub>Faites défiler les années pour voir les temples de chaque roi khmer s’élever à leur emplacement réel à Angkor.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sam1983aing.github.io/yugure-do/"><img src="../assets/gifs/222.gif" width="100%" alt="Yūgure-dō"></a><br>
+<b><a href="https://sam1983aing.github.io/yugure-do/">Yūgure-dō</a></b><br>
+<sub><a href="https://x.com/SammmAing">@SammmAing</a> · ♥ 41 · <a href="https://x.com/SammmAing/status/2135921058783895571">▶ Vidéo</a></sub><br>
+<sub>Un plan se plie pour former un temple japonais. Le vent emporte des bouts de papier qui retombent en feuilles d’érable rouges.</sub><br>
+<sub><a href="https://github.com/Sam1983Aing/yugure-do">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://iamtechartist.github.io/threejs-neon-street/"><img src="../assets/gifs/094.gif" width="100%" alt="Neon Street"></a><br>
@@ -415,27 +459,11 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://sam1983aing.github.io/yugure-do/"><img src="../assets/gifs/222.gif" width="100%" alt="Yūgure-dō"></a><br>
-<b><a href="https://sam1983aing.github.io/yugure-do/">Yūgure-dō</a></b><br>
-<sub><a href="https://x.com/SammmAing">@SammmAing</a> · ♥ 40 · <a href="https://x.com/SammmAing/status/2135921058783895571">▶ Vidéo</a></sub><br>
-<sub>Un plan se plie pour former un temple japonais. Le vent emporte des bouts de papier qui retombent en feuilles d’érable rouges.</sub><br>
-<sub><a href="https://github.com/Sam1983Aing/yugure-do">Code source</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://folding-bengaluru.vercel.app"><img src="../assets/gifs/265.gif" width="100%" alt="Folding Bengaluru"></a><br>
 <b><a href="https://folding-bengaluru.vercel.app">Folding Bengaluru</a></b><br>
 <sub><a href="https://x.com/anujjtwts">@anujjtwts</a> · ♥ 39 · <a href="https://x.com/anujjtwts/status/2136042764731306431">▶ Vidéo</a></sub><br>
 <sub>Les rues de Bangalore se plient vers le ciel et s’enroulent avec les contours de 4 795 bâtiments réels.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://tomreilly.dev/break-the-dam/"><img src="../assets/gifs/460.gif" width="100%" alt="Break the Dam"></a><br>
-<b><a href="https://tomreilly.dev/break-the-dam/">Break the Dam</a></b><br>
-<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 38 · <a href="https://x.com/tomreilly_ai/status/2137197920810086766">▶ Vidéo</a></sub><br>
-<sub>Réglez le niveau de l’eau, cliquez sur le barrage et observez sa rupture au ralenti.</sub><br>
-<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/break-the-dam">Code source</a></sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://watch-santa.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Santa’s Midnight Route"></a><br>
 <b><a href="https://watch-santa.vercel.app/">Santa’s Midnight Route</a></b><br>
@@ -448,6 +476,8 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/xyzpixels">@xyzpixels</a> · ♥ 31 · <a href="https://x.com/xyzpixels/status/2136127006605783481">▶ Vidéo</a></sub><br>
 <sub>Observez en temps réel dans le navigateur les vagues qui s’enroulent, les rivières qui contournent les rochers et les bulles figées sous la glace transparente.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://moelsaka01.github.io/dubai-in-code/"><img src="../assets/gifs/302.gif" width="100%" alt="Dubai in Code"></a><br>
 <b><a href="https://moelsaka01.github.io/dubai-in-code/">Dubai in Code</a></b><br>
@@ -455,8 +485,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Explorez le centre de Dubaï près du lac de la fontaine et déplacez le curseur pour observer la lumière sur le Burj Khalifa de midi à la nuit.</sub><br>
 <sub><a href="https://github.com/moelsaka01/dubai-in-code">Code source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vedant-sdaworld.pages.dev/"><img src="../assets/gifs/365.gif" width="100%" alt="SDA World"></a><br>
 <b><a href="https://vedant-sdaworld.pages.dev/">SDA World</a></b><br>
@@ -470,14 +498,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 26 · <a href="https://x.com/ZazaGDev/status/2135143374831456329">▶ Vidéo</a></sub><br>
 <sub>Observez côte à côte les versions d’Opus 5.6 et 4.5 où un dragon survole un château en flammes la nuit.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://flight-16.apps.grok.bot"><img src="../assets/gifs/463.gif" width="100%" alt="Starship Flight 16"></a><br>
-<b><a href="https://flight-16.apps.grok.bot">Starship Flight 16</a></b><br>
-<sub>🆕 · <a href="https://x.com/dongerino_">@dongerino_</a> · ♥ 26 · <a href="https://x.com/dongerino_/status/2137160271546479056">▶ Vidéo</a></sub><br>
-<sub>Faites pivoter le globe et accédez à n’importe quel instant du 16e vol de Starship.</sub>
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://aymeric.dev/bust"><img src="../assets/gifs/473.gif" width="100%" alt="The Old Wanderer"></a><br>
+<b><a href="https://aymeric.dev/bust">The Old Wanderer</a></b><br>
+<sub>🆕 · <a href="https://x.com/aymericrabot">@aymericrabot</a> · ♥ 26 · <a href="https://x.com/aymericrabot/status/2137231355062751688">▶ Vidéo</a></sub><br>
+<sub>Choisissez une réplique et changez d’angle pour observer les expressions du sorcier et le mouvement de ses lèvres.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://hanaakari.opus56.workers.dev/"><img src="../assets/gifs/174.gif" width="100%" alt="Hanaakari"></a><br>
 <b><a href="https://hanaakari.opus56.workers.dev/">Hanaakari</a></b><br>
@@ -490,19 +518,34 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 23 · <a href="https://x.com/RyanSael/status/2136176388365496798">▶ Vidéo</a></sub><br>
 <sub>Chaque lanterne représente une personne ayant vécu. Suivez le fleuve de nuit à travers l’histoire humaine et allumez votre lanterne.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bangalore-metro.pages.dev/"><img src="../assets/gifs/333.gif" width="100%" alt="Bengaluru Metro in 3D"></a><br>
 <b><a href="https://bangalore-metro.pages.dev/">Bengaluru Metro in 3D</a></b><br>
 <sub>🆕 · <a href="https://x.com/prabhat_pgp">@prabhat_pgp</a> · ♥ 22 · <a href="https://x.com/prabhat_pgp/status/2136390744055402662">▶ Vidéo</a></sub><br>
 <sub>Préparez un trajet sur le plan 3D du métro de Bangalore et explorez les stations et les correspondances.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://snowbenchbymatthewabides.xyz"><img src="../assets/gifs/469.gif" width="100%" alt="SnowBench"></a><br>
+<b><a href="https://snowbenchbymatthewabides.xyz">SnowBench</a></b><br>
+<sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 22 · <a href="https://x.com/matthewabides/status/2137186011046199387">▶ Vidéo</a></sub><br>
+<sub>Faites rouler une boule de neige au bord d’un fjord et regardez-la ramasser la neige au sol.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn"><img src="../assets/gifs/079.gif" width="100%" alt="Rocket Launch at Dawn"></a><br>
 <b><a href="https://agentbattle.dev/match/34-rocket-launch-at-dawn">Rocket Launch at Dawn</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 21 · <a href="https://x.com/ZazaGDev/status/2135223552924057674">▶ Vidéo</a></sub><br>
 <sub>Suivez le compte à rebours et le décollage à l’aube dans les simulations d’Opus 5.6 et 5.5.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pankajkumardev.github.io/sail-through-venice/"><img src="../assets/gifs/470.gif" width="100%" alt="Sail Through Venice"></a><br>
+<b><a href="https://pankajkumardev.github.io/sail-through-venice/">Sail Through Venice</a></b><br>
+<sub>🆕 · <a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · ♥ 19 · <a href="https://x.com/pankajkumar_dev/status/2137193363325727222">▶ Vidéo</a></sub><br>
+<sub>Ramez en gondole sur le Grand Canal de Venise tandis que les réverbères s’allument.</sub><br>
+<sub><a href="https://github.com/PankajKumardev/sail-through-venice">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kumi0708.github.io/itano-circus/"><img src="../assets/gifs/155.gif" width="100%" alt="Itano Circus"></a><br>
@@ -512,35 +555,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://github.com/kumi0708/itano-circus">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aymeric.dev/bust"><img src="../assets/gifs/473.gif" width="100%" alt="The Old Wanderer"></a><br>
-<b><a href="https://aymeric.dev/bust">The Old Wanderer</a></b><br>
-<sub>🆕 · <a href="https://x.com/aymericrabot">@aymericrabot</a> · ♥ 18 · <a href="https://x.com/aymericrabot/status/2137231355062751688">▶ Vidéo</a></sub><br>
-<sub>Choisissez une réplique et changez d’angle pour observer les expressions du sorcier et le mouvement de ses lèvres.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://maxliebscher.github.io/FoodsJS/"><img src="../assets/gifs/099.gif" width="100%" alt="FoodsJS"></a><br>
 <b><a href="https://maxliebscher.github.io/FoodsJS/">FoodsJS</a></b><br>
 <sub><a href="https://x.com/maxliebscher">@maxliebscher</a> · ♥ 17 · <a href="https://x.com/maxliebscher/status/2135184931470835934">▶ Vidéo</a></sub><br>
 <sub>Faites tourner la table pour voir comment des plats de différentes époques sont préparés puis se gâtent.</sub><br>
 <sub><a href="https://github.com/maxliebscher/FoodsJS">Code source</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://tomreilly.dev/v8/"><img src="../assets/gifs/190.gif" width="100%" alt="Live V8 Engine"></a><br>
-<b><a href="https://tomreilly.dev/v8/">Live V8 Engine</a></b><br>
-<sub><a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 17 · <a href="https://x.com/tomreilly_ai/status/2135854967000908154">Publication</a></sub><br>
-<sub>Démarrez, ralentissez ou démontez un moteur V8 d’environ 1 300 pièces.</sub><br>
-<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/v8-engine">Code source</a></sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf"><img src="../assets/gifs/053.gif" width="100%" alt="Golden Gate Bridge"></a><br>
 <b><a href="https://claude.ai/artifact/CQzYa6PE8kTK4E95sXMGGf">Golden Gate Bridge</a></b><br>
 <sub><a href="https://x.com/Krypton_Carbon">@Krypton_Carbon</a> · ♥ 16 · <a href="https://x.com/Krypton_Carbon/status/2135131859973730491">▶ Vidéo</a></sub><br>
 <sub>Le Golden Gate dans un seul fichier HTML avec WebGL et Three.js. Le lien ouvre la version Opus.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://spindle-city.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spindle City"></a><br>
 <b><a href="https://spindle-city.vercel.app/">Spindle City</a></b><br>
@@ -554,19 +582,35 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Suivez un VTT sur un sentier boueux en descente. Maintenez le doigt appuyé pour figer la pluie en plein vol.</sub><br>
 <sub><a href="https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3">Code source</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tomreilly.dev/v8/"><img src="../assets/gifs/190.gif" width="100%" alt="Live V8 Engine"></a><br>
+<b><a href="https://tomreilly.dev/v8/">Live V8 Engine</a></b><br>
+<sub><a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 16 · <a href="https://x.com/tomreilly_ai/status/2135854967000908154">Publication</a></sub><br>
+<sub>Démarrez, ralentissez ou démontez un moteur V8 d’environ 1 300 pièces.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/v8-engine">Code source</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://helenshim.me"><img src="../assets/gifs/396.gif" width="100%" alt="Charm Keychain"></a><br>
 <b><a href="https://helenshim.me">Charm Keychain</a></b><br>
 <sub>🆕 · <a href="https://x.com/hyrnshm">@hyrnshm</a> · ♥ 16 · <a href="https://x.com/hyrnshm/status/2136949070853996553">▶ Vidéo</a></sub><br>
 <sub>Déplacez et lancez les breloques appareil photo, vinyle et matcha d’un porte-clés 3D.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ridecambridge.com"><img src="../assets/gifs/425.gif" width="100%" alt="Ride Around Cambridge"></a><br>
 <b><a href="https://ridecambridge.com">Ride Around Cambridge</a></b><br>
 <sub>🆕 · <a href="https://x.com/abdumajid_3001">@abdumajid_3001</a> · ♥ 15 · <a href="https://x.com/abdumajid_3001/status/2136543442633105584">▶ Vidéo</a></sub><br>
 <sub>Parcourez Cambridge à vélo ou descendez la Cam en barque à perche.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tomreilly.dev/beating-heart/"><img src="../assets/gifs/468.gif" width="100%" alt="A Beating Heart"></a><br>
+<b><a href="https://tomreilly.dev/beating-heart/">A Beating Heart</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 15 · <a href="https://x.com/tomreilly_ai/status/2137255238348222585">▶ Vidéo</a></sub><br>
+<sub>Ouvrez un cœur virtuel et observez de l’intérieur ses battements.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/beating-heart">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://reef.onyro.com"><img src="../assets/gifs/317.gif" width="100%" alt="Organic World"></a><br>
@@ -583,32 +627,32 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://silk-road-1420.pages.dev/"><img src="../assets/gifs/479.gif" width="100%" alt="The Silk Road, 1420"></a><br>
+<b><a href="https://silk-road-1420.pages.dev/">The Silk Road, 1420</a></b><br>
+<sub>🆕 · <a href="https://x.com/sardormd">@sardormd</a> · ♥ 14 · <a href="https://x.com/sardormd/status/2137318859745149244">▶ Vidéo</a></sub><br>
+<sub>En 1420, voyagez de Tachkent à Samarcande à dos de chameau ou en tapis volant.</sub><br>
+<sub><a href="https://github.com/Sardor-M/silk-road-1420">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm"><img src="../assets/gifs/081.gif" width="100%" alt="Ship Battle in a Night Storm"></a><br>
 <b><a href="https://agentbattle.dev/match/35-ship-battle-in-a-night-storm">Ship Battle in a Night Storm</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 13 · <a href="https://x.com/ZazaGDev/status/2135203672694870121">▶ Vidéo</a></sub><br>
 <sub>Comparez les scènes d’Opus 5.6 et 5.5 où deux navires de guerre échangent des tirs en pleine tempête nocturne.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://tomreilly.dev/beating-heart/"><img src="../assets/gifs/468.gif" width="100%" alt="A Beating Heart"></a><br>
-<b><a href="https://tomreilly.dev/beating-heart/">A Beating Heart</a></b><br>
-<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 13 · <a href="https://x.com/tomreilly_ai/status/2137255238348222585">▶ Vidéo</a></sub><br>
-<sub>Ouvrez un cœur virtuel et observez de l’intérieur ses battements.</sub><br>
-<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/beating-heart">Code source</a></sub>
+<a href="https://toronto-explorer.vercel.app/"><img src="../assets/gifs/359.gif" width="100%" alt="Toronto Explorer"></a><br>
+<b><a href="https://toronto-explorer.vercel.app/">Toronto Explorer</a></b><br>
+<sub>🆕 · <a href="https://x.com/div8k">@div8k</a> · ♥ 12 · <a href="https://x.com/div8k/status/2136133494786982051">▶ Vidéo</a></sub><br>
+<sub>Suivez les neuf lignes de tramway du centre de Toronto ou explorez la ville en voiture, en bateau ou en avion.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/skyscraper/"><img src="../assets/gifs/426.gif" width="100%" alt="Build a Skyscraper"></a><br>
 <b><a href="https://tomreilly.dev/skyscraper/">Build a Skyscraper</a></b><br>
 <sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 12 · <a href="https://x.com/tomreilly_ai/status/2136843331199979696">▶ Vidéo</a></sub><br>
 <sub>Construisez 73 étages avec un curseur et ouvrez la tour en coupe pour trouver l’amortisseur.</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/skyscraper">Code source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://snowbenchbymatthewabides.xyz"><img src="../assets/gifs/469.gif" width="100%" alt="SnowBench"></a><br>
-<b><a href="https://snowbenchbymatthewabides.xyz">SnowBench</a></b><br>
-<sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 12 · <a href="https://x.com/matthewabides/status/2137186011046199387">▶ Vidéo</a></sub><br>
-<sub>Faites rouler une boule de neige au bord d’un fjord et regardez-la ramasser la neige au sol.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/tornado/"><img src="../assets/gifs/178.gif" width="100%" alt="Tornado"></a><br>
@@ -618,19 +662,18 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/tornado">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://toronto-explorer.vercel.app/"><img src="../assets/gifs/359.gif" width="100%" alt="Toronto Explorer"></a><br>
-<b><a href="https://toronto-explorer.vercel.app/">Toronto Explorer</a></b><br>
-<sub>🆕 · <a href="https://x.com/div8k">@div8k</a> · ♥ 11 · <a href="https://x.com/div8k/status/2136133494786982051">▶ Vidéo</a></sub><br>
-<sub>Suivez les neuf lignes de tramway du centre de Toronto ou explorez la ville en voiture, en bateau ou en avion.</sub>
+<a href="https://www.spacexplorer.app/"><img src="../assets/gifs/405.gif" width="100%" alt="Space Xplorer"></a><br>
+<b><a href="https://www.spacexplorer.app/">Space Xplorer</a></b><br>
+<sub>🆕 · <a href="https://x.com/janaks09">@janaks09</a> · ♥ 11 · <a href="https://x.com/janaks09/status/2136503734859665646">▶ Vidéo</a></sub><br>
+<sub>Observez les éclairs sur Jupiter, conduisez un rover sur Mars et rentrez sur Terre.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pankajkumardev.github.io/sail-through-venice/"><img src="../assets/gifs/470.gif" width="100%" alt="Sail Through Venice"></a><br>
-<b><a href="https://pankajkumardev.github.io/sail-through-venice/">Sail Through Venice</a></b><br>
-<sub>🆕 · <a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · ♥ 11 · <a href="https://x.com/pankajkumar_dev/status/2137193363325727222">▶ Vidéo</a></sub><br>
-<sub>Ramez en gondole sur le Grand Canal de Venise tandis que les réverbères s’allument.</sub><br>
-<sub><a href="https://github.com/PankajKumardev/sail-through-venice">Code source</a></sub>
+<a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/stormwing-jet"><img src="../assets/gifs/430.gif" width="100%" alt="Stormwing Jet"></a><br>
+<b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/stormwing-jet">Stormwing Jet</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 11 · <a href="https://x.com/wtfdivyanshh/status/2137110255851155852">▶ Vidéo</a></sub><br>
+<sub>Un avion à réaction en pixel art 3D avec son code source.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mykaeforrest.com/project.html"><img src="../assets/gifs/100.gif" width="100%" alt="Hydrotherapy Public Clinic"></a><br>
@@ -649,29 +692,23 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://calibre-01-gamma.vercel.app"><img src="../assets/gifs/224.gif" width="100%" alt="Calibre 01"></a><br>
 <b><a href="https://calibre-01-gamma.vercel.app">Calibre 01</a></b><br>
-<sub><a href="https://x.com/SignalShinobi">@SignalShinobi</a> · ♥ 9 · <a href="https://x.com/SignalShinobi/status/2135829034000925028">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/SignalShinobi">@SignalShinobi</a> · ♥ 10 · <a href="https://x.com/SignalShinobi/status/2135829034000925028">▶ Vidéo</a></sub><br>
 <sub>Regardez la montre mécanique s’assembler, puis faites-la pivoter, déployez le mouvement et sélectionnez les pièces.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.spacexplorer.app/"><img src="../assets/gifs/405.gif" width="100%" alt="Space Xplorer"></a><br>
-<b><a href="https://www.spacexplorer.app/">Space Xplorer</a></b><br>
-<sub>🆕 · <a href="https://x.com/janaks09">@janaks09</a> · ♥ 9 · <a href="https://x.com/janaks09/status/2136503734859665646">▶ Vidéo</a></sub><br>
-<sub>Observez les éclairs sur Jupiter, conduisez un rover sur Mars et rentrez sur Terre.</sub>
+<a href="https://japan.asumacodes.xyz"><img src="../assets/gifs/501.gif" width="100%" alt="Kakueki"></a><br>
+<b><a href="https://japan.asumacodes.xyz">Kakueki</a></b><br>
+<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 10 · <a href="https://x.com/AsumaCodes/status/2137303986126594280">▶ Vidéo</a></sub><br>
+<sub>Traversez le Japon en train local, descendez à sept arrêts et collectionnez les tampons en chemin.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/stormwing-jet"><img src="../assets/gifs/430.gif" width="100%" alt="Stormwing Jet"></a><br>
-<b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/stormwing-jet">Stormwing Jet</a></b><br>
-<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 9 · <a href="https://x.com/wtfdivyanshh/status/2137110255851155852">▶ Vidéo</a></sub><br>
-<sub>Un avion à réaction en pixel art 3D avec son code source.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
 <b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 8 · <a href="https://x.com/ZazaGDev/status/2135108640746991818">▶ Vidéo</a></sub><br>
 <sub>Explorez deux temples japonais entourés de cerisiers en fleurs et devinez lequel a été créé par Opus 5.6.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://firstfinal.studio/media/demos/how-many/index.html"><img src="../assets/gifs/121.gif" width="100%" alt="How Many Does It Take?"></a><br>
 <b><a href="https://firstfinal.studio/media/demos/how-many/index.html">How Many Does It Take?</a></b><br>
@@ -685,14 +722,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Observez le mouvement des ressorts et des goupilles dans un cadenas en coupe.</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/lock">Code source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://insideq3.pages.dev"><img src="../assets/gifs/156.gif" width="100%" alt="Inside the Leica Q3"></a><br>
 <b><a href="https://insideq3.pages.dev">Inside the Leica Q3</a></b><br>
 <sub><a href="https://x.com/SimbasJungles">@SimbasJungles</a> · ♥ 7 · <a href="https://x.com/SimbasJungles/status/2135215052622024706">▶ Vidéo</a></sub><br>
 <sub>Faites glisser le curseur pour démonter couche par couche une maquette du Leica Q3 en 72 pièces.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rickymetaverse.com/engine-vehicle-works?x=-33.9&y=-92.8&el=11.3&h=249"><img src="../assets/gifs/195.gif" width="100%" alt="Engine and Vehicle Works"></a><br>
 <b><a href="https://rickymetaverse.com/engine-vehicle-works?x=-33.9&y=-92.8&el=11.3&h=249">Engine and Vehicle Works</a></b><br>
@@ -705,14 +742,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/premwomp">@premwomp</a> · ♥ 7 · <a href="https://x.com/premwomp/status/2135676339852353876">▶ Vidéo</a></sub><br>
 <sub>Explorez 67 km² de paysages préhistoriques sur les traces des dinosaures et d’autres animaux.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://little-saint-james.pages.dev"><img src="../assets/gifs/274.gif" width="100%" alt="Little Saint James"></a><br>
 <b><a href="https://little-saint-james.pages.dev">Little Saint James</a></b><br>
 <sub><a href="https://x.com/premwomp">@premwomp</a> · ♥ 7 · <a href="https://x.com/premwomp/status/2136090201747534237">▶ Vidéo</a></sub><br>
 <sub>Explorez dans votre navigateur les bâtiments de Little Saint James reconstitués en 3D à partir de photographies publiques.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://oyun.eren.click/kure"><img src="../assets/gifs/404.gif" width="100%" alt="Kar Küresinde İstanbul"></a><br>
 <b><a href="https://oyun.eren.click/kure">Kar Küresinde İstanbul</a></b><br>
@@ -725,21 +762,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/emmyb0y">@emmyb0y</a> · ♥ 7 · <a href="https://x.com/emmyb0y/status/2137224487934501262">▶ Vidéo</a></sub><br>
 <sub>Parcourez la Voie lactée en 3D et explorez de près différents systèmes stellaires.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://silk-road-1420.pages.dev/"><img src="../assets/gifs/479.gif" width="100%" alt="The Silk Road, 1420"></a><br>
-<b><a href="https://silk-road-1420.pages.dev/">The Silk Road, 1420</a></b><br>
-<sub>🆕 · <a href="https://x.com/sardormd">@sardormd</a> · ♥ 7 · <a href="https://x.com/sardormd/status/2137318859745149244">▶ Vidéo</a></sub><br>
-<sub>En 1420, voyagez de Tachkent à Samarcande à dos de chameau ou en tapis volant.</sub><br>
-<sub><a href="https://github.com/Sardor-M/silk-road-1420">Code source</a></sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html"><img src="../assets/gifs/080.gif" width="100%" alt="AETHERIA"></a><br>
 <b><a href="https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html">AETHERIA</a></b><br>
 <sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 6 · <a href="https://x.com/srikanthvaluri/status/2135208258235429367">▶ Vidéo</a></sub><br>
 <sub>Réglez la gravité, le rythme du temps et la vitesse des vagues pour observer les réactions de l’eau et des objets sur une île flottante.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vsrikanth05.github.io/japanese-modern-house/"><img src="../assets/gifs/187.gif" width="100%" alt="Japanese Modern House"></a><br>
 <b><a href="https://vsrikanth05.github.io/japanese-modern-house/">Japanese Modern House</a></b><br>
