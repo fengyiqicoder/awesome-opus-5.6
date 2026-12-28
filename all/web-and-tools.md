@@ -1,4 +1,4 @@
-# 🧰 Web Pages & Tools · all 34
+# 🧰 Web Pages & Tools · all 40
 
 [← Back to the main list](../README.md) · **English** · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -27,11 +27,25 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
+<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 1.2k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
+<sub>Customize colors, strokes and animation for over 8,000 icons. Export SVG or PNG.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
 <b><a href="https://water-balloon.aidenier.workers.dev">Water Balloons 2.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.0k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.1k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ Video</a></sub><br>
 <sub>Adjust the size and softness of two water balloons, then poke, stretch and collide them in slow motion.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
+<b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 816 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Video</a></sub><br>
+<sub>Scroll through a fictional lipstick brand’s site to see lipstick and swatches drawn in code.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
@@ -42,42 +56,49 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 366 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 390 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
 <sub>Watch a 3D heart beat and see what produces each ECG wave.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 329 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 331 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Video</a></sub><br>
 <sub>Inspect the materials and wireframes of 66 CC0 props, then download individual models or whole categories.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
-<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 265 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Video</a></sub><br>
-<sub>Turn a city into a paper model and change the season, weather and time of day.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 227 · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
-<sub>Customize colors, strokes and animation for over 8,000 icons. Export SVG or PNG.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 266 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Video</a></sub><br>
+<sub>Turn a city into a paper model and change the season, weather and time of day.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
+<b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 209 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
+<sub>Sculpt terrain, build castles and switch between 40 visual styles in real time.</sub><br>
+<sub><a href="https://github.com/gokayfem/castle-editor">Source</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
 <sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
 <sub>Monitor system load and updates on Arch Linux. The author redesigned the terminal interface with Opus 5.6.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 125 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ Video</a></sub><br>
 <sub>Track satellites overhead in real time and open a satellite’s details to watch its rocket launch.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
+<b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 67 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
+<sub>Spin the globe, choose a capital and build floor by floor in the local style.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
@@ -94,40 +115,46 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>Drag a layered 2D portrait to see the head turn in nine directions.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 43 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Video</a></sub><br>
+<sub>An open-source WebGPU toolkit for adding growing, animated surfaces to text, shapes and 3D models.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Post</a></sub><br>
 <sub>A one-shot fan page about Anthropic and Opus told in tiles (tokens): lay down a word of your own, watch it think, and switch effort levels.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/STARMEXXX/inkling"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling — an open-source Grammarly alternative"></a><br>
 <b><a href="https://github.com/STARMEXXX/inkling">Inkling — an open-source Grammarly alternative</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ Video</a></sub><br>
 <sub>A Chrome extension built in 57 minutes that underlines mistakes as you type in Gmail, Notion and LinkedIn. About 100 KB of plain JavaScript.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
-<b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 38 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Video</a></sub><br>
-<sub>An open-source WebGPU toolkit for adding growing, animated surfaces to text, shapes and 3D models.</sub>
+<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
+<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
+<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 38 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ Video</a></sub><br>
+<sub>Dive down a rabbit hole lined with 82 curious websites in picture frames.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
-<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 34 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Post</a></sub><br>
+<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 35 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Post</a></sub><br>
 <sub>Compare data for Istanbul’s 39 districts and 961 neighborhoods on a map.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
-<b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
-<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 31 · <a href="https://x.com/SouranyPhomhome/status/2136148336122237142">▶ Video</a></sub><br>
-<sub>Shake the window on the page. It shakes back, cracks open and spills seawater and fish.</sub><br>
-<sub><a href="https://github.com/souranyp-stack/escape-the-screen">Source</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
+<b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
+<sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 32 · <a href="https://x.com/SouranyPhomhome/status/2136148336122237142">▶ Video</a></sub><br>
+<sub>Shake the window on the page. It shakes back, cracks open and spills seawater and fish.</sub><br>
+<sub><a href="https://github.com/souranyp-stack/escape-the-screen">Source</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://li-evan.github.io/intelligence-explosion/"><img src="../assets/gifs/219.gif" width="100%" alt="The Intelligence Explosion"></a><br>
 <b><a href="https://li-evan.github.io/intelligence-explosion/">The Intelligence Explosion</a></b><br>
@@ -140,14 +167,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 24 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ Video</a></sub><br>
 <sub>Mix fonts, colors and animated frames for chats in the Claude desktop app’s Code tab.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/gurolcaydas/erpwithclaude"><img src="../assets/gifs/233.gif" width="100%" alt="erpwithclaude"></a><br>
 <b><a href="https://github.com/gurolcaydas/erpwithclaude">erpwithclaude</a></b><br>
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 24 · <a href="https://x.com/gurolcaydas/status/2135813879930434047">Post</a></sub><br>
 <sub>Try orders, production scheduling and accounting in a local ERP prototype with sample data from a fictional bicycle factory.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
@@ -160,6 +187,8 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>🆕 · <a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ Video</a></sub><br>
 <sub>Compare the painted Moon with the night sky to estimate the dates depicted in 78 paintings.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
 <b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
@@ -167,19 +196,31 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>Hide a rubber duck, gears or your own shape in a repeating pattern to make a stereogram.</sub><br>
 <sub><a href="https://github.com/KilledByAPixel/stereogram">Source</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
+<b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
+<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 16 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Video</a></sub><br>
+<sub>An iPhone keyboard built with Opus 5.6. It uses OpenAI APIs for proofreading, rewriting and dictation.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Video</a></sub><br>
 <sub>Explore 19 interactive scenes in a recreation of Claude’s launch film built in a single HTML file.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Video</a></sub><br>
 <sub>Zoom into a game of Snake to see the circuit board, chip and logic gates running it.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
+<b><a href="https://rajupp.com">Raju PP</a></b><br>
+<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 14 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ Video</a></sub><br>
+<sub>After a decade of inactivity, a personal site returns with a cricket pitch for a homepage.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
@@ -210,6 +251,12 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
+<b><a href="https://getsoz.com/smog">Söz</a></b><br>
+<sub><a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 6 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ Video</a></sub><br>
+<sub>Explore the sources of winter smog in Bishkek on an interactive map.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Video</a></sub><br>
@@ -221,19 +268,13 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">Post</a></sub><br>
 <sub>Break the wax seal on an envelope to read a Christmas wish.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
 <sub><a href="https://x.com/amitpsahu">@amitpsahu</a> · ♥ 5 · <a href="https://x.com/amitpsahu/status/2135294161683415415">▶ Video</a></sub><br>
 <sub>Filter release notes by product edition and type of update.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
-<b><a href="https://getsoz.com/smog">Söz</a></b><br>
-<sub><a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 5 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ Video</a></sub><br>
-<sub>Explore the sources of winter smog in Bishkek on an interactive map.</sub>
 </td>
 </tr>
 </table>
