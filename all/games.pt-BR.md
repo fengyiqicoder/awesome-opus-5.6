@@ -1,4 +1,4 @@
-# 🎮 Jogos · todos os 247
+# 🎮 Jogos · todos os 259
 
 [← Voltar à lista](../README.pt-BR.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · **Português** · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -15,13 +15,13 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://elgritosagrado.com"><img src="../assets/gifs/476.gif" width="100%" alt="El Grito Sagrado"></a><br>
 <b><a href="https://elgritosagrado.com">El Grito Sagrado</a></b><br>
-<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 15.5k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 15.8k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ Vídeo</a></sub><br>
 <sub>Reviva quatro séculos de história argentina em 15 missões de estratégia.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://game.nishiibe.com/ochibo2/"><img src="../assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
 <b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
-<sub><a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 7.1k · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 7.9k · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ Vídeo</a></sub><br>
 <sub>Saia do quadro de Millet com uma respigadora e colha espigas no campo, nas ondas, debaixo d’água e no céu noturno.</sub>
 </td>
 </tr>
@@ -29,7 +29,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://sandwake.apps.grok.bot/"><img src="../assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
 <b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
-<sub><a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.3k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.4k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ Vídeo</a></sub><br>
 <sub>Monte um verme da areia, coma especiaria para crescer e deslize pelas dunas para bloquear os rivais.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,24 +49,30 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://woodxbt.xyz/volcano"><img src="../assets/gifs/491.gif" width="100%" alt="ASHLINE"></a><br>
 <b><a href="https://woodxbt.xyz/volcano">ASHLINE</a></b><br>
-<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 3.6k · <a href="https://x.com/woodxbt/status/2137225763908616247">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 3.7k · <a href="https://x.com/woodxbt/status/2137225763908616247">▶ Vídeo</a></sub><br>
 <sub>Desça um vulcão de snowboard desviando dos rios de lava.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rallybenchbymatthewabides.xyz"><img src="../assets/gifs/083.gif" width="100%" alt="Trollvei 84"></a><br>
 <b><a href="https://rallybenchbymatthewabides.xyz">Trollvei 84</a></b><br>
-<sub><a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 3.6k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 3.5k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ Vídeo</a></sub><br>
 <sub>Corra em uma etapa de rali com o som de um motor de cinco cilindros sintetizado por código.</sub><br>
 <sub><a href="https://github.com/matthewthedude/rallybench">Código-fonte</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://www.woodxbt.xyz/nochute"><img src="../assets/gifs/513.gif" width="100%" alt="No Chute"></a><br>
+<b><a href="https://www.woodxbt.xyz/nochute">No Chute</a></b><br>
+<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 2.6k · <a href="https://x.com/woodxbt/status/2137595760917045716">▶ Vídeo</a></sub><br>
+<sub>Pegue a mochila do paraquedas em queda livre e veja até onde tem coragem de esperar para abrir.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="../assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
 <b><a href="https://tesana.com/game/hockey-online/play">Hockey Online</a></b><br>
 <sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 2.3k · <a href="https://x.com/Rubzem/status/2135524414813004248">▶ Vídeo</a></sub><br>
 <sub>Jogue hóquei no gelo a dois no mesmo computador ou encontre uma partida online.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claudecraft-arena.pages.dev/"><img src="../assets/gifs/104.gif" width="100%" alt="World of Claudecraft"></a><br>
 <b><a href="https://claudecraft-arena.pages.dev/">World of Claudecraft</a></b><br>
@@ -74,16 +80,30 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Escolha uma das cinco classes e duele com outros jogadores em uma arena 3D.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kurogane.constech.dev/"><img src="../assets/gifs/432.gif" width="100%" alt="Kurogane"></a><br>
+<b><a href="https://kurogane.constech.dev/">Kurogane</a></b><br>
+<sub>🆕 · <a href="https://x.com/constechDev">@constechDev</a> · ♥ 2.3k · <a href="https://x.com/constechDev/status/2136985925544751492">▶ Vídeo</a></sub><br>
+<sub>Lute com comandos de terminal. Use ssh para puxar inimigos e firewall para rebater ataques.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://moongoons.app"><img src="../assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
+<b><a href="https://moongoons.app">Moongoons</a></b><br>
+<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.1k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ Vídeo</a></sub><br>
+<sub>Escolha uma das seis naves e enfrente outros jogadores na órbita da Terra.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sofiacity.pages.dev"><img src="../assets/gifs/511.gif" width="100%" alt="Sofia City"></a><br>
+<b><a href="https://sofiacity.pages.dev">Sofia City</a></b><br>
+<sub>🆕 · <a href="https://x.com/aantonov_">@aantonov_</a> · ♥ 2.1k · <a href="https://x.com/aantonov_/status/2137514196262597049">▶ Vídeo</a></sub><br>
+<sub>Explore Sófia a pé ou dirija um bonde pela cidade.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz"><img src="../assets/gifs/033.gif" width="100%" alt="Snowboard com controle por movimento"></a><br>
 <b><a href="https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz">Snowboard com controle por movimento</a></b><br>
 <sub><a href="https://x.com/maxleiter">@maxleiter</a> · ♥ 2.0k · <a href="https://x.com/maxleiter/status/2135110195638628677">▶ Vídeo</a></sub><br>
 <sub>Use a câmera para controlar a prancha com o corpo.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kurogane.constech.dev/"><img src="../assets/gifs/432.gif" width="100%" alt="Kurogane"></a><br>
-<b><a href="https://kurogane.constech.dev/">Kurogane</a></b><br>
-<sub>🆕 · <a href="https://x.com/constechDev">@constechDev</a> · ♥ 2.0k · <a href="https://x.com/constechDev/status/2136985925544751492">▶ Vídeo</a></sub><br>
-<sub>Lute com comandos de terminal. Use ssh para puxar inimigos e firewall para rebater ataques.</sub>
 </td>
 </tr>
 <tr>
@@ -93,20 +113,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · ♥ 2.0k · <a href="https://x.com/mr_igor_sanz/status/2136547074187661649">▶ Vídeo</a></sub><br>
 <sub>Escaneie a mesa com o celular e trave uma batalha de tanques de seis contra seis entre canecas e livros em realidade aumentada.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://moongoons.app"><img src="../assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
-<b><a href="https://moongoons.app">Moongoons</a></b><br>
-<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.0k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ Vídeo</a></sub><br>
-<sub>Escolha uma das seis naves e enfrente outros jogadores na órbita da Terra.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sofiacity.pages.dev"><img src="../assets/gifs/511.gif" width="100%" alt="Sofia City"></a><br>
-<b><a href="https://sofiacity.pages.dev">Sofia City</a></b><br>
-<sub>🆕 · <a href="https://x.com/aantonov_">@aantonov_</a> · ♥ 1.8k · <a href="https://x.com/aantonov_/status/2137514196262597049">▶ Vídeo</a></sub><br>
-<sub>Explore Sófia a pé ou dirija um bonde pela cidade.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="../assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
@@ -119,6 +125,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ Vídeo</a></sub><br>
 <sub>Atravesse o campus da Universidade de Illinois de skate antes da aula e acerte manobras para ganhar pontos extras.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/backyard/"><img src="../assets/gifs/377.gif" width="100%" alt="Backyard"></a><br>
 <b><a href="https://rezait00.github.io/backyard/">Backyard</a></b><br>
@@ -126,8 +134,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Abra a porta dos fundos e passeie por uma cidadezinha na primavera.</sub><br>
 <sub><a href="https://github.com/RezAIT00/backyard">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bisat.pages.dev"><img src="../assets/gifs/293.gif" width="100%" alt="Bisāt"></a><br>
 <b><a href="https://bisat.pages.dev">Bisāt</a></b><br>
@@ -140,14 +146,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/danluu">@danluu</a> · ♥ 1.2k · <a href="https://x.com/danluu/status/2135251978267840560">▶ Vídeo</a></sub><br>
 <sub>Patine pelo centro de Vancouver e use manobras para dar vida às ruas desenhadas a lápis.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rain.dhruvsaroha.space/"><img src="../assets/gifs/364.gif" width="100%" alt="Rain Stage VIII"></a><br>
 <b><a href="https://rain.dhruvsaroha.space/">Rain Stage VIII</a></b><br>
 <sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 1.1k · <a href="https://x.com/DhruvvSaroha/status/2136524324609892565">▶ Vídeo</a></sub><br>
 <sub>Treine sete trechos de rali de moto na mata molhada e corra contra seu próprio fantasma em seis quilômetros.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wrongwaychicken.ohscene.com"><img src="../assets/gifs/448.gif" width="100%" alt="Wrong Way Chicken"></a><br>
 <b><a href="https://wrongwaychicken.ohscene.com">Wrong Way Chicken</a></b><br>
@@ -160,19 +166,13 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 1.0k · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ Vídeo</a></sub><br>
 <sub>Jogo de tiro no navegador em uma rua alagada às duas da manhã. Os modelos foram gerados com scripts do Blender.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/fr/games/124300030487471/Short-Magic"><img src="../assets/gifs/412.gif" width="100%" alt="Short Magic"></a><br>
 <b><a href="https://www.roblox.com/fr/games/124300030487471/Short-Magic">Short Magic</a></b><br>
 <sub>🆕 · <a href="https://x.com/minzutv">@minzutv</a> · ♥ 1.0k · <a href="https://x.com/minzutv/status/2136850347817922803">▶ Vídeo</a></sub><br>
 <sub>Duele com nove feitiços no Roblox ou destrua prédios no modo livre.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://www.woodxbt.xyz/nochute"><img src="../assets/gifs/513.gif" width="100%" alt="No Chute"></a><br>
-<b><a href="https://www.woodxbt.xyz/nochute">No Chute</a></b><br>
-<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 984 · <a href="https://x.com/woodxbt/status/2137595760917045716">▶ Vídeo</a></sub><br>
-<sub>Pegue a mochila do paraquedas em queda livre e veja até onde tem coragem de esperar para abrir.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://underthehood.games/"><img src="../assets/gifs/441.gif" width="100%" alt="Under the Hood"></a><br>
@@ -192,13 +192,13 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://catsvsdogs.fun"><img src="../assets/gifs/127.gif" width="100%" alt="Cats vs. Dogs"></a><br>
 <b><a href="https://catsvsdogs.fun">Cats vs. Dogs</a></b><br>
-<sub><a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 929 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/FaZeBloo">@FaZeBloo</a> · ♥ 930 · <a href="https://x.com/FaZeBloo/status/2135498412682363140">▶ Vídeo</a></sub><br>
 <sub>Escolha um lado neste jogo de tiro em primeira pessoa multijogador de @FaZeBloo e @0xRishi.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://half-breath.kviskr.workers.dev"><img src="../assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
 <b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
-<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 877 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 880 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ Vídeo</a></sub><br>
 <sub>Jogo de tiro de precisão em primeira pessoa com download inicial de 335 MB. Use de preferência um computador e fones de ouvido.</sub>
 </td>
 <td width="33%" valign="top">
@@ -212,143 +212,143 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://borisbikes.terminum.ai"><img src="../assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
 <b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
-<sub><a href="https://x.com/altantutar">@altantutar</a> · ♥ 849 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/altantutar">@altantutar</a> · ♥ 850 · <a href="https://x.com/altantutar/status/2135851152570749261">▶ Vídeo</a></sub><br>
 <sub>Pedale pelo centro de Londres em uma bicicleta compartilhada.</sub><br>
 <sub><a href="https://github.com/terminum-labs/boris-bikes">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://qingmian.dev"><img src="../assets/gifs/214.gif" width="100%" alt="青面"></a><br>
 <b><a href="https://qingmian.dev">青面</a></b><br>
-<sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 811 · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 848 · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ Vídeo</a></sub><br>
 <sub>Explore as covas do exército de terracota no mausoléu de Qin Shi Huang e colete fragmentos de argila neste jogo de rolagem lateral.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="http://aff.laurgrowth.com/night-cruise"><img src="../assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
 <b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
-<sub><a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 784 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 786 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ Vídeo</a></sub><br>
 <sub>Corra à noite à beira de um penhasco. Cada portal dá mais 10 segundos.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://atlasscales.app/play/breakwater/"><img src="../assets/gifs/514.gif" width="100%" alt="Breakwater"></a><br>
+<b><a href="https://atlasscales.app/play/breakwater/">Breakwater</a></b><br>
+<sub>🆕 · <a href="https://x.com/atlastwts">@atlastwts</a> · ♥ 732 · <a href="https://x.com/atlastwts/status/2137498450426032341">▶ Vídeo</a></sub><br>
+<sub>Jogue cinco contra cinco numa estação portuária. Vence quem chegar primeiro a 35 pontos.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="../assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
 <b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 712 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 714 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ Vídeo</a></sub><br>
 <sub>Dirija dos pixels de 1977 rumo a 2077. Cada batida faz você voltar uma era.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/fall-up/"><img src="../assets/gifs/230.gif" width="100%" alt="Fall Up"></a><br>
 <b><a href="https://kerem-turhan.github.io/fall-up/">Fall Up</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 683 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 686 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ Vídeo</a></sub><br>
 <sub>Dirija perto dos outros carros para acumular energia, pegue a rampa e caia para cima no próximo mundo.</sub><br>
 <sub><a href="https://github.com/kerem-turhan/fall-up">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ripped-apart/play"><img src="../assets/gifs/239.gif" width="100%" alt="Ripped Apart"></a><br>
 <b><a href="https://tesana.com/game/ripped-apart/play">Ripped Apart</a></b><br>
 <sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 659 · <a href="https://x.com/Rubzem/status/2136079494729408739">▶ Vídeo</a></sub><br>
 <sub>Enfrente ondas de alienígenas neste jogo de tiro em primeira pessoa, sozinho ou em dupla.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flight-simulator-game.antonmos25.workers.dev/"><img src="../assets/gifs/480.gif" width="100%" alt="The Lights of Ventosa"></a><br>
 <b><a href="https://flight-simulator-game.antonmos25.workers.dev/">The Lights of Ventosa</a></b><br>
-<sub>🆕 · <a href="https://x.com/themarkvasilyev">@themarkvasilyev</a> · ♥ 644 · <a href="https://x.com/themarkvasilyev/status/2137245136199299261">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/themarkvasilyev">@themarkvasilyev</a> · ♥ 646 · <a href="https://x.com/themarkvasilyev/status/2137245136199299261">▶ Vídeo</a></sub><br>
 <sub>Assuma o comando de um avião de passageiros e pratique decolagens e pousos no navegador.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://elevencreative-windgate.pages.dev/"><img src="../assets/gifs/165.gif" width="100%" alt="Windgate"></a><br>
 <b><a href="https://elevencreative-windgate.pages.dev/">Windgate</a></b><br>
-<sub><a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 621 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/ElevenCreative">@ElevenCreative</a> · ♥ 622 · <a href="https://x.com/ElevenCreative/status/2135480830508274007">▶ Vídeo</a></sub><br>
 <sub>Sobrevoe vales cobertos de névoa e passe por uma série de aros.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tokyo-night-ride.pages.dev"><img src="../assets/gifs/125.gif" width="100%" alt="Tokyo Night Ride"></a><br>
 <b><a href="https://tokyo-night-ride.pages.dev">Tokyo Night Ride</a></b><br>
 <sub><a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 617 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ Vídeo</a></sub><br>
 <sub>Percorra de moto as vias expressas de Tóquio à noite. Feito com Astra 6.3 e Opus 5.6.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kalaanakonda.github.io/descenso/"><img src="../assets/gifs/477.gif" width="100%" alt="Descenso"></a><br>
 <b><a href="https://kalaanakonda.github.io/descenso/">Descenso</a></b><br>
-<sub>🆕 · <a href="https://x.com/suriadesign">@suriadesign</a> · ♥ 605 · <a href="https://x.com/suriadesign/status/2137204747455402114">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/suriadesign">@suriadesign</a> · ♥ 604 · <a href="https://x.com/suriadesign/status/2137204747455402114">▶ Vídeo</a></sub><br>
 <sub>Desça de bicicleta por uma nova pista de montanha coberta de neve.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://playoverdeep.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
-<b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
-<sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 588 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ Vídeo</a></sub><br>
-<sub>Conserte a máquina que mantém um oceano suspenso no céu de outro planeta.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://highpass.alexmichael.net"><img src="../assets/gifs/445.gif" width="100%" alt="High Pass"></a><br>
-<b><a href="https://highpass.alexmichael.net">High Pass</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 586 · <a href="https://x.com/alexmichael/status/2137038885255610576">▶ Vídeo</a></sub><br>
-<sub>Atravesse as montanhas da Suíça e do sul da França em seis carros clássicos.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://dragonballtft.online/"><img src="../assets/gifs/331.gif" width="100%" alt="FighterZ Tactics"></a><br>
-<b><a href="https://dragonballtft.online/">FighterZ Tactics</a></b><br>
-<sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 572 · <a href="https://x.com/GamefxAI/status/2136586503178592306">▶ Vídeo</a></sub><br>
-<sub>Escolha os lutadores de Dragon Ball e monte sua formação para batalhas automáticas.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fjord-city.kviskr.workers.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="Fjord City"></a><br>
 <b><a href="https://fjord-city.kviskr.workers.dev/">Fjord City</a></b><br>
-<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 572 · <a href="https://x.com/MrAndy/status/2137215522223620296">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 593 · <a href="https://x.com/MrAndy/status/2137215522223620296">▶ Vídeo</a></sub><br>
 <sub>Jogo de tiro em primeira pessoa no centro de Oslo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://f1-race-theta.vercel.app"><img src="../assets/gifs/287.gif" width="100%" alt="F1 Race"></a><br>
-<b><a href="https://f1-race-theta.vercel.app">F1 Race</a></b><br>
-<sub><a href="https://x.com/MDdevaD">@MDdevaD</a> · ♥ 558 · <a href="https://x.com/MDdevaD/status/2136131379977138293">▶ Vídeo</a></sub><br>
-<sub>Dispute uma corrida contra o relógio em Monza ou Spa, ou coloque pneus de chuva e enfrente outros pilotos.</sub>
+<a href="https://highpass.alexmichael.net"><img src="../assets/gifs/445.gif" width="100%" alt="High Pass"></a><br>
+<b><a href="https://highpass.alexmichael.net">High Pass</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 590 · <a href="https://x.com/alexmichael/status/2137038885255610576">▶ Vídeo</a></sub><br>
+<sub>Atravesse as montanhas da Suíça e do sul da França em seis carros clássicos.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://playoverdeep.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
+<b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
+<sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 589 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ Vídeo</a></sub><br>
+<sub>Conserte a máquina que mantém um oceano suspenso no céu de outro planeta.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://dragonballtft.online/"><img src="../assets/gifs/331.gif" width="100%" alt="FighterZ Tactics"></a><br>
+<b><a href="https://dragonballtft.online/">FighterZ Tactics</a></b><br>
+<sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 573 · <a href="https://x.com/GamefxAI/status/2136586503178592306">▶ Vídeo</a></sub><br>
+<sub>Escolha os lutadores de Dragon Ball e monte sua formação para batalhas automáticas.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/games/jakey/climb"><img src="../assets/gifs/399.gif" width="100%" alt="CLIMB"></a><br>
 <b><a href="https://patch.gg/games/jakey/climb">CLIMB</a></b><br>
-<sub>🆕 · <a href="https://x.com/jakeackerm">@jakeackerm</a> · ♥ 558 · <a href="https://x.com/jakeackerm/status/2136961791557001621">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jakeackerm">@jakeackerm</a> · ♥ 561 · <a href="https://x.com/jakeackerm/status/2136961791557001621">▶ Vídeo</a></sub><br>
 <sub>Escale o El Capitan sem corda em primeira pessoa, uma mão de cada vez.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://f1-race-theta.vercel.app"><img src="../assets/gifs/287.gif" width="100%" alt="F1 Race"></a><br>
+<b><a href="https://f1-race-theta.vercel.app">F1 Race</a></b><br>
+<sub><a href="https://x.com/MDdevaD">@MDdevaD</a> · ♥ 559 · <a href="https://x.com/MDdevaD/status/2136131379977138293">▶ Vídeo</a></sub><br>
+<sub>Dispute uma corrida contra o relógio em Monza ou Spa, ou coloque pneus de chuva e enfrente outros pilotos.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/komorebi"><img src="../assets/gifs/163.gif" width="100%" alt="Komorebi"></a><br>
 <b><a href="https://github.com/Leonxlnx/komorebi">Komorebi</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 550 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 552 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ Vídeo</a></sub><br>
 <sub>Dirija por uma floresta japonesa. Baixe o HTML em Releases para jogar offline.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://undertow.pplx.app/"><img src="../assets/gifs/367.gif" width="100%" alt="Undertow"></a><br>
 <b><a href="https://undertow.pplx.app/">Undertow</a></b><br>
 <sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 549 · <a href="https://x.com/AravSrinivas/status/2136358465413234784">▶ Vídeo</a></sub><br>
 <sub>Comece em uma piscina coberta tomada pelo mato e sobreviva em dez ambientes interligados.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/long-way-down"><img src="../assets/gifs/118.gif" width="100%" alt="The Long Way Down"></a><br>
 <b><a href="https://sael.net/long-way-down">The Long Way Down</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 543 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 544 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ Vídeo</a></sub><br>
 <sub>Desça da órbita em um escudo térmico e alcance sua companheira antes que ela atinja o chão.</sub><br>
 <sub><a href="https://sael.net/sundowner">Sundowner</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://miettes.freudix.studio/"><img src="../assets/gifs/164.gif" width="100%" alt="Miettes"></a><br>
 <b><a href="https://miettes.freudix.studio/">Miettes</a></b><br>
-<sub><a href="https://x.com/freudix_">@freudix_</a> · ♥ 533 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/freudix_">@freudix_</a> · ♥ 534 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ Vídeo</a></sub><br>
 <sub>Dispute corridas de carrinhos com amigos na mesa de jantar.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://atlasscales.app/play/breakwater/"><img src="../assets/gifs/514.gif" width="100%" alt="Breakwater"></a><br>
-<b><a href="https://atlasscales.app/play/breakwater/">Breakwater</a></b><br>
-<sub>🆕 · <a href="https://x.com/atlastwts">@atlastwts</a> · ♥ 526 · <a href="https://x.com/atlastwts/status/2137498450426032341">▶ Vídeo</a></sub><br>
-<sub>Jogue cinco contra cinco numa estação portuária. Vence quem chegar primeiro a 35 pontos.</sub>
 </td>
 </tr>
 <tr>
@@ -367,7 +367,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://playstormfrontbylionie.onrender.com"><img src="../assets/gifs/492.gif" width="100%" alt="Meridian: Stormfront"></a><br>
 <b><a href="https://playstormfrontbylionie.onrender.com">Meridian: Stormfront</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lionieio">@Lionieio</a> · ♥ 415 · <a href="https://x.com/Lionieio/status/2137410215993582000">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Lionieio">@Lionieio</a> · ♥ 444 · <a href="https://x.com/Lionieio/status/2137410215993582000">▶ Vídeo</a></sub><br>
 <sub>Pilote um caça em combates aéreos sobre o mar.</sub>
 </td>
 </tr>
@@ -381,17 +381,23 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="../assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 406 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 408 · <a href="https://x.com/RezAIT00/status/2135112945306857615">▶ Vídeo</a></sub><br>
 <sub>Três agentes do Opus 5.6 criaram este jogo de tiro em primeira pessoa em 48 minutos.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://playpulp.vercel.app"><img src="../assets/gifs/493.gif" width="100%" alt="PULP"></a><br>
-<b><a href="https://playpulp.vercel.app">PULP</a></b><br>
-<sub>🆕 · <a href="https://x.com/ErnestoSOFTWARE">@ErnestoSOFTWARE</a> · ♥ 313 · <a href="https://x.com/ErnestoSOFTWARE/status/2137324680964956385">▶ Vídeo</a></sub><br>
-<sub>Corte as frutas que voam na sua direção.</sub>
+<a href="https://play.la-minute-ia.fr/brise-lance/"><img src="../assets/gifs/483.gif" width="100%" alt="Lancebreaker"></a><br>
+<b><a href="https://play.la-minute-ia.fr/brise-lance/">Lancebreaker</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 327 · <a href="https://x.com/Mattioo81/status/2137291327360442519">▶ Vídeo</a></sub><br>
+<sub>Dispute uma justa em primeira pessoa. Se cair do cavalo, termine o duelo com a espada.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://playpulp.vercel.app"><img src="../assets/gifs/493.gif" width="100%" alt="PULP"></a><br>
+<b><a href="https://playpulp.vercel.app">PULP</a></b><br>
+<sub>🆕 · <a href="https://x.com/ErnestoSOFTWARE">@ErnestoSOFTWARE</a> · ♥ 320 · <a href="https://x.com/ErnestoSOFTWARE/status/2137324680964956385">▶ Vídeo</a></sub><br>
+<sub>Corte as frutas que voam na sua direção.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — Alterne épocas e gêneros"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — Alterne épocas e gêneros</a></b><br>
@@ -404,18 +410,18 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/sibyog13">@sibyog13</a> · ♥ 290 · <a href="https://x.com/sibyog13/status/2136583058321207384">▶ Vídeo</a></sub><br>
 <sub>Corra pelas ruas de Dacar, desvie de táxis e ônibus e escape do carneiro que vem atrás de você.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/evenfall"><img src="../assets/gifs/240.gif" width="100%" alt="Evenfall: The First Night"></a><br>
-<b><a href="https://github.com/RezAIT00/evenfall">Evenfall: The First Night</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 284 · <a href="https://x.com/RezAIT00/status/2136076932391333959">▶ Vídeo</a></sub><br>
-<sub>Descubra quem acorrentou o sol e traga de volta a primeira noite em um século neste RPG de Unreal Engine feito com Opus 5.6 e Astra 6.3.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/evenfall"><img src="../assets/gifs/240.gif" width="100%" alt="Evenfall: The First Night"></a><br>
+<b><a href="https://github.com/RezAIT00/evenfall">Evenfall: The First Night</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 285 · <a href="https://x.com/RezAIT00/status/2136076932391333959">▶ Vídeo</a></sub><br>
+<sub>Descubra quem acorrentou o sol e traga de volta a primeira noite em um século neste RPG de Unreal Engine feito com Opus 5.6 e Astra 6.3.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://tesana.com/game/gfl-gridiron-football-league/play"><img src="../assets/gifs/433.gif" width="100%" alt="GFL: Gridiron Football League"></a><br>
 <b><a href="https://tesana.com/game/gfl-gridiron-football-league/play">GFL: Gridiron Football League</a></b><br>
-<sub>🆕 · <a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 282 · <a href="https://x.com/M__Houser/status/2136977003224211540">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 283 · <a href="https://x.com/M__Houser/status/2136977003224211540">▶ Vídeo</a></sub><br>
 <sub>Jogue uma partida de futebol americano no navegador.</sub>
 </td>
 <td width="33%" valign="top">
@@ -424,15 +430,15 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/R0qu3R1b31r0">@R0qu3R1b31r0</a> · ♥ 278 · <a href="https://x.com/R0qu3R1b31r0/status/2136842544344408459">▶ Vídeo</a></sub><br>
 <sub>Acelere por uma estrada sinuosa na serra.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://flxrnc.github.io/the-floor-is-lava/"><img src="../assets/gifs/374.gif" width="100%" alt="The Floor Is Lava"></a><br>
 <b><a href="https://flxrnc.github.io/the-floor-is-lava/">The Floor Is Lava</a></b><br>
-<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 273 · <a href="https://x.com/flxrnc/status/2136537555688464584">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 272 · <a href="https://x.com/flxrnc/status/2136537555688464584">▶ Vídeo</a></sub><br>
 <sub>O chão da sala é lava. Pule entre os móveis, plane e balance na corda sem cair.</sub><br>
 <sub><a href="https://github.com/flxrnc/the-floor-is-lava">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rocket.alexmichael.net"><img src="../assets/gifs/035.gif" width="100%" alt="Starship Catch"></a><br>
 <b><a href="https://rocket.alexmichael.net">Starship Catch</a></b><br>
@@ -445,19 +451,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 261 · <a href="https://x.com/rohit3a/status/2135514191792574940">▶ Vídeo</a></sub><br>
 <sub>Puxe para trás e solte a última gota de sangue para enfrentar três chefes.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://tidecrest-ride.vercel.app/"><img src="../assets/gifs/454.gif" width="100%" alt="Tidecrest"></a><br>
-<b><a href="https://tidecrest-ride.vercel.app/">Tidecrest</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 258 · <a href="https://x.com/ektelligence/status/2137214749595324881">▶ Vídeo</a></sub><br>
-<sub>Corra de bicicleta até o farol. Arrisque o salto ou siga pela estrada à beira do penhasco.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://play.la-minute-ia.fr/brise-lance/"><img src="../assets/gifs/483.gif" width="100%" alt="Lancebreaker"></a><br>
-<b><a href="https://play.la-minute-ia.fr/brise-lance/">Lancebreaker</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 248 · <a href="https://x.com/Mattioo81/status/2137291327360442519">▶ Vídeo</a></sub><br>
-<sub>Dispute uma justa em primeira pessoa. Se cair do cavalo, termine o duelo com a espada.</sub>
+<a href="https://tidecrest-ride.vercel.app/"><img src="../assets/gifs/454.gif" width="100%" alt="Tidecrest"></a><br>
+<b><a href="https://tidecrest-ride.vercel.app/">Tidecrest</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 259 · <a href="https://x.com/ektelligence/status/2137214749595324881">▶ Vídeo</a></sub><br>
+<sub>Corra de bicicleta até o farol. Arrisque o salto ou siga pela estrada à beira do penhasco.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://snooptyx.dev/gold-road"><img src="../assets/gifs/515.gif" width="100%" alt="Gold Road"></a><br>
+<b><a href="https://snooptyx.dev/gold-road">Gold Road</a></b><br>
+<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 259 · <a href="https://x.com/SnooptyX/status/2137563801692352672">▶ Vídeo</a></sub><br>
+<sub>Pilote um carro esportivo por uma estrada sinuosa.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noaam.dev/play/"><img src="../assets/gifs/306.gif" width="100%" alt="Where Did I Put It?"></a><br>
@@ -465,20 +471,28 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/frejonb">@frejonb</a> · ♥ 236 · <a href="https://x.com/frejonb/status/2136205727656251859">▶ Vídeo</a></sub><br>
 <sub>Procure um notebook perdido com dois personagens de lã e vidro. Alterne entre eles ou jogue em dupla.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://mud-wheels.mindblown.ai"><img src="../assets/gifs/350.gif" width="100%" alt="Mud Wheels"></a><br>
-<b><a href="https://mud-wheels.mindblown.ai">Mud Wheels</a></b><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 229 · <a href="https://x.com/mindblown_ai/status/2136566013315747911">▶ Vídeo</a></sub><br>
-<sub>Atravesse uma floresta encharcada de 4×4, use o guincho para sair da lama e cruze rios.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://mud-wheels.mindblown.ai"><img src="../assets/gifs/350.gif" width="100%" alt="Mud Wheels"></a><br>
+<b><a href="https://mud-wheels.mindblown.ai">Mud Wheels</a></b><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 232 · <a href="https://x.com/mindblown_ai/status/2136566013315747911">▶ Vídeo</a></sub><br>
+<sub>Atravesse uma floresta encharcada de 4×4, use o guincho para sair da lama e cruze rios.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://meshy.land/games/tidenook-xlfcimaf26dv"><img src="../assets/gifs/536.gif" width="100%" alt="Tidenook"></a><br>
+<b><a href="https://meshy.land/games/tidenook-xlfcimaf26dv">Tidenook</a></b><br>
+<sub>🆕 · <a href="https://x.com/tc_lnx">@tc_lnx</a> · ♥ 225 · <a href="https://x.com/tc_lnx/status/2137447906303152148">▶ Vídeo</a></sub><br>
+<sub>Arraste para construir casas em uma vila na ilha, entre nas casas que você criou e coloque alguns gatos na ilha.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://castle-siege-ochre.vercel.app"><img src="../assets/gifs/452.gif" width="100%" alt="Castle Siege"></a><br>
 <b><a href="https://castle-siege-ochre.vercel.app">Castle Siege</a></b><br>
-<sub>🆕 · <a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 211 · <a href="https://x.com/askKlaus/status/2137168091691823320">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 214 · <a href="https://x.com/askKlaus/status/2137168091691823320">▶ Vídeo</a></sub><br>
 <sub>Erga torres de dia e defenda o castelo com raios e meteoros à noite.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://desk-blackhole.pages.dev/"><img src="../assets/gifs/129.gif" width="100%" alt="机の上のブラックホール"></a><br>
 <b><a href="https://desk-blackhole.pages.dev/">机の上のブラックホール</a></b><br>
@@ -486,39 +500,39 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Mova um buraco negro pela mesa para engolir letras. Clique para emitir uma onda gravitacional.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://meshy.land/games/tidenook-xlfcimaf26dv"><img src="../assets/gifs/536.gif" width="100%" alt="Tidenook"></a><br>
-<b><a href="https://meshy.land/games/tidenook-xlfcimaf26dv">Tidenook</a></b><br>
-<sub>🆕 · <a href="https://x.com/tc_lnx">@tc_lnx</a> · ♥ 199 · <a href="https://x.com/tc_lnx/status/2137447906303152148">▶ Vídeo</a></sub><br>
-<sub>Arraste para construir casas em uma vila na ilha, entre nas casas que você criou e coloque alguns gatos na ilha.</sub>
+<a href="https://luohua-phz.pages.dev"><img src="../assets/gifs/518.gif" width="100%" alt="Falling Blossoms"></a><br>
+<b><a href="https://luohua-phz.pages.dev">Falling Blossoms</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 199 · <a href="https://x.com/gkxspace/status/2137495909508558906">▶ Vídeo</a></sub><br>
+<sub>Passeie por uma cidadezinha em estilo anime com as cerejeiras em flor.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tilna-tengei.pages.dev"><img src="../assets/gifs/166.gif" width="100%" alt="天鯨 Tengei"></a><br>
 <b><a href="https://tilna-tengei.pages.dev">天鯨 Tengei</a></b><br>
 <sub><a href="https://x.com/tilna_atelier">@tilna_atelier</a> · ♥ 197 · <a href="https://x.com/tilna_atelier/status/2135525244870054204">▶ Vídeo</a></sub><br>
 <sub>Pilote uma pequena nave atrás de uma baleia gigante acima das nuvens. Só para computador.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nonamesoccer.com/v2-preview/index.html"><img src="../assets/gifs/242.gif" width="100%" alt="Son Dakika"></a><br>
 <b><a href="https://nonamesoccer.com/v2-preview/index.html">Son Dakika</a></b><br>
-<sub><a href="https://x.com/hibrahimkalkan">@hibrahimkalkan</a> · ♥ 180 · <a href="https://x.com/hibrahimkalkan/status/2135963676985459198">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/hibrahimkalkan">@hibrahimkalkan</a> · ♥ 181 · <a href="https://x.com/hibrahimkalkan/status/2135963676985459198">▶ Vídeo</a></sub><br>
 <sub>Jogue uma partida de futebol arcade em 3D no navegador.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/body-cam-2-breach/play"><img src="../assets/gifs/435.gif" width="100%" alt="BODY-CAM 2: BREACH"></a><br>
 <b><a href="https://tesana.com/game/body-cam-2-breach/play">BODY-CAM 2: BREACH</a></b><br>
-<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 179 · <a href="https://x.com/Rubzem/status/2136941941543809073">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 180 · <a href="https://x.com/Rubzem/status/2136941941543809073">▶ Vídeo</a></sub><br>
 <sub>Resgate reféns ou dispute partidas de 5 contra 5 na perspectiva de uma câmera corporal.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://below-the-radar.mindblown.ai"><img src="../assets/gifs/088.gif" width="100%" alt="Below the Radar"></a><br>
 <b><a href="https://below-the-radar.mindblown.ai">Below the Radar</a></b><br>
 <sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 178 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ Vídeo</a></sub><br>
 <sub>Pilote um caça pelo Grand Canyon em perseguição a um óvni.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/kmya55wykd"><img src="../assets/gifs/044.gif" width="100%" alt="Sunward"></a><br>
 <b><a href="https://opengame.io/g/kmya55wykd">Sunward</a></b><br>
@@ -531,8 +545,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 158 · <a href="https://x.com/prasenx/status/2135753672202260743">▶ Vídeo</a></sub><br>
 <sub>Enfrente um gigante de pedra em um campo nas montanhas.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/exhibition/night-rally"><img src="../assets/gifs/243.gif" width="100%" alt="Night Rally"></a><br>
 <b><a href="https://agentbattle.dev/exhibition/night-rally">Night Rally</a></b><br>
@@ -540,17 +552,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Corra de caminhão por uma estrada na floresta em uma noite de tempestade.</sub><br>
 <sub><a href="https://github.com/ZazaGdev/night-rally">Código-fonte</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://lastdrop.tazz.games/"><img src="../assets/gifs/210.gif" width="100%" alt="Last Drop"></a><br>
-<b><a href="https://lastdrop.tazz.games/">Last Drop</a></b><br>
-<sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 156 · <a href="https://x.com/ItsMeTazzDev/status/2135774947419316557">▶ Vídeo</a></sub><br>
-<sub>Segure para acelerar e solte para reduzir a velocidade. Suba as ladeiras antes que o combustível acabe.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bluevelocity.vercel.app/"><img src="../assets/gifs/132.gif" width="100%" alt="Blue Velocity"></a><br>
 <b><a href="https://bluevelocity.vercel.app/">Blue Velocity</a></b><br>
 <sub><a href="https://x.com/ajay_2512x">@ajay_2512x</a> · ♥ 155 · <a href="https://x.com/ajay_2512x/status/2135283456213131576">▶ Vídeo</a></sub><br>
 <sub>Atravesse a baía de jet ski, salte as ondas e use o turbo.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lastdrop.tazz.games/"><img src="../assets/gifs/210.gif" width="100%" alt="Last Drop"></a><br>
+<b><a href="https://lastdrop.tazz.games/">Last Drop</a></b><br>
+<sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 155 · <a href="https://x.com/ItsMeTazzDev/status/2135774947419316557">▶ Vídeo</a></sub><br>
+<sub>Segure para acelerar e solte para reduzir a velocidade. Suba as ladeiras antes que o combustível acabe.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rezait00.github.io/sitting-up/"><img src="../assets/gifs/517.gif" width="100%" alt="Sitting Up"></a><br>
+<b><a href="https://rezait00.github.io/sitting-up/">Sitting Up</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 152 · <a href="https://x.com/RezAIT00/status/2137562199254348281">▶ Vídeo</a></sub><br>
+<sub>Um jogo de terror em um quarto, criado por cinco agentes do Opus 5.6 e cinco do Astra 6.3.</sub>
 </td>
 </tr>
 <tr>
@@ -567,33 +587,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Corra por cânions alienígenas e montanhas geladas, colete armas e modifique seu veículo.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://snooptyx.dev/gold-road"><img src="../assets/gifs/515.gif" width="100%" alt="Gold Road"></a><br>
-<b><a href="https://snooptyx.dev/gold-road">Gold Road</a></b><br>
-<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 136 · <a href="https://x.com/SnooptyX/status/2137563801692352672">▶ Vídeo</a></sub><br>
-<sub>Pilote um carro esportivo por uma estrada sinuosa.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://manxlab.com/games/windline"><img src="../assets/gifs/456.gif" width="100%" alt="Windline"></a><br>
 <b><a href="https://manxlab.com/games/windline">Windline</a></b><br>
 <sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 131 · <a href="https://x.com/manxlab/status/2137204529636462828">▶ Vídeo</a></sub><br>
 <sub>Desça duas montanhas de snowboard neste jogo criado com GPT-6.3 Astra e Opus 5.6.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://wakefire.vercel.app/?c=fumetto"><img src="../assets/gifs/236.gif" width="100%" alt="Wakefire"></a><br>
-<b><a href="https://wakefire.vercel.app/?c=fumetto">Wakefire</a></b><br>
-<sub><a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 128 · <a href="https://x.com/Alexxcastlee/status/2135519285606859014">▶ Vídeo</a></sub><br>
-<sub>Dispute corridas na água em primeira pessoa e atire nos adversários no modo multijogador.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pokeable.app/games/sleverest"><img src="../assets/gifs/092.gif" width="100%" alt="Sleverest"></a><br>
 <b><a href="https://pokeable.app/games/sleverest">Sleverest</a></b><br>
 <sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · ♥ 127 · <a href="https://x.com/0xRhinoX/status/2135371338156057003">▶ Vídeo</a></sub><br>
 <sub>Desça o Everest de trenó por túneis de gelo e fuja de uma avalanche.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://wakefire.vercel.app/?c=fumetto"><img src="../assets/gifs/236.gif" width="100%" alt="Wakefire"></a><br>
+<b><a href="https://wakefire.vercel.app/?c=fumetto">Wakefire</a></b><br>
+<sub><a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 127 · <a href="https://x.com/Alexxcastlee/status/2135519285606859014">▶ Vídeo</a></sub><br>
+<sub>Dispute corridas na água em primeira pessoa e atire nos adversários no modo multijogador.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://bike-lisbon.vercel.app/"><img src="../assets/gifs/154.gif" width="100%" alt="Bike Lisbon"></a><br>
 <b><a href="https://bike-lisbon.vercel.app/">Bike Lisbon</a></b><br>
@@ -601,10 +613,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Pedale pelas ladeiras de Lisboa de bicicleta compartilhada e dispute uma corrida com o elétrico 28.</sub><br>
 <sub><a href="https://github.com/drcollect/bike-lisbon">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://aftershift-rush.vercel.app/"><img src="../assets/gifs/455.gif" width="100%" alt="Aftershift GT"></a><br>
 <b><a href="https://aftershift-rush.vercel.app/">Aftershift GT</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 125 · <a href="https://x.com/ektelligence/status/2137167236217671863">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 126 · <a href="https://x.com/ektelligence/status/2137167236217671863">▶ Vídeo</a></sub><br>
 <sub>Atravesse um desfiladeiro em um GT laranja. Aperte Espaço para se transformar e segure para acelerar.</sub>
 </td>
 <td width="33%" valign="top">
@@ -613,14 +627,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/UBTaylor">@UBTaylor</a> · ♥ 120 · <a href="https://x.com/UBTaylor/status/2136876283791585440">▶ Vídeo</a></sub><br>
 <sub>Ande de patinete por Tel Aviv e pouse um carro voador na piscina de uma cobertura.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://callofroque.roqueos.com"><img src="../assets/gifs/394.gif" width="100%" alt="Call of Roque"></a><br>
 <b><a href="https://callofroque.roqueos.com">Call of Roque</a></b><br>
 <sub>🆕 · <a href="https://x.com/R0qu3R1b31r0">@R0qu3R1b31r0</a> · ♥ 117 · <a href="https://x.com/R0qu3R1b31r0/status/2136845846339879346">▶ Vídeo</a></sub><br>
 <sub>Jogo de tiro tático multijogador no navegador.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://games.fowllabs.com/opus-5-6/starch-enemies/"><img src="../assets/gifs/192.gif" width="100%" alt="Starch Enemies"></a><br>
 <b><a href="https://games.fowllabs.com/opus-5-6/starch-enemies/">Starch Enemies</a></b><br>
@@ -634,14 +648,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Siga uma raposa de aurora pela vila nevada, faça um boneco de neve e varra o lago congelado para trazer o sol de volta.</sub><br>
 <sub><a href="https://github.com/flxrnc/black-ice">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://rezait00.github.io/sitting-up/"><img src="../assets/gifs/517.gif" width="100%" alt="Sitting Up"></a><br>
-<b><a href="https://rezait00.github.io/sitting-up/">Sitting Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 110 · <a href="https://x.com/RezAIT00/status/2137562199254348281">▶ Vídeo</a></sub><br>
-<sub>Um jogo de terror em um quarto, criado por cinco agentes do Opus 5.6 e cinco do Astra 6.3.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/instar/"><img src="../assets/gifs/050.gif" width="100%" alt="INSTAR"></a><br>
 <b><a href="https://samg-coder.github.io/instar/">INSTAR</a></b><br>
@@ -649,14 +655,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Crie um império de insetos neste jogo de estratégia em tempo real para 2 a 8 jogadores.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/instar">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://thinair.hridya.tech"><img src="../assets/gifs/370.gif" width="100%" alt="Thin Air"></a><br>
 <b><a href="https://thinair.hridya.tech">Thin Air</a></b><br>
 <sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 106 · <a href="https://x.com/hridyaagrawal/status/2136201081353121887">▶ Vídeo</a></sub><br>
 <sub>Desça do chalé até o lago congelado combinando esquis e um pequeno parapente.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://squirrel-brain-games.itch.io/maxrider"><img src="../assets/gifs/334.gif" width="100%" alt="MaxRider"></a><br>
 <b><a href="https://squirrel-brain-games.itch.io/maxrider">MaxRider</a></b><br>
@@ -664,19 +670,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Dispute corridas de snowboard para quatro em oito pistas, sozinho ou com amigos.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://blacksoil-run.vercel.app/"><img src="../assets/gifs/524.gif" width="100%" alt="Blacksoil"></a><br>
+<b><a href="https://blacksoil-run.vercel.app/">Blacksoil</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 104 · <a href="https://x.com/ektelligence/status/2137567106912968814">▶ Vídeo</a></sub><br>
+<sub>Dispute corridas de touros em arrozais enlameados.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://ride-manchester.vercel.app"><img src="../assets/gifs/316.gif" width="100%" alt="Ride Manchester"></a><br>
 <b><a href="https://ride-manchester.vercel.app">Ride Manchester</a></b><br>
 <sub><a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 102 · <a href="https://x.com/defisensei7/status/2136533892211294650">▶ Vídeo</a></sub><br>
 <sub>Pedale por Manchester na chuva e visite oito pontos na ordem que quiser ou passeie sem rumo.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://luohua-phz.pages.dev"><img src="../assets/gifs/518.gif" width="100%" alt="Falling Blossoms"></a><br>
-<b><a href="https://luohua-phz.pages.dev">Falling Blossoms</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 101 · <a href="https://x.com/gkxspace/status/2137495909508558906">▶ Vídeo</a></sub><br>
-<sub>Passeie por uma cidadezinha em estilo anime com as cerejeiras em flor.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/aod-warlord/play"><img src="../assets/gifs/300.gif" width="100%" alt="AOD: Warlord"></a><br>
 <b><a href="https://tesana.com/game/aod-warlord/play">AOD: Warlord</a></b><br>
@@ -689,14 +695,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 97 · <a href="https://x.com/Izkimar/status/2135164356388180388">▶ Vídeo</a></sub><br>
 <sub>Explore um mundo aberto com outros jogadores no navegador, encare masmorras e incursões ou dispute partidas PvP.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.hashimkhawaja.com/drive-around-soma"><img src="../assets/gifs/180.gif" width="100%" alt="SoMa Drive"></a><br>
 <b><a href="https://www.hashimkhawaja.com/drive-around-soma">SoMa Drive</a></b><br>
 <sub><a href="https://x.com/HIk217">@HIk217</a> · ♥ 96 · <a href="https://x.com/HIk217/status/2135840571172512143">▶ Vídeo</a></sub><br>
 <sub>Dirija por SoMa, em São Francisco, e pegue passageiros.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rally.ui8.dev"><img src="../assets/gifs/294.gif" width="100%" alt="Rally"></a><br>
 <b><a href="https://rally.ui8.dev">Rally</a></b><br>
@@ -709,14 +715,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/genkifine_hero">@genkifine_hero</a> · ♥ 88 · <a href="https://x.com/genkifine_hero/status/2126499640648568961">▶ Vídeo</a></sub><br>
 <sub>Golpeie no ritmo da música em uma noite chuvosa em Shibuya. Cada rodada dura 81,6 segundos e roda no navegador do celular ou computador.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nightpines0.vercel.app/"><img src="../assets/gifs/372.gif" width="100%" alt="Night Pines"></a><br>
 <b><a href="https://nightpines0.vercel.app/">Night Pines</a></b><br>
 <sub><a href="https://x.com/thenuridev">@thenuridev</a> · ♥ 88 · <a href="https://x.com/thenuridev/status/2136198503231607135">▶ Vídeo</a></sub><br>
 <sub>Dirija à noite por uma estrada sem fim na floresta, guiado pelos faróis.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mumbai-auto.vercel.app"><img src="../assets/gifs/288.gif" width="100%" alt="Mumbai Auto"></a><br>
 <b><a href="https://mumbai-auto.vercel.app">Mumbai Auto</a></b><br>
@@ -729,6 +735,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/rcrdrr">@rcrdrr</a> · ♥ 81 · <a href="https://x.com/rcrdrr/status/2135912622595719384">▶ Vídeo</a></sub><br>
 <sub>Desça em primeira pessoa por uma trilha real na floresta dos Pireneus franceses.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://blood.mormon.garden"><img src="../assets/gifs/254.gif" width="100%" alt="Blood"></a><br>
 <b><a href="https://blood.mormon.garden">Blood</a></b><br>
@@ -736,8 +744,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Sobreviva em um mapa 3D gerado aleatoriamente, envie um drone e alterne entre a visão de cima e a primeira pessoa.</sub><br>
 <sub><a href="https://github.com/mormonnegro/blood-world">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://derekmeegan.com/fledge"><img src="../assets/gifs/090.gif" width="100%" alt="Fledge"></a><br>
 <b><a href="https://derekmeegan.com/fledge">Fledge</a></b><br>
@@ -747,18 +753,18 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://flow-pk.pages.dev/"><img src="../assets/gifs/171.gif" width="100%" alt="FlowPK"></a><br>
 <b><a href="https://flow-pk.pages.dev/">FlowPK</a></b><br>
-<sub><a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a> · ♥ 78 · <a href="https://x.com/ANAg2bGOD/status/2135717369293271118">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a> · ♥ 77 · <a href="https://x.com/ANAg2bGOD/status/2135717369293271118">▶ Vídeo</a></sub><br>
 <sub>Faça parkour em primeira pessoa pelos telhados e ouça os perseguidores.</sub><br>
 <sub><a href="https://github.com/TKY-27/flow-pk">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://midnight-sprint-seven.vercel.app"><img src="../assets/gifs/424.gif" width="100%" alt="Midnight Sprint"></a><br>
 <b><a href="https://midnight-sprint-seven.vercel.app">Midnight Sprint</a></b><br>
 <sub>🆕 · <a href="https://x.com/heistruthX">@heistruthX</a> · ♥ 76 · <a href="https://x.com/heistruthX/status/2136858239035937008">▶ Vídeo</a></sub><br>
 <sub>Corra à noite pelas ruas da cidade iluminadas por neon.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/"><img src="../assets/gifs/309.gif" width="100%" alt="Hard Shoulder"></a><br>
 <b><a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/">Hard Shoulder</a></b><br>
@@ -771,6 +777,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/premwomp">@premwomp</a> · ♥ 75 · <a href="https://x.com/premwomp/status/2136818915347226696">▶ Vídeo</a></sub><br>
 <sub>Quebre tudo em uma sala de estar em 3D.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://black-salt-convoy.vercel.app/"><img src="../assets/gifs/418.gif" width="100%" alt="Black Salt"></a><br>
+<b><a href="https://black-salt-convoy.vercel.app/">Black Salt</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 69 · <a href="https://x.com/ektelligence/status/2136894547162771503">▶ Vídeo</a></sub><br>
+<sub>Atravesse o deserto de carro e ataque um comboio.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://mauricioaugustobr.github.io/vento-sul/"><img src="../assets/gifs/267.gif" width="100%" alt="Vento Sul"></a><br>
 <b><a href="https://mauricioaugustobr.github.io/vento-sul/">Vento Sul</a></b><br>
@@ -778,28 +792,20 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Explore uma cidade brasileira fictícia, enfrente apagões de surpresa e procure o cavalo que anda de bicicleta.</sub><br>
 <sub><a href="https://github.com/mauricioaugustobr/vento-sul">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://black-salt-convoy.vercel.app/"><img src="../assets/gifs/418.gif" width="100%" alt="Black Salt"></a><br>
-<b><a href="https://black-salt-convoy.vercel.app/">Black Salt</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 68 · <a href="https://x.com/ektelligence/status/2136894547162771503">▶ Vídeo</a></sub><br>
-<sub>Atravesse o deserto de carro e ataque um comboio.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://moh4696.github.io/cold-smoke/"><img src="../assets/gifs/143.gif" width="100%" alt="Cold Smoke"></a><br>
 <b><a href="https://moh4696.github.io/cold-smoke/">Cold Smoke</a></b><br>
 <sub><a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 67 · <a href="https://x.com/exploraX_/status/2135626407544062345">▶ Vídeo</a></sub><br>
 <sub>Cruze montanhas nevadas de moto e passe por 11 pontos de controle contra o relógio.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/blue-hour/"><img src="../assets/gifs/495.gif" width="100%" alt="Blue Hour"></a><br>
 <b><a href="https://rezait00.github.io/blue-hour/">Blue Hour</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 64 · <a href="https://x.com/RezAIT00/status/2137270655678878201">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 65 · <a href="https://x.com/RezAIT00/status/2137270655678878201">▶ Vídeo</a></sub><br>
 <sub>Sobrevoe uma rua do SoHo de Nova York com uma mochila a jato.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://szougame.itch.io/cinderhunt"><img src="../assets/gifs/458.gif" width="100%" alt="CINDERHUNT"></a><br>
 <b><a href="https://szougame.itch.io/cinderhunt">CINDERHUNT</a></b><br>
@@ -809,8 +815,17 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/fastlane-open-world-racing/play"><img src="../assets/gifs/482.gif" width="100%" alt="FASTLANE"></a><br>
 <b><a href="https://tesana.com/game/fastlane-open-world-racing/play">FASTLANE</a></b><br>
-<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 61 · <a href="https://x.com/Rubzem/status/2137253896317964371">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 62 · <a href="https://x.com/Rubzem/status/2137253896317964371">▶ Vídeo</a></sub><br>
 <sub>Corra com 14 veículos em um mundo aberto para até 100 jogadores.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://lkuczborski.github.io/Afterglow"><img src="../assets/gifs/496.gif" width="100%" alt="Afterglow"></a><br>
+<b><a href="https://lkuczborski.github.io/Afterglow">Afterglow</a></b><br>
+<sub>🆕 · <a href="https://x.com/lkuczborski">@lkuczborski</a> · ♥ 60 · <a href="https://x.com/lkuczborski/status/2137273217069027665">▶ Vídeo</a></sub><br>
+<sub>Faça drift com vários carros e veja o replay de diferentes ângulos.</sub><br>
+<sub><a href="https://github.com/lkuczborski/Afterglow">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aeroplaneta.ferminrp.workers.dev/"><img src="../assets/gifs/139.gif" width="100%" alt="Aeroplaneta"></a><br>
@@ -818,35 +833,34 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/ferminrp">@ferminrp</a> · ♥ 59 · <a href="https://x.com/ferminrp/status/2135542421085712818">▶ Vídeo</a></sub><br>
 <sub>Escolha uma base, abra rotas e administre sua companhia aérea.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://lkuczborski.github.io/Afterglow"><img src="../assets/gifs/496.gif" width="100%" alt="Afterglow"></a><br>
-<b><a href="https://lkuczborski.github.io/Afterglow">Afterglow</a></b><br>
-<sub>🆕 · <a href="https://x.com/lkuczborski">@lkuczborski</a> · ♥ 59 · <a href="https://x.com/lkuczborski/status/2137273217069027665">▶ Vídeo</a></sub><br>
-<sub>Faça drift com vários carros e veja o replay de diferentes ângulos.</sub><br>
-<sub><a href="https://github.com/lkuczborski/Afterglow">Código-fonte</a></sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://roofline-mx.pages.dev/"><img src="../assets/gifs/419.gif" width="100%" alt="Roofline MX"></a><br>
 <b><a href="https://roofline-mx.pages.dev/">Roofline MX</a></b><br>
-<sub>🆕 · <a href="https://x.com/theozguratillay">@theozguratillay</a> · ♥ 57 · <a href="https://x.com/theozguratillay/status/2136951033779908878">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theozguratillay">@theozguratillay</a> · ♥ 58 · <a href="https://x.com/theozguratillay/status/2136951033779908878">▶ Vídeo</a></sub><br>
 <sub>Faça manobras de motocross no Brooklyn depois da chuva.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kiraz-gecidi.vercel.app"><img src="../assets/gifs/439.gif" width="100%" alt="Kiraz Geçidi"></a><br>
 <b><a href="https://kiraz-gecidi.vercel.app">Kiraz Geçidi</a></b><br>
 <sub>🆕 · <a href="https://x.com/Buraclaude">@Buraclaude</a> · ♥ 55 · <a href="https://x.com/Buraclaude/status/2136886544296464766">▶ Vídeo</a></sub><br>
 <sub>Escolha um dos oito carros japoneses e faça drift na estrada de montanha.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="Corrida em estilo ukiyo-e"></a><br>
 <b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">Corrida em estilo ukiyo-e</a></b><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 54 · <a href="https://x.com/N1njaCodex/status/2135129312168735103">▶ Vídeo</a></sub><br>
 <sub>O código gera os gráficos, as animações e a música deste jogo de corrida 3D de 700 KB.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://kaptan.im/"><img src="../assets/gifs/217.gif" width="100%" alt="İstanbul Vapur Kaptanı"></a><br>
+<b><a href="https://kaptan.im/">İstanbul Vapur Kaptanı</a></b><br>
+<sub><a href="https://x.com/oguzhankocakli">@oguzhankocakli</a> · ♥ 54 · <a href="https://x.com/oguzhankocakli/status/2135735543317381296">Post</a></sub><br>
+<sub>Assuma o comando de uma balsa de Istambul no Bósforo.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://room-307-6fz.pages.dev"><img src="../assets/gifs/351.gif" width="100%" alt="Room 307"></a><br>
 <b><a href="https://room-307-6fz.pages.dev">Room 307</a></b><br>
@@ -859,19 +873,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/rionaifantasy">@rionaifantasy</a> · ♥ 53 · <a href="https://x.com/rionaifantasy/status/2135405140777607540">▶ Vídeo</a></sub><br>
 <sub>Embarque no Nautilus e examine os instrumentos de latão e o capacete de mergulho. O autor usou Opus 5.6 e outros modelos.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kaptan.im/"><img src="../assets/gifs/217.gif" width="100%" alt="İstanbul Vapur Kaptanı"></a><br>
-<b><a href="https://kaptan.im/">İstanbul Vapur Kaptanı</a></b><br>
-<sub><a href="https://x.com/oguzhankocakli">@oguzhankocakli</a> · ♥ 53 · <a href="https://x.com/oguzhankocakli/status/2135735543317381296">Post</a></sub><br>
-<sub>Assuma o comando de uma balsa de Istambul no Bósforo.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@samgcoder/knockout"><img src="../assets/gifs/386.gif" width="100%" alt="Knockout"></a><br>
 <b><a href="https://www.spawn.co/@samgcoder/knockout">Knockout</a></b><br>
 <sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 50 · <a href="https://x.com/SamGCoder/status/2136734581802058034">▶ Vídeo</a></sub><br>
 <sub>Guie a bola depois do arremesso e marque antes do próximo jogador.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play.la-minute-ia.fr/cendremont/"><img src="../assets/gifs/550.gif" width="100%" alt="Cindermount"></a><br>
+<b><a href="https://play.la-minute-ia.fr/cendremont/">Cindermount</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 48 · <a href="https://x.com/Mattioo81/status/2137577656405172393">▶ Vídeo</a></sub><br>
+<sub>Escolha entre 12 personagens, explore seis regiões e experimente 191 feitiços neste roguelike em pixel art.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/loreandlag/paintfield"><img src="../assets/gifs/508.gif" width="100%" alt="Paintfield"></a><br>
+<b><a href="https://github.com/loreandlag/paintfield">Paintfield</a></b><br>
+<sub>🆕 · <a href="https://x.com/LoreAndLag">@LoreAndLag</a> · ♥ 47 · <a href="https://x.com/LoreAndLag/status/2137360520319750516">▶ Vídeo</a></sub><br>
+<sub>Jogue paintball na floresta em equipes de cinco com quatro bots no seu time. Inclui o código-fonte do jogo em WebGPU.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://drone-lisbon.vercel.app/?christmas"><img src="../assets/gifs/247.gif" width="100%" alt="Drone Lisbon"></a><br>
@@ -889,24 +909,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Corte objetos, atire flechas e desacelere o tempo em duelos de espada em primeira pessoa.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://starknightt.github.io/glass-house"><img src="../assets/gifs/461.gif" width="100%" alt="Glass House"></a><br>
+<b><a href="https://starknightt.github.io/glass-house">Glass House</a></b><br>
+<sub>🆕 · <a href="https://x.com/prasenx">@prasenx</a> · ♥ 46 · <a href="https://x.com/prasenx/status/2137180054262338024">▶ Vídeo</a></sub><br>
+<sub>Quebre as janelas de uma casa de vidro à beira-mar com pedrinhas, um martelo ou um estilingue.</sub><br>
+<sub><a href="https://github.com/StarKnightt/glass-house">Código-fonte</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sparrowpalace.tazz.games/"><img src="../assets/gifs/353.gif" width="100%" alt="Sparrow Palace"></a><br>
 <b><a href="https://sparrowpalace.tazz.games/">Sparrow Palace</a></b><br>
 <sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 45 · <a href="https://x.com/ItsMeTazzDev/status/2136585414735720841">▶ Vídeo</a></sub><br>
 <sub>Guie um pardal entre os canos de uma casa de banhos alagada até seus cinco filhotes.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tashkentdrive.com/en"><img src="../assets/gifs/360.gif" width="100%" alt="Tashkent Drive"></a><br>
 <b><a href="https://tashkentdrive.com/en">Tashkent Drive</a></b><br>
 <sub><a href="https://x.com/KhikmatPulatov">@KhikmatPulatov</a> · ♥ 45 · <a href="https://x.com/KhikmatPulatov/status/2136485560525127894">▶ Vídeo</a></sub><br>
 <sub>Dirija por Tashkent, leve passageiros de táxi, faça a prova de direção ou aposte corrida com amigos.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/loreandlag/paintfield"><img src="../assets/gifs/508.gif" width="100%" alt="Paintfield"></a><br>
-<b><a href="https://github.com/loreandlag/paintfield">Paintfield</a></b><br>
-<sub>🆕 · <a href="https://x.com/LoreAndLag">@LoreAndLag</a> · ♥ 44 · <a href="https://x.com/LoreAndLag/status/2137360520319750516">▶ Vídeo</a></sub><br>
-<sub>Jogue paintball na floresta em equipes de cinco com quatro bots no seu time. Inclui o código-fonte do jogo em WebGPU.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/experiments_and_benchmarks/tree/main/monaco/opus-5.6-max-ultracode"><img src="../assets/gifs/248.gif" width="100%" alt="Monaco Grand Prix"></a><br>
@@ -915,11 +936,10 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>A câmera mergulha da varanda para o cockpit. Assuma em quarto lugar e tente chegar ao pódio em duas voltas.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://starknightt.github.io/glass-house"><img src="../assets/gifs/461.gif" width="100%" alt="Glass House"></a><br>
-<b><a href="https://starknightt.github.io/glass-house">Glass House</a></b><br>
-<sub>🆕 · <a href="https://x.com/prasenx">@prasenx</a> · ♥ 42 · <a href="https://x.com/prasenx/status/2137180054262338024">▶ Vídeo</a></sub><br>
-<sub>Quebre as janelas de uma casa de vidro à beira-mar com pedrinhas, um martelo ou um estilingue.</sub><br>
-<sub><a href="https://github.com/StarKnightt/glass-house">Código-fonte</a></sub>
+<a href="https://aegis-skybound.mogami.dev"><img src="../assets/gifs/509.gif" width="100%" alt="AEGIS SKYBOUND"></a><br>
+<b><a href="https://aegis-skybound.mogami.dev">AEGIS SKYBOUND</a></b><br>
+<sub>🆕 · <a href="https://x.com/MogamiTsuchikaw">@MogamiTsuchikaw</a> · ♥ 42 · <a href="https://x.com/MogamiTsuchikaw/status/2137021407934734557">▶ Vídeo</a></sub><br>
+<sub>Pilote um caça em batalhas acima das nuvens no computador ou celular.</sub>
 </td>
 </tr>
 <tr>
@@ -936,13 +956,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Encontre dez luzes perdidas na neve e dispute corridas de trenó com amigos.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aegis-skybound.mogami.dev"><img src="../assets/gifs/509.gif" width="100%" alt="AEGIS SKYBOUND"></a><br>
-<b><a href="https://aegis-skybound.mogami.dev">AEGIS SKYBOUND</a></b><br>
-<sub>🆕 · <a href="https://x.com/MogamiTsuchikaw">@MogamiTsuchikaw</a> · ♥ 41 · <a href="https://x.com/MogamiTsuchikaw/status/2137021407934734557">▶ Vídeo</a></sub><br>
-<sub>Pilote um caça em batalhas acima das nuvens no computador ou celular.</sub>
+<a href="https://max-lindberg.github.io/skispil/"><img src="../assets/gifs/498.gif" width="100%" alt="Crab Park"></a><br>
+<b><a href="https://max-lindberg.github.io/skispil/">Crab Park</a></b><br>
+<sub>🆕 · <a href="https://x.com/maxlindberg">@maxlindberg</a> · ♥ 41 · <a href="https://x.com/maxlindberg/status/2137352234413244764">▶ Vídeo</a></sub><br>
+<sub>Salte de uma rampa de esqui, gire no ar e reveja a aterrissagem.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://white-hollow.vercel.app"><img src="../assets/gifs/565.gif" width="100%" alt="White Hollow"></a><br>
+<b><a href="https://white-hollow.vercel.app">White Hollow</a></b><br>
+<sub>🆕 · <a href="https://x.com/ImagineArt_X">@ImagineArt_X</a> · ♥ 41 · <a href="https://x.com/ImagineArt_X/status/2137644162006622627">▶ Vídeo</a></sub><br>
+<sub>Persiga um adversário por uma pista nevada na floresta e use os avisos de curva para frear a tempo.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://chrisbmma.com/games/tidebreak-2040"><img src="../assets/gifs/036.gif" width="100%" alt="Tidebreak 2040"></a><br>
 <b><a href="https://chrisbmma.com/games/tidebreak-2040">Tidebreak 2040</a></b><br>
@@ -955,20 +981,28 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/MeticulAi">@MeticulAi</a> · ♥ 40 · <a href="https://x.com/MeticulAi/status/2136288667127742677">▶ Vídeo</a></sub><br>
 <sub>Jogue pôquer com três robôs ao entardecer à beira de uma piscina com vista para o Mediterrâneo.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://whiteout-freestyle.vercel.app/"><img src="../assets/gifs/471.gif" width="100%" alt="Mudline"></a><br>
+<b><a href="https://whiteout-freestyle.vercel.app/">Mudline</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 40 · <a href="https://x.com/ektelligence/status/2137271600269688901">▶ Vídeo</a></sub><br>
+<sub>Derrape nas curvas da selva com um 4×4, salte nas rampas e aterrisse depois de dar cambalhotas.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://find-them-in-time.pages.dev/"><img src="../assets/gifs/218.gif" width="100%" alt="Find Them in Time"></a><br>
 <b><a href="https://find-them-in-time.pages.dev/">Find Them in Time</a></b><br>
 <sub><a href="https://x.com/sankitdev">@sankitdev</a> · ♥ 39 · <a href="https://x.com/sankitdev/status/2135746926553514217">▶ Vídeo</a></sub><br>
 <sub>Viaje ao passado para encontrar figuras históricas.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://powder.app"><img src="../assets/gifs/292.gif" width="100%" alt="Powder"></a><br>
 <b><a href="https://powder.app">Powder</a></b><br>
 <sub><a href="https://x.com/joeblau">@joeblau</a> · ♥ 39 · <a href="https://x.com/joeblau/status/2136185027058975125">▶ Vídeo</a></sub><br>
 <sub>Escolha uma das dez estações e encare os saltos e o halfpipe de esqui ou snowboard.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://marmo-downhill.pages.dev"><img src="../assets/gifs/356.gif" width="100%" alt="Marmo"></a><br>
 <b><a href="https://marmo-downhill.pages.dev">Marmo</a></b><br>
@@ -976,33 +1010,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Desça 3.450 degraus de pedra antigos de mountain bike.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://whiteout-freestyle.vercel.app/"><img src="../assets/gifs/471.gif" width="100%" alt="Mudline"></a><br>
-<b><a href="https://whiteout-freestyle.vercel.app/">Mudline</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 39 · <a href="https://x.com/ektelligence/status/2137271600269688901">▶ Vídeo</a></sub><br>
-<sub>Derrape nas curvas da selva com um 4×4, salte nas rampas e aterrisse depois de dar cambalhotas.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://island.greimel.me"><img src="../assets/gifs/390.gif" width="100%" alt="Surprise Island"></a><br>
 <b><a href="https://island.greimel.me">Surprise Island</a></b><br>
 <sub>🆕 · <a href="https://x.com/acevail_">@acevail_</a> · ♥ 38 · <a href="https://x.com/acevail_/status/2136881061242318966">▶ Vídeo</a></sub><br>
 <sub>Explore uma ilha cheia de dinossauros e surpresas escondidas.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://max-lindberg.github.io/skispil/"><img src="../assets/gifs/498.gif" width="100%" alt="Crab Park"></a><br>
-<b><a href="https://max-lindberg.github.io/skispil/">Crab Park</a></b><br>
-<sub>🆕 · <a href="https://x.com/maxlindberg">@maxlindberg</a> · ♥ 38 · <a href="https://x.com/maxlindberg/status/2137352234413244764">▶ Vídeo</a></sub><br>
-<sub>Salte de uma rampa de esqui, gire no ar e reveja a aterrissagem.</sub>
+<a href="https://night-market-blade.vercel.app/"><img src="../assets/gifs/558.gif" width="100%" alt="Night Market: Sword Run"></a><br>
+<b><a href="https://night-market-blade.vercel.app/">Night Market: Sword Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 37 · <a href="https://x.com/ektelligence/status/2137792295802216455">▶ Vídeo</a></sub><br>
+<sub>Corra por uma feira noturna na chuva, corte as frutas pelo caminho e parta uma melancia gigante.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://a-place-to-fall.vercel.app/"><img src="../assets/gifs/073.gif" width="100%" alt="A Place to Fall"></a><br>
 <b><a href="https://a-place-to-fall.vercel.app/">A Place to Fall</a></b><br>
 <sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2135149756439764995">▶ Vídeo</a></sub><br>
 <sub>O autor transformou a capa do seu perfil no X em um jogo de aventura em preto e branco.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sugarbowl-resort.replit.app"><img src="../assets/gifs/116.gif" width="100%" alt="Sugar Bowl"></a><br>
 <b><a href="https://sugarbowl-resort.replit.app">Sugar Bowl</a></b><br>
@@ -1015,11 +1041,26 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/yegor">@yegor</a> · ♥ 33 · <a href="https://x.com/yegor/status/2136920241049649419">▶ Vídeo</a></sub><br>
 <sub>Voe como um pombo por uma Toronto em quadrinhos. Pouse na cabeça de um pedestre para controlá-lo.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://catvstree-game.netlify.app"><img src="../assets/gifs/523.gif" width="100%" alt="Cat vs Tree"></a><br>
+<b><a href="https://catvstree-game.netlify.app">Cat vs Tree</a></b><br>
+<sub>🆕 · <a href="https://x.com/evgenia_vibes">@evgenia_vibes</a> · ♥ 33 · <a href="https://x.com/evgenia_vibes/status/2137627997146329138">▶ Vídeo</a></sub><br>
+<sub>Vire um gato de gorro de Papai Noel e derrube a árvore de Natal em 20 segundos.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://whitewaterride.lovable.app/"><img src="../assets/gifs/464.gif" width="100%" alt="Whitewater Ride"></a><br>
 <b><a href="https://whitewaterride.lovable.app/">Whitewater Ride</a></b><br>
 <sub>🆕 · <a href="https://x.com/menrva33">@menrva33</a> · ♥ 32 · <a href="https://x.com/menrva33/status/2137215528506667173">▶ Vídeo</a></sub><br>
 <sub>Use os movimentos do corpo para remar por rios traçados com mapas reais.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://porsche-911-umber.vercel.app"><img src="../assets/gifs/521.gif" width="100%" alt="911 GT3 RS"></a><br>
+<b><a href="https://porsche-911-umber.vercel.app">911 GT3 RS</a></b><br>
+<sub>🆕 · <a href="https://x.com/Tanishq_Jangir">@Tanishq_Jangir</a> · ♥ 31 · <a href="https://x.com/Tanishq_Jangir/status/2137453069084618983">▶ Vídeo</a></sub><br>
+<sub>Dê uma volta na pista ao volante de um Porsche 911 GT3 RS.</sub><br>
+<sub><a href="https://github.com/TanishqJangir/porsche-911">Código-fonte</a></sub>
 </td>
 </tr>
 <tr>
@@ -1030,24 +1071,10 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Monte um time de críquete e jogue na rua.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://catvstree-game.netlify.app"><img src="../assets/gifs/523.gif" width="100%" alt="Cat vs Tree"></a><br>
-<b><a href="https://catvstree-game.netlify.app">Cat vs Tree</a></b><br>
-<sub>🆕 · <a href="https://x.com/evgenia_vibes">@evgenia_vibes</a> · ♥ 30 · <a href="https://x.com/evgenia_vibes/status/2137627997146329138">▶ Vídeo</a></sub><br>
-<sub>Vire um gato de gorro de Papai Noel e derrube a árvore de Natal em 20 segundos.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://jeffnickel.com/projects/sunset-rooftop-kite-duel/"><img src="../assets/gifs/497.gif" width="100%" alt="Skies of Basant"></a><br>
 <b><a href="https://jeffnickel.com/projects/sunset-rooftop-kite-duel/">Skies of Basant</a></b><br>
 <sub>🆕 · <a href="https://x.com/NickelX">@NickelX</a> · ♥ 29 · <a href="https://x.com/NickelX/status/2137262290235977749">▶ Vídeo</a></sub><br>
 <sub>Solte pipa sobre os telhados ao pôr do sol e use o vento para cortar a linha do rival.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://blacksoil-run.vercel.app/"><img src="../assets/gifs/524.gif" width="100%" alt="Blacksoil"></a><br>
-<b><a href="https://blacksoil-run.vercel.app/">Blacksoil</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 29 · <a href="https://x.com/ektelligence/status/2137567106912968814">▶ Vídeo</a></sub><br>
-<sub>Dispute corridas de touros em arrozais enlameados.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://lull-xi.vercel.app/"><img src="../assets/gifs/184.gif" width="100%" alt="LULL"></a><br>
@@ -1055,14 +1082,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/insidethekumo">@insidethekumo</a> · ♥ 28 · <a href="https://x.com/insidethekumo/status/2135511156143816985">▶ Vídeo</a></sub><br>
 <sub>Resolva enigmas em corredores escuros e fique longe da água. Para celular e computador.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://engine-9wblxganu-playcanvas.vercel.app/#/demos/splash-one"><img src="../assets/gifs/251.gif" width="100%" alt="Splash One"></a><br>
 <b><a href="https://engine-9wblxganu-playcanvas.vercel.app/#/demos/splash-one">Splash One</a></b><br>
 <sub><a href="https://x.com/ValigurskyM">@ValigurskyM</a> · ♥ 28 · <a href="https://x.com/ValigurskyM/status/2136108185194746119">▶ Vídeo</a></sub><br>
 <sub>Pilote um jato entre nuvens volumétricas sobre montanhas e mares em três estações. Requer WebGPU no computador.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://skate.kumarpranav.com"><img src="../assets/gifs/312.gif" width="100%" alt="Skate in UCI"></a><br>
 <b><a href="https://skate.kumarpranav.com">Skate in UCI</a></b><br>
@@ -1070,11 +1097,18 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Dispute uma corrida com três skatistas no Aldrich Park e despiste a polícia da UC Irvine.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://porsche-911-umber.vercel.app"><img src="../assets/gifs/521.gif" width="100%" alt="911 GT3 RS"></a><br>
-<b><a href="https://porsche-911-umber.vercel.app">911 GT3 RS</a></b><br>
-<sub>🆕 · <a href="https://x.com/Tanishq_Jangir">@Tanishq_Jangir</a> · ♥ 28 · <a href="https://x.com/Tanishq_Jangir/status/2137453069084618983">▶ Vídeo</a></sub><br>
-<sub>Dê uma volta na pista ao volante de um Porsche 911 GT3 RS.</sub><br>
-<sub><a href="https://github.com/TanishqJangir/porsche-911">Código-fonte</a></sub>
+<a href="https://blur.chirostudio.xyz/"><img src="../assets/gifs/522.gif" width="100%" alt="Monsoon Riot"></a><br>
+<b><a href="https://blur.chirostudio.xyz/">Monsoon Riot</a></b><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 28 · <a href="https://x.com/chirovisuals/status/2137520793881878851">▶ Vídeo</a></sub><br>
+<sub>Corra pelas ruas molhadas à noite e use poderes especiais contra os adversários.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cuichunxue.github.io/Mini_game/#/play/sumo-king-3d"><img src="../assets/gifs/552.gif" width="100%" alt="Sumo King 3D"></a><br>
+<b><a href="https://cuichunxue.github.io/Mini_game/#/play/sumo-king-3d">Sumo King 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 28 · <a href="https://x.com/cuichunxue1984/status/2137666902914671004">Post</a></sub><br>
+<sub>Jogue com um pequeno lutador de sumô, desvie da investida de um adversário bem maior e escolha a hora certa de derrubá-lo.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playsidecut.com"><img src="../assets/gifs/462.gif" width="100%" alt="Sidecut"></a><br>
@@ -1082,28 +1116,20 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/super__regional">@super__regional</a> · ♥ 27 · <a href="https://x.com/super__regional/status/2136914241374589133">Post</a></sub><br>
 <sub>Desça de snowboard por encostas criadas com dados reais de elevação.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://blur.chirostudio.xyz/"><img src="../assets/gifs/522.gif" width="100%" alt="Monsoon Riot"></a><br>
-<b><a href="https://blur.chirostudio.xyz/">Monsoon Riot</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 27 · <a href="https://x.com/chirovisuals/status/2137520793881878851">▶ Vídeo</a></sub><br>
-<sub>Corra pelas ruas molhadas à noite e use poderes especiais contra os adversários.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://archery.mindblown.ai"><img src="../assets/gifs/175.gif" width="100%" alt="Archery"></a><br>
 <b><a href="https://archery.mindblown.ai">Archery</a></b><br>
 <sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 26 · <a href="https://x.com/mindblown_ai/status/2135782541198274618">▶ Vídeo</a></sub><br>
 <sub>Treine tiro com arco em uma vila medieval e visite o alfaiate para trocar de roupa.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/red-light"><img src="../assets/gifs/299.gif" width="100%" alt="Red Light"></a><br>
 <b><a href="https://opengame.io/@ball-zee/red-light">Red Light</a></b><br>
 <sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 26 · <a href="https://x.com/KaladinOG/status/2135876735166247160">▶ Vídeo</a></sub><br>
 <sub>Corra no sinal verde e pare no vermelho em uma disputa com 100 participantes. Alterne entre primeira e terceira pessoa.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://brakelater.hectormoyanovelez.com/"><img src="../assets/gifs/402.gif" width="100%" alt="Brake Later"></a><br>
 <b><a href="https://brakelater.hectormoyanovelez.com/">Brake Later</a></b><br>
@@ -1116,20 +1142,29 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/MrHydeDev">@MrHydeDev</a> · ♥ 25 · <a href="https://x.com/MrHydeDev/status/2135490851702808908">▶ Vídeo</a></sub><br>
 <sub>Enfrente processos zumbis com amigos em uma sala de servidores. O autor ampliou este fliperama com Opus 5.5 e 5.6.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pedra-branca-vercel-seven.vercel.app/"><img src="../assets/gifs/117.gif" width="100%" alt="Pedra Branca"></a><br>
 <b><a href="https://pedra-branca-vercel-seven.vercel.app/">Pedra Branca</a></b><br>
 <sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · ♥ 24 · <a href="https://x.com/qingzhoucloud/status/2135370410460066010">▶ Vídeo</a></sub><br>
 <sub>Alterne entre quatro ondas, controle o surfista ou mude de câmera para vê-lo atravessar um tubo.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sorakasumi.sitocha.cc/"><img src="../assets/gifs/250.gif" width="100%" alt="ソラカスミ · Sky Graze"></a><br>
 <b><a href="https://sorakasumi.sitocha.cc/">ソラカスミ · Sky Graze</a></b><br>
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 24 · <a href="https://x.com/nemumusitocha/status/2136080312606351380">▶ Vídeo</a></sub><br>
 <sub>Voe entre ilhas com observatórios acima das nuvens. Quanto mais perto passar dos obstáculos, mais rápido você vai.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://rift.loreandlag.com"><img src="../assets/gifs/559.gif" width="100%" alt="Rift Downhill"></a><br>
+<b><a href="https://rift.loreandlag.com">Rift Downhill</a></b><br>
+<sub>🆕 · <a href="https://x.com/LoreAndLag">@LoreAndLag</a> · ♥ 24 · <a href="https://x.com/LoreAndLag/status/2137718170995523619">▶ Vídeo</a></sub><br>
+<sub>Oito ciclistas largam do topo. Pegue atalhos e salte sobre uma ponte quebrada em uma corrida de mountain bike até o pé da montanha.</sub><br>
+<sub><a href="https://github.com/loreandlag/rift-downhill">Código-fonte</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://megako.online"><img src="../assets/gifs/220.gif" width="100%" alt="MEGA K.O."></a><br>
 <b><a href="https://megako.online">MEGA K.O.</a></b><br>
@@ -1141,6 +1176,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <b><a href="https://nthlap.com/">Nth Lap</a></b><br>
 <sub>🆕 · <a href="https://x.com/macewen">@macewen</a> · ♥ 23 · <a href="https://x.com/macewen/status/2136520169086214302">▶ Vídeo</a></sub><br>
 <sub>Encare as 14 curvas de Palmer ao volante de um Fórmula 4.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-sperm-race.vercel.app"><img src="../assets/gifs/535.gif" width="100%" alt="Sperm Race"></a><br>
+<b><a href="https://play-sperm-race.vercel.app">Sperm Race</a></b><br>
+<sub>🆕 · <a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 23 · <a href="https://x.com/defisensei7/status/2137640382036840954">▶ Vídeo</a></sub><br>
+<sub>Dispute uma corrida com sete rivais em um túnel sinuoso. Desvie de barras giratórias e células de defesa e use o turbo na hora certa para chegar primeiro ao óvulo.</sub>
 </td>
 </tr>
 <tr>
@@ -1205,25 +1246,31 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://somnath-07.github.io/sora-drift/"><img src="../assets/gifs/533.gif" width="100%" alt="Sora Drift"></a><br>
+<b><a href="https://somnath-07.github.io/sora-drift/">Sora Drift</a></b><br>
+<sub>🆕 · <a href="https://x.com/SomnathMhnta">@SomnathMhnta</a> · ♥ 20 · <a href="https://x.com/SomnathMhnta/status/2137450983173304527">▶ Vídeo</a></sub><br>
+<sub>Desça ladeiras de skate em cenários de anime, derrape nas curvas e acerte kickflips. Experimente a pista de neve com os amigos no modo multijogador.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://tire-money.vercel.app/"><img src="../assets/gifs/025.gif" width="100%" alt="TIRE MONEY — Corrida de drift"></a><br>
 <b><a href="https://tire-money.vercel.app/">TIRE MONEY — Corrida de drift</a></b><br>
 <sub><a href="https://x.com/MaybeFlorent">@MaybeFlorent</a> · ♥ 19 · <a href="https://x.com/MaybeFlorent/status/2135116987042824579">▶ Vídeo</a></sub><br>
 <sub>O criador fez este jogo de drift com um único prompt.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://etna.ohscene.com"><img src="../assets/gifs/395.gif" width="100%" alt="Etna on Skis"></a><br>
+<b><a href="https://etna.ohscene.com">Etna on Skis</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 19 · <a href="https://x.com/0xnickonchain/status/2136882234095550970">▶ Vídeo</a></sub><br>
+<sub>Desça o Etna em erupção de esqui enquanto os rastros da descida anterior viram lava.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://www.yrevash.com/without-ticket"><img src="../assets/gifs/438.gif" width="100%" alt="Without Ticket"></a><br>
 <b><a href="https://www.yrevash.com/without-ticket">Without Ticket</a></b><br>
 <sub>🆕 · <a href="https://x.com/yrevash">@yrevash</a> · ♥ 19 · <a href="https://x.com/yrevash/status/2136818605677527300">▶ Vídeo</a></sub><br>
 <sub>Fuja do fiscal pelos tetos dos trens de Mumbai num percurso de 22 estações.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://play-sperm-race.vercel.app"><img src="../assets/gifs/535.gif" width="100%" alt="Sperm Race"></a><br>
-<b><a href="https://play-sperm-race.vercel.app">Sperm Race</a></b><br>
-<sub>🆕 · <a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 19 · <a href="https://x.com/defisensei7/status/2137640382036840954">▶ Vídeo</a></sub><br>
-<sub>Dispute uma corrida com sete rivais em um túnel sinuoso. Desvie de barras giratórias e células de defesa e use o turbo na hora certa para chegar primeiro ao óvulo.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://xp9.com/leave-a-light-on/"><img src="../assets/gifs/096.gif" width="100%" alt="Leave a Light On"></a><br>
 <b><a href="https://xp9.com/leave-a-light-on/">Leave a Light On</a></b><br>
@@ -1236,19 +1283,13 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/aikautau">@aikautau</a> · ♥ 18 · <a href="https://x.com/aikautau/status/2135313625816707109">▶ Vídeo</a></sub><br>
 <sub>Sobrevoe um mapa de Hakodate em papel recortado e colete carimbos em oito pontos turísticos.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/duolahypercho/ashfall"><img src="../assets/gifs/157.gif" width="100%" alt="Ashfall"></a><br>
 <b><a href="https://github.com/duolahypercho/ashfall">Ashfall</a></b><br>
 <sub><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · ♥ 18 · <a href="https://x.com/ziwenxu_/status/2135470236703117597">▶ Vídeo</a></sub><br>
 <sub>Lute em uma arena destrutível. O repositório inclui o jogo em Godot e um protótipo para navegador em Three.js.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://etna.ohscene.com"><img src="../assets/gifs/395.gif" width="100%" alt="Etna on Skis"></a><br>
-<b><a href="https://etna.ohscene.com">Etna on Skis</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 18 · <a href="https://x.com/0xnickonchain/status/2136882234095550970">▶ Vídeo</a></sub><br>
-<sub>Desça o Etna em erupção de esqui enquanto os rastros da descida anterior viram lava.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://col-des-brumes.freudix.studio"><img src="../assets/gifs/145.gif" width="100%" alt="Col des Brumes"></a><br>
@@ -1285,6 +1326,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://paperflight.pages.dev"><img src="../assets/gifs/532.gif" width="100%" alt="Paperflight"></a><br>
+<b><a href="https://paperflight.pages.dev">Paperflight</a></b><br>
+<sub>🆕 · <a href="https://x.com/Prashant_1722">@Prashant_1722</a> · ♥ 17 · <a href="https://x.com/Prashant_1722/status/2137596942511223107">▶ Vídeo</a></sub><br>
+<sub>Pilote um avião de papel, passe pelos arcos e colete lanternas. Voe rente à água ou às rochas para aumentar o multiplicador de pontos.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://engine-k6z5abmlp-playcanvas.vercel.app/#/demos/dune-runner"><img src="../assets/gifs/253.gif" width="100%" alt="Dune Runner"></a><br>
 <b><a href="https://engine-k6z5abmlp-playcanvas.vercel.app/#/demos/dune-runner">Dune Runner</a></b><br>
 <sub><a href="https://x.com/ValigurskyM">@ValigurskyM</a> · ♥ 16 · <a href="https://x.com/ValigurskyM/status/2136062872203501599">▶ Vídeo</a></sub><br>
@@ -1296,19 +1343,55 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 16 · <a href="https://x.com/mkeremturhan/status/2136776993794601403">▶ Vídeo</a></sub><br>
 <sub>Quanto mais forte a queda, maior o dano à Terra. Desvie dos travesseiros!</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kuangcao.zan-n3n.chatgpt.site"><img src="../assets/gifs/056.gif" width="100%" alt="狂草"></a><br>
 <b><a href="https://kuangcao.zan-n3n.chatgpt.site">狂草</a></b><br>
 <sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · ♥ 15 · <a href="https://x.com/xiaozhang0218/status/2135239517540073578">▶ Vídeo</a></sub><br>
 <sub>Corra por um vilarejo coberto de neve em uma pista de inverno.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ritikramuka/roadrash-bangalore"><img src="../assets/gifs/256.gif" width="100%" alt="Swalpa Adjust"></a><br>
 <b><a href="https://github.com/ritikramuka/roadrash-bangalore">Swalpa Adjust</a></b><br>
 <sub><a href="https://x.com/ritik_ramuka16">@ritik_ramuka16</a> · ♥ 15 · <a href="https://x.com/ritik_ramuka16/status/2136065761630446033">▶ Vídeo</a></sub><br>
 <sub>Corra de tuk-tuk pela MG Road em Bengaluru e desvie dos pilares do metrô.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lag1r.github.io/verano-bay/"><img src="../assets/gifs/262.gif" width="100%" alt="Verano Bay"></a><br>
+<b><a href="https://lag1r.github.io/verano-bay/">Verano Bay</a></b><br>
+<sub><a href="https://x.com/itsak1to">@itsak1to</a> · ♥ 15 · <a href="https://x.com/itsak1to/status/2136221746223075797">▶ Vídeo</a></sub><br>
+<sub>Pilote um helicóptero por nove portões sobre o trânsito da cidade e pouse em qualquer cobertura.</sub><br>
+<sub><a href="https://github.com/lag1r/verano-bay">Código-fonte</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nonrox.com/browser-games/bike-game/"><img src="../assets/gifs/403.gif" width="100%" alt="nonRox Bike"></a><br>
+<b><a href="https://nonrox.com/browser-games/bike-game/">nonRox Bike</a></b><br>
+<sub>🆕 · <a href="https://x.com/HosamAPK">@HosamAPK</a> · ♥ 15 · <a href="https://x.com/HosamAPK/status/2136569736876249568">▶ Vídeo</a></sub><br>
+<sub>Desça de bicicleta, derrape nas curvas e dê saltos mortais.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://souranyp-stack.github.io/midnight-mouse/"><img src="../assets/gifs/472.gif" width="100%" alt="The Midnight Mouse"></a><br>
+<b><a href="https://souranyp-stack.github.io/midnight-mouse/">The Midnight Mouse</a></b><br>
+<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 15 · <a href="https://x.com/SouranyPhomhome/status/2137234037353910409">▶ Vídeo</a></sub><br>
+<sub>Desvie do gato e roube queijo na pele de um ratinho de 9 cm de altura.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.siavashmemar.com/breakwaternine"><img src="../assets/gifs/500.gif" width="100%" alt="Breakwater Nine"></a><br>
+<b><a href="https://www.siavashmemar.com/breakwaternine">Breakwater Nine</a></b><br>
+<sub>🆕 · <a href="https://x.com/designersiavash">@designersiavash</a> · ♥ 15 · <a href="https://x.com/designersiavash/status/2137278885666643981">▶ Vídeo</a></sub><br>
+<sub>Defenda a praia de ataques por mar e ar usando um canhão fixo.</sub><br>
+<sub><a href="https://github.com/siavash-m/breakwater-nine">Código-fonte</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play-the-beast.vercel.app/"><img src="../assets/gifs/560.gif" width="100%" alt="The Beast"></a><br>
+<b><a href="https://play-the-beast.vercel.app/">The Beast</a></b><br>
+<sub>🆕 · <a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 15 · <a href="https://x.com/defisensei7/status/2137719866903662966">▶ Vídeo</a></sub><br>
+<sub>Após um ataque à comitiva, leve o presidente a um lugar seguro em um carro blindado. Use fumaça e pulsos eletromagnéticos para despistar os perseguidores.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://water-boat-ride.vercel.app/"><img src="../assets/gifs/071.gif" width="100%" alt="What the Water Gives Back"></a><br>
@@ -1332,52 +1415,24 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/submarine">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://lag1r.github.io/verano-bay/"><img src="../assets/gifs/262.gif" width="100%" alt="Verano Bay"></a><br>
-<b><a href="https://lag1r.github.io/verano-bay/">Verano Bay</a></b><br>
-<sub><a href="https://x.com/itsak1to">@itsak1to</a> · ♥ 14 · <a href="https://x.com/itsak1to/status/2136221746223075797">▶ Vídeo</a></sub><br>
-<sub>Pilote um helicóptero por nove portões sobre o trânsito da cidade e pouse em qualquer cobertura.</sub><br>
-<sub><a href="https://github.com/lag1r/verano-bay">Código-fonte</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://vendors-weapon-plymouth-born.trycloudflare.com/"><img src="../assets/gifs/273.gif" width="100%" alt="斩龙 · ONE CUT"></a><br>
 <b><a href="https://vendors-weapon-plymouth-born.trycloudflare.com/">斩龙 · ONE CUT</a></b><br>
 <sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 14 · <a href="https://x.com/FuSheng_0306/status/2136097769337278654">▶ Vídeo</a></sub><br>
 <sub>Atravesse de moto quatro distritos de uma cidade cyberpunk e saque a espada para enfrentar um dragão mecânico.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/back-of-the-head/"><img src="../assets/gifs/319.gif" width="100%" alt="Back of the Head"></a><br>
 <b><a href="https://kerem-turhan.github.io/back-of-the-head/">Back of the Head</a></b><br>
 <sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 14 · <a href="https://x.com/mkeremturhan/status/2136477603162648771">▶ Vídeo</a></sub><br>
 <sub>Arremesse a bola para que dê a volta ao mundo e acerte sua nuca.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://nonrox.com/browser-games/bike-game/"><img src="../assets/gifs/403.gif" width="100%" alt="nonRox Bike"></a><br>
-<b><a href="https://nonrox.com/browser-games/bike-game/">nonRox Bike</a></b><br>
-<sub>🆕 · <a href="https://x.com/HosamAPK">@HosamAPK</a> · ♥ 14 · <a href="https://x.com/HosamAPK/status/2136569736876249568">▶ Vídeo</a></sub><br>
-<sub>Desça de bicicleta, derrape nas curvas e dê saltos mortais.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://souranyp-stack.github.io/midnight-mouse/"><img src="../assets/gifs/472.gif" width="100%" alt="The Midnight Mouse"></a><br>
-<b><a href="https://souranyp-stack.github.io/midnight-mouse/">The Midnight Mouse</a></b><br>
-<sub>🆕 · <a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 14 · <a href="https://x.com/SouranyPhomhome/status/2137234037353910409">▶ Vídeo</a></sub><br>
-<sub>Desvie do gato e roube queijo na pele de um ratinho de 9 cm de altura.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://www.siavashmemar.com/breakwaternine"><img src="../assets/gifs/500.gif" width="100%" alt="Breakwater Nine"></a><br>
-<b><a href="https://www.siavashmemar.com/breakwaternine">Breakwater Nine</a></b><br>
-<sub>🆕 · <a href="https://x.com/designersiavash">@designersiavash</a> · ♥ 14 · <a href="https://x.com/designersiavash/status/2137278885666643981">▶ Vídeo</a></sub><br>
-<sub>Defenda a praia de ataques por mar e ar usando um canhão fixo.</sub><br>
-<sub><a href="https://github.com/siavash-m/breakwater-nine">Código-fonte</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://paperflight.pages.dev"><img src="../assets/gifs/532.gif" width="100%" alt="Paperflight"></a><br>
-<b><a href="https://paperflight.pages.dev">Paperflight</a></b><br>
-<sub>🆕 · <a href="https://x.com/Prashant_1722">@Prashant_1722</a> · ♥ 14 · <a href="https://x.com/Prashant_1722/status/2137596942511223107">▶ Vídeo</a></sub><br>
-<sub>Pilote um avião de papel, passe pelos arcos e colete lanternas. Voe rente à água ou às rochas para aumentar o multiplicador de pontos.</sub>
+<a href="https://meshy.land/games/starship-recovery-simulator-t7zebzli4sd5"><img src="../assets/gifs/505.gif" width="100%" alt="Starship Recovery Simulator"></a><br>
+<b><a href="https://meshy.land/games/starship-recovery-simulator-t7zebzli4sd5">Starship Recovery Simulator</a></b><br>
+<sub>🆕 · <a href="https://x.com/Robin_QQQ">@Robin_QQQ</a> · ♥ 14 · <a href="https://x.com/Robin_QQQ/status/2137436463587537347">▶ Vídeo</a></sub><br>
+<sub>Vire a Starship, acione os motores para frear e guie a nave até os braços da torre.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/out-on-a-limb/"><img src="../assets/gifs/232.gif" width="100%" alt="Out on a Limb"></a><br>
@@ -1386,14 +1441,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Pule entre as árvores e colete bolotas como um esquilo ou mude para o modo humano para procurar cogumelos.</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/out-on-a-limb">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://inkfall.xyz/"><img src="../assets/gifs/255.gif" width="100%" alt="Inkfall"></a><br>
 <b><a href="https://inkfall.xyz/">Inkfall</a></b><br>
 <sub><a href="https://x.com/Mr_cryptodude">@Mr_cryptodude</a> · ♥ 13 · <a href="https://x.com/Mr_cryptodude/status/2135838099292733705">Post</a></sub><br>
 <sub>Experimente as skins de personagens que o autor criou com Opus 5.6 neste jogo com visual de pintura a tinta.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://three-cities.vercel.app"><img src="../assets/gifs/354.gif" width="100%" alt="Gangster City"></a><br>
 <b><a href="https://three-cities.vercel.app">Gangster City</a></b><br>
@@ -1406,14 +1461,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/tsuyatsuyatt">@tsuyatsuyatt</a> · ♥ 12 · <a href="https://x.com/tsuyatsuyatt/status/2135245107645587618">▶ Vídeo</a></sub><br>
 <sub>Escolha um caractere e veja como ele se balança ao longo de uma corrida de 10 metros.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://productprepa.com/medalla"><img src="../assets/gifs/225.gif" width="100%" alt="Medalla"></a><br>
 <b><a href="https://productprepa.com/medalla">Medalla</a></b><br>
 <sub><a href="https://x.com/nicoproducto">@nicoproducto</a> · ♥ 12 · <a href="https://x.com/nicoproducto/status/2135876847728505145">▶ Vídeo</a></sub><br>
 <sub>Defenda sua medalha em quatro salas. Toque nas ameaças que se aproximam enquanto o tabuleiro balança.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.astrocade.com/s/5KnIfPVSb8"><img src="../assets/gifs/227.gif" width="100%" alt="One Blade vs 1000"></a><br>
 <b><a href="https://www.astrocade.com/s/5KnIfPVSb8">One Blade vs 1000</a></b><br>
@@ -1426,34 +1481,34 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/databallr">@databallr</a> · ♥ 12 · <a href="https://x.com/databallr/status/2136595520772780383">▶ Vídeo</a></sub><br>
 <sub>Acerte as cestas na árvore de Natal e faça 25 arremessos sem tocar no aro para liberar uma bola de neve.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://somnath-07.github.io/sora-drift/"><img src="../assets/gifs/533.gif" width="100%" alt="Sora Drift"></a><br>
-<b><a href="https://somnath-07.github.io/sora-drift/">Sora Drift</a></b><br>
-<sub>🆕 · <a href="https://x.com/SomnathMhnta">@SomnathMhnta</a> · ♥ 12 · <a href="https://x.com/SomnathMhnta/status/2137450983173304527">▶ Vídeo</a></sub><br>
-<sub>Desça ladeiras de skate em cenários de anime, derrape nas curvas e acerte kickflips. Experimente a pista de neve com os amigos no modo multijogador.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://apptor.at/wien"><img src="../assets/gifs/148.gif" width="100%" alt="Wien Freifahrt"></a><br>
 <b><a href="https://apptor.at/wien">Wien Freifahrt</a></b><br>
 <sub><a href="https://x.com/apptor_at">@apptor_at</a> · ♥ 11 · <a href="https://x.com/apptor_at/status/2135494952989638738">▶ Vídeo</a></sub><br>
 <sub>Dirija pelas ruas de Viena recriadas com dados abertos da cidade.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dillionwheels.pages.dev"><img src="../assets/gifs/257.gif" width="100%" alt="Dilli on Wheels"></a><br>
 <b><a href="https://dillionwheels.pages.dev">Dilli on Wheels</a></b><br>
 <sub><a href="https://x.com/magneto__19">@magneto__19</a> · ♥ 11 · <a href="https://x.com/magneto__19/status/2135965359513739484">▶ Vídeo</a></sub><br>
 <sub>Escolha o ponto de partida no mapa de Délhi e pedale pelo Portão da Índia, pelo Forte Vermelho e pelo Templo de Lótus.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://cuichunxue.github.io/Mini_game/#/play/dodge-king"><img src="../assets/gifs/549.gif" width="100%" alt="Dodge King"></a><br>
+<b><a href="https://cuichunxue.github.io/Mini_game/#/play/dodge-king">Dodge King</a></b><br>
+<sub>🆕 · <a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 11 · <a href="https://x.com/cuichunxue1984/status/2137666828730347879">▶ Vídeo</a></sub><br>
+<sub>Desvie da bola ou agarre-a e contra-ataque com um arremesso especial neste jogo de queimada.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/everwick"><img src="../assets/gifs/047.gif" width="100%" alt="Everwick"></a><br>
 <b><a href="https://remix.gg/g/everwick">Everwick</a></b><br>
 <sub><a href="https://x.com/Laytajor">@Laytajor</a> · ♥ 10 · <a href="https://x.com/Laytajor/status/2135183937479778382">▶ Vídeo</a></sub><br>
 <sub>Roguelike de ação em 3D para navegador, com código do Opus 5.6 e modelos do Tripo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://racer.ieb.app"><img src="../assets/gifs/114.gif" width="100%" alt="Unknown Racer"></a><br>
 <b><a href="https://racer.ieb.app">Unknown Racer</a></b><br>
@@ -1466,14 +1521,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/depi">@depi</a> · ♥ 10 · <a href="https://x.com/depi/status/2135278095003427193">▶ Vídeo</a></sub><br>
 <sub>Controle o corredor com a câmera. Pule troncos e abaixe-se para passar sob as faixas.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://midwayvibe.lovable.app"><img src="../assets/gifs/182.gif" width="100%" alt="Midway 1942"></a><br>
 <b><a href="https://midwayvibe.lovable.app">Midway 1942</a></b><br>
 <sub><a href="https://x.com/menrva33">@menrva33</a> · ♥ 10 · <a href="https://x.com/menrva33/status/2135671423838384338">▶ Vídeo</a></sub><br>
 <sub>Sobrevoe Midway neste jogo de navegador com visual de animação criado por shaders próprios.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.indianvcs.com/christmas/"><img src="../assets/gifs/183.gif" width="100%" alt="Santa’s VC Run"></a><br>
 <b><a href="https://www.indianvcs.com/christmas/">Santa’s VC Run</a></b><br>
@@ -1487,33 +1542,39 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Digite o nome de uma cidade para saber quando o Papai Noel chega ou guie o trenó e entregue os presentes antes do amanhecer.</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/santas-route">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://itsmeripley.github.io/barnacle-cay/"><img src="../assets/gifs/427.gif" width="100%" alt="Barnacle Cay"></a><br>
 <b><a href="https://itsmeripley.github.io/barnacle-cay/">Barnacle Cay</a></b><br>
 <sub>🆕 · <a href="https://x.com/RipArtistNFT">@RipArtistNFT</a> · ♥ 10 · <a href="https://x.com/RipArtistNFT/status/2136763448092471688">Post</a></sub><br>
 <sub>Explore seis locais, troque insultos em duelos de espada e deixe um papagaio avaliar seu talento de pirata.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://meshy.land/games/starship-recovery-simulator-t7zebzli4sd5"><img src="../assets/gifs/505.gif" width="100%" alt="Starship Recovery Simulator"></a><br>
-<b><a href="https://meshy.land/games/starship-recovery-simulator-t7zebzli4sd5">Starship Recovery Simulator</a></b><br>
-<sub>🆕 · <a href="https://x.com/Robin_QQQ">@Robin_QQQ</a> · ♥ 10 · <a href="https://x.com/Robin_QQQ/status/2137436463587537347">▶ Vídeo</a></sub><br>
-<sub>Vire a Starship, acione os motores para frear e guie a nave até os braços da torre.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://deferlante.pages.dev"><img src="../assets/gifs/146.gif" width="100%" alt="Déferlante"></a><br>
 <b><a href="https://deferlante.pages.dev">Déferlante</a></b><br>
 <sub><a href="https://x.com/freudix_">@freudix_</a> · ♥ 9 · <a href="https://x.com/freudix_/status/2135543764374659264">▶ Vídeo</a></sub><br>
 <sub>Faça manobras de surfe por dois minutos e termine em uma onda gigante.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dogfight.aleqsio.com/mp"><img src="../assets/gifs/502.gif" width="100%" alt="Dogfight"></a><br>
 <b><a href="https://dogfight.aleqsio.com/mp">Dogfight</a></b><br>
 <sub>🆕 · <a href="https://x.com/aleqsio">@aleqsio</a> · ♥ 9 · <a href="https://x.com/aleqsio/status/2137232421624111299">▶ Vídeo</a></sub><br>
 <sub>Entre em combates aéreos multijogador e use impulsos e sinalizadores para escapar dos perseguidores.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://arcade.ericclemmons.com/pileup/"><img src="../assets/gifs/534.gif" width="100%" alt="Million Dollar Pileup"></a><br>
+<b><a href="https://arcade.ericclemmons.com/pileup/">Million Dollar Pileup</a></b><br>
+<sub>🆕 · <a href="https://x.com/ericclemmons">@ericclemmons</a> · ♥ 9 · <a href="https://x.com/ericclemmons/status/2137611258153341399">▶ Vídeo</a></sub><br>
+<sub>Jogue um carro no trânsito da hora do rush, exploda-o e faça com que caia sobre um veículo maior para aumentar o prejuízo.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://aimaxer404.github.io/redline-boys/"><img src="../assets/gifs/561.gif" width="100%" alt="Redline Boys"></a><br>
+<b><a href="https://aimaxer404.github.io/redline-boys/">Redline Boys</a></b><br>
+<sub>🆕 · <a href="https://x.com/theonly_nirmal7">@theonly_nirmal7</a> · ♥ 9 · <a href="https://x.com/theonly_nirmal7/status/2137241183369982391">▶ Vídeo</a></sub><br>
+<sub>Dispute corridas de moto com amigos por 48 km de estradas em 13 áreas.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://quimmedes.github.io/threnody/"><img src="../assets/gifs/058.gif" width="100%" alt="THRENODY"></a><br>
@@ -1544,14 +1605,20 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://github.com/StarKnightt/nine-lives-home">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kerem-turhan.github.io/dream-city/"><img src="../assets/gifs/327.gif" width="100%" alt="Fall Up: Dream City"></a><br>
+<b><a href="https://kerem-turhan.github.io/dream-city/">Fall Up: Dream City</a></b><br>
+<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 8 · <a href="https://x.com/mkeremturhan/status/2136189539937095879">▶ Vídeo</a></sub><br>
+<sub>Acelere na rampa enquanto a cidade se dobra sobre você e caia para cima por 25 mundos.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://tokyo-night-racer.vercel.app/"><img src="../assets/gifs/428.gif" width="100%" alt="Tokyo Night Racer"></a><br>
 <b><a href="https://tokyo-night-racer.vercel.app/">Tokyo Night Racer</a></b><br>
 <sub>🆕 · <a href="https://x.com/RuHRabin">@RuHRabin</a> · ♥ 8 · <a href="https://x.com/RuHRabin/status/2136700991840100587">▶ Vídeo</a></sub><br>
 <sub>Cada corrida noturna gera uma pista, paisagem urbana, clima e rivais diferentes em Tóquio.</sub><br>
 <sub><a href="https://r122.itch.io/tokyo-night-racer">itch.io</a> · <a href="https://opengame.io/g/yev5xw6fge">OpenGame</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.la-minute-ia.fr/vrille/"><img src="../assets/gifs/506.gif" width="100%" alt="Vrille"></a><br>
 <b><a href="https://play.la-minute-ia.fr/vrille/">Vrille</a></b><br>
@@ -1559,19 +1626,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Batalhe com piões de metal que amassam nas colisões. Para 1 a 4 jogadores.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://owletto.com"><img src="../assets/gifs/526.gif" width="100%" alt="Owletto"></a><br>
-<b><a href="https://owletto.com">Owletto</a></b><br>
-<sub>🆕 · <a href="https://x.com/bu7emba">@bu7emba</a> · ♥ 8 · <a href="https://x.com/bu7emba/status/2137255290848305493">▶ Vídeo</a></sub><br>
-<sub>Voe ou dirija com outros jogadores por bairros reais do Google Maps.</sub>
+<a href="https://cuichunxue.github.io/Mini_game/#/play/plane-landing-king"><img src="../assets/gifs/564.gif" width="100%" alt="Plane Landing King"></a><br>
+<b><a href="https://cuichunxue.github.io/Mini_game/#/play/plane-landing-king">Plane Landing King</a></b><br>
+<sub>🆕 · <a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 8 · <a href="https://x.com/cuichunxue1984/status/2137347919330390393">▶ Vídeo</a></sub><br>
+<sub>Alinhe um avião de passageiros com a pista e controle a descida para pousar com suavidade.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://quimmedes.github.io/tidebloom/"><img src="../assets/gifs/062.gif" width="100%" alt="Cookie Hunter"></a><br>
 <b><a href="https://quimmedes.github.io/tidebloom/">Cookie Hunter</a></b><br>
 <sub><a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 7 · <a href="https://x.com/quimedesu/status/2135150686715465897">▶ Vídeo</a></sub><br>
 <sub>Explore uma ilha em 3D. Agache-se durante a corrida e salte para ir mais longe.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://shenxian-dajia.zan-n3n.chatgpt.site"><img src="../assets/gifs/102.gif" width="100%" alt="神仙打架"></a><br>
 <b><a href="https://shenxian-dajia.zan-n3n.chatgpt.site">神仙打架</a></b><br>
@@ -1584,14 +1651,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/clairevo">@clairevo</a> · ♥ 7 · <a href="https://x.com/clairevo/status/2135488463969648652">▶ Vídeo</a></sub><br>
 <sub>Recupere a lista roubada por Krampus neste RPG multijogador de Natal.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snowie.affiliateops.uk"><img src="../assets/gifs/185.gif" width="100%" alt="Long Way Down"></a><br>
 <b><a href="https://snowie.affiliateops.uk">Long Way Down</a></b><br>
 <sub><a href="https://x.com/BrunoF566">@BrunoF566</a> · ♥ 7 · <a href="https://x.com/BrunoF566/status/2135480369663344718">▶ Vídeo</a></sub><br>
 <sub>Fuja de uma avalanche de snowboard com saltos e cambalhotas.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/9efsn7mtx6?c=a879c7"><img src="../assets/gifs/260.gif" width="100%" alt="Lotus"></a><br>
 <b><a href="https://opengame.io/g/9efsn7mtx6?c=a879c7">Lotus</a></b><br>
@@ -1604,19 +1671,13 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/mralicicek">@mralicicek</a> · ♥ 7 · <a href="https://x.com/mralicicek/status/2136200455730683947">▶ Vídeo</a></sub><br>
 <sub>Use o celular como controle e lance bichos de uma torradeira em uma partida na mesma tela.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dimension11.pages.dev"><img src="../assets/gifs/324.gif" width="100%" alt="ONZE"></a><br>
 <b><a href="https://dimension11.pages.dev">ONZE</a></b><br>
 <sub><a href="https://x.com/Csium7">@Csium7</a> · ♥ 7 · <a href="https://x.com/Csium7/status/2136466552924840130">▶ Vídeo</a></sub><br>
 <sub>Comece em uma linha e atravesse 26 fases até chegar a onze dimensões.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kerem-turhan.github.io/dream-city/"><img src="../assets/gifs/327.gif" width="100%" alt="Fall Up: Dream City"></a><br>
-<b><a href="https://kerem-turhan.github.io/dream-city/">Fall Up: Dream City</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 7 · <a href="https://x.com/mkeremturhan/status/2136189539937095879">▶ Vídeo</a></sub><br>
-<sub>Acelere na rampa enquanto a cidade se dobra sobre você e caia para cima por 25 mundos.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samdunn.org/santa"><img src="../assets/gifs/357.gif" width="100%" alt="Christmas Abundance"></a><br>
@@ -1634,10 +1695,16 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://arcade.ericclemmons.com/pileup/"><img src="../assets/gifs/534.gif" width="100%" alt="Million Dollar Pileup"></a><br>
-<b><a href="https://arcade.ericclemmons.com/pileup/">Million Dollar Pileup</a></b><br>
-<sub>🆕 · <a href="https://x.com/ericclemmons">@ericclemmons</a> · ♥ 7 · <a href="https://x.com/ericclemmons/status/2137611258153341399">▶ Vídeo</a></sub><br>
-<sub>Jogue um carro no trânsito da hora do rush, exploda-o e faça com que caia sobre um veículo maior para aumentar o prejuízo.</sub>
+<a href="https://owletto.com"><img src="../assets/gifs/526.gif" width="100%" alt="Owletto"></a><br>
+<b><a href="https://owletto.com">Owletto</a></b><br>
+<sub>🆕 · <a href="https://x.com/bu7emba">@bu7emba</a> · ♥ 7 · <a href="https://x.com/bu7emba/status/2137255290848305493">▶ Vídeo</a></sub><br>
+<sub>Voe ou dirija com outros jogadores por bairros reais do Google Maps.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pixel-town-demo.diego-arias94.chatgpt.site/"><img src="../assets/gifs/563.gif" width="100%" alt="Pixel Town"></a><br>
+<b><a href="https://pixel-town-demo.diego-arias94.chatgpt.site/">Pixel Town</a></b><br>
+<sub>🆕 · <a href="https://x.com/diegoarias941">@diegoarias941</a> · ♥ 7 · <a href="https://x.com/diegoarias941/status/2137754337338073506">▶ Vídeo</a></sub><br>
+<sub>Administre uma cidade em pixel art, ouça os sons do ambiente e experimente os minijogos pelo caminho.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://drakesmoor.vercel.app"><img src="../assets/gifs/238.gif" width="100%" alt="Drakesmoor"></a><br>
@@ -1645,20 +1712,28 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/_s_domi">@_s_domi</a> · ♥ 6 · <a href="https://x.com/_s_domi/status/2135434181567987867">▶ Vídeo</a></sub><br>
 <sub>Escolha uma das cinco classes e explore com amigos a masmorra inundada de uma catedral.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://timberline-lilac.vercel.app/"><img src="../assets/gifs/325.gif" width="100%" alt="Timberline"></a><br>
 <b><a href="https://timberline-lilac.vercel.app/">Timberline</a></b><br>
 <sub><a href="https://x.com/fuckscales">@fuckscales</a> · ♥ 6 · <a href="https://x.com/fuckscales/status/2136464852692402678">▶ Vídeo</a></sub><br>
 <sub>Fuja da polícia nas curvas molhadas da serra e ganhe turbo ao passar de raspão por outros carros.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vrep.org"><img src="../assets/gifs/429.gif" width="100%" alt="Calamity"></a><br>
 <b><a href="https://vrep.org">Calamity</a></b><br>
 <sub>🆕 · <a href="https://x.com/DevoidSloth">@DevoidSloth</a> · ♥ 6 · <a href="https://x.com/DevoidSloth/status/2136971837712240820">▶ Vídeo</a></sub><br>
 <sub>Comande um exército num jogo medieval de estratégia em tempo real para até 16 jogadores.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://disastersurfers.com"><img src="../assets/gifs/551.gif" width="100%" alt="Disaster Surfers"></a><br>
+<b><a href="https://disastersurfers.com">Disaster Surfers</a></b><br>
+<sub>🆕 · <a href="https://x.com/fastrocket">@fastrocket</a> · ♥ 6 · <a href="https://x.com/fastrocket/status/2137693500032573628">▶ Vídeo</a></sub><br>
+<sub>Surfe em um tsunami pelas ruas de oito cidades.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://popup-war.wespeaky.workers.dev"><img src="../assets/gifs/122.gif" width="100%" alt="Popup War"></a><br>
 <b><a href="https://popup-war.wespeaky.workers.dev">Popup War</a></b><br>
@@ -1671,13 +1746,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/AiHubMix">@AiHubMix</a> · ♥ 5 · <a href="https://x.com/AiHubMix/status/2135689312587169913">▶ Vídeo</a></sub><br>
 <sub>Desça de esqui do cume até a vila, salte de um penhasco e escape de uma avalanche.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://aetherwood.vercel.app/"><img src="../assets/gifs/528.gif" width="100%" alt="Aetherwood"></a><br>
 <b><a href="https://aetherwood.vercel.app/">Aetherwood</a></b><br>
 <sub>🆕 · <a href="https://x.com/selhamr9">@selhamr9</a> · ♥ 5 · <a href="https://x.com/selhamr9/status/2137486222914359440">▶ Vídeo</a></sub><br>
 <sub>Atravesse uma floresta mágica de planador desviando de raios e nevascas.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://echohive.ai/experiments/breaking-down?model=opus&vehicle=atlas"><img src="../assets/gifs/548.gif" width="100%" alt="Breaking Down: Goliath"></a><br>
+<b><a href="https://echohive.ai/experiments/breaking-down?model=opus&vehicle=atlas">Breaking Down: Goliath</a></b><br>
+<sub>🆕 · <a href="https://x.com/hive_echo">@hive_echo</a> · ♥ 5 · <a href="https://x.com/hive_echo/status/2137679989201912247">▶ Vídeo</a></sub><br>
+<sub>Dirija um guindaste gigante por uma pedreira e veja a máquina se desmontar a cada batida.</sub>
 </td>
 </tr>
 </table>

@@ -1,4 +1,4 @@
-# 🧰 Сайты и инструменты · все 43
+# 🧰 Сайты и инструменты · все 47
 
 [← Назад к списку](../README.ru.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · **Русский**
 
@@ -15,7 +15,7 @@
 <td width="33%" valign="top">
 <a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
 <b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.1k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.3k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Видео</a></sub><br>
 <sub>Настройте цвета, толщину линий и анимацию более 8000 значков и экспортируйте их в SVG или PNG.</sub>
 </td>
 <td width="33%" valign="top">
@@ -41,7 +41,7 @@
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 851 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 850 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Видео</a></sub><br>
 <sub>Прокрутите сайт вымышленного бренда и посмотрите на помады и образцы оттенков, нарисованные кодом.</sub>
 </td>
 </tr>
@@ -54,25 +54,40 @@
 <sub><a href="https://github.com/emollick/onet-tasks">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
-<b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 397 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Видео</a></sub><br>
-<sub>Наблюдайте за биением сердца в 3D и узнайте, откуда берётся каждый зубец ЭКГ.</sub>
+<a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
+<b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
+<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 439 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Видео</a></sub><br>
+<sub>Создавайте иллюстрации в Anima через браузер, используя процессор без дискретной видеокарты.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
-<b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 333 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Видео</a></sub><br>
-<sub>Изучите материалы и сетки 66 моделей с лицензией CC0 и скачайте их по одной или целыми категориями.</sub>
+<a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
+<b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 404 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Видео</a></sub><br>
+<sub>Наблюдайте за биением сердца в 3D и узнайте, откуда берётся каждый зубец ЭКГ.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
+<b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 335 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ Видео</a></sub><br>
+<sub>Изучите материалы и сетки 66 моделей с лицензией CC0 и скачайте их по одной или целыми категориями.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/koiusa/Image2Mecha"><img src="../assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
+<b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
+<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 296 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">Пост</a></sub><br>
+<sub>Превратите рисунок робота в модель с подвижными суставами в Blender. В комплекте шесть примеров.</sub><br>
+<sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">Исходный код</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
 <sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 268 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Видео</a></sub><br>
 <sub>Превратите город в бумажный макет и меняйте время года, погоду и время суток.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
@@ -86,15 +101,14 @@
 <sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Видео</a></sub><br>
 <sub>Следите за нагрузкой и обновлениями Arch Linux. Автор обновил интерфейс терминала с помощью Opus 5.6.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
+<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
+<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 174 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ Видео</a></sub><br>
+<sub>Движок рендеринга на CPU, написанный на Rust. В демонстрационном ролике слизень ползёт под дождём по деревянной террасе.</sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/koiusa/Image2Mecha"><img src="../assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
-<b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
-<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 159 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">Пост</a></sub><br>
-<sub>Превратите рисунок робота в модель с подвижными суставами в Blender. В комплекте шесть примеров.</sub><br>
-<sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">Исходный код</a></sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
@@ -106,6 +120,12 @@
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
 <sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 90 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Видео</a></sub><br>
 <sub>Покрутите глобус, выберите столицу и стройте этаж за этажом в местном стиле.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/drawn-out"><img src="../assets/gifs/555.gif" width="100%" alt="Drawn Out"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/drawn-out">Drawn Out</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 66 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ Видео</a></sub><br>
+<sub>Нарисуйте несколько линий и превратите их в миниатюрные пейзажи, города, подземные города или монстров.</sub>
 </td>
 </tr>
 <tr>
@@ -144,7 +164,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/STARMEXXX/inkling"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling — открытая альтернатива Grammarly"></a><br>
 <b><a href="https://github.com/STARMEXXX/inkling">Inkling — открытая альтернатива Grammarly</a></b><br>
-<sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 37 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ Видео</a></sub><br>
 <sub>Расширение Chrome, сделанное за 57 минут: подчёркивает ошибки прямо при наборе в Gmail, Notion и LinkedIn. Около 100 КБ чистого JavaScript.</sub>
 </td>
 </tr>
@@ -244,13 +264,19 @@
 <sub>Погладьте пушистых зверьков или бросьте овощи и посмотрите, как посетители со всего мира меняют их настроение.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/sddamico/outshine-engine"><img src="../assets/gifs/566.gif" width="100%" alt="Outshine Engine"></a><br>
+<b><a href="https://github.com/sddamico/outshine-engine">Outshine Engine</a></b><br>
+<sub>🆕 · <a href="https://x.com/sddamico">@sddamico</a> · ♥ 9 · <a href="https://x.com/sddamico/status/2137576631128523188">Пост</a></sub><br>
+<sub>Локальный движок вывода на Blood и CUDA, созданный специально для запуска Muse Glimmer 1.5 на RTX 5090.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
 <b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Видео</a></sub><br>
 <sub>Изучайте аппликатуры гитарных аккордов на трёхмерной модели руки, начиная с Am.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
@@ -263,14 +289,14 @@
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Видео</a></sub><br>
 <sub>Потяните за нитку, чтобы распустить сайт-свитер, и вплетите в него свои слова.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
 <sub><a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 6 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ Видео</a></sub><br>
 <sub>Изучите на интерактивной карте источники зимнего смога в Бишкеке.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
@@ -284,14 +310,14 @@
 <sub>Настройте генераторы и вырастите собственные актинии и растения.</sub><br>
 <sub><a href="https://github.com/Onyro/onyro-tools">Исходный код</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">Пост</a></sub><br>
 <sub>Сломайте сургучную печать и прочитайте рождественское поздравление.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>

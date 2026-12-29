@@ -9,7 +9,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.6k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
 <sub>In diesem Kurzfilm über die technologische Singularität schreibt ein Stück Kreide von selbst. Bild und Ton entstehen durch Code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,16 +74,16 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Folge einer Arbeiterin vom Bienenstock bis zur Rückkehr mit Nektar.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
+<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ Video</a></sub><br>
+<sub>In einer regnerischen Nacht verfolgt eine Renndrohne einen Güterzug durch den Hafen. Eine einzige 45 Sekunden lange Einstellung.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON! – ein 106-Sekunden-One-Piece-Fanfilm"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON! – ein 106-Sekunden-One-Piece-Fanfilm</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ Video</a></sub><br>
 <sub>Ein Fanfilm, komplett in Code gezeichnet, vertont und gesungen. (Im Beitrag steht versehentlich One Punch Man; der Urheber hat es in einer Antwort korrigiert.)</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
-<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.0k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ Video</a></sub><br>
-<sub>In einer regnerischen Nacht verfolgt eine Renndrohne einen Güterzug durch den Hafen. Eine einzige 45 Sekunden lange Einstellung.</sub>
 </td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 843 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 846 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Video</a></sub><br>
 <sub>Eine kleine Maschine erwacht im Sand und baut sich für jedes Hindernis um. Mit Quellcode in Python und Slang.</sub>
 </td>
 <td width="33%" valign="top">
@@ -116,13 +116,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 434 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 433 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Video</a></sub><br>
 <sub>Eine Skiabfahrt aus der Ichperspektive. Bäume, Schneeflocken und Atemwolken entstanden in Python und wurden in Blender gerendert.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 419 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 418 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Video</a></sub><br>
 <sub>Eine Welt über den Wolken teilt sich wie ein Kuchen. Die Kamera fliegt durch acht Länder. Mit Blender-Szene.</sub>
 </td>
 </tr>
@@ -130,19 +130,19 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="../assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 373 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 372 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ Video</a></sub><br>
 <sub>Ein mit HyperFrames nachprogrammierter Anthropic-Clip im direkten Vergleich mit dem Original.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 324 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 327 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ Video</a></sub><br>
 <sub>Ein vierminütiger, programmierter Film über ein Blatt Papier, das sich in alles verwandeln kann, und die Frau, die es gefaltet hat.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up – die Stadt steht auf"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up – die Stadt steht auf</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 304 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
 <sub>Ein Versuch, keine Korrekturen: Eine Stadt erhebt sich als 600-m-Roboter und kämpft gegen einen Meerestitanen. Ein 66-Sekunden-3D-Film plus spielbarer Kampf in einer three.js-HTML-Datei; Prompt und Quellcode im Repo.</sub>
 </td>
 </tr>
@@ -162,7 +162,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/three-swords"><img src="../assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
 <b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 203 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 204 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ Video</a></sub><br>
 <sub>Drei Schwerter treffen im Regen über einem See aufeinander. Three.js rendert das 29-sekündige Duell in Echtzeit.</sub>
 </td>
 </tr>
@@ -282,23 +282,23 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Tauche in den Sendeknopf ein und folge einem Prompt unter dem Meer bis in einen Chip.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ Video</a></sub><br>
+<sub>Ein Mann mit einem Camcorder als Kopf betritt einen verlassenen U-Bahnhof. Der Zug erwacht.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
 <sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 59 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Video</a></sub><br>
 <sub>Ein kleiner Roboter trägt einen Stoffastronauten zum Schiff. Hinter ihnen türmt sich eine 1,2 km hohe Welle auf. Ein Kurzfilm in Three.js.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
-<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 59 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ Video</a></sub><br>
-<sub>Ein Mann mit einem Camcorder als Kopf betritt einen verlassenen U-Bahnhof. Der Zug erwacht.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
 <b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 57 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ Video</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ Video</a></sub><br>
 <sub>Ein Polizist erreicht eine Tankstelle in der Wüste. Das Licht brennt, der Kaffee ist heiß, doch niemand ist da. Ein 98 Sekunden langer Horrorfilm in Three.js.</sub>
 </td>
 <td width="33%" valign="top">
@@ -332,7 +332,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 28 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 36 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ Video</a></sub><br>
 <sub>In diesem 89 Sekunden langen Mystery-Kurzfilm aus der Ich-Perspektive, umgesetzt mit Three.js, fährst du durch einen Schneesturm zu einer verlassenen Radarstation. Dort starrt eine Menschenmenge in den Himmel.</sub>
 </td>
 <td width="33%" valign="top">
@@ -344,7 +344,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-knight"><img src="../assets/gifs/466.gif" width="100%" alt="The Knight"></a><br>
 <b><a href="https://github.com/anstapnever/the-knight">The Knight</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 19 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 20 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ Video</a></sub><br>
 <sub>Ein Ritter trifft in einer Höhle auf einen Drachen. Tripo erstellte die Modelle, Opus 5.6 animierte 26 Einstellungen.</sub>
 </td>
 </tr>

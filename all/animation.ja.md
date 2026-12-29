@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.6k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
 <sub>チョークがひとりでに文字を書き始める。技術的特異点を描いた短編で、映像も音もコードで生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,16 +74,16 @@
 <sub>巣を飛び立ち、蜜を集めて帰る働き蜂を追う。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
+<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 動画</a></sub><br>
+<sub>雨の夜、港で貨物列車を追うレース用ドローンを45秒のワンカットで描きます。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!：106 秒の『ONE PIECE』ファンアニメ"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!：106 秒の『ONE PIECE』ファンアニメ</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 動画</a></sub><br>
 <sub>作画・音楽・歌唱をすべてコードで作ったファンアニメ（元投稿はワンパンマンと誤記、作者が返信で訂正）。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
-<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.0k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 動画</a></sub><br>
-<sub>雨の夜、港で貨物列車を追うレース用ドローンを45秒のワンカットで描きます。</sub>
 </td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 843 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 846 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 動画</a></sub><br>
 <sub>砂の上で目覚めた小さな機械が、障害に出会うたびに体を作り変えます。PythonとSlangのソース付き。</sub>
 </td>
 <td width="33%" valign="top">
@@ -116,13 +116,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 434 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 433 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 動画</a></sub><br>
 <sub>スキーヤーの視点で雪山を滑降。木々や雪片、白い息まで Python で生成し、Blender で描画しています。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 419 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 418 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 動画</a></sub><br>
 <sub>雲の上の世界がケーキのように分かれ、カメラが8か国を駆け抜ける。Blender シーン付き。</sub>
 </td>
 </tr>
@@ -130,19 +130,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="../assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 373 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 372 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 動画</a></sub><br>
 <sub>Anthropic の映像を HyperFrames のコードで再現し、原作と並べて比較。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 324 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 327 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 動画</a></sub><br>
 <sub>何にでも変身できる紙と、それを折った女性を描く4分間のコードアニメ。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up：街が立ち上がる"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up：街が立ち上がる</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 304 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 動画</a></sub><br>
 <sub>修正なしの一発生成。街が 600 m のロボットとして立ち上がり、海の巨獣と戦います。66 秒の 3D 映像と遊べる格闘ゲームが three.js の HTML 1 ファイルに。プロンプトとソースはリポジトリに。</sub>
 </td>
 </tr>
@@ -162,7 +162,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/three-swords"><img src="../assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
 <b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 203 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 204 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 動画</a></sub><br>
 <sub>雨の湖上で三本の剣が激突。29 秒間の決闘を Three.js でリアルタイム描画。</sub>
 </td>
 </tr>
@@ -282,23 +282,23 @@
 <sub>送信ボタンに飛び込み、プロンプトを追って海底からチップの中へ進む。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 動画</a></sub><br>
+<sub>頭がビデオカメラの男が廃駅に足を踏み入れると、地下鉄の列車が目を覚ます。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
 <sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 59 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ 動画</a></sub><br>
 <sub>小さなロボットが布製の宇宙飛行士を船へ運ぶ背後で、高さ 1.2 km の波が立ち上がる Three.js 短編。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
-<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 59 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 動画</a></sub><br>
-<sub>頭がビデオカメラの男が廃駅に足を踏み入れると、地下鉄の列車が目を覚ます。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
 <b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 57 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 動画</a></sub><br>
 <sub>警官が着いた砂漠の給油所には明かりがつき、コーヒーも温かいのに誰もいない。Three.js で作った 98 秒のホラー短編。</sub>
 </td>
 <td width="33%" valign="top">
@@ -332,7 +332,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 28 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 36 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 動画</a></sub><br>
 <sub>Three.js で作られた一人称視点のミステリー短編。吹雪の中を車で進み、廃墟となったレーダー基地に着くと、大勢の人が空を見上げている。全89秒。</sub>
 </td>
 <td width="33%" valign="top">
@@ -344,7 +344,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-knight"><img src="../assets/gifs/466.gif" width="100%" alt="The Knight"></a><br>
 <b><a href="https://github.com/anstapnever/the-knight">The Knight</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 19 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 20 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ 動画</a></sub><br>
 <sub>洞窟で竜と出会う騎士。Tripoでモデルを作り、Opus 5.6で26カットをアニメーション化した。</sub>
 </td>
 </tr>

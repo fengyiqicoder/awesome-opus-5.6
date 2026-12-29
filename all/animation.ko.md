@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.6k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 영상</a></sub><br>
 <sub>분필이 저절로 글씨를 쓰기 시작한다. 기술적 특이점을 다룬 이 단편은 영상과 소리를 모두 코드로 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,16 +74,16 @@
 <sub>벌집을 떠나 꿀을 모아 돌아오는 일벌을 따라가세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
+<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 영상</a></sub><br>
+<sub>비 오는 밤 항구에서 화물열차를 쫓는 레이싱 드론을 45초짜리 원테이크로 담았습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="../assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!: 106초 「원피스」 팬 애니메이션</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
 <sub>그림, 음악, 노래를 모두 코드로 만든 팬 애니메이션입니다(원본 게시물에 원펀맨으로 잘못 적었고 제작자가 답글로 정정했습니다).</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
-<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.0k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 영상</a></sub><br>
-<sub>비 오는 밤 항구에서 화물열차를 쫓는 레이싱 드론을 45초짜리 원테이크로 담았습니다.</sub>
 </td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 843 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 846 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 영상</a></sub><br>
 <sub>모래 위에서 깨어난 작은 기계가 장애물에 맞춰 몸을 바꿉니다. Python과 Slang 소스를 제공합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -116,13 +116,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 434 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 433 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 영상</a></sub><br>
 <sub>스키어의 시점으로 눈밭을 활강합니다. 나무와 눈송이, 하얀 입김까지 Python으로 생성하고 Blender로 렌더링했습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 419 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 418 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
 <sub>구름 위 세계가 케이크처럼 갈라지고 카메라가 여덟 나라를 가로지른다. Blender 장면이 포함돼 있다.</sub>
 </td>
 </tr>
@@ -130,19 +130,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="../assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
-<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 373 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 372 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 영상</a></sub><br>
 <sub>HyperFrames 코드로 재현한 Anthropic 영상과 원본을 나란히 보여 줍니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 324 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 327 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 영상</a></sub><br>
 <sub>무엇으로든 변하는 종이와 그 종이를 접은 여자의 이야기를 코드로 그린 4분짜리 애니메이션입니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up: 일어서는 도시"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up: 일어서는 도시</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 304 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 영상</a></sub><br>
 <sub>수정 없이 한 번에 생성: 도시가 600m 로봇으로 일어나 바다 거인과 싸웁니다. 66초 3D 영상과 플레이 가능한 격투가 three.js HTML 파일 하나에 들어 있고, 프롬프트와 소스는 저장소에 있습니다.</sub>
 </td>
 </tr>
@@ -162,7 +162,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/three-swords"><img src="../assets/gifs/241.gif" width="100%" alt="Three Swords"></a><br>
 <b><a href="https://github.com/ChetasLua/three-swords">Three Swords</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 203 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 204 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 영상</a></sub><br>
 <sub>빗속 호수 위에서 세 자루의 검이 맞붙습니다. Three.js가 29초간의 결투를 실시간으로 그립니다.</sub>
 </td>
 </tr>
@@ -282,23 +282,23 @@
 <sub>전송 버튼 속으로 들어가 프롬프트를 따라 바다 밑을 지나 칩 안으로 향한다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 영상</a></sub><br>
+<sub>머리가 캠코더인 남자가 폐쇄된 지하철역에 들어서자 열차가 깨어납니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
 <sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 59 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ 영상</a></sub><br>
 <sub>작은 로봇이 천으로 만든 우주비행사를 안고 우주선으로 향하는 뒤로 1.2km 높이의 파도가 솟아오릅니다. Three.js로 만든 단편입니다.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
-<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 59 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 영상</a></sub><br>
-<sub>머리가 캠코더인 남자가 폐쇄된 지하철역에 들어서자 열차가 깨어납니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
 <b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 57 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 영상</a></sub><br>
 <sub>경관이 도착한 사막의 주유소에는 불이 켜져 있고 커피도 뜨겁지만 아무도 없습니다. Three.js로 만든 98초 공포 단편입니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -332,7 +332,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 28 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 36 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 영상</a></sub><br>
 <sub>Three.js로 만든 89초짜리 1인칭 미스터리 단편. 눈보라를 뚫고 차를 몰아 버려진 레이더 기지에 도착하자 하늘을 올려다보는 사람들이 보인다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -344,7 +344,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-knight"><img src="../assets/gifs/466.gif" width="100%" alt="The Knight"></a><br>
 <b><a href="https://github.com/anstapnever/the-knight">The Knight</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 19 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 20 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ 영상</a></sub><br>
 <sub>동굴에서 용과 마주친 기사. Tripo로 모델을 만들고 Opus 5.6으로 26개 장면에 움직임을 입혔다.</sub>
 </td>
 </tr>

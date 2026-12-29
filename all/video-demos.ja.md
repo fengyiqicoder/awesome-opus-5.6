@@ -11,13 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136543010812997968"><img src="../assets/gifs/335.gif" width="100%" alt="Opus 5.6とHiggsfieldで聖書の物語を長編アニメ化"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136543010812997968">Opus 5.6とHiggsfieldで聖書の物語を長編アニメ化</a></b><br>
-<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 122.4k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 122.7k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136980189309485546"><img src="../assets/gifs/442.gif" width="100%" alt="イリアス — ホメロスの叙事詩を Opus 5.6 と Higgsfield でアニメ化"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136980189309485546">イリアス — ホメロスの叙事詩を Opus 5.6 と Higgsfield でアニメ化</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 14.0k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 14.2k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -57,7 +57,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2136980480818069751"><img src="../assets/gifs/443.gif" width="100%" alt="平成初期の雰囲気を再現した短編CG映像"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2136980480818069751">平成初期の雰囲気を再現した短編CG映像</a></b><br>
-<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 4.8k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 4.9k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -103,17 +103,31 @@
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="入れ子のスノードームに広がる500の都市"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">入れ子のスノードームに広がる500の都市</a></b><br>
-<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.5k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/emberclips_ai/status/2137571072405078518"><img src="../assets/gifs/538.gif" width="100%" alt="アメリカ南北戦争を再構成した2時間のアニメ"></a><br>
+<b><a href="https://x.com/emberclips_ai/status/2137571072405078518">アメリカ南北戦争を再構成した2時間のアニメ</a></b><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 3.4k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="../assets/gifs/059.gif" width="100%" alt="コードと3Dソフトで作った短編集"></a><br>
 <b><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">コードと3Dソフトで作った短編集</a></b><br>
 <sub><a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.4k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 動画</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/PUNPUNinuhime/status/2137580197629300979"><img src="../assets/gifs/546.gif" width="100%" alt="和風ホラーアニメ『白粉』"></a><br>
+<b><a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">和風ホラーアニメ『白粉』</a></b><br>
+<sub>🆕 · <a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 3.3k · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Leo_Elory/status/2135818473142120490"><img src="../assets/gifs/200.gif" width="100%" alt="5時間で作ったオープンワールドのドライブゲーム"></a><br>
 <b><a href="https://x.com/Leo_Elory/status/2135818473142120490">5時間で作ったオープンワールドのドライブゲーム</a></b><br>
@@ -123,17 +137,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="../assets/gifs/199.gif" width="100%" alt="人類史上の1,170億人全員が一か所に集まったら"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2135619409486168065">人類史上の1,170億人全員が一か所に集まったら</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 2.9k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 3.0k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Hacknaut/status/2137576805812895819"><img src="../assets/gifs/539.gif" width="100%" alt="娘への母の愛を描くアニメ"></a><br>
+<b><a href="https://x.com/Hacknaut/status/2137576805812895819">娘への母の愛を描くアニメ</a></b><br>
+<sub>🆕 · <a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 2.8k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/emberclips_ai/status/2137571072405078518"><img src="../assets/gifs/538.gif" width="100%" alt="アメリカ南北戦争を再構成した2時間のアニメ"></a><br>
-<b><a href="https://x.com/emberclips_ai/status/2137571072405078518">アメリカ南北戦争を再構成した2時間のアニメ</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 2.5k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ 動画</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2136258125313548640"><img src="../assets/gifs/303.gif" width="100%" alt="月の果樹園、老庭師が夜に熟した月を収穫する"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2136258125313548640">月の果樹園、老庭師が夜に熟した月を収穫する</a></b><br>
@@ -146,14 +160,14 @@
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2136180513711026574"><img src="../assets/gifs/282.gif" width="100%" alt="ボリュームフォグから布のシミュレーションまで、ゲーム開発用語 10 個をアニメで紹介"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">ボリュームフォグから布のシミュレーションまで、ゲーム開発用語 10 個をアニメで紹介</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.2k · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Oasiszn/status/2136854556084478020"><img src="../assets/gifs/485.gif" width="100%" alt="30分のプロンプト入力で編集した短い映像"></a><br>
 <b><a href="https://x.com/Oasiszn/status/2136854556084478020">30分のプロンプト入力で編集した短い映像</a></b><br>
@@ -164,6 +178,12 @@
 <a href="https://x.com/Jeremybtc/status/2136038503092023439"><img src="../assets/gifs/278.gif" width="100%" alt="AI になるとはどんな感覚だろう？"></a><br>
 <b><a href="https://x.com/Jeremybtc/status/2136038503092023439">AI になるとはどんな感覚だろう？</a></b><br>
 <sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 2.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2137593048309563437"><img src="../assets/gifs/542.gif" width="100%" alt="直径44メートルの小さな惑星で芝刈り"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2137593048309563437">直径44メートルの小さな惑星で芝刈り</a></b><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 1.9k · <a href="https://x.com/devteamdrew/status/2137593048309563437">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -189,6 +209,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Rifqiartstudio/status/2137554218248753658"><img src="../assets/gifs/541.gif" width="100%" alt="雨のジャカルタ中心部をドリフトする2台の車をBlenderで描く"></a><br>
+<b><a href="https://x.com/Rifqiartstudio/status/2137554218248753658">雨のジャカルタ中心部をドリフトする2台の車をBlenderで描く</a></b><br>
+<sub>🆕 · <a href="https://x.com/Rifqiartstudio">@Rifqiartstudio</a> · ♥ 1.8k · <a href="https://x.com/Rifqiartstudio/status/2137554218248753658">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Haruk9an/status/2136492708415889422"><img src="../assets/gifs/342.gif" width="100%" alt="Unreal Engine 5で爆発を止め、崩壊する街の時間を巻き戻す"></a><br>
 <b><a href="https://x.com/Haruk9an/status/2136492708415889422">Unreal Engine 5で爆発を止め、崩壊する街の時間を巻き戻す</a></b><br>
 <sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 1.7k · <a href="https://x.com/Haruk9an/status/2136492708415889422">▶ 動画</a></sub><br>
@@ -200,24 +226,32 @@
 <sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 1.6k · <a href="https://x.com/dottermon/status/2135141830748676309">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/CCvysvwubwi/status/2137552480514998388"><img src="../assets/gifs/543.gif" width="100%" alt="BlenderとUnreal Engine 5でゲームにしたホーチミン市"></a><br>
+<b><a href="https://x.com/CCvysvwubwi/status/2137552480514998388">BlenderとUnreal Engine 5でゲームにしたホーチミン市</a></b><br>
+<sub>🆕 · <a href="https://x.com/CCvysvwubwi">@CCvysvwubwi</a> · ♥ 1.4k · <a href="https://x.com/CCvysvwubwi/status/2137552480514998388">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2135760961625837733"><img src="../assets/gifs/202.gif" width="100%" alt="コードで描いた子守歌のアニメで月が歌い出す"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2135760961625837733">コードで描いた子守歌のアニメで月が歌い出す</a></b><br>
 <sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 1.4k · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maymunakli/status/2136900677641154699"><img src="../assets/gifs/414.gif" width="100%" alt="GÖKVATAN — Astra 6.3 と Opus 5.6 で作ったトルコの国防がテーマのゲーム"></a><br>
 <b><a href="https://x.com/maymunakli/status/2136900677641154699">GÖKVATAN — Astra 6.3 と Opus 5.6 で作ったトルコの国防がテーマのゲーム</a></b><br>
 <sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.3k · <a href="https://x.com/maymunakli/status/2136900677641154699">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Hacknaut/status/2137576805812895819"><img src="../assets/gifs/539.gif" width="100%" alt="娘への母の愛を描くアニメ"></a><br>
-<b><a href="https://x.com/Hacknaut/status/2137576805812895819">娘への母の愛を描くアニメ</a></b><br>
-<sub>🆕 · <a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 1.3k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ 動画</a></sub><br>
+<a href="https://x.com/DanDr1s/status/2137576359686004845"><img src="../assets/gifs/540.gif" width="100%" alt="Opus 5.6が想像する2027年のAI"></a><br>
+<b><a href="https://x.com/DanDr1s/status/2137576359686004845">Opus 5.6が想像する2027年のAI</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanDr1s">@DanDr1s</a> · ♥ 1.3k · <a href="https://x.com/DanDr1s/status/2137576359686004845">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -226,18 +260,24 @@
 <sub><a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/FredrikGateh/status/2136808311681069418"><img src="../assets/gifs/407.gif" width="100%" alt="スウェーデンの秋の森でリスを追う猫"></a><br>
 <b><a href="https://x.com/FredrikGateh/status/2136808311681069418">スウェーデンの秋の森でリスを追う猫</a></b><br>
 <sub>🆕 · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · ♥ 1.2k · <a href="https://x.com/FredrikGateh/status/2136808311681069418">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Ray_T6L/status/2137171287953043464"><img src="../assets/gifs/488.gif" width="100%" alt="ワイヤーフレームから完成映像まで、Opus 5.6が編集したVFXブレイクダウン"></a><br>
+<b><a href="https://x.com/Ray_T6L/status/2137171287953043464">ワイヤーフレームから完成映像まで、Opus 5.6が編集したVFXブレイクダウン</a></b><br>
+<sub>🆕 · <a href="https://x.com/Ray_T6L">@Ray_T6L</a> · ♥ 1.2k · <a href="https://x.com/Ray_T6L/status/2137171287953043464">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135965617916190854"><img src="../assets/gifs/279.gif" width="100%" alt="After Hours、古いビデオテープのような質感を Blender で再現した深夜の風景"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135965617916190854">After Hours、古いビデオテープのような質感を Blender で再現した深夜の風景</a></b><br>
-<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 1.1k · <a href="https://x.com/ARTiV3RSE/status/2135965617916190854">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 1.2k · <a href="https://x.com/ARTiV3RSE/status/2135965617916190854">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -249,9 +289,9 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Ray_T6L/status/2137171287953043464"><img src="../assets/gifs/488.gif" width="100%" alt="ワイヤーフレームから完成映像まで、Opus 5.6が編集したVFXブレイクダウン"></a><br>
-<b><a href="https://x.com/Ray_T6L/status/2137171287953043464">ワイヤーフレームから完成映像まで、Opus 5.6が編集したVFXブレイクダウン</a></b><br>
-<sub>🆕 · <a href="https://x.com/Ray_T6L">@Ray_T6L</a> · ♥ 1.1k · <a href="https://x.com/Ray_T6L/status/2137171287953043464">▶ 動画</a></sub><br>
+<a href="https://x.com/shironagasu_ai/status/2137506464315117899"><img src="../assets/gifs/547.gif" width="100%" alt="Opus 5.6で作ったピクセルアートGIF"></a><br>
+<b><a href="https://x.com/shironagasu_ai/status/2137506464315117899">Opus 5.6で作ったピクセルアートGIF</a></b><br>
+<sub>🆕 · <a href="https://x.com/shironagasu_ai">@shironagasu_ai</a> · ♥ 1.1k · <a href="https://x.com/shironagasu_ai/status/2137506464315117899">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -291,23 +331,9 @@
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="1ファイルに7万5千行の C++ で書いたニューヨークのドライブゲーム"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2135418218961354909">1ファイルに7万5千行の C++ で書いたニューヨークのドライブゲーム</a></b><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 930 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 929 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/DanDr1s/status/2137576359686004845"><img src="../assets/gifs/540.gif" width="100%" alt="Opus 5.6が想像する2027年のAI"></a><br>
-<b><a href="https://x.com/DanDr1s/status/2137576359686004845">Opus 5.6が想像する2027年のAI</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanDr1s">@DanDr1s</a> · ♥ 829 · <a href="https://x.com/DanDr1s/status/2137576359686004845">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/PUNPUNinuhime/status/2137580197629300979"><img src="../assets/gifs/546.gif" width="100%" alt="和風ホラーアニメ『白粉』"></a><br>
-<b><a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">和風ホラーアニメ『白粉』</a></b><br>
-<sub>🆕 · <a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 824 · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ 動画</a></sub><br>
-
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — コードだけで30分で制作"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — コードだけで30分で制作</a></b><br>
@@ -317,41 +343,41 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="../assets/gifs/111.gif" width="100%" alt="空中戦、FPS、中世の街を舞台にした3本のゲームデモ"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2135440855800467541">空中戦、FPS、中世の街を舞台にした3本のゲームデモ</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 809 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/devteamdrew/status/2137593048309563437"><img src="../assets/gifs/542.gif" width="100%" alt="直径44メートルの小さな惑星で芝刈り"></a><br>
-<b><a href="https://x.com/devteamdrew/status/2137593048309563437">直径44メートルの小さな惑星で芝刈り</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 740 · <a href="https://x.com/devteamdrew/status/2137593048309563437">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 810 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Nullholt/status/2137538672475996248"><img src="../assets/gifs/544.gif" width="100%" alt="C言語の自作3Dエンジンで作った全111カットのアニメ"></a><br>
+<b><a href="https://x.com/Nullholt/status/2137538672475996248">C言語の自作3Dエンジンで作った全111カットのアニメ</a></b><br>
+<sub>🆕 · <a href="https://x.com/Nullholt">@Nullholt</a> · ♥ 755 · <a href="https://x.com/Nullholt/status/2137538672475996248">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/iganaki1018/status/2136295231675101294"><img src="../assets/gifs/337.gif" width="100%" alt="制作中の結月ゆかり3Dモデルの表情と動き"></a><br>
 <b><a href="https://x.com/iganaki1018/status/2136295231675101294">制作中の結月ゆかり3Dモデルの表情と動き</a></b><br>
-<sub><a href="https://x.com/iganaki1018">@iganaki1018</a> · ♥ 691 · <a href="https://x.com/iganaki1018/status/2136295231675101294">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/iganaki1018">@iganaki1018</a> · ♥ 697 · <a href="https://x.com/iganaki1018/status/2136295231675101294">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/holyliquidd/status/2136421654821511582"><img src="../assets/gifs/341.gif" width="100%" alt="ブラウザのオープンワールドで夜のニューヨークをドライブ"></a><br>
-<b><a href="https://x.com/holyliquidd/status/2136421654821511582">ブラウザのオープンワールドで夜のニューヨークをドライブ</a></b><br>
-<sub><a href="https://x.com/holyliquidd">@holyliquidd</a> · ♥ 673 · <a href="https://x.com/holyliquidd/status/2136421654821511582">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Rifqiartstudio/status/2137554218248753658"><img src="../assets/gifs/541.gif" width="100%" alt="雨のジャカルタ中心部をドリフトする2台の車をBlenderで描く"></a><br>
-<b><a href="https://x.com/Rifqiartstudio/status/2137554218248753658">雨のジャカルタ中心部をドリフトする2台の車をBlenderで描く</a></b><br>
-<sub>🆕 · <a href="https://x.com/Rifqiartstudio">@Rifqiartstudio</a> · ♥ 673 · <a href="https://x.com/Rifqiartstudio/status/2137554218248753658">▶ 動画</a></sub><br>
+<a href="https://x.com/bigoma_x/status/2137419561398104416"><img src="../assets/gifs/510.gif" width="100%" alt="蚊に刺されたとき皮膚の下で何が起きるのか"></a><br>
+<b><a href="https://x.com/bigoma_x/status/2137419561398104416">蚊に刺されたとき皮膚の下で何が起きるのか</a></b><br>
+<sub>🆕 · <a href="https://x.com/bigoma_x">@bigoma_x</a> · ♥ 687 · <a href="https://x.com/bigoma_x/status/2137419561398104416">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/holyliquidd/status/2136421654821511582"><img src="../assets/gifs/341.gif" width="100%" alt="ブラウザのオープンワールドで夜のニューヨークをドライブ"></a><br>
+<b><a href="https://x.com/holyliquidd/status/2136421654821511582">ブラウザのオープンワールドで夜のニューヨークをドライブ</a></b><br>
+<sub><a href="https://x.com/holyliquidd">@holyliquidd</a> · ♥ 674 · <a href="https://x.com/holyliquidd/status/2136421654821511582">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/RobertJBye/status/2136269407068344386"><img src="../assets/gifs/344.gif" width="100%" alt="モナコなどの実際の街路を再現したコースを走るカートレース"></a><br>
 <b><a href="https://x.com/RobertJBye/status/2136269407068344386">モナコなどの実際の街路を再現したコースを走るカートレース</a></b><br>
-<sub><a href="https://x.com/RobertJBye">@RobertJBye</a> · ♥ 657 · <a href="https://x.com/RobertJBye/status/2136269407068344386">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RobertJBye">@RobertJBye</a> · ♥ 658 · <a href="https://x.com/RobertJBye/status/2136269407068344386">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -360,30 +386,24 @@
 <sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/bigoma_x/status/2137419561398104416"><img src="../assets/gifs/510.gif" width="100%" alt="蚊に刺されたとき皮膚の下で何が起きるのか"></a><br>
-<b><a href="https://x.com/bigoma_x/status/2137419561398104416">蚊に刺されたとき皮膚の下で何が起きるのか</a></b><br>
-<sub>🆕 · <a href="https://x.com/bigoma_x">@bigoma_x</a> · ♥ 625 · <a href="https://x.com/bigoma_x/status/2137419561398104416">▶ 動画</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/KaiiChoong/status/2137134576309031123"><img src="../assets/gifs/489.gif" width="100%" alt="ブラウザゲームでクアラルンプールをバイクで走る"></a><br>
+<b><a href="https://x.com/KaiiChoong/status/2137134576309031123">ブラウザゲームでクアラルンプールをバイクで走る</a></b><br>
+<sub>🆕 · <a href="https://x.com/KaiiChoong">@KaiiChoong</a> · ♥ 635 · <a href="https://x.com/KaiiChoong/status/2137134576309031123">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/anabology/status/2135785875036307822"><img src="../assets/gifs/205.gif" width="100%" alt="White Lie — コードで描いたクリスマスのミュージックビデオ"></a><br>
 <b><a href="https://x.com/anabology/status/2135785875036307822">White Lie — コードで描いたクリスマスのミュージックビデオ</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 620 · <a href="https://x.com/anabology/status/2135785875036307822">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 621 · <a href="https://x.com/anabology/status/2135785875036307822">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504"><img src="../assets/gifs/408.gif" width="100%" alt="Perfect Audio Sync — 音楽に合わせて変化する幾何学アニメ"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">Perfect Audio Sync — 音楽に合わせて変化する幾何学アニメ</a></b><br>
-<sub>🆕 · <a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 616 · <a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/KaiiChoong/status/2137134576309031123"><img src="../assets/gifs/489.gif" width="100%" alt="ブラウザゲームでクアラルンプールをバイクで走る"></a><br>
-<b><a href="https://x.com/KaiiChoong/status/2137134576309031123">ブラウザゲームでクアラルンプールをバイクで走る</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaiiChoong">@KaiiChoong</a> · ♥ 600 · <a href="https://x.com/KaiiChoong/status/2137134576309031123">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 620 · <a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -391,19 +411,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/paseriINU/status/2136785646031368692"><img src="../assets/gifs/411.gif" width="100%" alt="3D キャラクターのダンス動作テスト"></a><br>
 <b><a href="https://x.com/paseriINU/status/2136785646031368692">3D キャラクターのダンス動作テスト</a></b><br>
-<sub>🆕 · <a href="https://x.com/paseriINU">@paseriINU</a> · ♥ 579 · <a href="https://x.com/paseriINU/status/2136785646031368692">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/paseriINU">@paseriINU</a> · ♥ 577 · <a href="https://x.com/paseriINU/status/2136785646031368692">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/VanhDesign/status/2135595196280688690"><img src="../assets/gifs/203.gif" width="100%" alt="車の持ち主が追いかけてくるレッカー車ゲーム"></a><br>
 <b><a href="https://x.com/VanhDesign/status/2135595196280688690">車の持ち主が追いかけてくるレッカー車ゲーム</a></b><br>
-<sub><a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 568 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 570 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story?：コンセプトのローンチ映像"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story?：コンセプトのローンチ映像</a></b><br>
-<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 549 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 550 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -411,7 +431,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Sauers_/status/2136747027090547025"><img src="../assets/gifs/409.gif" width="100%" alt="Opus 5.6 が Claude Code で自主制作した短編"></a><br>
 <b><a href="https://x.com/Sauers_/status/2136747027090547025">Opus 5.6 が Claude Code で自主制作した短編</a></b><br>
-<sub>🆕 · <a href="https://x.com/Sauers_">@Sauers_</a> · ♥ 537 · <a href="https://x.com/Sauers_/status/2136747027090547025">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Sauers_">@Sauers_</a> · ♥ 538 · <a href="https://x.com/Sauers_/status/2136747027090547025">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -429,25 +449,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Nullholt/status/2137538672475996248"><img src="../assets/gifs/544.gif" width="100%" alt="C言語の自作3Dエンジンで作った全111カットのアニメ"></a><br>
-<b><a href="https://x.com/Nullholt/status/2137538672475996248">C言語の自作3Dエンジンで作った全111カットのアニメ</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nullholt">@Nullholt</a> · ♥ 521 · <a href="https://x.com/Nullholt/status/2137538672475996248">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/CiverTV/status/2135967577180672197"><img src="../assets/gifs/281.gif" width="100%" alt="ネオン街をバイクで駆け抜ける夜のアクションシーン"></a><br>
 <b><a href="https://x.com/CiverTV/status/2135967577180672197">ネオン街をバイクで駆け抜ける夜のアクションシーン</a></b><br>
-<sub><a href="https://x.com/CiverTV">@CiverTV</a> · ♥ 520 · <a href="https://x.com/CiverTV/status/2135967577180672197">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/CiverTV">@CiverTV</a> · ♥ 523 · <a href="https://x.com/CiverTV/status/2135967577180672197">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/CCvysvwubwi/status/2137552480514998388"><img src="../assets/gifs/543.gif" width="100%" alt="BlenderとUnreal Engine 5でゲームにしたホーチミン市"></a><br>
-<b><a href="https://x.com/CCvysvwubwi/status/2137552480514998388">BlenderとUnreal Engine 5でゲームにしたホーチミン市</a></b><br>
-<sub>🆕 · <a href="https://x.com/CCvysvwubwi">@CCvysvwubwi</a> · ♥ 519 · <a href="https://x.com/CCvysvwubwi/status/2137552480514998388">▶ 動画</a></sub><br>
-
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DhruvvSaroha/status/2135432730058031590"><img src="../assets/gifs/201.gif" width="100%" alt="Blender で描いた霧の森を一人称視点でバイク走行"></a><br>
 <b><a href="https://x.com/DhruvvSaroha/status/2135432730058031590">Blender で描いた霧の森を一人称視点でバイク走行</a></b><br>
@@ -460,14 +466,14 @@
 <sub><a href="https://x.com/snicklink">@snicklink</a> · ♥ 512 · <a href="https://x.com/snicklink/status/2135140361592770932">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/shironagasu_ai/status/2137506464315117899"><img src="../assets/gifs/547.gif" width="100%" alt="Opus 5.6で作ったピクセルアートGIF"></a><br>
-<b><a href="https://x.com/shironagasu_ai/status/2137506464315117899">Opus 5.6で作ったピクセルアートGIF</a></b><br>
-<sub>🆕 · <a href="https://x.com/shironagasu_ai">@shironagasu_ai</a> · ♥ 437 · <a href="https://x.com/shironagasu_ai/status/2137506464315117899">▶ 動画</a></sub><br>
-
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/bekerdev/status/2137508961704112243"><img src="../assets/gifs/545.gif" width="100%" alt="1976年のユーゴスラビアが舞台のオープンワールド犯罪ゲーム"></a><br>
+<b><a href="https://x.com/bekerdev/status/2137508961704112243">1976年のユーゴスラビアが舞台のオープンワールド犯罪ゲーム</a></b><br>
+<sub>🆕 · <a href="https://x.com/bekerdev">@bekerdev</a> · ♥ 503 · <a href="https://x.com/bekerdev/status/2137508961704112243">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="../assets/gifs/018.gif" width="100%" alt="3 時間で作った three.js の FPS"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125368341002924390">3 時間で作った three.js の FPS</a></b><br>
@@ -478,12 +484,6 @@
 <a href="https://x.com/xikhar/status/2136412729921708035"><img src="../assets/gifs/340.gif" width="100%" alt="コードで構築しBlenderで描いた炎の中の人影『Coming Home』"></a><br>
 <b><a href="https://x.com/xikhar/status/2136412729921708035">コードで構築しBlenderで描いた炎の中の人影『Coming Home』</a></b><br>
 <sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 394 · <a href="https://x.com/xikhar/status/2136412729921708035">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/bekerdev/status/2137508961704112243"><img src="../assets/gifs/545.gif" width="100%" alt="1976年のユーゴスラビアが舞台のオープンワールド犯罪ゲーム"></a><br>
-<b><a href="https://x.com/bekerdev/status/2137508961704112243">1976年のユーゴスラビアが舞台のオープンワールド犯罪ゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/bekerdev">@bekerdev</a> · ♥ 381 · <a href="https://x.com/bekerdev/status/2137508961704112243">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -497,7 +497,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Jimosax/status/2130502729143587229"><img src="../assets/gifs/032.gif" width="100%" alt="3Dエンジンを使わず14時間でパストレーサーを開発し音声を合成"></a><br>
 <b><a href="https://x.com/Jimosax/status/2130502729143587229">3Dエンジンを使わず14時間でパストレーサーを開発し音声を合成</a></b><br>
-<sub><a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 337 · <a href="https://x.com/Jimosax/status/2130502729143587229">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 336 · <a href="https://x.com/Jimosax/status/2130502729143587229">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
