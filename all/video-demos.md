@@ -1,4 +1,4 @@
-# 📺 Video-only Demos · all 67
+# 📺 Video-only Demos · all 77
 
 [← Back to the main list](../README.md) · **English** · [简体中文](video-demos.zh-CN.md) · [繁體中文](video-demos.zh-TW.md) · [日本語](video-demos.ja.md) · [한국어](video-demos.ko.md) · [Español](video-demos.es.md) · [Português](video-demos.pt-BR.md) · [Français](video-demos.fr.md) · [Deutsch](video-demos.de.md) · [Русский](video-demos.ru.md)
 
@@ -11,13 +11,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136543010812997968"><img src="../assets/gifs/335.gif" width="100%" alt="An anime retelling of Bible stories made with Opus 5.6 and Higgsfield"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136543010812997968">An anime retelling of Bible stories made with Opus 5.6 and Higgsfield</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 121.8k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 122.4k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136980189309485546"><img src="../assets/gifs/442.gif" width="100%" alt="The Iliad — Homer’s epic retold as an anime with Opus 5.6 and Higgsfield"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136980189309485546">The Iliad — Homer’s epic retold as an anime with Opus 5.6 and Higgsfield</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 13.6k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 14.0k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="../assets/gifs/196.gif" width="100%" alt="Liminal Bowling — a flooded bowling alley in Blender"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">Liminal Bowling — a flooded bowling alley in Blender</a></b><br>
-<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.6k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.7k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -57,7 +57,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2136980480818069751"><img src="../assets/gifs/443.gif" width="100%" alt="A CG short inspired by the early Heisei era"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2136980480818069751">A CG short inspired by the early Heisei era</a></b><br>
-<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 4.6k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 4.8k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -69,15 +69,15 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="../assets/gifs/276.gif" width="100%" alt="Claude compares human history with its own development"></a><br>
-<b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude compares human history with its own development</a></b><br>
-<sub><a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 4.3k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ Video</a></sub><br>
+<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="../assets/gifs/277.gif" width="100%" alt="Jesus stands his ground against a god of war, made with Kling 3.5 and Opus 5.6"></a><br>
+<b><a href="https://x.com/DRPC777/status/2136142348652613996">Jesus stands his ground against a god of war, made with Kling 3.5 and Opus 5.6</a></b><br>
+<sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.4k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="../assets/gifs/277.gif" width="100%" alt="Jesus stands his ground against a god of war, made with Kling 3.5 and Opus 5.6"></a><br>
-<b><a href="https://x.com/DRPC777/status/2136142348652613996">Jesus stands his ground against a god of war, made with Kling 3.5 and Opus 5.6</a></b><br>
-<sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.2k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ Video</a></sub><br>
+<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="../assets/gifs/276.gif" width="100%" alt="Claude compares human history with its own development"></a><br>
+<b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude compares human history with its own development</a></b><br>
+<sub><a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 4.3k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -103,7 +103,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="../assets/gifs/027.gif" width="100%" alt="500 cities inside nested snow globes"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 cities inside nested snow globes</a></b><br>
-<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Video</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.5k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -129,6 +129,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/emberclips_ai/status/2137571072405078518"><img src="../assets/gifs/538.gif" width="100%" alt="A two-hour anime reimagining the American Civil War"></a><br>
+<b><a href="https://x.com/emberclips_ai/status/2137571072405078518">A two-hour anime reimagining the American Civil War</a></b><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 2.5k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2136258125313548640"><img src="../assets/gifs/303.gif" width="100%" alt="The Orchard of Moons, a gardener harvests ripe moons at night"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2136258125313548640">The Orchard of Moons, a gardener harvests ripe moons at night</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 2.5k · <a href="https://x.com/pradeepXkapoor/status/2136258125313548640">▶ Video</a></sub><br>
@@ -140,14 +146,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2136180513711026574"><img src="../assets/gifs/282.gif" width="100%" alt="Ten game development terms illustrated in motion, from volumetric fog to cloth simulation"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">Ten game development terms illustrated in motion, from volumetric fog to cloth simulation</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.2k · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Oasiszn/status/2136854556084478020"><img src="../assets/gifs/485.gif" width="100%" alt="A short video edited with 30 minutes of prompting"></a><br>
 <b><a href="https://x.com/Oasiszn/status/2136854556084478020">A short video edited with 30 minutes of prompting</a></b><br>
@@ -160,18 +166,18 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 2.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AdityaUmale17/status/2136492625138233522"><img src="../assets/gifs/339.gif" width="100%" alt="Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data"></a><br>
-<b><a href="https://x.com/AdityaUmale17/status/2136492625138233522">Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data</a></b><br>
-<sub>🆕 · <a href="https://x.com/AdityaUmale17">@AdityaUmale17</a> · ♥ 1.8k · <a href="https://x.com/AdityaUmale17/status/2136492625138233522">▶ Video</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/AdityaUmale17/status/2136492625138233522"><img src="../assets/gifs/339.gif" width="100%" alt="Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data"></a><br>
+<b><a href="https://x.com/AdityaUmale17/status/2136492625138233522">Navigating Bengaluru’s Silk Board traffic in a game built from OpenStreetMap data</a></b><br>
+<sub><a href="https://x.com/AdityaUmale17">@AdityaUmale17</a> · ♥ 1.8k · <a href="https://x.com/AdityaUmale17/status/2136492625138233522">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/AntoninO55659/status/2136195027789574344"><img src="../assets/gifs/336.gif" width="100%" alt="A kit modeled in Rhino and animated with Opus 5.6 directing models on fal"></a><br>
 <b><a href="https://x.com/AntoninO55659/status/2136195027789574344">A kit modeled in Rhino and animated with Opus 5.6 directing models on fal</a></b><br>
-<sub>🆕 · <a href="https://x.com/AntoninO55659">@AntoninO55659</a> · ♥ 1.8k · <a href="https://x.com/AntoninO55659/status/2136195027789574344">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AntoninO55659">@AntoninO55659</a> · ♥ 1.8k · <a href="https://x.com/AntoninO55659/status/2136195027789574344">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -180,14 +186,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.8k · <a href="https://x.com/maymunakli/status/2135183081891836262">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Haruk9an/status/2136492708415889422"><img src="../assets/gifs/342.gif" width="100%" alt="Freeze an explosion and rewind a collapsing city in Unreal Engine 5"></a><br>
 <b><a href="https://x.com/Haruk9an/status/2136492708415889422">Freeze an explosion and rewind a collapsing city in Unreal Engine 5</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 1.7k · <a href="https://x.com/Haruk9an/status/2136492708415889422">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 1.7k · <a href="https://x.com/Haruk9an/status/2136492708415889422">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dottermon/status/2135141830748676309"><img src="../assets/gifs/106.gif" width="100%" alt="A miniature garden in isometric view"></a><br>
 <b><a href="https://x.com/dottermon/status/2135141830748676309">A miniature garden in isometric view</a></b><br>
@@ -200,20 +206,28 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 1.4k · <a href="https://x.com/Avenoxai/status/2135760961625837733">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maymunakli/status/2136900677641154699"><img src="../assets/gifs/414.gif" width="100%" alt="GÖKVATAN — a Turkish defense game built with Astra 6.3 and Opus 5.6"></a><br>
 <b><a href="https://x.com/maymunakli/status/2136900677641154699">GÖKVATAN — a Turkish defense game built with Astra 6.3 and Opus 5.6</a></b><br>
 <sub>🆕 · <a href="https://x.com/maymunakli">@maymunakli</a> · ♥ 1.3k · <a href="https://x.com/maymunakli/status/2136900677641154699">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Hacknaut/status/2137576805812895819"><img src="../assets/gifs/539.gif" width="100%" alt="An anime about a mother’s love for her daughter"></a><br>
+<b><a href="https://x.com/Hacknaut/status/2137576805812895819">An anime about a mother’s love for her daughter</a></b><br>
+<sub>🆕 · <a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 1.3k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/lenny_enderle/status/2135125370705944919"><img src="../assets/gifs/107.gif" width="100%" alt="A short film made in 70 minutes"></a><br>
 <b><a href="https://x.com/lenny_enderle/status/2135125370705944919">A short film made in 70 minutes</a></b><br>
 <sub><a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.2k · <a href="https://x.com/lenny_enderle/status/2135125370705944919">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/FredrikGateh/status/2136808311681069418"><img src="../assets/gifs/407.gif" width="100%" alt="A cat hunts a squirrel in a Swedish autumn forest"></a><br>
 <b><a href="https://x.com/FredrikGateh/status/2136808311681069418">A cat hunts a squirrel in a Swedish autumn forest</a></b><br>
@@ -226,24 +240,30 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 1.1k · <a href="https://x.com/ARTiV3RSE/status/2135965617916190854">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/camperaigg/status/2135112396972949754"><img src="../assets/gifs/060.gif" width="100%" alt="A falcon’s dive in first person with Three.js"></a><br>
 <b><a href="https://x.com/camperaigg/status/2135112396972949754">A falcon’s dive in first person with Three.js</a></b><br>
 <sub><a href="https://x.com/camperaigg">@camperaigg</a> · ♥ 1.1k · <a href="https://x.com/camperaigg/status/2135112396972949754">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="../assets/gifs/108.gif" width="100%" alt="Five years of Beşiktaş football told through a single number"></a><br>
-<b><a href="https://x.com/ekremdesign/status/2135294326783807689">Five years of Beşiktaş football told through a single number</a></b><br>
-<sub><a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 1.1k · <a href="https://x.com/ekremdesign/status/2135294326783807689">▶ Video</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ray_T6L/status/2137171287953043464"><img src="../assets/gifs/488.gif" width="100%" alt="A VFX breakdown edited by Opus 5.6, from wireframes to final shots"></a><br>
 <b><a href="https://x.com/Ray_T6L/status/2137171287953043464">A VFX breakdown edited by Opus 5.6, from wireframes to final shots</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ray_T6L">@Ray_T6L</a> · ♥ 1.1k · <a href="https://x.com/Ray_T6L/status/2137171287953043464">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2137204350451626489"><img src="../assets/gifs/487.gif" width="100%" alt="Command 5,000 skeletons that form bridges and climb castle walls"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2137204350451626489">Command 5,000 skeletons that form bridges and climb castle walls</a></b><br>
+<sub>🆕 · <a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 1.1k · <a href="https://x.com/Haruk9an/status/2137204350451626489">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ekremdesign/status/2135294326783807689"><img src="../assets/gifs/108.gif" width="100%" alt="Five years of Beşiktaş football told through a single number"></a><br>
+<b><a href="https://x.com/ekremdesign/status/2135294326783807689">Five years of Beşiktaş football told through a single number</a></b><br>
+<sub><a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 1.1k · <a href="https://x.com/ekremdesign/status/2135294326783807689">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -255,55 +275,75 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/TusharXo/status/2136463814333981103"><img src="../assets/gifs/338.gif" width="100%" alt="Customizable rigged characters with over 2,000 animations"></a><br>
-<b><a href="https://x.com/TusharXo/status/2136463814333981103">Customizable rigged characters with over 2,000 animations</a></b><br>
-<sub>🆕 · <a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 1.0k · <a href="https://x.com/TusharXo/status/2136463814333981103">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2136863849504788721"><img src="../assets/gifs/413.gif" width="100%" alt="A turn-based game inspired by Fallout"></a><br>
 <b><a href="https://x.com/MengTo/status/2136863849504788721">A turn-based game inspired by Fallout</a></b><br>
 <sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.0k · <a href="https://x.com/MengTo/status/2136863849504788721">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/TusharXo/status/2136463814333981103"><img src="../assets/gifs/338.gif" width="100%" alt="Customizable rigged characters with over 2,000 animations"></a><br>
+<b><a href="https://x.com/TusharXo/status/2136463814333981103">Customizable rigged characters with over 2,000 animations</a></b><br>
+<sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 1.0k · <a href="https://x.com/TusharXo/status/2136463814333981103">▶ Video</a></sub><br>
+
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2137204350451626489"><img src="../assets/gifs/487.gif" width="100%" alt="Command 5,000 skeletons that form bridges and climb castle walls"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2137204350451626489">Command 5,000 skeletons that form bridges and climb castle walls</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 959 · <a href="https://x.com/Haruk9an/status/2137204350451626489">▶ Video</a></sub><br>
+<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="New York driving game in a single file of 75,000 lines of C++"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2135418218961354909">New York driving game in a single file of 75,000 lines of C++</a></b><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 930 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/bijanbowen/status/2135418218961354909"><img src="../assets/gifs/110.gif" width="100%" alt="New York driving game in a single file of 75,000 lines of C++"></a><br>
-<b><a href="https://x.com/bijanbowen/status/2135418218961354909">New York driving game in a single file of 75,000 lines of C++</a></b><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 928 · <a href="https://x.com/bijanbowen/status/2135418218961354909">▶ Video</a></sub><br>
+<a href="https://x.com/DanDr1s/status/2137576359686004845"><img src="../assets/gifs/540.gif" width="100%" alt="Opus 5.6 imagines AI in 2027"></a><br>
+<b><a href="https://x.com/DanDr1s/status/2137576359686004845">Opus 5.6 imagines AI in 2027</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanDr1s">@DanDr1s</a> · ♥ 829 · <a href="https://x.com/DanDr1s/status/2137576359686004845">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/PUNPUNinuhime/status/2137580197629300979"><img src="../assets/gifs/546.gif" width="100%" alt="Oshiroi — a Japanese horror anime"></a><br>
+<b><a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">Oshiroi — a Japanese horror anime</a></b><br>
+<sub>🆕 · <a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 824 · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130303642154549535"><img src="../assets/gifs/030.gif" width="100%" alt="THE PORTAL — Built entirely in code in 30 minutes"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130303642154549535">THE PORTAL — Built entirely in code in 30 minutes</a></b><br>
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 814 · <a href="https://x.com/Octoberry/status/2130303642154549535">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2135440855800467541"><img src="../assets/gifs/111.gif" width="100%" alt="Three game demos featuring air combat, a first-person shooter and a medieval city"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2135440855800467541">Three game demos featuring air combat, a first-person shooter and a medieval city</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 810 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 809 · <a href="https://x.com/kimmonismus/status/2135440855800467541">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2137593048309563437"><img src="../assets/gifs/542.gif" width="100%" alt="Mowing a tiny planet 44 metres across"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2137593048309563437">Mowing a tiny planet 44 metres across</a></b><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 740 · <a href="https://x.com/devteamdrew/status/2137593048309563437">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/iganaki1018/status/2136295231675101294"><img src="../assets/gifs/337.gif" width="100%" alt="A work in progress on Yuzuki Yukari’s 3D character model"></a><br>
 <b><a href="https://x.com/iganaki1018/status/2136295231675101294">A work in progress on Yuzuki Yukari’s 3D character model</a></b><br>
-<sub>🆕 · <a href="https://x.com/iganaki1018">@iganaki1018</a> · ♥ 691 · <a href="https://x.com/iganaki1018/status/2136295231675101294">▶ Video</a></sub><br>
+<sub><a href="https://x.com/iganaki1018">@iganaki1018</a> · ♥ 691 · <a href="https://x.com/iganaki1018/status/2136295231675101294">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/holyliquidd/status/2136421654821511582"><img src="../assets/gifs/341.gif" width="100%" alt="An open-world night drive through New York in the browser"></a><br>
 <b><a href="https://x.com/holyliquidd/status/2136421654821511582">An open-world night drive through New York in the browser</a></b><br>
-<sub>🆕 · <a href="https://x.com/holyliquidd">@holyliquidd</a> · ♥ 669 · <a href="https://x.com/holyliquidd/status/2136421654821511582">▶ Video</a></sub><br>
+<sub><a href="https://x.com/holyliquidd">@holyliquidd</a> · ♥ 673 · <a href="https://x.com/holyliquidd/status/2136421654821511582">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Rifqiartstudio/status/2137554218248753658"><img src="../assets/gifs/541.gif" width="100%" alt="Two cars drifting through central Jakarta in the rain, rendered in Blender"></a><br>
+<b><a href="https://x.com/Rifqiartstudio/status/2137554218248753658">Two cars drifting through central Jakarta in the rain, rendered in Blender</a></b><br>
+<sub>🆕 · <a href="https://x.com/Rifqiartstudio">@Rifqiartstudio</a> · ♥ 673 · <a href="https://x.com/Rifqiartstudio/status/2137554218248753658">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -311,33 +351,47 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/RobertJBye/status/2136269407068344386"><img src="../assets/gifs/344.gif" width="100%" alt="A kart race through Monaco and other circuits based on real city streets"></a><br>
 <b><a href="https://x.com/RobertJBye/status/2136269407068344386">A kart race through Monaco and other circuits based on real city streets</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobertJBye">@RobertJBye</a> · ♥ 657 · <a href="https://x.com/RobertJBye/status/2136269407068344386">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RobertJBye">@RobertJBye</a> · ♥ 657 · <a href="https://x.com/RobertJBye/status/2136269407068344386">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="../assets/gifs/017.gif" width="100%" alt="A fully interactive 3D scene in 17 minutes"></a><br>
 <b><a href="https://x.com/pr0mptcat/status/2125301257439170740">A fully interactive 3D scene in 17 minutes</a></b><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 645 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 644 · <a href="https://x.com/pr0mptcat/status/2125301257439170740">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2135785875036307822"><img src="../assets/gifs/205.gif" width="100%" alt="White Lie — a Christmas music video animated in code"></a><br>
-<b><a href="https://x.com/anabology/status/2135785875036307822">White Lie — a Christmas music video animated in code</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 618 · <a href="https://x.com/anabology/status/2135785875036307822">▶ Video</a></sub><br>
+<a href="https://x.com/bigoma_x/status/2137419561398104416"><img src="../assets/gifs/510.gif" width="100%" alt="What Happens Under Your Skin When a Mosquito Bites"></a><br>
+<b><a href="https://x.com/bigoma_x/status/2137419561398104416">What Happens Under Your Skin When a Mosquito Bites</a></b><br>
+<sub>🆕 · <a href="https://x.com/bigoma_x">@bigoma_x</a> · ♥ 625 · <a href="https://x.com/bigoma_x/status/2137419561398104416">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504"><img src="../assets/gifs/408.gif" width="100%" alt="Perfect Audio Sync — geometric animation set to music"></a><br>
-<b><a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">Perfect Audio Sync — geometric animation set to music</a></b><br>
-<sub>🆕 · <a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 611 · <a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">▶ Video</a></sub><br>
+<a href="https://x.com/anabology/status/2135785875036307822"><img src="../assets/gifs/205.gif" width="100%" alt="White Lie — a Christmas music video animated in code"></a><br>
+<b><a href="https://x.com/anabology/status/2135785875036307822">White Lie — a Christmas music video animated in code</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 620 · <a href="https://x.com/anabology/status/2135785875036307822">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504"><img src="../assets/gifs/408.gif" width="100%" alt="Perfect Audio Sync — geometric animation set to music"></a><br>
+<b><a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">Perfect Audio Sync — geometric animation set to music</a></b><br>
+<sub>🆕 · <a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 616 · <a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/KaiiChoong/status/2137134576309031123"><img src="../assets/gifs/489.gif" width="100%" alt="Ride a motorcycle through Kuala Lumpur in a browser game"></a><br>
+<b><a href="https://x.com/KaiiChoong/status/2137134576309031123">Ride a motorcycle through Kuala Lumpur in a browser game</a></b><br>
+<sub>🆕 · <a href="https://x.com/KaiiChoong">@KaiiChoong</a> · ♥ 600 · <a href="https://x.com/KaiiChoong/status/2137134576309031123">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/paseriINU/status/2136785646031368692"><img src="../assets/gifs/411.gif" width="100%" alt="Testing a 3D character’s dance moves"></a><br>
 <b><a href="https://x.com/paseriINU/status/2136785646031368692">Testing a 3D character’s dance moves</a></b><br>
-<sub>🆕 · <a href="https://x.com/paseriINU">@paseriINU</a> · ♥ 578 · <a href="https://x.com/paseriINU/status/2136785646031368692">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/paseriINU">@paseriINU</a> · ♥ 579 · <a href="https://x.com/paseriINU/status/2136785646031368692">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -346,28 +400,20 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/VanhDesign">@VanhDesign</a> · ♥ 568 · <a href="https://x.com/VanhDesign/status/2135595196280688690">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2125695643368947902"><img src="../assets/gifs/020.gif" width="100%" alt="What is Your Story? — a concept launch film"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2125695643368947902">What is Your Story? — a concept launch film</a></b><br>
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 549 · <a href="https://x.com/JaydenDavisNC/status/2125695643368947902">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/KaiiChoong/status/2137134576309031123"><img src="../assets/gifs/489.gif" width="100%" alt="Ride a motorcycle through Kuala Lumpur in a browser game"></a><br>
-<b><a href="https://x.com/KaiiChoong/status/2137134576309031123">Ride a motorcycle through Kuala Lumpur in a browser game</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaiiChoong">@KaiiChoong</a> · ♥ 548 · <a href="https://x.com/KaiiChoong/status/2137134576309031123">▶ Video</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Sauers_/status/2136747027090547025"><img src="../assets/gifs/409.gif" width="100%" alt="A short film Opus 5.6 made on its own in Claude Code"></a><br>
 <b><a href="https://x.com/Sauers_/status/2136747027090547025">A short film Opus 5.6 made on its own in Claude Code</a></b><br>
-<sub>🆕 · <a href="https://x.com/Sauers_">@Sauers_</a> · ♥ 534 · <a href="https://x.com/Sauers_/status/2136747027090547025">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Sauers_">@Sauers_</a> · ♥ 537 · <a href="https://x.com/Sauers_/status/2136747027090547025">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2135099011409629323"><img src="../assets/gifs/031.gif" width="100%" alt="A silent sci-fi short drawn frame by frame in code"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2135099011409629323">A silent sci-fi short drawn frame by frame in code</a></b><br>
@@ -377,13 +423,27 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/ai_ninjago/status/2136365700046545385"><img src="../assets/gifs/343.gif" width="100%" alt="A rainy street seen through glass in a minute-long Blender film made with 114 Opus 5.6 agents"></a><br>
 <b><a href="https://x.com/ai_ninjago/status/2136365700046545385">A rainy street seen through glass in a minute-long Blender film made with 114 Opus 5.6 agents</a></b><br>
-<sub>🆕 · <a href="https://x.com/ai_ninjago">@ai_ninjago</a> · ♥ 523 · <a href="https://x.com/ai_ninjago/status/2136365700046545385">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ai_ninjago">@ai_ninjago</a> · ♥ 527 · <a href="https://x.com/ai_ninjago/status/2136365700046545385">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Nullholt/status/2137538672475996248"><img src="../assets/gifs/544.gif" width="100%" alt="A 111-shot cartoon made with a custom 3D engine in C"></a><br>
+<b><a href="https://x.com/Nullholt/status/2137538672475996248">A 111-shot cartoon made with a custom 3D engine in C</a></b><br>
+<sub>🆕 · <a href="https://x.com/Nullholt">@Nullholt</a> · ♥ 521 · <a href="https://x.com/Nullholt/status/2137538672475996248">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/CiverTV/status/2135967577180672197"><img src="../assets/gifs/281.gif" width="100%" alt="Motorcycles and neon streets in a nighttime action sequence"></a><br>
 <b><a href="https://x.com/CiverTV/status/2135967577180672197">Motorcycles and neon streets in a nighttime action sequence</a></b><br>
-<sub><a href="https://x.com/CiverTV">@CiverTV</a> · ♥ 517 · <a href="https://x.com/CiverTV/status/2135967577180672197">▶ Video</a></sub><br>
+<sub><a href="https://x.com/CiverTV">@CiverTV</a> · ♥ 520 · <a href="https://x.com/CiverTV/status/2135967577180672197">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CCvysvwubwi/status/2137552480514998388"><img src="../assets/gifs/543.gif" width="100%" alt="Ho Chi Minh City as a game, made with Blender and Unreal Engine 5"></a><br>
+<b><a href="https://x.com/CCvysvwubwi/status/2137552480514998388">Ho Chi Minh City as a game, made with Blender and Unreal Engine 5</a></b><br>
+<sub>🆕 · <a href="https://x.com/CCvysvwubwi">@CCvysvwubwi</a> · ♥ 519 · <a href="https://x.com/CCvysvwubwi/status/2137552480514998388">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -391,7 +451,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/DhruvvSaroha/status/2135432730058031590"><img src="../assets/gifs/201.gif" width="100%" alt="A first-person motorbike ride through a misty forest in Blender"></a><br>
 <b><a href="https://x.com/DhruvvSaroha/status/2135432730058031590">A first-person motorbike ride through a misty forest in Blender</a></b><br>
-<sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 513 · <a href="https://x.com/DhruvvSaroha/status/2135432730058031590">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 514 · <a href="https://x.com/DhruvvSaroha/status/2135432730058031590">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -401,33 +461,39 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="../assets/gifs/018.gif" width="100%" alt="An FPS in three.js, built in 3 hours"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125368341002924390">An FPS in three.js, built in 3 hours</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 425 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ Video</a></sub><br>
+<a href="https://x.com/shironagasu_ai/status/2137506464315117899"><img src="../assets/gifs/547.gif" width="100%" alt="A pixel art GIF made with Opus 5.6"></a><br>
+<b><a href="https://x.com/shironagasu_ai/status/2137506464315117899">A pixel art GIF made with Opus 5.6</a></b><br>
+<sub>🆕 · <a href="https://x.com/shironagasu_ai">@shironagasu_ai</a> · ♥ 437 · <a href="https://x.com/shironagasu_ai/status/2137506464315117899">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2136412729921708035"><img src="../assets/gifs/340.gif" width="100%" alt="Coming Home, a firelit scene scripted and rendered in Blender"></a><br>
-<b><a href="https://x.com/xikhar/status/2136412729921708035">Coming Home, a firelit scene scripted and rendered in Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 392 · <a href="https://x.com/xikhar/status/2136412729921708035">▶ Video</a></sub><br>
+<a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="../assets/gifs/018.gif" width="100%" alt="An FPS in three.js, built in 3 hours"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125368341002924390">An FPS in three.js, built in 3 hours</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 425 · <a href="https://x.com/RezAIT00/status/2125368341002924390">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/bigoma_x/status/2137419561398104416"><img src="../assets/gifs/510.gif" width="100%" alt="What Happens Under Your Skin When a Mosquito Bites"></a><br>
-<b><a href="https://x.com/bigoma_x/status/2137419561398104416">What Happens Under Your Skin When a Mosquito Bites</a></b><br>
-<sub>🆕 · <a href="https://x.com/bigoma_x">@bigoma_x</a> · ♥ 376 · <a href="https://x.com/bigoma_x/status/2137419561398104416">▶ Video</a></sub><br>
+<a href="https://x.com/xikhar/status/2136412729921708035"><img src="../assets/gifs/340.gif" width="100%" alt="Coming Home, a firelit scene scripted and rendered in Blender"></a><br>
+<b><a href="https://x.com/xikhar/status/2136412729921708035">Coming Home, a firelit scene scripted and rendered in Blender</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 394 · <a href="https://x.com/xikhar/status/2136412729921708035">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/bekerdev/status/2137508961704112243"><img src="../assets/gifs/545.gif" width="100%" alt="An open-world crime game set in Yugoslavia in 1976"></a><br>
+<b><a href="https://x.com/bekerdev/status/2137508961704112243">An open-world crime game set in Yugoslavia in 1976</a></b><br>
+<sub>🆕 · <a href="https://x.com/bekerdev">@bekerdev</a> · ♥ 381 · <a href="https://x.com/bekerdev/status/2137508961704112243">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="../assets/gifs/019.gif" width="100%" alt="A world inside a watch"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2125285225769164985">A world inside a watch</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 356 · <a href="https://x.com/RezAIT00/status/2125285225769164985">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Jimosax/status/2130502729143587229"><img src="../assets/gifs/032.gif" width="100%" alt="A path tracer and synthesized audio in 14 hours without a 3D engine"></a><br>
 <b><a href="https://x.com/Jimosax/status/2130502729143587229">A path tracer and synthesized audio in 14 hours without a 3D engine</a></b><br>
@@ -437,17 +503,17 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/lima9910/status/2136862728169906269"><img src="../assets/gifs/486.gif" width="100%" alt="Hamburg from the Elbe, rebuilt in Blender"></a><br>
 <b><a href="https://x.com/lima9910/status/2136862728169906269">Hamburg from the Elbe, rebuilt in Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/lima9910">@lima9910</a> · ♥ 330 · <a href="https://x.com/lima9910/status/2136862728169906269">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/lima9910">@lima9910</a> · ♥ 333 · <a href="https://x.com/lima9910/status/2136862728169906269">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2135141507258843486"><img src="../assets/gifs/124.gif" width="100%" alt="A Conversation in Threads — a Three.js animation"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2135141507258843486">A Conversation in Threads — a Three.js animation</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 329 · <a href="https://x.com/pradeepXkapoor/status/2135141507258843486">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jan_volad/status/2136599504665366537"><img src="../assets/gifs/410.gif" width="100%" alt="MISIEK-1 — a working redstone computer in Minecraft"></a><br>
 <b><a href="https://x.com/jan_volad/status/2136599504665366537">MISIEK-1 — a working redstone computer in Minecraft</a></b><br>

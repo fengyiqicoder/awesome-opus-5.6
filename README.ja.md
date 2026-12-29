@@ -5,22 +5,22 @@
 <h3>Claude Opus 5.6 で作られた、実際に開いて遊べる作品</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/公開作品-439-6b4eff)](#-ゲーム)
-[![Demos](https://img.shields.io/badge/動画デモ-67-ff7a59)](#-動画デモ)
-[![Links checked](https://img.shields.io/badge/リンク確認-2026--12--28-2ea44f)](#-投稿貢献)
+[![Works](https://img.shields.io/badge/公開作品-465-6b4eff)](#-ゲーム)
+[![Demos](https://img.shields.io/badge/動画デモ-77-ff7a59)](#-動画デモ)
+[![Links checked](https://img.shields.io/badge/リンク確認-2026--12--29-2ea44f)](#-投稿貢献)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
 </div>
 
-Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク確認日 2026-12-28。12 時間ごとに新作を探しています。
+Claude Opus 5.6 で作られた作品 465 件とデモ動画 77 本。リンク確認日 2026-12-29。12 時間ごとに新作を探しています。
 
 > Anthropic は 2026 年 12 月 21 日に [Claude Opus 5.6 を正式に公開しました](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)。公開前のテスト作品も含みます。使用モデルは作者の申告に基づいています。
 
 ## 📑 目次
 
-[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 231 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 112 · [🧰 Web ページとツール](#-web-ページとツール) 42 · [🎬 アニメーションと映像](#-アニメーションと映像) 54 · [📺 動画デモ](#-動画デモ) 67 · [🤝 投稿・貢献](#-投稿貢献)
+[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 247 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 119 · [🧰 Web ページとツール](#-web-ページとツール) 43 · [🎬 アニメーションと映像](#-アニメーションと映像) 56 · [📺 動画デモ](#-動画デモ) 77 · [🤝 投稿・貢献](#-投稿貢献)
 
 ## ⭐ 人気の作品
 
@@ -35,7 +35,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.4k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.6k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
 <sub>チョークがひとりでに文字を書き始める。技術的特異点を描いた短編で、映像も音もコードで生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -55,7 +55,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://elgritosagrado.com"><img src="assets/gifs/476.gif" width="100%" alt="El Grito Sagrado"></a><br>
 <b><a href="https://elgritosagrado.com">El Grito Sagrado</a></b><br>
-<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 13.4k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 15.5k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ 動画</a></sub><br>
 <sub>15の戦略ミッションを通してアルゼンチンの4世紀の歴史を体験する。</sub>
 </td>
 <td width="33%" valign="top">
@@ -76,21 +76,21 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://elgritosagrado.com"><img src="assets/gifs/476.gif" width="100%" alt="El Grito Sagrado"></a><br>
 <b><a href="https://elgritosagrado.com">El Grito Sagrado</a></b><br>
-<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 13.4k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 15.5k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ 動画</a></sub><br>
 <sub>15の戦略ミッションを通してアルゼンチンの4世紀の歴史を体験する。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sandwake.apps.grok.bot/"><img src="assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
-<b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
-<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.3k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ 動画</a></sub><br>
-<sub>砂虫に乗って香料を食べて成長し、砂丘を滑ってライバルの進路をふさごう。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://lab.edizegemercan.com/play/nobody/"><img src="assets/gifs/490.gif" width="100%" alt="Nobody"></a><br>
 <b><a href="https://lab.edizegemercan.com/play/nobody/">Nobody</a></b><br>
-<sub>🆕 · <a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 4.3k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 5.5k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ 動画</a></sub><br>
 <sub>リアルタイムで描かれる顔をつまんだり、スライダーで年齢を8歳から90歳まで変えたりできます。</sub><br>
 <sub><a href="https://github.com/EddizEge/nobody">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://woodxbt.xyz/volcano"><img src="assets/gifs/491.gif" width="100%" alt="ASHLINE"></a><br>
+<b><a href="https://woodxbt.xyz/volcano">ASHLINE</a></b><br>
+<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 3.6k · <a href="https://x.com/woodxbt/status/2137225763908616247">▶ 動画</a></sub><br>
+<sub>スノーボードで溶岩の流れをよけながら火山を滑り降ります。</sub>
 </td>
 </tr>
 </table>
@@ -108,22 +108,22 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://elgritosagrado.com"><img src="assets/gifs/476.gif" width="100%" alt="El Grito Sagrado"></a><br>
 <b><a href="https://elgritosagrado.com">El Grito Sagrado</a></b><br>
-<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 13.4k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teslanacho">@teslanacho</a> · ♥ 15.5k · <a href="https://x.com/teslanacho/status/2137217180597100916">▶ 動画</a></sub><br>
 <sub>15の戦略ミッションを通してアルゼンチンの4世紀の歴史を体験する。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://sandwake.apps.grok.bot/"><img src="assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
-<b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
-<sub>🆕 · <a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.3k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ 動画</a></sub><br>
-<sub>砂虫に乗って香料を食べて成長し、砂丘を滑ってライバルの進路をふさごう。</sub>
+<a href="https://game.nishiibe.com/ochibo2/"><img src="assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
+<b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
+<sub><a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 7.1k · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ 動画</a></sub><br>
+<sub>ミレーの『落穂拾い』から抜け出した農婦と、麦畑、海、海中、夜空で落ち穂を集めよう。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://game.nishiibe.com/ochibo2/"><img src="assets/gifs/330.gif" width="100%" alt="Les Glaneuses 2"></a><br>
-<b><a href="https://game.nishiibe.com/ochibo2/">Les Glaneuses 2</a></b><br>
-<sub>🆕 · <a href="https://x.com/nishiibe">@nishiibe</a> · ♥ 5.7k · <a href="https://x.com/nishiibe/status/2136394997557776848">▶ 動画</a></sub><br>
-<sub>ミレーの『落穂拾い』から抜け出した農婦と、麦畑、海、海中、夜空で落ち穂を集めよう。</sub>
+<a href="https://sandwake.apps.grok.bot/"><img src="assets/gifs/345.gif" width="100%" alt="Arrakeen"></a><br>
+<b><a href="https://sandwake.apps.grok.bot/">Arrakeen</a></b><br>
+<sub><a href="https://x.com/deni_ersht">@deni_ersht</a> · ♥ 6.3k · <a href="https://x.com/deni_ersht/status/2136470370395791558">▶ 動画</a></sub><br>
+<sub>砂虫に乗って香料を食べて成長し、砂丘を滑ってライバルの進路をふさごう。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater-opus/"><img src="assets/gifs/112.gif" width="100%" alt="Slopwater"></a><br>
@@ -140,17 +140,17 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://woodxbt.xyz/volcano"><img src="assets/gifs/491.gif" width="100%" alt="ASHLINE"></a><br>
+<b><a href="https://woodxbt.xyz/volcano">ASHLINE</a></b><br>
+<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 3.6k · <a href="https://x.com/woodxbt/status/2137225763908616247">▶ 動画</a></sub><br>
+<sub>スノーボードで溶岩の流れをよけながら火山を滑り降ります。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rallybenchbymatthewabides.xyz"><img src="assets/gifs/083.gif" width="100%" alt="Trollvei 84"></a><br>
 <b><a href="https://rallybenchbymatthewabides.xyz">Trollvei 84</a></b><br>
 <sub><a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 3.6k · <a href="https://x.com/matthewabides/status/2135357554809004311">▶ 動画</a></sub><br>
 <sub>コードで合成した5気筒エンジンの音を聞きながらラリーコースを走ろう。</sub><br>
 <sub><a href="https://github.com/matthewthedude/rallybench">ソースコード</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://woodxbt.xyz/volcano"><img src="assets/gifs/491.gif" width="100%" alt="ASHLINE"></a><br>
-<b><a href="https://woodxbt.xyz/volcano">ASHLINE</a></b><br>
-<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 2.9k · <a href="https://x.com/woodxbt/status/2137225763908616247">▶ 動画</a></sub><br>
-<sub>スノーボードで溶岩の流れをよけながら火山を滑り降ります。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
@@ -173,19 +173,33 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub>カメラで体の動きを読み取り、ボードの進行方向を操作します。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://greenlightdash.pro/table-wars/"><img src="assets/gifs/371.gif" width="100%" alt="Table Wars"></a><br>
-<b><a href="https://greenlightdash.pro/table-wars/">Table Wars</a></b><br>
-<sub>🆕 · <a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · ♥ 2.0k · <a href="https://x.com/mr_igor_sanz/status/2136547074187661649">▶ 動画</a></sub><br>
-<sub>スマホで机をスキャンし、カップや本の間で6対6のAR戦車戦を楽しもう。</sub>
+<a href="https://kurogane.constech.dev/"><img src="assets/gifs/432.gif" width="100%" alt="Kurogane"></a><br>
+<b><a href="https://kurogane.constech.dev/">Kurogane</a></b><br>
+<sub>🆕 · <a href="https://x.com/constechDev">@constechDev</a> · ♥ 2.0k · <a href="https://x.com/constechDev/status/2136985925544751492">▶ 動画</a></sub><br>
+<sub>端末コマンドで戦う。ssh で敵を引き寄せ、firewall で攻撃を跳ね返す。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://greenlightdash.pro/table-wars/"><img src="assets/gifs/371.gif" width="100%" alt="Table Wars"></a><br>
+<b><a href="https://greenlightdash.pro/table-wars/">Table Wars</a></b><br>
+<sub><a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · ♥ 2.0k · <a href="https://x.com/mr_igor_sanz/status/2136547074187661649">▶ 動画</a></sub><br>
+<sub>スマホで机をスキャンし、カップや本の間で6対6のAR戦車戦を楽しもう。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://moongoons.app"><img src="assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
 <b><a href="https://moongoons.app">Moongoons</a></b><br>
-<sub>🆕 · <a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 1.8k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.0k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 動画</a></sub><br>
 <sub>6機から宇宙船を選び、地球の軌道上でほかのプレイヤーと空中戦を繰り広げよう。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://sofiacity.pages.dev"><img src="assets/gifs/511.gif" width="100%" alt="Sofia City"></a><br>
+<b><a href="https://sofiacity.pages.dev">Sofia City</a></b><br>
+<sub>🆕 · <a href="https://x.com/aantonov_">@aantonov_</a> · ♥ 1.8k · <a href="https://x.com/aantonov_/status/2137514196262597049">▶ 動画</a></sub><br>
+<sub>ソフィアの街を歩いたり、路面電車を運転したりできます。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/"><img src="assets/gifs/051.gif" width="100%" alt="Torchlight Depths"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/">Torchlight Depths</a></b><br>
@@ -193,24 +207,10 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub>松明が照らすダンジョンを斜め上から見下ろして探索しよう。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kurogane.constech.dev/"><img src="assets/gifs/432.gif" width="100%" alt="Kurogane"></a><br>
-<b><a href="https://kurogane.constech.dev/">Kurogane</a></b><br>
-<sub>🆕 · <a href="https://x.com/constechDev">@constechDev</a> · ♥ 1.5k · <a href="https://x.com/constechDev/status/2136985925544751492">▶ 動画</a></sub><br>
-<sub>端末コマンドで戦う。ssh で敵を引き寄せ、firewall で攻撃を跳ね返す。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://lateforclassgame.com"><img src="assets/gifs/115.gif" width="100%" alt="Late for Class"></a><br>
 <b><a href="https://lateforclassgame.com">Late for Class</a></b><br>
 <sub><a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 動画</a></sub><br>
 <sub>イリノイ大学のキャンパスをスケボーで駆け抜け、授業に間に合うように教室へ。トリックを決めるとボーナス点が入ります。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bisat.pages.dev"><img src="assets/gifs/293.gif" width="100%" alt="Bisāt"></a><br>
-<b><a href="https://bisat.pages.dev">Bisāt</a></b><br>
-<sub><a href="https://x.com/premwomp">@premwomp</a> · ♥ 1.3k · <a href="https://x.com/premwomp/status/2136356051473871133">▶ 動画</a></sub><br>
-<sub>空飛ぶじゅうたんで緑の水面すれすれを進み、峡谷の上へと舞い上がります。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/backyard/"><img src="assets/gifs/377.gif" width="100%" alt="Backyard"></a><br>
@@ -222,6 +222,12 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://bisat.pages.dev"><img src="assets/gifs/293.gif" width="100%" alt="Bisāt"></a><br>
+<b><a href="https://bisat.pages.dev">Bisāt</a></b><br>
+<sub><a href="https://x.com/premwomp">@premwomp</a> · ♥ 1.3k · <a href="https://x.com/premwomp/status/2136356051473871133">▶ 動画</a></sub><br>
+<sub>空飛ぶじゅうたんで緑の水面すれすれを進み、峡谷の上へと舞い上がります。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://danluu.com/game/vancouver/"><img src="assets/gifs/049.gif" width="100%" alt="Off the Page"></a><br>
 <b><a href="https://danluu.com/game/vancouver/">Off the Page</a></b><br>
 <sub><a href="https://x.com/danluu">@danluu</a> · ♥ 1.2k · <a href="https://x.com/danluu/status/2135251978267840560">▶ 動画</a></sub><br>
@@ -230,8 +236,16 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://rain.dhruvsaroha.space/"><img src="assets/gifs/364.gif" width="100%" alt="Rain Stage VIII"></a><br>
 <b><a href="https://rain.dhruvsaroha.space/">Rain Stage VIII</a></b><br>
-<sub>🆕 · <a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 1.1k · <a href="https://x.com/DhruvvSaroha/status/2136524324609892565">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 1.1k · <a href="https://x.com/DhruvvSaroha/status/2136524324609892565">▶ 動画</a></sub><br>
 <sub>雨の森を走る全長6キロのバイクラリー。7区間を練習して自己ベストのゴーストと競おう。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wrongwaychicken.ohscene.com"><img src="assets/gifs/448.gif" width="100%" alt="Wrong Way Chicken"></a><br>
+<b><a href="https://wrongwaychicken.ohscene.com">Wrong Way Chicken</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 1.1k · <a href="https://x.com/0xnickonchain/status/2137137775388594415">▶ 動画</a></sub><br>
+<sub>高速道路で車をよけながらニワトリを逆走させよう。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"><img src="assets/gifs/040.gif" width="100%" alt="ネオン街の銃撃戦"></a><br>
@@ -239,30 +253,16 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · ♥ 1.0k · <a href="https://x.com/dummerspast39/status/2135111025188065743">▶ 動画</a></sub><br>
 <sub>午前2時の冠水した通りが舞台のブラウザシューティング。モデルは Blender スクリプトで生成。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://wrongwaychicken.ohscene.com"><img src="assets/gifs/448.gif" width="100%" alt="Wrong Way Chicken"></a><br>
-<b><a href="https://wrongwaychicken.ohscene.com">Wrong Way Chicken</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 1.0k · <a href="https://x.com/0xnickonchain/status/2137137775388594415">▶ 動画</a></sub><br>
-<sub>高速道路で車をよけながらニワトリを逆走させよう。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/fr/games/124300030487471/Short-Magic"><img src="assets/gifs/412.gif" width="100%" alt="Short Magic"></a><br>
 <b><a href="https://www.roblox.com/fr/games/124300030487471/Short-Magic">Short Magic</a></b><br>
 <sub>🆕 · <a href="https://x.com/minzutv">@minzutv</a> · ♥ 1.0k · <a href="https://x.com/minzutv/status/2136850347817922803">▶ 動画</a></sub><br>
 <sub>Robloxで9種類の魔法を使って決闘したり、サンドボックスで建物を壊したりできる。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://underthehood.games/"><img src="assets/gifs/441.gif" width="100%" alt="Under the Hood"></a><br>
-<b><a href="https://underthehood.games/">Under the Hood</a></b><br>
-<sub>🆕 · <a href="https://x.com/uthgames">@uthgames</a> · ♥ 965 · <a href="https://x.com/uthgames/status/2136850048415572408">▶ 動画</a></sub><br>
-<sub>練習用チップで仮想カジノを体験。Codex で作成し、Opus 5.6 で改良。</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ja.md">すべて見る（231）→</a></b></p>
+<p align="center"><b><a href="all/games.ja.md">すべて見る（247）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -279,7 +279,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://lab.edizegemercan.com/play/nobody/"><img src="assets/gifs/490.gif" width="100%" alt="Nobody"></a><br>
 <b><a href="https://lab.edizegemercan.com/play/nobody/">Nobody</a></b><br>
-<sub>🆕 · <a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 4.3k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 5.5k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ 動画</a></sub><br>
 <sub>リアルタイムで描かれる顔をつまんだり、スライダーで年齢を8歳から90歳まで変えたりできます。</sub><br>
 <sub><a href="https://github.com/EddizEge/nobody">ソースコード</a></sub>
 </td>
@@ -294,7 +294,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://manxlab.com/excelsior"><img src="assets/gifs/315.gif" width="100%" alt="Excelsior"></a><br>
 <b><a href="https://manxlab.com/excelsior">Excelsior</a></b><br>
-<sub>🆕 · <a href="https://x.com/manxlab">@manxlab</a> · ♥ 3.1k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/manxlab">@manxlab</a> · ♥ 3.2k · <a href="https://x.com/manxlab/status/2136554321739477293">▶ 動画</a></sub><br>
 <sub>94枚のステンドグラスで9000年の発明史をたどり、最後に自分の窓を灯そう。</sub>
 </td>
 <td width="33%" valign="top">
@@ -312,6 +312,12 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://auranthe.com"><img src="assets/gifs/537.gif" width="100%" alt="Auranthe"></a><br>
+<b><a href="https://auranthe.com">Auranthe</a></b><br>
+<sub>🆕 · <a href="https://x.com/saturadev">@saturadev</a> · ♥ 2.0k · <a href="https://x.com/saturadev/status/2137551706959573503">▶ 動画</a></sub><br>
+<sub>巨大なリングの内側に広がる都市を歩いたり、ロード画面を挟まずに好きな場所まで飛んだりできる。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/hugosantanna/constantinople"><img src="assets/gifs/198.gif" width="100%" alt="Constantinople · 1150"></a><br>
 <b><a href="https://github.com/hugosantanna/constantinople">Constantinople · 1150</a></b><br>
 <sub><a href="https://x.com/hsantanna">@hsantanna</a> · ♥ 1.9k · <a href="https://x.com/hsantanna/status/2135470192905920652">▶ 動画</a></sub><br>
@@ -324,14 +330,14 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub>夕日の中を進む海賊船の、完全にインタラクティブな 3D シーン。純粋なコードで外部素材なし。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://piano.colooooors.pages.dev/"><img src="assets/gifs/136.gif" width="100%" alt="Piano"></a><br>
 <b><a href="https://piano.colooooors.pages.dev/">Piano</a></b><br>
 <sub><a href="https://x.com/colooooors">@colooooors</a> · ♥ 1.4k · <a href="https://x.com/colooooors/status/2135285539339121084">▶ 動画</a></sub><br>
 <sub>曲を選ぶか MIDI ファイルをドロップすると仮想ピアニストが演奏する。Astra 6.3 と Opus 5.6 で制作。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hand.qwinty.my"><img src="assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
 <b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
@@ -344,19 +350,19 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 886 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ 動画</a></sub><br>
 <sub>地球儀で選んだ街が海から姿を現します。屋根や壁の色を自由に変えられます。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="自転車に乗るペリカン"></a><br>
-<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">自転車に乗るペリカン</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 712 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
-<sub>定番の「自転車に乗るペリカン」テストを 3D アニメーションのシーンにしたもの。</sub><br>
-<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="自転車に乗るペリカン"></a><br>
+<b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">自転車に乗るペリカン</a></b><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 711 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 動画</a></sub><br>
+<sub>定番の「自転車に乗るペリカン」テストを 3D アニメーションのシーンにしたもの。</sub><br>
+<sub><a href="https://tests.jazii.dev/">All tests</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
-<sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 692 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 698 · <a href="https://x.com/dottermon/status/2135883888555880472">▶ 動画</a></sub><br>
 <sub>ドット絵の拳銃モデルを回転させ、80 個のパーツに分かれて再び組み上がる様子を眺められます。</sub>
 </td>
 <td width="33%" valign="top">
@@ -365,14 +371,14 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/simonw">@simonw</a> · ♥ 683 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 動画</a></sub><br>
 <sub>サンフランシスコ空港のターミナルが合体し、巨大ロボットになって空港を歩き回ります。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 662 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 669 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 動画</a></sub><br>
 <sub>山寺から海へ飛ぶシラサギを追い、飛行シーンの3D構造を見てみよう。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude-rome.surge.sh/opus/"><img src="assets/gifs/284.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://claude-rome.surge.sh/opus/">Rome, AD 320</a></b><br>
@@ -382,21 +388,21 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff"><img src="assets/gifs/347.gif" width="100%" alt="Winter Wood"></a><br>
 <b><a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff">Winter Wood</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 605 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 606 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ 動画</a></sub><br>
 <sub>冬の写真から再現した森を抜けて川で泳げます。RustとVulkanで作ったエンジンのソース付き。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://grease.booth.pm/items/9526862"><img src="assets/gifs/378.gif" width="100%" alt="SALT RUSH"></a><br>
-<b><a href="https://grease.booth.pm/items/9526862">SALT RUSH</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 549 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ 動画</a></sub><br>
-<sub>走る家2台の Blender モデルを無料配布。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://grease.booth.pm/items/9526862"><img src="assets/gifs/378.gif" width="100%" alt="SALT RUSH"></a><br>
+<b><a href="https://grease.booth.pm/items/9526862">SALT RUSH</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 564 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ 動画</a></sub><br>
+<sub>走る家2台の Blender モデルを無料配布。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://umberto-eco-library-3d.netlify.app/"><img src="assets/gifs/305.gif" width="100%" alt="Umberto Eco’s Library"></a><br>
 <b><a href="https://umberto-eco-library-3d.netlify.app/">Umberto Eco’s Library</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 537 · <a href="https://x.com/emollick/status/2136522121220120739">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 537 · <a href="https://x.com/emollick/status/2136522121220120739">▶ 動画</a></sub><br>
 <sub>ミラノにあるウンベルト・エーコの蔵書室を再現した空間を歩き、言語や主題で本を色分けできます。</sub>
 </td>
 <td width="33%" valign="top">
@@ -406,36 +412,30 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub>一人称で歩き回れる小さな草原の世界。作者はどのモデルの出力よりもきれいだと言っています。</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://panot.albertglosada.com"><img src="assets/gifs/529.gif" width="100%" alt="Panot"></a><br>
+<b><a href="https://panot.albertglosada.com">Panot</a></b><br>
+<sub>🆕 · <a href="https://x.com/albertgl06">@albertgl06</a> · ♥ 510 · <a href="https://x.com/albertgl06/status/2137603493229928725">▶ 動画</a></sub><br>
+<sub>バルセロナの歩道のタイルを眺め、自分だけの模様をデザインできます。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://ovnl.app/"><img src="assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
 <b><a href="https://ovnl.app/">OVNL</a></b><br>
 <sub><a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 496 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 動画</a></sub><br>
 <sub>オランダの3D地図で列車、トラム、バス、フェリーをリアルタイムで追跡する。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://fka.view.fast"><img src="assets/gifs/446.gif" width="100%" alt="Head Portrait"></a><br>
 <b><a href="https://fka.view.fast">Head Portrait</a></b><br>
-<sub>🆕 · <a href="https://x.com/fkadev">@fkadev</a> · ♥ 481 · <a href="https://x.com/fkadev/status/2137116399155941780">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/fkadev">@fkadev</a> · ♥ 485 · <a href="https://x.com/fkadev/status/2137116399155941780">▶ 動画</a></sub><br>
 <sub>15本の動画と7枚の写真から再構成した作者の3Dポートレート。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://mac-magic.surge.sh/"><img src="assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
-<b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
-<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 461 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ 動画</a></sub><br>
-<sub>再現されたMacのデスクトップから壁紙の中に入り、その奥に隠された世界を探検しよう。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://absheron.pages.dev/"><img src="assets/gifs/361.gif" width="100%" alt="Absheron 1:1"></a><br>
-<b><a href="https://absheron.pages.dev/">Absheron 1:1</a></b><br>
-<sub>🆕 · <a href="https://x.com/baktiyargasanov">@baktiyargasanov</a> · ♥ 408 · <a href="https://x.com/baktiyargasanov/status/2136441570278920395">▶ 動画</a></sub><br>
-<sub>実物大のアブシェロン半島を空から眺め、着陸したらバクーの街をドライブしよう。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ja.md">すべて見る（112）→</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ja.md">すべて見る（119）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -450,16 +450,16 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub>AI の未来と知能爆発についてのプレゼンを 1 つのプロンプトで作成。グラフィック、動き、トランジションはすべてモデル自身が決めました。プロンプトは作者の返信にあります。読み込みが遅いので PC 推奨。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://icomo-ten.vercel.app/"><img src="assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
+<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.1k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 動画</a></sub><br>
+<sub>8000点以上のアイコンの色、線幅、動きを調整し、SVG や PNG で書き出せる。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">投稿</a></sub><br>
 <sub>TypeScript 7のコンパイラをRattleで書き直すオープンソースの実験。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 2.5k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 動画</a></sub><br>
-<sub>8000点以上のアイコンの色、線幅、動きを調整し、SVG や PNG で書き出せる。</sub>
 </td>
 </tr>
 <tr>
@@ -472,13 +472,13 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
 <b><a href="https://water-balloon.aidenier.workers.dev">Water Balloons 2.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.1k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.1k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ 動画</a></sub><br>
 <sub>水風船の大きさや柔らかさを変え、引っ張ったりつついたりして変形をスローで観察できます。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 845 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 851 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 動画</a></sub><br>
 <sub>架空のコスメブランドのページをスクロールすると、コードで描いた口紅と色見本が現れる。</sub>
 </td>
 </tr>
@@ -486,20 +486,20 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 482 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 動画</a></sub><br>
 <sub>806職種の5,327タスクを探索し、AIの成果物と評価を確認できます。</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 393 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 397 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 動画</a></sub><br>
 <sub>3D の心臓の拍動を見ながら、心電図の各波形の仕組みを学ぶ。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 332 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 333 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ 動画</a></sub><br>
 <sub>CC0 の小物モデル 66 点の質感やワイヤーフレームを確認し、個別またはカテゴリ単位でダウンロードできます。</sub>
 </td>
 </tr>
@@ -507,13 +507,13 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 266 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 268 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 動画</a></sub><br>
 <sub>街をペーパークラフトに変えて、季節や天気、時間帯を切り替えよう。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 258 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 266 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 動画</a></sub><br>
 <sub>地形を作り、城を建て、40種類の画風をリアルタイムで切り替える。</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">ソースコード</a></sub>
 </td>
@@ -526,6 +526,13 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/koiusa/Image2Mecha"><img src="assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
+<b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
+<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 159 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">投稿</a></sub><br>
+<sub>ロボットのイラスト1枚から関節が動くBlenderモデルを作れます。作例は6機。</sub><br>
+<sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 125 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 動画</a></sub><br>
@@ -534,7 +541,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ja.md">すべて見る（42）→</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ja.md">すべて見る（43）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -545,7 +552,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.4k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.6k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 動画</a></sub><br>
 <sub>チョークがひとりでに文字を書き始める。技術的特異点を描いた短編で、映像も音もコードで生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -557,7 +564,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub><a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.4k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.5k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 動画</a></sub><br>
 <sub>Blender で再現した江南の実家と中庭を 46 秒のワンカットで巡る。</sub>
 </td>
 </tr>
@@ -616,17 +623,23 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub>作画・音楽・歌唱をすべてコードで作ったファンアニメ（元投稿はワンパンマンと誤記、作者が返信で訂正）。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/lennystepn-hue/night-train"><img src="assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
+<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.0k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 動画</a></sub><br>
+<sub>雨の夜、港で貨物列車を追うレース用ドローンを45秒のワンカットで描きます。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide：コードが歌う「Danny Boy」"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide：コードが歌う「Danny Boy」</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 動画</a></sub><br>
 <sub>素の Python で書いた歌声が「Danny Boy」を歌い、映像もコードで手描き。TTS・サンプル・ライブラリなし、HTML 1 ファイル。プロンプトはリポジトリにあります。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 835 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 843 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 動画</a></sub><br>
 <sub>砂の上で目覚めた小さな機械が、障害に出会うたびに体を作り変えます。PythonとSlangのソース付き。</sub>
 </td>
 <td width="33%" valign="top">
@@ -635,18 +648,18 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 動画</a></sub><br>
 <sub>作者はモデルを「Opus Next」と呼んでいます。映像は Python、音楽と歌は依存なしの JavaScript で合成。プロンプトはリポジトリにあります。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
-<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 動画</a></sub><br>
-<sub>ブラウザのタブが閉じると、絵の中のペリカンがヌル島上空の嵐に落ちていく。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
+<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 動画</a></sub><br>
+<sub>ブラウザのタブが閉じると、絵の中のペリカンがヌル島上空の嵐に落ちていく。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 431 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 434 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 動画</a></sub><br>
 <sub>スキーヤーの視点で雪山を滑降。木々や雪片、白い息まで Python で生成し、Blender で描画しています。</sub>
 </td>
 <td width="33%" valign="top">
@@ -655,18 +668,18 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 419 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 動画</a></sub><br>
 <sub>雲の上の世界がケーキのように分かれ、カメラが8か国を駆け抜ける。Blender シーン付き。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
 <sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 373 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 動画</a></sub><br>
 <sub>Anthropic の映像を HyperFrames のコードで再現し、原作と並べて比較。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 320 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 324 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 動画</a></sub><br>
 <sub>何にでも変身できる紙と、それを折った女性を描く4分間のコードアニメ。</sub>
 </td>
 <td width="33%" valign="top">
@@ -675,14 +688,14 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 動画</a></sub><br>
 <sub>修正なしの一発生成。街が 600 m のロボットとして立ち上がり、海の巨獣と戦います。66 秒の 3D 映像と遊べる格闘ゲームが three.js の HTML 1 ファイルに。プロンプトとソースはリポジトリに。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/octopus-lab"><img src="assets/gifs/297.gif" width="100%" alt="Octopus Lab"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/octopus-lab">Octopus Lab</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 288 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ 動画</a></sub><br>
 <sub>Python と Blender で腕の動きをシミュレートしたタコが海底をはって進みます。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/nature-redrawn"><img src="assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
@@ -695,16 +708,10 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 203 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 動画</a></sub><br>
 <sub>雨の湖上で三本の剣が激突。29 秒間の決闘を Three.js でリアルタイム描画。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 動画</a></sub><br>
-<sub>子どもが空のファスナーを開けるとサンゴの海が広がる、three.js 製の40秒の短編。</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.ja.md">すべて見る（54）→</a></b></p>
+<p align="center"><b><a href="all/animation.ja.md">すべて見る（56）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -717,13 +724,13 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136543010812997968"><img src="assets/gifs/335.gif" width="100%" alt="Opus 5.6とHiggsfieldで聖書の物語を長編アニメ化"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136543010812997968">Opus 5.6とHiggsfieldで聖書の物語を長編アニメ化</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 121.8k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 122.4k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136980189309485546"><img src="assets/gifs/442.gif" width="100%" alt="イリアス — ホメロスの叙事詩を Opus 5.6 と Higgsfield でアニメ化"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136980189309485546">イリアス — ホメロスの叙事詩を Opus 5.6 と Higgsfield でアニメ化</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 13.6k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 14.0k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -749,7 +756,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="assets/gifs/196.gif" width="100%" alt="水没したボウリング場を描く Blender アニメ"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">水没したボウリング場を描く Blender アニメ</a></b><br>
-<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.6k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.7k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -763,7 +770,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2136980480818069751"><img src="assets/gifs/443.gif" width="100%" alt="平成初期の雰囲気を再現した短編CG映像"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2136980480818069751">平成初期の雰囲気を再現した短編CG映像</a></b><br>
-<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 4.6k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 4.8k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -775,15 +782,15 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="assets/gifs/276.gif" width="100%" alt="Claude が人類の歴史と自身の歩みを比べる映像"></a><br>
-<b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude が人類の歴史と自身の歩みを比べる映像</a></b><br>
-<sub><a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 4.3k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ 動画</a></sub><br>
+<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="戦神の攻撃にも動じないイエス。Kling 3.5 と Opus 5.6 で制作"></a><br>
+<b><a href="https://x.com/DRPC777/status/2136142348652613996">戦神の攻撃にも動じないイエス。Kling 3.5 と Opus 5.6 で制作</a></b><br>
+<sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.4k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="戦神の攻撃にも動じないイエス。Kling 3.5 と Opus 5.6 で制作"></a><br>
-<b><a href="https://x.com/DRPC777/status/2136142348652613996">戦神の攻撃にも動じないイエス。Kling 3.5 と Opus 5.6 で制作</a></b><br>
-<sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.2k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 動画</a></sub><br>
+<a href="https://x.com/haskologlu/status/2136195738828681468"><img src="assets/gifs/276.gif" width="100%" alt="Claude が人類の歴史と自身の歩みを比べる映像"></a><br>
+<b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude が人類の歴史と自身の歩みを比べる映像</a></b><br>
+<sub><a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 4.3k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -809,7 +816,7 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="入れ子のスノードームに広がる500の都市"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">入れ子のスノードームに広がる500の都市</a></b><br>
-<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.5k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -835,6 +842,12 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/emberclips_ai/status/2137571072405078518"><img src="assets/gifs/538.gif" width="100%" alt="アメリカ南北戦争を再構成した2時間のアニメ"></a><br>
+<b><a href="https://x.com/emberclips_ai/status/2137571072405078518">アメリカ南北戦争を再構成した2時間のアニメ</a></b><br>
+<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 2.5k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2136258125313548640"><img src="assets/gifs/303.gif" width="100%" alt="月の果樹園、老庭師が夜に熟した月を収穫する"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2136258125313548640">月の果樹園、老庭師が夜に熟した月を収穫する</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 2.5k · <a href="https://x.com/pradeepXkapoor/status/2136258125313548640">▶ 動画</a></sub><br>
@@ -846,14 +859,14 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.3k · <a href="https://x.com/LeeLinAI123/status/2125403314221142191">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2136180513711026574"><img src="assets/gifs/282.gif" width="100%" alt="ボリュームフォグから布のシミュレーションまで、ゲーム開発用語 10 個をアニメで紹介"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2136180513711026574">ボリュームフォグから布のシミュレーションまで、ゲーム開発用語 10 個をアニメで紹介</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.2k · <a href="https://x.com/kevin_t_ngo/status/2136180513711026574">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Oasiszn/status/2136854556084478020"><img src="assets/gifs/485.gif" width="100%" alt="30分のプロンプト入力で編集した短い映像"></a><br>
 <b><a href="https://x.com/Oasiszn/status/2136854556084478020">30分のプロンプト入力で編集した短い映像</a></b><br>
@@ -866,16 +879,10 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 <sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 2.0k · <a href="https://x.com/Jeremybtc/status/2136038503092023439">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AdityaUmale17/status/2136492625138233522"><img src="assets/gifs/339.gif" width="100%" alt="OpenStreetMapで再現したベンガルールのシルクボード交差点を走るゲーム"></a><br>
-<b><a href="https://x.com/AdityaUmale17/status/2136492625138233522">OpenStreetMapで再現したベンガルールのシルクボード交差点を走るゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/AdityaUmale17">@AdityaUmale17</a> · ♥ 1.8k · <a href="https://x.com/AdityaUmale17/status/2136492625138233522">▶ 動画</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ja.md">すべて見る（67）→</a></b></p>
+<p align="center"><b><a href="all/video-demos.ja.md">すべて見る（77）→</a></b></p>
 
 ## 🤝 投稿・貢献
 
@@ -895,8 +902,8 @@ Claude Opus 5.6 で作られた作品 439 件とデモ動画 67 本。リンク�
 
 ## 📰 更新情報
 
+- **2026-12-29**：公開作品 +27、動画デモ +10。
 - **2026-12-28**：公開作品 +59、動画デモ +7。
 - **2026-12-27**：公開作品 +59、動画デモ +9。
 - **2026-12-26**：公開作品 +61、動画デモ +10。
-- **2026-12-25**：公開作品 +54、動画デモ +10。
 - **2026-11-26**：初版 — 公開作品 13 件 + 動画デモ 7 件（すべて GIF プレビュー付き）。

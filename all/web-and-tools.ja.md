@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 42 件
+# 🧰 Web ページとツール · 全 43 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -13,16 +13,16 @@
 <sub>AI の未来と知能爆発についてのプレゼンを 1 つのプロンプトで作成。グラフィック、動き、トランジションはすべてモデル自身が決めました。プロンプトは作者の返信にあります。読み込みが遅いので PC 推奨。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
+<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.1k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 動画</a></sub><br>
+<sub>8000点以上のアイコンの色、線幅、動きを調整し、SVG や PNG で書き出せる。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">投稿</a></sub><br>
 <sub>TypeScript 7のコンパイラをRattleで書き直すオープンソースの実験。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 2.5k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 動画</a></sub><br>
-<sub>8000点以上のアイコンの色、線幅、動きを調整し、SVG や PNG で書き出せる。</sub>
 </td>
 </tr>
 <tr>
@@ -35,13 +35,13 @@
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
 <b><a href="https://water-balloon.aidenier.workers.dev">Water Balloons 2.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.1k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.1k · <a href="https://x.com/de_nier_ai/status/2136458500972872189">▶ 動画</a></sub><br>
 <sub>水風船の大きさや柔らかさを変え、引っ張ったりつついたりして変形をスローで観察できます。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 845 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 851 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 動画</a></sub><br>
 <sub>架空のコスメブランドのページをスクロールすると、コードで描いた口紅と色見本が現れる。</sub>
 </td>
 </tr>
@@ -49,20 +49,20 @@
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 482 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 動画</a></sub><br>
 <sub>806職種の5,327タスクを探索し、AIの成果物と評価を確認できます。</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 393 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 397 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 動画</a></sub><br>
 <sub>3D の心臓の拍動を見ながら、心電図の各波形の仕組みを学ぶ。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 332 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 333 · <a href="https://x.com/nayuengin/status/2136447877488742405">▶ 動画</a></sub><br>
 <sub>CC0 の小物モデル 66 点の質感やワイヤーフレームを確認し、個別またはカテゴリ単位でダウンロードできます。</sub>
 </td>
 </tr>
@@ -70,13 +70,13 @@
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 266 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 268 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 動画</a></sub><br>
 <sub>街をペーパークラフトに変えて、季節や天気、時間帯を切り替えよう。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 258 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 266 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 動画</a></sub><br>
 <sub>地形を作り、城を建て、40種類の画風をリアルタイムで切り替える。</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">ソースコード</a></sub>
 </td>
@@ -89,6 +89,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/koiusa/Image2Mecha"><img src="../assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
+<b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
+<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 159 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">投稿</a></sub><br>
+<sub>ロボットのイラスト1枚から関節が動くBlenderモデルを作れます。作例は6機。</sub><br>
+<sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://timourkosters.com/experiments/satellites-overhead/v2"><img src="../assets/gifs/065.gif" width="100%" alt="Satellites Above You"></a><br>
 <b><a href="https://timourkosters.com/experiments/satellites-overhead/v2">Satellites Above You</a></b><br>
 <sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 125 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 動画</a></sub><br>
@@ -97,21 +104,21 @@
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 87 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 90 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 動画</a></sub><br>
 <sub>地球儀を回して首都を選び、その街の建築様式で一階ずつ建てる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
 <b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
 <sub><a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 48 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ 動画</a></sub><br>
 <sub>2D物理サンドボックスで小舟を動かし、木が燃えると浮力やバランスがどう変わるか観察する。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/"><img src="../assets/gifs/140.gif" width="100%" alt="Seo So-young"></a><br>
 <b><a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/">Seo So-young</a></b><br>
-<sub><a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 44 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 45 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ 動画</a></sub><br>
 <sub>レイヤーに分けた2Dの顔をドラッグして9方向の動きを確認する。</sub>
 </td>
 <td width="33%" valign="top">
@@ -120,14 +127,14 @@
 <sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ 動画</a></sub><br>
 <sub>文字、図形、3Dモデルに成長する動的な質感を加えるオープンソースの WebGPU ツールキット。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
 <b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
 <sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 44 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ 動画</a></sub><br>
 <sub>ウサギの穴に飛び込み、額縁に収まった82の不思議なサイトを巡る。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles：タイルで語る Opus"></a><br>
 <b><a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site">Opus 5.6, in tiles：タイルで語る Opus</a></b><br>
@@ -140,14 +147,14 @@
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 38 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ 動画</a></sub><br>
 <sub>57 分で作られた Chrome 拡張。入力中に誤りへ下線を引き、Gmail・Notion・LinkedIn で使えます。約 100 KB の素の JavaScript。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
 <sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 35 · <a href="https://x.com/cihadilbas/status/2135696958274859021">投稿</a></sub><br>
 <sub>イスタンブールの39区と961地区のデータを地図上で比較できる。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/escape-the-screen/"><img src="../assets/gifs/263.gif" width="100%" alt="Escape the Screen"></a><br>
 <b><a href="https://souranyp-stack.github.io/escape-the-screen/">Escape the Screen</a></b><br>
@@ -161,14 +168,14 @@
 <sub><a href="https://x.com/LiEvancool">@LiEvancool</a> · ♥ 26 · <a href="https://x.com/LiEvancool/status/2135607372911640628">▶ 動画</a></sub><br>
 <sub>宇宙のビッグバンから現代の AI までを 28 枚のスライドでたどる。英語と中国語に対応。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
 <b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
 <sub><a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 24 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ 動画</a></sub><br>
 <sub>Claude デスクトップ版の Code タブでチャットの書体、色、動く枠を組み合わせる。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/gurolcaydas/erpwithclaude"><img src="../assets/gifs/233.gif" width="100%" alt="erpwithclaude"></a><br>
 <b><a href="https://github.com/gurolcaydas/erpwithclaude">erpwithclaude</a></b><br>
@@ -181,18 +188,18 @@
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ 動画</a></sub><br>
 <sub>傘をテーマにした日本語のサイバーパンク風製品ページ。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
-<b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
-<sub>🆕 · <a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ 動画</a></sub><br>
-<sub>絵に描かれた月と実際の夜空を照らし合わせ、78点の絵画が描く日付を推定します。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
+<b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
+<sub><a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ 動画</a></sub><br>
+<sub>絵に描かれた月と実際の夜空を照らし合わせ、78点の絵画が描く日付を推定します。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
 <b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
-<sub>🆕 · <a href="https://x.com/KilledByAPixel">@KilledByAPixel</a> · ♥ 17 · <a href="https://x.com/KilledByAPixel/status/2136566831876026761">投稿</a></sub><br>
+<sub><a href="https://x.com/KilledByAPixel">@KilledByAPixel</a> · ♥ 17 · <a href="https://x.com/KilledByAPixel/status/2136566831876026761">投稿</a></sub><br>
 <sub>アヒルや歯車、自作の形を繰り返し模様に隠してステレオグラムを作れます。</sub><br>
 <sub><a href="https://github.com/KilledByAPixel/stereogram">ソースコード</a></sub>
 </td>
@@ -202,14 +209,14 @@
 <sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ 動画</a></sub><br>
 <sub>Opus 5.6で作ったiPhone用キーボード。OpenAI APIで校正、書き換え、音声入力ができる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
 <b><a href="https://rajupp.com">Raju PP</a></b><br>
 <sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 16 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ 動画</a></sub><br>
 <sub>10年間眠っていた個人サイトが、クリケット場をトップページにして復活。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
@@ -222,18 +229,18 @@
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ 動画</a></sub><br>
 <sub>スネークゲームを拡大して、ゲームを動かす基板、チップ、論理ゲートを見ていく。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
 <sub><a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 動画</a></sub><br>
 <sub>飲んだコーヒーと一緒に過ごした人を記録する日記アプリをアニメーションで紹介。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://love-hate-ai.gruberbuilds.com/"><img src="../assets/gifs/369.gif" width="100%" alt="Love, Hate & AI"></a><br>
 <b><a href="https://love-hate-ai.gruberbuilds.com/">Love, Hate & AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ 動画</a></sub><br>
 <sub>動物をなでるか野菜を投げるか。世界中の人の選択で変わる動物たちの気分を見てみよう。</sub>
 </td>
 <td width="33%" valign="top">
@@ -242,20 +249,28 @@
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ 動画</a></sub><br>
 <sub>Am から始めて、3Dの手のモデルでギターコードの押さえ方を確認する。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
+<b><a href="https://dan.dev">dan.dev</a></b><br>
+<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 8 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ 動画</a></sub><br>
+<sub>作者の個人サイトで、レイヤーに分けた写真が視差で動き出す様子を楽しめます。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 動画</a></sub><br>
 <sub>糸を引いてセーターのようなページをほどき、好きな言葉を編み込もう。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
 <sub><a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 6 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ 動画</a></sub><br>
 <sub>インタラクティブな地図でビシュケクの冬のスモッグの発生源を探る。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
@@ -269,20 +284,14 @@
 <sub>ジェネレーターを調整して自分だけのイソギンチャクや植物を育てます。</sub><br>
 <sub><a href="https://github.com/Onyro/onyro-tools">ソースコード</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
-<b><a href="https://dan.dev">dan.dev</a></b><br>
-<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 6 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ 動画</a></sub><br>
-<sub>作者の個人サイトで、レイヤーに分けた写真が視差で動き出す様子を楽しめます。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">投稿</a></sub><br>
 <sub>封筒の封蝋を開けてクリスマスのメッセージを読もう。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>

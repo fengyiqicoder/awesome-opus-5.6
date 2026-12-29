@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 54 個
+# 🎬 動畫與短片 · 全部 56 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.4k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.6k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
 <sub>一根粉筆在黑板上自己寫起字來。這部講述技術奇點的短片用程式碼生成畫面和聲音。</sub>
 </td>
 <td width="33%" valign="top">
@@ -21,7 +21,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/garycaogan/gary-hometown-3d"><img src="../assets/gifs/197.gif" width="100%" alt="江南老家"></a><br>
 <b><a href="https://github.com/garycaogan/gary-hometown-3d">江南老家</a></b><br>
-<sub><a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.4k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/GaryAIytb">@GaryAIytb</a> · ♥ 6.5k · <a href="https://x.com/GaryAIytb/status/2135698097284194445">▶ 影片</a></sub><br>
 <sub>用 Blender 重建江南老屋與庭院，46 秒一鏡到底。</sub>
 </td>
 </tr>
@@ -80,17 +80,23 @@
 <sub>畫面、配樂、演唱全用程式碼完成的同人動畫（原貼文誤寫成一拳超人，作者已在回覆中更正）。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
+<b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.0k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 影片</a></sub><br>
+<sub>雨夜，一架競速無人機在港口追逐貨運列車。45 秒一鏡到底。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide：程式碼唱的《Danny Boy》"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide：程式碼唱的《Danny Boy》</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 影片</a></sub><br>
 <sub>用純 Python 寫出的人聲唱《Danny Boy》，畫面也是程式碼手繪；不用 TTS、不用取樣、不用函式庫，一個 HTML 檔，儲存庫附提示詞。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 835 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 843 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 影片</a></sub><br>
 <sub>一台小機器在沙地醒來，每遇到障礙就改造自己的身體。附 Python 和 Slang 原始碼。</sub>
 </td>
 <td width="33%" valign="top">
@@ -99,18 +105,18 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 影片</a></sub><br>
 <sub>作者稱這個模型為「Opus Next」。畫面用 Python 畫，配樂和演唱用零依賴 JavaScript 合成，儲存庫附提示詞。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
-<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 影片</a></sub><br>
-<sub>瀏覽器分頁一關，畫裡的鵜鶘就墜入零號島上空的風暴。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
+<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 影片</a></sub><br>
+<sub>瀏覽器分頁一關，畫裡的鵜鶘就墜入零號島上空的風暴。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 431 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 434 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 影片</a></sub><br>
 <sub>從滑雪者的視角衝下雪坡，沿途的樹木、雪花和呼出的白氣都由 Python 生成，在 Blender 裡算繪。</sub>
 </td>
 <td width="33%" valign="top">
@@ -119,18 +125,18 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 419 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 影片</a></sub><br>
 <sub>雲端的世界像蛋糕一樣切開，鏡頭一路穿過八個國家。附 Blender 場景。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/anthropicipo"><img src="../assets/gifs/209.gif" width="100%" alt="Anthropic IPO"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/anthropicipo">Anthropic IPO</a></b><br>
 <sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 373 · <a href="https://x.com/hridyaagrawal/status/2135848658075836852">▶ 影片</a></sub><br>
 <sub>用 HyperFrames 以程式碼重製 Anthropic 短片，附原片對照。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 320 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 324 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 影片</a></sub><br>
 <sub>四分鐘的程式動畫，講述一張能變成萬物的紙和摺紙人的故事。</sub>
 </td>
 <td width="33%" valign="top">
@@ -139,14 +145,14 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 305 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 影片</a></sub><br>
 <sub>一次生成、沒有修改：城市站起來變成 600 公尺的機器人大戰海中巨獸。66 秒 3D 短片加可玩的格鬥，一個 three.js HTML 檔；提示詞和原始碼都在儲存庫。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/octopus-lab"><img src="../assets/gifs/297.gif" width="100%" alt="Octopus Lab"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/octopus-lab">Octopus Lab</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 288 · <a href="https://x.com/pradeepXkapoor/status/2136064789621416055">▶ 影片</a></sub><br>
 <sub>用 Python 和 Blender 模擬章魚在海床上爬行，腕足的動作由程式碼生成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/nature-redrawn"><img src="../assets/gifs/271.gif" width="100%" alt="Nature, Redrawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/nature-redrawn">Nature, Redrawn</a></b><br>
@@ -159,14 +165,14 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 203 · <a href="https://x.com/chetaslua/status/2136038635124507051">▶ 影片</a></sub><br>
 <sub>三把劍在雨夜的湖面交鋒，Three.js 即時繪製這場 29 秒的對決。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper — 天空拉鍊"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper — 天空拉鍊</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 168 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 影片</a></sub><br>
 <sub>在這部 40 秒的 three.js 短片中，一個孩子拉開天空，露出一片珊瑚海。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="../assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
@@ -179,14 +185,14 @@
 <sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 150 · <a href="https://x.com/SkyeSharkie/status/2136091987145277840">▶ 影片</a></sub><br>
 <sub>用 Blender 重建湖畔婚禮，桌上兩杯茶冒著熱氣，台階旁漂著 17 艘紙船。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/snow-globe"><img src="../assets/gifs/119.gif" width="100%" alt="Snow Globe"></a><br>
 <b><a href="https://github.com/anstapnever/snow-globe">Snow Globe</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 147 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 146 · <a href="https://x.com/anstapnever/status/2135410465815863417">▶ 影片</a></sub><br>
 <sub>一個小生靈想摸到真正的雪。30 秒的短片，附 Blender 算繪腳本與原始碼。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/"><img src="../assets/gifs/072.gif" width="100%" alt="Hanagasumi"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/hanagasumi/">Hanagasumi</a></b><br>
@@ -200,14 +206,14 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 129 · <a href="https://x.com/RezAIT00/status/2135854389134860356">▶ 影片</a></sub><br>
 <sub>機器人穿過廢墟的 3D 短片，由 Opus 5.6 和 Astra 6.3 共同製作。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/city-after-dark"><img src="../assets/gifs/349.gif" width="100%" alt="City After Dark"></a><br>
 <b><a href="https://github.com/Leonxlnx/city-after-dark">City After Dark</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 125 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 125 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ 影片</a></sub><br>
 <sub>用程式碼生成三萬棟樓，看這座虛構城市從紅色暮光走向清晨。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/nithinaru/claude-launch"><img src="../assets/gifs/437.gif" width="100%" alt="Ordinary Days"></a><br>
 <b><a href="https://github.com/nithinaru/claude-launch">Ordinary Days</a></b><br>
@@ -220,55 +226,55 @@
 <sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 117 · <a href="https://x.com/SkyeSharkie/status/2135482962259182037">▶ 影片</a></sub><br>
 <sub>機器人做了張雙人長椅，搬到雪地裡。附 Blender 場景和動畫原始碼。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star"><img src="../assets/gifs/244.gif" width="100%" alt="Marmalade and the Midnight Star"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/marmalade-and-the-midnight-star">Marmalade and the Midnight Star</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 108 · <a href="https://x.com/RezAIT00/status/2136101875149640063">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 107 · <a href="https://x.com/RezAIT00/status/2136101875149640063">▶ 影片</a></sub><br>
 <sub>平安夜全村的燈都熄了，點燈貓提著最後一盞燈爬上聖誕樹。Blender 無對白短片。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open"><img src="../assets/gifs/215.gif" width="100%" alt="Wide Open"></a><br>
+<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open">Wide Open</a></b><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 97 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ 影片</a></sub><br>
+<sub>107 秒的第一人稱長鏡頭，穿越時空和七個世界。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/raindrop-worlds"><img src="../assets/gifs/381.gif" width="100%" alt="Raindrop Worlds"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/raindrop-worlds">Raindrop Worlds</a></b><br>
 <sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 97 · <a href="https://x.com/RezAIT00/status/2136809254468440576">▶ 影片</a></sub><br>
 <sub>鏡頭穿過窗上的雨滴，在微縮世界之間穿梭，最後回到起點。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open"><img src="../assets/gifs/215.gif" width="100%" alt="Wide Open"></a><br>
-<b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open">Wide Open</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 95 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ 影片</a></sub><br>
-<sub>107 秒的第一人稱長鏡頭，穿越時空和七個世界。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="../assets/gifs/169.gif" width="100%" alt="Someone on the 1:15"></a><br>
-<b><a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/">Someone on the 1:15</a></b><br>
-<sub><a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 89 · <a href="https://x.com/yoshi_visuals/status/2135725348658753753">▶ 影片</a></sub><br>
-<sub>在鄉間鐵路旁轉動鏡頭，從不同角度觀看這部動畫。</sub><br>
-<sub><a href="https://github.com/yoshi-visuals/shorts/tree/main/someone-on-the-115">原始碼</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="../assets/gifs/169.gif" width="100%" alt="Someone on the 1:15"></a><br>
+<b><a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/">Someone on the 1:15</a></b><br>
+<sub><a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 91 · <a href="https://x.com/yoshi_visuals/status/2135725348658753753">▶ 影片</a></sub><br>
+<sub>在鄉間鐵路旁轉動鏡頭，從不同角度觀看這部動畫。</sub><br>
+<sub><a href="https://github.com/yoshi-visuals/shorts/tree/main/someone-on-the-115">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/warm-island"><img src="../assets/gifs/138.gif" width="100%" alt="Warm Island"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/warm-island">Warm Island</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 87 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 88 · <a href="https://x.com/pradeepXkapoor/status/2135542153074143320">▶ 影片</a></sub><br>
 <sub>每敲一個字母，海面上就多浮現一部分手繪風小島。附 Three.js 原始碼。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/chess-war"><img src="../assets/gifs/417.gif" width="100%" alt="Chess War"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/chess-war">Chess War</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 78 · <a href="https://x.com/RezAIT00/status/2136922008977817646">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 79 · <a href="https://x.com/RezAIT00/status/2136922008977817646">▶ 影片</a></sub><br>
 <sub>把 1858 年的一盤棋拍成戰爭短片，棋盤上每格都是一片戰場。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
-<b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
-<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 68 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ 影片</a></sub><br>
-<sub>用 HyperFrames 和程式碼重製 Grok Bot 的展示短片，附原版對照。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
+<b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
+<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 69 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ 影片</a></sub><br>
+<sub>用 HyperFrames 和程式碼重製 Grok Bot 的展示短片，附原版對照。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
 <b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
@@ -278,8 +284,16 @@
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 59 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 59 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ 影片</a></sub><br>
 <sub>小機器人抱著布偶太空人奔向飛船，身後掀起 1.2 公里高的巨浪。整部短片用 Three.js 製作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 59 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 影片</a></sub><br>
+<sub>一個頭部是攝影機的人走進廢棄的地鐵站，列車醒了。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
@@ -287,28 +301,20 @@
 <sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 57 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 影片</a></sub><br>
 <sub>一名警員趕到沙漠加油站，燈亮著，咖啡還是熱的，卻不見一個人。98 秒的 Three.js 恐怖短片。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
-<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 57 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 影片</a></sub><br>
-<sub>一個頭部是攝影機的人走進廢棄的地鐵站，列車醒了。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
 <b><a href="https://github.com/Andretuta/carcara">Carcará</a></b><br>
 <sub><a href="https://x.com/Algumporali2">@Algumporali2</a> · ♥ 55 · <a href="https://x.com/Algumporali2/status/2135409118282461273">▶ 影片</a></sub><br>
 <sub>從亞馬遜飛到月球的三分鐘 3D 短片，每一幀都由 Three.js 繪製。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/laser-at-amc-recreation"><img src="../assets/gifs/231.gif" width="100%" alt="Laser at AMC"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/laser-at-amc-recreation">Laser at AMC</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 54 · <a href="https://x.com/RezAIT00/status/2135773635918889292">▶ 影片</a></sub><br>
 <sub>作者憑記憶用程式碼重製電影院映前的彩色雷射秀。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike"><img src="../assets/gifs/291.gif" width="100%" alt="One Strike"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike">One Strike</a></b><br>
@@ -318,23 +324,31 @@
 <td width="33%" valign="top">
 <a href="https://github.com/marcyxoxo/last-christmas-delivery"><img src="../assets/gifs/400.gif" width="100%" alt="The Last Christmas Delivery"></a><br>
 <b><a href="https://github.com/marcyxoxo/last-christmas-delivery">The Last Christmas Delivery</a></b><br>
-<sub>🆕 · <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 44 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 45 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ 影片</a></sub><br>
 <sub>小精靈皮普在平安夜發現一份被遺忘的禮物。每個鏡頭都用 Python 在 Blender 中生成。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/matthewthedude/anime-playbook"><img src="../assets/gifs/355.gif" width="100%" alt="The History of AI"></a><br>
-<b><a href="https://github.com/matthewthedude/anime-playbook">The History of AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 24 · <a href="https://x.com/matthewabides/status/2136715396191261150">▶ 影片</a></sub><br>
-<sub>用程式碼繪製的 AI 簡史動畫，附分鏡、劇本和影片生成原始碼。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
+<sub>🆕 · <a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 28 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 影片</a></sub><br>
+<sub>這部 89 秒的 Three.js 懸疑短片以第一人稱呈現。你冒著暴風雪開車來到一座廢棄的雷達站，發現一群人正仰望天空。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/matthewthedude/anime-playbook"><img src="../assets/gifs/355.gif" width="100%" alt="The History of AI"></a><br>
+<b><a href="https://github.com/matthewthedude/anime-playbook">The History of AI</a></b><br>
+<sub><a href="https://x.com/matthewabides">@matthewabides</a> · ♥ 25 · <a href="https://x.com/matthewabides/status/2136715396191261150">▶ 影片</a></sub><br>
+<sub>用程式碼繪製的 AI 簡史動畫，附分鏡、劇本和影片生成原始碼。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-knight"><img src="../assets/gifs/466.gif" width="100%" alt="The Knight"></a><br>
 <b><a href="https://github.com/anstapnever/the-knight">The Knight</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 18 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 19 · <a href="https://x.com/anstapnever/status/2137300087143551336">▶ 影片</a></sub><br>
 <sub>騎士在洞穴中遇見巨龍。Tripo 製作模型，Opus 5.6 為 26 個鏡頭製作動畫。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/geode-heart"><img src="../assets/gifs/223.gif" width="100%" alt="Geode Heart"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/geode-heart">Geode Heart</a></b><br>
@@ -347,14 +361,14 @@
 <sub><a href="https://x.com/yoerendev">@yoerendev</a> · ♥ 12 · <a href="https://x.com/yoerendev/status/2135370333368770569">▶ 影片</a></sub><br>
 <sub>翼龍追獵恐龍的 63 秒短片，畫面和聲音都由程式生成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TonyFyled/do-not-answer"><img src="../assets/gifs/474.gif" width="100%" alt="DO NOT ANSWER"></a><br>
 <b><a href="https://github.com/TonyFyled/do-not-answer">DO NOT ANSWER</a></b><br>
 <sub>🆕 · <a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 9 · <a href="https://x.com/askKlaus/status/2137250868949123554">▶ 影片</a></sub><br>
 <sub>提燈人涉水穿過被淹沒的大教堂。用 Python 製作的 30 秒恐怖短片。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
 <b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
