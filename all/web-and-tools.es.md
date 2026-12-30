@@ -15,7 +15,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
 <b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.3k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.3k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
 <sub>Personaliza colores, trazos y animaciones de más de 8000 iconos y expórtalos en SVG o PNG.</sub>
 </td>
 <td width="33%" valign="top">
@@ -41,11 +41,17 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 850 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 851 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Video</a></sub><br>
 <sub>Desplázate por la web de una marca ficticia para ver labiales y muestras de color dibujados con código.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
+<b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
+<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 544 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Video</a></sub><br>
+<sub>Usa Anima desde el navegador para generar ilustraciones con la CPU sin una tarjeta gráfica dedicada.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
@@ -54,15 +60,9 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://github.com/emollick/onet-tasks">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
-<b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 439 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Video</a></sub><br>
-<sub>Usa Anima desde el navegador para generar ilustraciones con la CPU sin una tarjeta gráfica dedicada.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub>🆕 · <a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 404 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
+<sub><a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 410 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
 <sub>Observa un corazón en 3D y descubre cómo se genera cada onda del ECG.</sub>
 </td>
 </tr>
@@ -76,22 +76,28 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/koiusa/Image2Mecha"><img src="../assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
 <b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
-<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 296 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">Publicación</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 308 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">Publicación</a></sub><br>
 <sub>Convierte un dibujo de un robot en un modelo articulado de Blender. Incluye seis ejemplos.</sub><br>
 <sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
-<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 268 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Video</a></sub><br>
-<sub>Convierte una ciudad en una maqueta de papel y cambia la estación, el tiempo y la hora del día.</sub>
+<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
+<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
+<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 305 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ Video</a></sub><br>
+<sub>Un motor de renderizado por CPU escrito en Rust. La demo sigue a una babosa que cruza una terraza de madera bajo la lluvia.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
+<b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 269 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Video</a></sub><br>
+<sub>Convierte una ciudad en una maqueta de papel y cambia la estación, el tiempo y la hora del día.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 266 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
 <sub>Modela el terreno, construye castillos y alterna entre 40 estilos visuales en tiempo real.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">Código fuente</a></sub>
 </td>
@@ -100,12 +106,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
 <sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
 <sub>Consulta la carga y las actualizaciones de Arch Linux. El autor rediseñó la interfaz de terminal con Opus 5.6.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
-<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
-<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 174 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ Video</a></sub><br>
-<sub>Un motor de renderizado por CPU escrito en Rust. La demo sigue a una babosa que cruza una terraza de madera bajo la lluvia.</sub>
 </td>
 </tr>
 <tr>
@@ -118,13 +118,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 90 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 91 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
 <sub>Gira el globo, elige una capital y construye planta a planta al estilo local.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/drawn-out"><img src="../assets/gifs/555.gif" width="100%" alt="Drawn Out"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/drawn-out">Drawn Out</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 66 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 81 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ Video</a></sub><br>
 <sub>Traza unas líneas y conviértelas en paisajes en miniatura, ciudades, ciudades subterráneas o monstruos.</sub>
 </td>
 </tr>
@@ -144,7 +144,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Video</a></sub><br>
 <sub>Herramientas WebGPU de código abierto para añadir superficies animadas que crecen sobre textos, formas y modelos 3D.</sub>
 </td>
 </tr>
@@ -219,7 +219,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
 <b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
-<sub><a href="https://x.com/KilledByAPixel">@KilledByAPixel</a> · ♥ 17 · <a href="https://x.com/KilledByAPixel/status/2136566831876026761">Publicación</a></sub><br>
+<sub><a href="https://x.com/KilledByAPixel">@KilledByAPixel</a> · ♥ 18 · <a href="https://x.com/KilledByAPixel/status/2136566831876026761">Publicación</a></sub><br>
 <sub>Crea estereogramas ocultando un pato de goma, engranajes o tu propia figura en un patrón repetido.</sub><br>
 <sub><a href="https://github.com/KilledByAPixel/stereogram">Código fuente</a></sub>
 </td>
@@ -264,24 +264,24 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Acaricia a las criaturas o lánzales verduras y mira cómo cambia su ánimo con los votos de todo el mundo.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
+<b><a href="https://dan.dev">dan.dev</a></b><br>
+<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 10 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Video</a></sub><br>
+<sub>En la web personal del autor, las fotos divididas en capas cobran vida con el efecto de paralaje.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/sddamico/outshine-engine"><img src="../assets/gifs/566.gif" width="100%" alt="Outshine Engine"></a><br>
 <b><a href="https://github.com/sddamico/outshine-engine">Outshine Engine</a></b><br>
 <sub>🆕 · <a href="https://x.com/sddamico">@sddamico</a> · ♥ 9 · <a href="https://x.com/sddamico/status/2137576631128523188">Publicación</a></sub><br>
 <sub>Un motor de inferencia local escrito en Blood y CUDA para ejecutar Muse Glimmer 1.5 en una RTX 5090.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
 <b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Video</a></sub><br>
 <sub>Consulta las posiciones de los acordes de guitarra en una mano 3D, empezando por Am.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
-<b><a href="https://dan.dev">dan.dev</a></b><br>
-<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 8 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Video</a></sub><br>
-<sub>En la web personal del autor, las fotos divididas en capas cobran vida con el efecto de paralaje.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
