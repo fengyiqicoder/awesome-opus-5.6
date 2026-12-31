@@ -41,7 +41,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 851 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 850 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Vidéo</a></sub><br>
 <sub>Faites défiler le site d’une marque fictive pour découvrir des rouges à lèvres et des échantillons de couleur dessinés en code.</sub>
 </td>
 </tr>
@@ -49,13 +49,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 544 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 677 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Vidéo</a></sub><br>
 <sub>Utilisez Anima dans le navigateur pour générer des illustrations sur le processeur, sans carte graphique dédiée.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 482 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vidéo</a></sub><br>
 <sub>Explorez 5 327 tâches de 806 métiers et consultez les travaux de l’IA et leurs notes.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Code source</a></sub>
 </td>
@@ -67,6 +67,12 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
+<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
+<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 346 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ Vidéo</a></sub><br>
+<sub>Un moteur de rendu sur processeur écrit en Rust. La démo suit une limace qui traverse une terrasse en bois sous la pluie.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
@@ -80,12 +86,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Transformez un dessin de robot en modèle articulé dans Blender. Six exemples inclus.</sub><br>
 <sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">Code source</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
-<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
-<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 305 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ Vidéo</a></sub><br>
-<sub>Un moteur de rendu sur processeur écrit en Rust. La démo suit une limace qui traverse une terrasse en bois sous la pluie.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -97,14 +97,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Vidéo</a></sub><br>
 <sub>Modelez le terrain, bâtissez des châteaux et passez d’un style graphique à l’autre parmi 40 en temps réel.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 180 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Vidéo</a></sub><br>
 <sub>Suivez la charge et les mises à jour d’Arch Linux. L’auteur a repensé l’interface du terminal avec Opus 5.6.</sub>
 </td>
 </tr>
@@ -118,13 +118,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 91 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 93 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Vidéo</a></sub><br>
 <sub>Faites tourner le globe, choisissez une capitale et bâtissez étage par étage dans le style local.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/drawn-out"><img src="../assets/gifs/555.gif" width="100%" alt="Drawn Out"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/drawn-out">Drawn Out</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 81 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 85 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ Vidéo</a></sub><br>
 <sub>Tracez quelques traits et transformez-les en paysages miniatures, villes, cités souterraines ou monstres.</sub>
 </td>
 </tr>
@@ -136,24 +136,24 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Déplacez un bateau dans un simulateur physique 2D et observez comment le bois qui brûle modifie sa flottabilité et son équilibre.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
+<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
+<sub><a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 46 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ Vidéo</a></sub><br>
+<sub>Plongez dans un terrier où 82 sites insolites sont exposés dans des cadres.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/"><img src="../assets/gifs/140.gif" width="100%" alt="Seo So-young"></a><br>
 <b><a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/">Seo So-young</a></b><br>
 <sub><a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 45 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ Vidéo</a></sub><br>
 <sub>Faites glisser un portrait 2D en calques pour tourner la tête dans neuf directions.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ Vidéo</a></sub><br>
 <sub>Boîte à outils WebGPU open source pour faire pousser des surfaces animées sur des textes, des formes et des modèles 3D.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
-<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
-<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 44 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ Vidéo</a></sub><br>
-<sub>Plongez dans un terrier où 82 sites insolites sont exposés dans des cadres.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles"></a><br>
@@ -172,7 +172,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
-<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 35 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Publication</a></sub><br>
+<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 34 · <a href="https://x.com/cihadilbas/status/2135696958274859021">Publication</a></sub><br>
 <sub>Comparez sur une carte les données des 39 districts et 961 quartiers d’Istanbul.</sub>
 </td>
 <td width="33%" valign="top">
@@ -226,7 +226,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
 <b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
-<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Vidéo</a></sub><br>
 <sub>Un clavier pour iPhone créé avec Opus 5.6. Il utilise les API d’OpenAI pour la correction, la reformulation et la dictée.</sub>
 </td>
 </tr>
@@ -234,7 +234,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
 <b><a href="https://rajupp.com">Raju PP</a></b><br>
-<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 16 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/rajupp">@rajupp</a> · ♥ 17 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ Vidéo</a></sub><br>
 <sub>Après dix ans de pause, un site personnel revient avec un terrain de cricket en page d’accueil.</sub>
 </td>
 <td width="33%" valign="top">
@@ -266,7 +266,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
-<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 10 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 11 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Vidéo</a></sub><br>
 <sub>Sur le site personnel du créateur, les photos découpées en couches s’animent grâce à la parallaxe.</sub>
 </td>
 </tr>
@@ -284,13 +284,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Observez les doigtés des accords de guitare sur une main en 3D, en commençant par Am.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
+<b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
+<sub><a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 8 · <a href="https://x.com/Onyro_Crypto/status/2137106313209651414">▶ Vidéo</a></sub><br>
+<sub>Réglez les générateurs pour faire pousser vos propres anémones et plantes.</sub><br>
+<sub><a href="https://github.com/Onyro/onyro-tools">Code source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Vidéo</a></sub><br>
 <sub>Tirez sur le fil pour détricoter cette page en forme de pull et y tricoter vos propres mots.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
@@ -302,13 +309,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Vidéo</a></sub><br>
 <sub>Parcourez la chronologie pour voir une même tour rattraper le propulseur puis le vaisseau.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
-<b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
-<sub>🆕 · <a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 6 · <a href="https://x.com/Onyro_Crypto/status/2137106313209651414">▶ Vidéo</a></sub><br>
-<sub>Réglez les générateurs pour faire pousser vos propres anémones et plantes.</sub><br>
-<sub><a href="https://github.com/Onyro/onyro-tools">Code source</a></sub>
 </td>
 </tr>
 <tr>

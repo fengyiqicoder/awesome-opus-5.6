@@ -41,7 +41,7 @@
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub>🆕 · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 851 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 850 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 영상</a></sub><br>
 <sub>가상의 립스틱 브랜드 사이트를 스크롤하면 코드로 그린 립스틱과 발색표가 나타난다.</sub>
 </td>
 </tr>
@@ -49,13 +49,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 544 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 677 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 영상</a></sub><br>
 <sub>브라우저에서 Anima를 조작해 별도의 그래픽 카드 없이 CPU로 일러스트를 생성하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 482 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
 <sub>806개 직종의 5,327가지 과제를 살펴보고 AI의 결과물과 평가를 확인하세요.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">소스 코드</a></sub>
 </td>
@@ -67,6 +67,12 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
+<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
+<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 346 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ 영상</a></sub><br>
+<sub>Rust로 작성한 CPU 렌더링 엔진. 데모 영상은 빗속에서 나무 데크를 기어가는 민달팽이를 따라갑니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/cc0-props/"><img src="../assets/gifs/307.gif" width="100%" alt="CC0 PROPS"></a><br>
 <b><a href="https://nayuengin.github.io/cc0-props/">CC0 PROPS</a></b><br>
@@ -80,12 +86,6 @@
 <sub>로봇 그림 한 장을 관절이 움직이는 Blender 모델로 만듭니다. 예제 6개가 포함돼 있습니다.</sub><br>
 <sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">소스 코드</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/tuzuminami/symplect3d"><img src="../assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
-<b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
-<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 305 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ 영상</a></sub><br>
-<sub>Rust로 작성한 CPU 렌더링 엔진. 데모 영상은 빗속에서 나무 데크를 기어가는 민달팽이를 따라갑니다.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -97,14 +97,14 @@
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 영상</a></sub><br>
 <sub>지형을 다듬고 성을 지으며 40가지 화풍을 실시간으로 바꾼다.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 180 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
 <sub>Arch Linux의 부하와 업데이트를 확인한다. 제작자가 Opus 5.6으로 터미널 화면을 새로 디자인했다.</sub>
 </td>
 </tr>
@@ -118,13 +118,13 @@
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub>🆕 · <a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 91 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 93 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 영상</a></sub><br>
 <sub>지구본을 돌려 수도를 고르고 현지 건축 양식으로 한 층씩 쌓아 올린다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/drawn-out"><img src="../assets/gifs/555.gif" width="100%" alt="Drawn Out"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/drawn-out">Drawn Out</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 81 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 85 · <a href="https://x.com/pradeepXkapoor/status/2137679460040401155">▶ 영상</a></sub><br>
 <sub>선 몇 개를 그려 미니어처 풍경과 도시, 지하 도시 또는 괴물로 바꿔 보세요.</sub>
 </td>
 </tr>
@@ -136,24 +136,24 @@
 <sub>2D 물리 샌드박스에서 배를 끌어 보고 나무가 타면서 부력과 균형이 어떻게 바뀌는지 관찰한다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
+<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
+<sub><a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 46 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ 영상</a></sub><br>
+<sub>토끼 굴로 뛰어들어 액자에 담긴 독특한 웹사이트 82개를 둘러본다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/"><img src="../assets/gifs/140.gif" width="100%" alt="Seo So-young"></a><br>
 <b><a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/">Seo So-young</a></b><br>
 <sub><a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 45 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ 영상</a></sub><br>
 <sub>레이어로 나눈 서소영의 2D 초상화를 드래그해 아홉 방향으로 고개를 돌려 본다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 44 · <a href="https://x.com/pradeepXkapoor/status/2136967797142143348">▶ 영상</a></sub><br>
 <sub>텍스트, 도형, 3D 모델에 자라나는 동적 표면을 입히는 오픈 소스 WebGPU 도구 모음입니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://senyo-labs.xyz/rabbit-hole"><img src="../assets/gifs/459.gif" width="100%" alt="Lost on the Internet"></a><br>
-<b><a href="https://senyo-labs.xyz/rabbit-hole">Lost on the Internet</a></b><br>
-<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 44 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ 영상</a></sub><br>
-<sub>토끼 굴로 뛰어들어 액자에 담긴 독특한 웹사이트 82개를 둘러본다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opus-56-in-tiles.fluxxrider.chatgpt.site"><img src="../assets/gifs/022.gif" width="100%" alt="Opus 5.6, in tiles: 타일로 만든 Opus 페이지"></a><br>
@@ -172,7 +172,7 @@
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
-<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 35 · <a href="https://x.com/cihadilbas/status/2135696958274859021">게시물</a></sub><br>
+<sub><a href="https://x.com/cihadilbas">@cihadilbas</a> · ♥ 34 · <a href="https://x.com/cihadilbas/status/2135696958274859021">게시물</a></sub><br>
 <sub>지도에서 이스탄불의 39개 구와 961개 동네의 데이터를 비교한다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -226,7 +226,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
 <b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
-<sub>🆕 · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ 영상</a></sub><br>
 <sub>Opus 5.6으로 만든 iPhone 키보드. OpenAI API를 이용해 교정, 재작성, 받아쓰기를 지원한다.</sub>
 </td>
 </tr>
@@ -234,7 +234,7 @@
 <td width="33%" valign="top">
 <a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
 <b><a href="https://rajupp.com">Raju PP</a></b><br>
-<sub>🆕 · <a href="https://x.com/rajupp">@rajupp</a> · ♥ 16 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/rajupp">@rajupp</a> · ♥ 17 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ 영상</a></sub><br>
 <sub>10년간 멈춰 있던 개인 사이트가 크리켓 경기장을 첫 화면으로 내세워 돌아왔다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -266,7 +266,7 @@
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
-<sub>🆕 · <a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 10 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 11 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ 영상</a></sub><br>
 <sub>작가의 개인 사이트에서 여러 층으로 나눈 사진이 시차 효과로 움직이는 모습을 보세요.</sub>
 </td>
 </tr>
@@ -284,13 +284,20 @@
 <sub>Am부터 시작해 3D 손 모델로 기타 코드 운지법을 확인한다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
+<b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
+<sub><a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 8 · <a href="https://x.com/Onyro_Crypto/status/2137106313209651414">▶ 영상</a></sub><br>
+<sub>생성기의 설정을 바꿔 나만의 말미잘과 식물을 키워 보세요.</sub><br>
+<sub><a href="https://github.com/Onyro/onyro-tools">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 영상</a></sub><br>
 <sub>실 끝을 당겨 스웨터처럼 짜인 웹페이지를 풀고 원하는 단어를 짜 넣어 보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
@@ -302,13 +309,6 @@
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ 영상</a></sub><br>
 <sub>시간축을 움직여 하나의 발사탑이 부스터와 우주선을 차례로 잡는 과정을 본다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
-<b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
-<sub>🆕 · <a href="https://x.com/Onyro_Crypto">@Onyro_Crypto</a> · ♥ 6 · <a href="https://x.com/Onyro_Crypto/status/2137106313209651414">▶ 영상</a></sub><br>
-<sub>생성기의 설정을 바꿔 나만의 말미잘과 식물을 키워 보세요.</sub><br>
-<sub><a href="https://github.com/Onyro/onyro-tools">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
