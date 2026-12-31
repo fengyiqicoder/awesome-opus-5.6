@@ -1,4 +1,4 @@
-# 🌍 3D 世界與場景 · 全部 128 個
+# 🌍 3D 世界與場景 · 全部 131 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · **繁體中文** · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -91,7 +91,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/pocket_tank"><img src="../assets/gifs/569.gif" width="100%" alt="Pocket Tank"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/pocket_tank">Pocket Tank</a></b><br>
-<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 894 · <a href="https://x.com/shapoco/status/2137926476481913341">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 921 · <a href="https://x.com/shapoco/status/2137926476481913341">▶ 影片</a></sub><br>
 <sub>傾斜 CoreP4X，螢幕裡的小魚缸會跟著晃，水面和折射的光斑也隨之變化。</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@
 <td width="33%" valign="top">
 <a href="https://mac-magic.surge.sh/"><img src="../assets/gifs/332.gif" width="100%" alt="Not Responding"></a><br>
 <b><a href="https://mac-magic.surge.sh/">Not Responding</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 464 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 465 · <a href="https://x.com/petergostev/status/2136582368693760028">▶ 影片</a></sub><br>
 <sub>從模擬的 Mac 桌面走進預設桌布，探索藏在背後的奇幻世界。</sub>
 </td>
 <td width="33%" valign="top">
@@ -220,7 +220,7 @@
 <td width="33%" valign="top">
 <a href="https://lambo.qwinty.my"><img src="../assets/gifs/519.gif" width="100%" alt="Lamborghini Aventador SVJ"></a><br>
 <b><a href="https://lambo.qwinty.my">Lamborghini Aventador SVJ</a></b><br>
-<sub>🆕 · <a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 345 · <a href="https://x.com/QwintyM/status/2137590128889491771">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 346 · <a href="https://x.com/QwintyM/status/2137590128889491771">▶ 影片</a></sub><br>
 <sub>轉動視角，查看這輛跑車的車身與座艙。</sub><br>
 <sub><a href="https://github.com/Qwinty/aventador-svj-webgpu">原始碼</a></sub>
 </td>
@@ -233,6 +233,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://bukit-batok.satviksinha.dev/"><img src="../assets/gifs/208.gif" width="100%" alt="Bukit Batok"></a><br>
+<b><a href="https://bukit-batok.satviksinha.dev/">Bukit Batok</a></b><br>
+<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 336 · <a href="https://x.com/SatvikSinh1572/status/2135897451508994089">▶ 影片</a></sub><br>
+<sub>漫步新加坡武吉巴督，沿途有組屋、地鐵和小桂林。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://tupras-stadyumu.pages.dev/"><img src="../assets/gifs/128.gif" width="100%" alt="Tüpraş Stadyumu"></a><br>
 <b><a href="https://tupras-stadyumu.pages.dev/">Tüpraş Stadyumu</a></b><br>
 <sub><a href="https://x.com/ekremdesign">@ekremdesign</a> · ♥ 314 · <a href="https://x.com/ekremdesign/status/2135403889012724059">▶ 影片</a></sub><br>
@@ -244,14 +250,14 @@
 <sub><a href="https://x.com/CAG_aurav">@CAG_aurav</a> · ♥ 301 · <a href="https://x.com/CAG_aurav/status/2136676313037693229">原文</a></sub><br>
 <sub>從阿塔爾橋出發，沿真實地圖探索阿默達巴德。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://her.lookmom.art"><img src="../assets/gifs/301.gif" width="100%" alt="Her"></a><br>
 <b><a href="https://her.lookmom.art">Her</a></b><br>
-<sub><a href="https://x.com/LOOKMOM">@LOOKMOM</a> · ♥ 285 · <a href="https://x.com/LOOKMOM/status/2136128120248033323">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LOOKMOM">@LOOKMOM</a> · ♥ 286 · <a href="https://x.com/LOOKMOM/status/2136128120248033323">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡並排查看表演影片和即時驅動的 3D 臉孔，觀察表情變化。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/physics-tower"><img src="../assets/gifs/453.gif" width="100%" alt="Physics Tower"></a><br>
 <b><a href="https://github.com/petergpt/physics-tower">Physics Tower</a></b><br>
@@ -265,20 +271,29 @@
 <sub>不用外部模型和貼圖，一個 HTML 檔一次做出的 three.js 挖土機模擬器，燈光、陰影、金屬質感接近實拍；附同一提示詞的 Opus 5.5 版對比。</sub><br>
 <sub><a href="https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx">Opus 5.5 version</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mrt.satviksinha.dev/"><img src="../assets/gifs/434.gif" width="100%" alt="Singapore’s MRT in 3D"></a><br>
+<b><a href="https://mrt.satviksinha.dev/">Singapore’s MRT in 3D</a></b><br>
+<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 232 · <a href="https://x.com/SatvikSinh1572/status/2136991617634746608">▶ 影片</a></sub><br>
+<sub>探索新加坡地鐵的 187 個車站，跟著列車穿梭全城。</sub><br>
+<sub><a href="https://github.com/satviksinha/sg-mrt">原始碼</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/ak47-christmas"><img src="../assets/gifs/373.gif" width="100%" alt="AK-47 Christmas"></a><br>
 <b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/ak47-christmas">AK-47 Christmas</a></b><br>
 <sub><a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 230 · <a href="https://x.com/wtfdivyanshh/status/2136477645940437093">▶ 影片</a></sub><br>
 <sub>掛著聖誕燈串、裝著拐杖糖彈匣的立體像素模型，發射的是雪球。附原始碼。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://toronto.formandelement.com/"><img src="../assets/gifs/212.gif" width="100%" alt="Toronto"></a><br>
 <b><a href="https://toronto.formandelement.com/">Toronto</a></b><br>
 <sub><a href="https://x.com/thirdchillest">@thirdchillest</a> · ♥ 218 · <a href="https://x.com/thirdchillest/status/2135951205000188234">▶ 影片</a></sub><br>
 <sub>從市政廳或聯合車站出發，切換時間和天氣，探索多倫多。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sam1983aing.github.io/minamo-house/opus-5-6/"><img src="../assets/gifs/494.gif" width="100%" alt="Minamo House"></a><br>
 <b><a href="https://sam1983aing.github.io/minamo-house/opus-5-6/">Minamo House</a></b><br>
@@ -293,14 +308,14 @@
 <sub>看 WebGPU 即時模擬海浪、泡沫和飛濺的水花。</sub><br>
 <sub><a href="https://github.com/jeantimex/Intertidal">原始碼</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35"><img src="../assets/gifs/270.gif" width="100%" alt="F-35"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/f35">F-35</a></b><br>
 <sub><a href="https://x.com/dottermon">@dottermon</a> · ♥ 169 · <a href="https://x.com/dottermon/status/2136027938348737018">▶ 影片</a></sub><br>
 <sub>在像素風夜空中與兩架僚機編隊飛行，切換機載視角。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ucsdsimulator.com/"><img src="../assets/gifs/348.gif" width="100%" alt="UC San Diego Campus Simulator"></a><br>
 <b><a href="https://ucsdsimulator.com/">UC San Diego Campus Simulator</a></b><br>
@@ -313,14 +328,14 @@
 <sub>🆕 · <a href="https://x.com/JieWang_ZJUI">@JieWang_ZJUI</a> · ♥ 164 · <a href="https://x.com/JieWang_ZJUI/status/2137799662325411891">▶ 影片</a></sub><br>
 <sub>在 MuJoCo 中模擬機械手臂操作伺服器機架，觀察零件接觸時的物理反應。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/33-tornado-over-the-farm"><img src="../assets/gifs/074.gif" width="100%" alt="Tornado over the Farm"></a><br>
 <b><a href="https://agentbattle.dev/match/33-tornado-over-the-farm">Tornado over the Farm</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 160 · <a href="https://x.com/ZazaGDev/status/2135149047178490347">▶ 影片</a></sub><br>
 <sub>夕陽下，龍捲風橫越農場。並排觀看 Opus 5.6 和 5.5 生成的兩個場景。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://meje-realism.vercel.app"><img src="../assets/gifs/440.gif" width="100%" alt="Meje"></a><br>
 <b><a href="https://meje-realism.vercel.app">Meje</a></b><br>
@@ -333,14 +348,14 @@
 <sub><a href="https://x.com/Tongesy">@Tongesy</a> · ♥ 146 · <a href="https://x.com/Tongesy/status/2136339173527396554">▶ 影片</a></sub><br>
 <sub>挑個時間抵達澳洲的努薩角，沿著黑斯廷斯街散步，再到主海灘衝浪。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/cosmos-cube"><img src="../assets/gifs/328.gif" width="100%" alt="Cosmos Cube"></a><br>
 <b><a href="https://sael.net/cosmos-cube">Cosmos Cube</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 144 · <a href="https://x.com/RyanSael/status/2136397553013072046">▶ 影片</a></sub><br>
 <sub>在 WebXR 中轉動立方體，近看橫跨五光年的創生之柱。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://yangin.ofd.works/"><img src="../assets/gifs/237.gif" width="100%" alt="Türkiye Orman Yangını Riski"></a><br>
 <b><a href="https://yangin.ofd.works/">Türkiye Orman Yangını Riski</a></b><br>
@@ -353,14 +368,14 @@
 <sub><a href="https://x.com/Mayuu_France">@Mayuu_France</a> · ♥ 91 · <a href="https://x.com/Mayuu_France/status/2135339056502562887">▶ 影片</a></sub><br>
 <sub>點擊切換到夜景，看看這間用 Three.js 搭建的咖啡館。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://singaride.com/"><img src="../assets/gifs/363.gif" width="100%" alt="Ride Around Singapore"></a><br>
 <b><a href="https://singaride.com/">Ride Around Singapore</a></b><br>
 <sub><a href="https://x.com/rajivjc">@rajivjc</a> · ♥ 91 · <a href="https://x.com/rajivjc/status/2136379671256375568">▶ 影片</a></sub><br>
 <sub>車把掛著一杯南洋咖啡，騎過濱海灣、牛車水、小印度和大巴窯。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/voidblade-katana"><img src="../assets/gifs/431.gif" width="100%" alt="Voidblade"></a><br>
 <b><a href="https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art/tree/main/voidblade-katana">Voidblade</a></b><br>
@@ -373,14 +388,14 @@
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 80 · <a href="https://x.com/ZazaGDev/status/2135176275681542353">▶ 影片</a></sub><br>
 <sub>用相同提示詞生成兩座水下城市，並排探索 Opus 5.6 和 Gemini 4 Neon 的版本。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://the-last-residence.pages.dev"><img src="../assets/gifs/520.gif" width="100%" alt="The Last Residence"></a><br>
 <b><a href="https://the-last-residence.pages.dev">The Last Residence</a></b><br>
 <sub>🆕 · <a href="https://x.com/0xKense1">@0xKense1</a> · ♥ 75 · <a href="https://x.com/0xKense1/status/2137548524577292743">▶ 影片</a></sub><br>
 <sub>探索 2079 年位於 38 樓的公寓，窗外的城市已被黃沙掩埋。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://floating-house-opus56.vercel.app"><img src="../assets/gifs/075.gif" width="100%" alt="The Floating House"></a><br>
 <b><a href="https://floating-house-opus56.vercel.app">The Floating House</a></b><br>
@@ -393,14 +408,14 @@
 <sub><a href="https://x.com/sebpravda">@sebpravda</a> · ♥ 61 · <a href="https://x.com/sebpravda/status/2137221302838861908">▶ 影片</a></sub><br>
 <sub>騎車穿越布拉格市中心和查理大橋，沿途有依實際時刻表行駛的電車。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flight-16.apps.grok.bot"><img src="../assets/gifs/463.gif" width="100%" alt="Starship Flight 16"></a><br>
 <b><a href="https://flight-16.apps.grok.bot">Starship Flight 16</a></b><br>
 <sub><a href="https://x.com/dongerino_">@dongerino_</a> · ♥ 59 · <a href="https://x.com/dongerino_/status/2137160271546479056">▶ 影片</a></sub><br>
 <sub>轉動地球，跳到星艦第 16 次飛行的任意時刻。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://istanbul.ofd.works"><img src="../assets/gifs/385.gif" width="100%" alt="İstanbul Toplu Taşıma"></a><br>
 <b><a href="https://istanbul.ofd.works">İstanbul Toplu Taşıma</a></b><br>
@@ -413,14 +428,14 @@
 <sub><a href="https://x.com/emilykelt06">@emilykelt06</a> · ♥ 54 · <a href="https://x.com/emilykelt06/status/2136878540041711998">▶ 影片</a></sub><br>
 <sub>在秋日午後的劍橋散步、騎車或撐篙泛舟。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA"><img src="../assets/gifs/012.gif" width="100%" alt="3D 鏤空機械錶"></a><br>
 <b><a href="https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA">3D 鏤空機械錶</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 53 · <a href="https://x.com/lucian__03/status/2125364841858953393">▶ 影片</a></sub><br>
 <sub>3D 鏤空機械錶：齒輪、發條、金屬質感，還有把每個零件拆開再組回去的動畫。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/5umm3r/softserve-physics"><img src="../assets/gifs/066.gif" width="100%" alt="Soft-serve Physics"></a><br>
 <b><a href="https://github.com/5umm3r/softserve-physics">Soft-serve Physics</a></b><br>
@@ -433,14 +448,14 @@
 <sub><a href="https://x.com/rishabhjaiz">@rishabhjaiz</a> · ♥ 51 · <a href="https://x.com/rishabhjaiz/status/2136713107552776653">▶ 影片</a></sub><br>
 <sub>騎著 Yulu 電動車穿梭班加羅爾的英迪拉城。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ododo1981-crypto.github.io/ike-no-nushi/"><img src="../assets/gifs/249.gif" width="100%" alt="池の主"></a><br>
 <b><a href="https://ododo1981-crypto.github.io/ike-no-nushi/">池の主</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 48 · <a href="https://x.com/akakuma0219/status/2136021773821075961">▶ 影片</a></sub><br>
 <sub>從五種生物的視角體驗池塘食物鏈。每次被吃掉，你就變成剛才的捕食者。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/watch/"><img src="../assets/gifs/168.gif" width="100%" alt="Mechanical Watch"></a><br>
 <b><a href="https://tomreilly.dev/watch/">Mechanical Watch</a></b><br>
@@ -454,8 +469,6 @@
 <sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · ♥ 47 · <a href="https://x.com/luckeyfaraday/status/2136877228117954679">▶ 影片</a></sub><br>
 <sub>從金門大橋出發，飛過 12.4 萬個星系。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tomreilly.dev/break-the-dam/"><img src="../assets/gifs/460.gif" width="100%" alt="Break the Dam"></a><br>
 <b><a href="https://tomreilly.dev/break-the-dam/">Break the Dam</a></b><br>
@@ -463,11 +476,19 @@
 <sub>調整水位，點擊壩體，慢動作觀察水壩如何潰決。</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/break-the-dam">原始碼</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/exhibition/the-tsunami"><img src="../assets/gifs/311.gif" width="100%" alt="The Tsunami"></a><br>
 <b><a href="https://agentbattle.dev/exhibition/the-tsunami">The Tsunami</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 45 · <a href="https://x.com/ZazaGDev/status/2136483043653410997">▶ 影片</a></sub><br>
 <sub>自由移動鏡頭，觀察海嘯衝進城市的過程，隨時暫停查看街道上的細節。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://angkor.satviksinha.dev/"><img src="../assets/gifs/320.gif" width="100%" alt="Angkor, King by King"></a><br>
+<b><a href="https://angkor.satviksinha.dev/">Angkor, King by King</a></b><br>
+<sub><a href="https://x.com/SatvikSinh1572">@SatvikSinh1572</a> · ♥ 45 · <a href="https://x.com/SatvikSinh1572/status/2136448377512714323">▶ 影片</a></sub><br>
+<sub>拖曳年份，看歷代高棉國王建造的寺廟在吳哥原址逐座升起。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dukecampus.augiebarr.com/"><img src="../assets/gifs/329.gif" width="100%" alt="Duke, on Foot"></a><br>
@@ -786,13 +807,20 @@
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/traffic-jam">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://wtfdivyanshh.github.io/toadstool-isle/"><img src="../assets/gifs/614.gif" width="100%" alt="Toadstool Isle"></a><br>
+<b><a href="https://wtfdivyanshh.github.io/toadstool-isle/">Toadstool Isle</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 9 · <a href="https://x.com/wtfdivyanshh/status/2138174148971307496">▶ 影片</a></sub><br>
+<sub>轉動長滿蘑菇的像素風浮島，切換到夜晚，看燈籠亮起來。</sub><br>
+<sub><a href="https://github.com/wtfdivyanshh/toadstool-isle">原始碼</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/28-cherry-blossom-temple"><img src="../assets/gifs/077.gif" width="100%" alt="Cherry Blossom Temple"></a><br>
 <b><a href="https://agentbattle.dev/match/28-cherry-blossom-temple">Cherry Blossom Temple</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 8 · <a href="https://x.com/ZazaGDev/status/2135108640746991818">▶ 影片</a></sub><br>
 <sub>並排遊覽兩座櫻花環繞的日式寺院，猜猜哪一座出自 Opus 5.6。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://firstfinal.studio/media/demos/how-many/index.html"><img src="../assets/gifs/121.gif" width="100%" alt="How Many Does It Take?"></a><br>
 <b><a href="https://firstfinal.studio/media/demos/how-many/index.html">How Many Does It Take?</a></b><br>
@@ -806,26 +834,19 @@
 <sub>透過掛鎖剖面觀察彈簧和鎖銷的運動。</sub><br>
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/lock">原始碼</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://little-saint-james.pages.dev"><img src="../assets/gifs/274.gif" width="100%" alt="Little Saint James"></a><br>
 <b><a href="https://little-saint-james.pages.dev">Little Saint James</a></b><br>
 <sub><a href="https://x.com/premwomp">@premwomp</a> · ♥ 8 · <a href="https://x.com/premwomp/status/2136090201747534237">▶ 影片</a></sub><br>
 <sub>依據公開照片重建的小聖詹姆斯島建築群，可在瀏覽器裡探索。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://emmyb0yy.github.io/milky-way/"><img src="../assets/gifs/475.gif" width="100%" alt="Explore the Milky Way"></a><br>
 <b><a href="https://emmyb0yy.github.io/milky-way/">Explore the Milky Way</a></b><br>
 <sub><a href="https://x.com/emmyb0y">@emmyb0y</a> · ♥ 8 · <a href="https://x.com/emmyb0y/status/2137224487934501262">▶ 影片</a></sub><br>
 <sub>穿梭 3D 銀河系，近距離探索不同的恆星系統。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://wtfdivyanshh.github.io/toadstool-isle/"><img src="../assets/gifs/614.gif" width="100%" alt="Toadstool Isle"></a><br>
-<b><a href="https://wtfdivyanshh.github.io/toadstool-isle/">Toadstool Isle</a></b><br>
-<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 8 · <a href="https://x.com/wtfdivyanshh/status/2138174148971307496">▶ 影片</a></sub><br>
-<sub>轉動長滿蘑菇的像素風浮島，切換到夜晚，看燈籠亮起來。</sub><br>
-<sub><a href="https://github.com/wtfdivyanshh/toadstool-isle">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://insideq3.pages.dev"><img src="../assets/gifs/156.gif" width="100%" alt="Inside the Leica Q3"></a><br>

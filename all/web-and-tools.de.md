@@ -1,4 +1,4 @@
-# 🧰 Webseiten & Tools · alle 47
+# 🧰 Webseiten & Tools · alle 48
 
 [← Zurück zur Liste](../README.de.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · **Deutsch** · [Русский](web-and-tools.ru.md)
 
@@ -49,7 +49,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 677 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 676 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Video</a></sub><br>
 <sub>Nutze Anima im Browser, um Illustrationen auf der CPU ohne separate Grafikkarte zu erzeugen.</sub>
 </td>
 <td width="33%" valign="top">
@@ -118,7 +118,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 93 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 94 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ Video</a></sub><br>
 <sub>Drehe den Globus, wähle eine Hauptstadt und baue Stockwerk für Stockwerk im örtlichen Stil.</sub>
 </td>
 <td width="33%" valign="top">
@@ -238,19 +238,25 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Nach zehn Jahren Pause kehrt eine persönliche Website mit einem Cricketfeld als Startseite zurück.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/0xkern/skyline/blob/main/my-city-screen.html"><img src="../assets/gifs/637.gif" width="100%" alt="Skyline: My City Screen"></a><br>
+<b><a href="https://github.com/0xkern/skyline/blob/main/my-city-screen.html">Skyline: My City Screen</a></b><br>
+<sub>🆕 · <a href="https://x.com/0x_kern">@0x_kern</a> · ♥ 17 · <a href="https://x.com/0x_kern/status/2138351763505700968">▶ Video</a></sub><br>
+<sub>Wähle ein Wahrzeichen und nutze die Fenster drum herum als Pixel für ein Foto oder einen Namen. Beim Wechsel des Blickwinkels zerfällt das Bild in Stadtlichter. Eigenständige HTML-Datei enthalten.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Video</a></sub><br>
 <sub>Erkunde 19 interaktive Szenen des in einer einzigen HTML-Datei nachgebauten Claude-Launchfilms.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Video</a></sub><br>
 <sub>Zoome in ein Snake-Spiel hinein, bis du die Platine, den Chip und die Logikgatter siehst, die es antreiben.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
@@ -263,14 +269,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ Video</a></sub><br>
 <sub>Streichle die flauschigen Tiere oder wirf Gemüse und beobachte, wie die Besucher weltweit ihre Stimmung beeinflussen.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
 <sub><a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 11 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Video</a></sub><br>
 <sub>Auf der persönlichen Website des Entwicklers kommen Fotos aus mehreren Ebenen durch den Parallaxeneffekt in Bewegung.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sddamico/outshine-engine"><img src="../assets/gifs/566.gif" width="100%" alt="Outshine Engine"></a><br>
 <b><a href="https://github.com/sddamico/outshine-engine">Outshine Engine</a></b><br>
@@ -283,6 +289,8 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Video</a></sub><br>
 <sub>Sieh dir Gitarrengriffe an einem 3D-Handmodell an, beginnend mit Am.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
 <b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
@@ -290,8 +298,6 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Passe die Generatoren an und lass eigene Seeanemonen und Pflanzen wachsen.</sub><br>
 <sub><a href="https://github.com/Onyro/onyro-tools">Quellcode</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
@@ -304,14 +310,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 6 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ Video</a></sub><br>
 <sub>Erkunde auf einer interaktiven Karte, woher der Wintersmog in Bischkek kommt.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Video</a></sub><br>
 <sub>Bewege den Zeitregler und sieh, wie ein Turm erst die Raketenstufe und dann das Raumschiff auffängt.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>

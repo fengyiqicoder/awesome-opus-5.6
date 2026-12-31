@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 47 个
+# 🧰 网页与工具 · 全部 48 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -49,7 +49,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 677 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 676 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 视频</a></sub><br>
 <sub>在浏览器里操作 Anima，用 CPU 生成插画，无需独立显卡。</sub>
 </td>
 <td width="33%" valign="top">
@@ -118,7 +118,7 @@
 <td width="33%" valign="top">
 <a href="https://storey.chirostudio.xyz"><img src="../assets/gifs/457.gif" width="100%" alt="Storey"></a><br>
 <b><a href="https://storey.chirostudio.xyz">Storey</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 93 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 94 · <a href="https://x.com/chirovisuals/status/2137177217172136265">▶ 视频</a></sub><br>
 <sub>转动地球仪，选一座首都，按当地建筑风格逐层盖楼。</sub>
 </td>
 <td width="33%" valign="top">
@@ -238,19 +238,25 @@
 <sub>停更十年的个人网站改版，首页变成了板球场。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/0xkern/skyline/blob/main/my-city-screen.html"><img src="../assets/gifs/637.gif" width="100%" alt="Skyline: My City Screen"></a><br>
+<b><a href="https://github.com/0xkern/skyline/blob/main/my-city-screen.html">Skyline: My City Screen</a></b><br>
+<sub>🆕 · <a href="https://x.com/0x_kern">@0x_kern</a> · ♥ 17 · <a href="https://x.com/0x_kern/status/2138351763505700968">▶ 视频</a></sub><br>
+<sub>选一处地标，用楼房的灯光拼出照片或文字。转动视角，图案就会散成万家灯火。附独立 HTML 文件。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 视频</a></sub><br>
 <sub>用一个 HTML 文件重现 Claude 发布片，19 个场景都能互动。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ 视频</a></sub><br>
 <sub>从贪吃蛇画面一路放大，看到运行游戏的电路板、芯片和逻辑门。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
@@ -263,14 +269,14 @@
 <sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ 视频</a></sub><br>
 <sub>给毛茸茸的小动物摸摸头或扔蔬菜，看看全球访客的选择如何改变它们的心情。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
 <sub><a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 11 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ 视频</a></sub><br>
 <sub>在作者的个人网站上，看分层照片如何通过视差动起来。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sddamico/outshine-engine"><img src="../assets/gifs/566.gif" width="100%" alt="Outshine Engine"></a><br>
 <b><a href="https://github.com/sddamico/outshine-engine">Outshine Engine</a></b><br>
@@ -283,6 +289,8 @@
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ 视频</a></sub><br>
 <sub>用三维手部模型查看吉他和弦指法，打开的是 Am 和弦。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
 <b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
@@ -290,8 +298,6 @@
 <sub>调整生成器的参数，创造形态各异的海葵和植物。</sub><br>
 <sub><a href="https://github.com/Onyro/onyro-tools">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
@@ -304,14 +310,14 @@
 <sub><a href="https://x.com/emirmaliq">@emirmaliq</a> · ♥ 6 · <a href="https://x.com/emirmaliq/status/2135282880469512322">▶ 视频</a></sub><br>
 <sub>通过交互地图了解比什凯克冬季烟雾的来源。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playablelaunch.com/double-catch"><img src="../assets/gifs/188.gif" width="100%" alt="The Double Catch"></a><br>
 <b><a href="https://playablelaunch.com/double-catch">The Double Catch</a></b><br>
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ 视频</a></sub><br>
 <sub>拖动时间轴，查看同一座发射塔如何先后接住助推器和飞船。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
