@@ -5,22 +5,22 @@
 <h3>Claude Opus 5.6로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-547-6b4eff)](#-게임)
-[![Demos](https://img.shields.io/badge/영상_데모-95-ff7a59)](#-영상-데모)
-[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--31-2ea44f)](#-기여하기)
+[![Works](https://img.shields.io/badge/작품-570-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-96-ff7a59)](#-영상-데모)
+[![Links checked](https://img.shields.io/badge/링크_확인-2027--01--01-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
 </div>
 
-Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습니다. 2026-12-31에 링크를 확인했으며 12시간마다 새 작품을 찾습니다.
+Claude Opus 5.6으로 만든 작품 570개와 데모 영상 96개를 모았습니다. 2027-01-01에 링크를 확인했으며 12시간마다 새 작품을 찾습니다.
 
 > Anthropic은 2026년 12월 21일 [Claude Opus 5.6을 정식 출시했습니다](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). 초기 테스트 작품도 포함하며, 사용 모델은 제작자가 밝힌 정보를 따릅니다.
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 306 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 131 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 48 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 62 · [📺 영상 데모](#-영상-데모) 95 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 321 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 136 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 50 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 63 · [📺 영상 데모](#-영상-데모) 96 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -61,7 +61,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://tome-gamma-nine.vercel.app/"><img src="assets/gifs/593.gif" width="100%" alt="TOME"></a><br>
 <b><a href="https://tome-gamma-nine.vercel.app/">TOME</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 15.4k · <a href="https://x.com/korodesign/status/2138112187659088327">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 15.5k · <a href="https://x.com/korodesign/status/2138112187659088327">▶ 영상</a></sub><br>
 <sub>주걱과 바늘, 실을 든 할머니가 되어 비 내리는 후쿠오카 덴진에서 싸우며 게고 공원까지 가세요.</sub>
 </td>
 </tr>
@@ -76,20 +76,20 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://tome-gamma-nine.vercel.app/"><img src="assets/gifs/593.gif" width="100%" alt="TOME"></a><br>
 <b><a href="https://tome-gamma-nine.vercel.app/">TOME</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 15.4k · <a href="https://x.com/korodesign/status/2138112187659088327">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 15.5k · <a href="https://x.com/korodesign/status/2138112187659088327">▶ 영상</a></sub><br>
 <sub>주걱과 바늘, 실을 든 할머니가 되어 비 내리는 후쿠오카 덴진에서 싸우며 게고 공원까지 가세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://anstap-ride.pages.dev/"><img src="assets/gifs/625.gif" width="100%" alt="Down the Wall"></a><br>
 <b><a href="https://anstap-ride.pages.dev/">Down the Wall</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 5.4k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.1k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 영상</a></sub><br>
 <sub>산악자전거로 가파른 비탈을 질주하며 바위를 피하고 점프할 때 착지 지점을 노리세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://auranthe.com"><img src="assets/gifs/537.gif" width="100%" alt="Auranthe"></a><br>
-<b><a href="https://auranthe.com">Auranthe</a></b><br>
-<sub>🆕 · <a href="https://x.com/saturadev">@saturadev</a> · ♥ 3.6k · <a href="https://x.com/saturadev/status/2137551706959573503">▶ 영상</a></sub><br>
-<sub>거대한 고리 안쪽에 펼쳐진 도시를 걸어서 탐험하거나 로딩 화면 없이 원하는 곳까지 날아가 보세요.</sub>
+<a href="https://foresttrail.pages.dev/"><img src="assets/gifs/624.gif" width="100%" alt="Forest Trail"></a><br>
+<b><a href="https://foresttrail.pages.dev/">Forest Trail</a></b><br>
+<sub>🆕 · <a href="https://x.com/diveshnaidoo">@diveshnaidoo</a> · ♥ 1.6k · <a href="https://x.com/diveshnaidoo/status/2138309050072703055">▶ 영상</a></sub><br>
+<sub>무선 조종 트럭으로 진흙탕과 개울을 건너 보세요. 타이어마다 시뮬레이션한 고무 블록 150개가 진흙을 밀어내요.</sub>
 </td>
 </tr>
 </table>
@@ -113,7 +113,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://tome-gamma-nine.vercel.app/"><img src="assets/gifs/593.gif" width="100%" alt="TOME"></a><br>
 <b><a href="https://tome-gamma-nine.vercel.app/">TOME</a></b><br>
-<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 15.4k · <a href="https://x.com/korodesign/status/2138112187659088327">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/korodesign">@korodesign</a> · ♥ 15.5k · <a href="https://x.com/korodesign/status/2138112187659088327">▶ 영상</a></sub><br>
 <sub>주걱과 바늘, 실을 든 할머니가 되어 비 내리는 후쿠오카 덴진에서 싸우며 게고 공원까지 가세요.</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://anstap-ride.pages.dev/"><img src="assets/gifs/625.gif" width="100%" alt="Down the Wall"></a><br>
 <b><a href="https://anstap-ride.pages.dev/">Down the Wall</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 5.4k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.1k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 영상</a></sub><br>
 <sub>산악자전거로 가파른 비탈을 질주하며 바위를 피하고 점프할 때 착지 지점을 노리세요.</sub>
 </td>
 </tr>
@@ -168,22 +168,22 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://www.woodxbt.xyz/nochute"><img src="assets/gifs/513.gif" width="100%" alt="No Chute"></a><br>
 <b><a href="https://www.woodxbt.xyz/nochute">No Chute</a></b><br>
-<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 3.5k · <a href="https://x.com/woodxbt/status/2137595760917045716">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 3.5k · <a href="https://x.com/woodxbt/status/2137595760917045716">▶ 영상</a></sub><br>
 <sub>자유 낙하하며 낙하산 가방을 잡고 최대한 낮은 고도에서 펼쳐 보세요.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://sofiacity.pages.dev"><img src="assets/gifs/511.gif" width="100%" alt="Sofia City"></a><br>
-<b><a href="https://sofiacity.pages.dev">Sofia City</a></b><br>
-<sub>🆕 · <a href="https://x.com/aantonov_">@aantonov_</a> · ♥ 2.4k · <a href="https://x.com/aantonov_/status/2137514196262597049">▶ 영상</a></sub><br>
-<sub>소피아 시내를 걷거나 직접 트램을 운전해 보세요.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://moongoons.app"><img src="assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
 <b><a href="https://moongoons.app">Moongoons</a></b><br>
 <sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.4k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 영상</a></sub><br>
 <sub>우주선 여섯 대 중 하나를 골라 지구 궤도에서 다른 플레이어와 공중전을 벌이세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sofiacity.pages.dev"><img src="assets/gifs/511.gif" width="100%" alt="Sofia City"></a><br>
+<b><a href="https://sofiacity.pages.dev">Sofia City</a></b><br>
+<sub><a href="https://x.com/aantonov_">@aantonov_</a> · ♥ 2.4k · <a href="https://x.com/aantonov_/status/2137514196262597049">▶ 영상</a></sub><br>
+<sub>소피아 시내를 걷거나 직접 트램을 운전해 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/hockey-online/play"><img src="assets/gifs/189.gif" width="100%" alt="Hockey Online"></a><br>
@@ -226,16 +226,16 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <sub>등각 시점으로 횃불이 비추는 던전을 탐험하세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://foresttrail.pages.dev/"><img src="assets/gifs/624.gif" width="100%" alt="Forest Trail"></a><br>
+<b><a href="https://foresttrail.pages.dev/">Forest Trail</a></b><br>
+<sub>🆕 · <a href="https://x.com/diveshnaidoo">@diveshnaidoo</a> · ♥ 1.6k · <a href="https://x.com/diveshnaidoo/status/2138309050072703055">▶ 영상</a></sub><br>
+<sub>무선 조종 트럭으로 진흙탕과 개울을 건너 보세요. 타이어마다 시뮬레이션한 고무 블록 150개가 진흙을 밀어내요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://lateforclassgame.com"><img src="assets/gifs/115.gif" width="100%" alt="Late for Class"></a><br>
 <b><a href="https://lateforclassgame.com">Late for Class</a></b><br>
 <sub><a href="https://x.com/suraj3">@suraj3</a> · ♥ 1.5k · <a href="https://x.com/suraj3/status/2135475420976050569">▶ 영상</a></sub><br>
 <sub>스케이트보드로 일리노이 대학교 캠퍼스를 가로질러 수업 시간에 맞춰 도착하세요. 트릭에 성공하면 추가 점수를 받습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://foresttrail.pages.dev/"><img src="assets/gifs/624.gif" width="100%" alt="Forest Trail"></a><br>
-<b><a href="https://foresttrail.pages.dev/">Forest Trail</a></b><br>
-<sub>🆕 · <a href="https://x.com/diveshnaidoo">@diveshnaidoo</a> · ♥ 1.4k · <a href="https://x.com/diveshnaidoo/status/2138309050072703055">▶ 영상</a></sub><br>
-<sub>무선 조종 트럭으로 진흙탕과 개울을 건너 보세요. 타이어마다 시뮬레이션한 고무 블록 150개가 진흙을 밀어내요.</sub>
 </td>
 </tr>
 <tr>
@@ -261,7 +261,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 306개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 321개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -278,14 +278,14 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://lab.edizegemercan.com/play/nobody/"><img src="assets/gifs/490.gif" width="100%" alt="Nobody"></a><br>
 <b><a href="https://lab.edizegemercan.com/play/nobody/">Nobody</a></b><br>
-<sub><a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 6.2k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ediz_mercan">@ediz_mercan</a> · ♥ 6.3k · <a href="https://x.com/ediz_mercan/status/2137246287665782863">▶ 영상</a></sub><br>
 <sub>실시간으로 그려지는 얼굴을 꼬집거나 슬라이더로 나이를 8세부터 90세까지 바꿔 보세요.</sub><br>
 <sub><a href="https://github.com/EddizEge/nobody">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auranthe.com"><img src="assets/gifs/537.gif" width="100%" alt="Auranthe"></a><br>
 <b><a href="https://auranthe.com">Auranthe</a></b><br>
-<sub>🆕 · <a href="https://x.com/saturadev">@saturadev</a> · ♥ 3.6k · <a href="https://x.com/saturadev/status/2137551706959573503">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/saturadev">@saturadev</a> · ♥ 3.6k · <a href="https://x.com/saturadev/status/2137551706959573503">▶ 영상</a></sub><br>
 <sub>거대한 고리 안쪽에 펼쳐진 도시를 걸어서 탐험하거나 로딩 화면 없이 원하는 곳까지 날아가 보세요.</sub>
 </td>
 </tr>
@@ -319,7 +319,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://toronto.eitanzur.ca"><img src="assets/gifs/553.gif" width="100%" alt="Roam Toronto"></a><br>
 <b><a href="https://toronto.eitanzur.ca">Roam Toronto</a></b><br>
-<sub>🆕 · <a href="https://x.com/eitanzur_">@eitanzur_</a> · ♥ 2.0k · <a href="https://x.com/eitanzur_/status/2137569241545015330">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/eitanzur_">@eitanzur_</a> · ♥ 2.0k · <a href="https://x.com/eitanzur_/status/2137569241545015330">▶ 영상</a></sub><br>
 <sub>실제 크기로 재현한 토론토 도심에서 유니언역을 출발해 경기장 관중석까지 걸어 보세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -354,7 +354,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/pocket_tank"><img src="assets/gifs/569.gif" width="100%" alt="Pocket Tank"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/pocket_tank">Pocket Tank</a></b><br>
-<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 921 · <a href="https://x.com/shapoco/status/2137926476481913341">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/shapoco">@shapoco</a> · ♥ 929 · <a href="https://x.com/shapoco/status/2137926476481913341">▶ 영상</a></sub><br>
 <sub>CoreP4X를 기울이면 작은 수조의 물이 출렁이고 바닥의 빛 무늬도 일렁입니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -366,7 +366,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://panot.albertglosada.com"><img src="assets/gifs/529.gif" width="100%" alt="Panot"></a><br>
 <b><a href="https://panot.albertglosada.com">Panot</a></b><br>
-<sub>🆕 · <a href="https://x.com/albertgl06">@albertgl06</a> · ♥ 820 · <a href="https://x.com/albertgl06/status/2137603493229928725">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/albertgl06">@albertgl06</a> · ♥ 820 · <a href="https://x.com/albertgl06/status/2137603493229928725">▶ 영상</a></sub><br>
 <sub>바르셀로나 보도블록의 무늬를 살펴보고 나만의 타일을 디자인해 보세요.</sub>
 </td>
 </tr>
@@ -374,7 +374,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="자전거 타는 펠리컨"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">자전거 타는 펠리컨</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 711 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 710 · <a href="https://x.com/notjazii/status/2125235869716287677">▶ 영상</a></sub><br>
 <sub>고전적인 「자전거 타는 펠리컨」 테스트를 3D 애니메이션 장면으로 만들었습니다.</sub><br>
 <sub><a href="https://tests.jazii.dev/">All tests</a></sub>
 </td>
@@ -387,7 +387,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"><img src="assets/gifs/085.gif" width="100%" alt="SFO Stands Up"></a><br>
 <b><a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html">SFO Stands Up</a></b><br>
-<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 686 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/simonw">@simonw</a> · ♥ 685 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 영상</a></sub><br>
 <sub>샌프란시스코 공항 터미널이 합체해 거대한 로봇으로 변하고 비행장을 가로지릅니다.</sub>
 </td>
 </tr>
@@ -395,7 +395,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://shirasagi-kappa.vercel.app/"><img src="assets/gifs/086.gif" width="100%" alt="Egret"></a><br>
 <b><a href="https://shirasagi-kappa.vercel.app/">Egret</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 677 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 678 · <a href="https://x.com/korodesign/status/2135307345446178843">▶ 영상</a></sub><br>
 <sub>산사에서 바다로 날아가는 백로를 따라가며 비행 장면의 3D 구조를 살펴보세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -415,7 +415,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://grease.booth.pm/items/9526862"><img src="assets/gifs/378.gif" width="100%" alt="SALT RUSH"></a><br>
 <b><a href="https://grease.booth.pm/items/9526862">SALT RUSH</a></b><br>
-<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 592 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 593 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ 영상</a></sub><br>
 <sub>달리는 집 두 채의 Blender 모델을 무료로 제공합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -434,7 +434,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 131개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 136개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -477,7 +477,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 850 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 848 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 영상</a></sub><br>
 <sub>가상의 립스틱 브랜드 사이트를 스크롤하면 코드로 그린 립스틱과 발색표가 나타난다.</sub>
 </td>
 </tr>
@@ -485,7 +485,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub>🆕 · <a href="https://x.com/gosrum">@gosrum</a> · ♥ 676 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 679 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 영상</a></sub><br>
 <sub>브라우저에서 Anima를 조작해 별도의 그래픽 카드 없이 CPU로 일러스트를 생성하세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -506,7 +506,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/tuzuminami/symplect3d"><img src="assets/gifs/556.gif" width="100%" alt="symplect3d"></a><br>
 <b><a href="https://github.com/tuzuminami/symplect3d">symplect3d</a></b><br>
-<sub>🆕 · <a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 346 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/tuzuminami">@tuzuminami</a> · ♥ 346 · <a href="https://x.com/tuzuminami/status/2137811906979397814">▶ 영상</a></sub><br>
 <sub>Rust로 작성한 CPU 렌더링 엔진. 데모 영상은 빗속에서 나무 데크를 기어가는 민달팽이를 따라갑니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -518,7 +518,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/koiusa/Image2Mecha"><img src="assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
 <b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
-<sub>🆕 · <a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 308 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">게시물</a></sub><br>
+<sub><a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 308 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">게시물</a></sub><br>
 <sub>로봇 그림 한 장을 관절이 움직이는 Blender 모델로 만듭니다. 예제 6개가 포함돼 있습니다.</sub><br>
 <sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">소스 코드</a></sub>
 </td>
@@ -533,7 +533,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 268 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 영상</a></sub><br>
 <sub>지형을 다듬고 성을 지으며 40가지 화풍을 실시간으로 바꾼다.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">소스 코드</a></sub>
 </td>
@@ -554,7 +554,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ko.md">전체 48개 보기 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ko.md">전체 50개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -585,7 +585,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="assets/gifs/002.gif" width="100%" alt="The Tea Ride: 81.6초 단편"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride: 81.6초 단편</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.7k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 영상</a></sub><br>
 <sub>HTML 파일 하나에 담긴 81.6초 단편으로, 하나의 악보가 신시사이저와 화면을 함께 움직입니다. 순수 three.js로 메시, 텍스처, 음표가 모두 코드이며 에셋은 없습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -632,17 +632,23 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/lennystepn-hue/night-train"><img src="assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
 <b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
-<sub>🆕 · <a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 영상</a></sub><br>
 <sub>비 오는 밤 항구에서 화물열차를 쫓는 레이싱 드론을 45초짜리 원테이크로 담았습니다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.1k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 영상</a></sub><br>
+<sub>물방울의 시점으로 변기의 소용돌이를 따라 배수관을 내려갑니다. 블렌더 장면과 시뮬레이션 코드를 제공합니다.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/don-film"><img src="assets/gifs/005.gif" width="100%" alt="DON!: 106초 「원피스」 팬 애니메이션"></a><br>
 <b><a href="https://github.com/ChetasLua/don-film">DON!: 106초 「원피스」 팬 애니메이션</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.1k · <a href="https://x.com/chetaslua/status/2125590864043082001">▶ 영상</a></sub><br>
 <sub>그림, 음악, 노래를 모두 코드로 만든 팬 애니메이션입니다(원본 게시물에 원펀맨으로 잘못 적었고 제작자가 답글로 정정했습니다).</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="assets/gifs/004.gif" width="100%" alt="Bide: 코드가 부르는 「Danny Boy」"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide: 코드가 부르는 「Danny Boy」</a></b><br>
@@ -655,30 +661,24 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 영상</a></sub><br>
 <sub>모래 위에서 깨어난 작은 기계가 장애물에 맞춰 몸을 바꿉니다. Python과 Slang 소스를 제공합니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="assets/gifs/006.gif" width="100%" alt="Go Satori: 118초 「드래곤볼」 팬 애니메이션"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori: 118초 「드래곤볼」 팬 애니메이션</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 영상</a></sub><br>
 <sub>제작자는 이 모델을 「Opus Next」라고 부릅니다. 화면은 Python으로 그리고 음악과 노래는 의존성 없는 JavaScript로 합성했으며, 저장소에 프롬프트가 있습니다.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
-<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 552 · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 영상</a></sub><br>
-<sub>물방울의 시점으로 변기의 소용돌이를 따라 배수관을 내려갑니다. 블렌더 장면과 시뮬레이션 코드를 제공합니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light"><img src="assets/gifs/573.gif" width="100%" alt="Slow Light"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light">Slow Light</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 551 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 552 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ 영상</a></sub><br>
 <sub>빛의 속도가 초속 8미터라면 어떨까요? 블렌더 애니메이션으로 적색편이와 청색편이, 광행차를 보여 줍니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 영상</a></sub><br>
 <sub>브라우저 탭이 닫히자 그림 속 펠리컨이 널 섬 상공의 폭풍 속으로 떨어집니다.</sub>
 </td>
 </tr>
@@ -686,13 +686,13 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 436 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 439 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 영상</a></sub><br>
 <sub>스키어의 시점으로 눈밭을 활강합니다. 나무와 눈송이, 하얀 입김까지 Python으로 생성하고 Blender로 렌더링했습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 420 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 418 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 영상</a></sub><br>
 <sub>구름 위 세계가 케이크처럼 갈라지고 카메라가 여덟 나라를 가로지른다. Blender 장면이 포함돼 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -706,7 +706,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 333 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 335 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 영상</a></sub><br>
 <sub>무엇으로든 변하는 종이와 그 종이를 접은 여자의 이야기를 코드로 그린 4분짜리 애니메이션입니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -724,7 +724,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.ko.md">전체 62개 보기 →</a></b></p>
+<p align="center"><b><a href="all/animation.ko.md">전체 63개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -737,7 +737,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2136543010812997968"><img src="assets/gifs/335.gif" width="100%" alt="Opus 5.6과 Higgsfield로 만든 성경 이야기 장편 애니메이션"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2136543010812997968">Opus 5.6과 Higgsfield로 만든 성경 이야기 장편 애니메이션</a></b><br>
-<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 123.4k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 123.5k · <a href="https://x.com/emberclips_ai/status/2136543010812997968">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -769,7 +769,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/BibonV/status/2137918449917788417"><img src="assets/gifs/588.gif" width="100%" alt="제2차 아마겟돈 전쟁을 그린 5분짜리 워해머 40,000 단편"></a><br>
 <b><a href="https://x.com/BibonV/status/2137918449917788417">제2차 아마겟돈 전쟁을 그린 5분짜리 워해머 40,000 단편</a></b><br>
-<sub>🆕 · <a href="https://x.com/BibonV">@BibonV</a> · ♥ 8.7k · <a href="https://x.com/BibonV/status/2137918449917788417">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/BibonV">@BibonV</a> · ♥ 8.9k · <a href="https://x.com/BibonV/status/2137918449917788417">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -789,7 +789,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979"><img src="assets/gifs/546.gif" width="100%" alt="일본풍 공포 애니메이션 《백분》"></a><br>
 <b><a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">일본풍 공포 애니메이션 《백분》</a></b><br>
-<sub>🆕 · <a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 5.1k · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 5.2k · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -803,21 +803,21 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/Hacknaut/status/2137576805812895819"><img src="assets/gifs/539.gif" width="100%" alt="딸을 향한 어머니의 사랑을 그린 애니메이션"></a><br>
 <b><a href="https://x.com/Hacknaut/status/2137576805812895819">딸을 향한 어머니의 사랑을 그린 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 4.6k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 4.9k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상"></a><br>
-<b><a href="https://x.com/DRPC777/status/2136142348652613996">전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상</a></b><br>
-<sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.5k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 영상</a></sub><br>
+<a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="한 시간 만에 만든 빅웨이브 서핑 게임"></a><br>
+<b><a href="https://x.com/nikosolenne/status/2135162828592189906">한 시간 만에 만든 빅웨이브 서핑 게임</a></b><br>
+<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.5k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="한 시간 만에 만든 빅웨이브 서핑 게임"></a><br>
-<b><a href="https://x.com/nikosolenne/status/2135162828592189906">한 시간 만에 만든 빅웨이브 서핑 게임</a></b><br>
-<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 4.4k · <a href="https://x.com/nikosolenne/status/2135162828592189906">▶ 영상</a></sub><br>
+<a href="https://x.com/DRPC777/status/2136142348652613996"><img src="assets/gifs/277.gif" width="100%" alt="전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상"></a><br>
+<b><a href="https://x.com/DRPC777/status/2136142348652613996">전쟁의 신이 공격해도 흔들리지 않는 예수의 모습을 Kling 3.5와 Opus 5.6으로 제작한 영상</a></b><br>
+<sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.5k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -843,7 +843,7 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 <td width="33%" valign="top">
 <a href="https://x.com/emberclips_ai/status/2137571072405078518"><img src="assets/gifs/538.gif" width="100%" alt="미국 남북 전쟁을 재해석한 두 시간짜리 애니메이션"></a><br>
 <b><a href="https://x.com/emberclips_ai/status/2137571072405078518">미국 남북 전쟁을 재해석한 두 시간짜리 애니메이션</a></b><br>
-<sub>🆕 · <a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 3.7k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 3.7k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -875,27 +875,27 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2138286985911685263"><img src="assets/gifs/642.gif" width="100%" alt="아이폰으로 찍은 영상의 카메라 움직임을 추적하고 블렌더 시뮬레이션을 합성"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2138286985911685263">아이폰으로 찍은 영상의 카메라 움직임을 추적하고 블렌더 시뮬레이션을 합성</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 3.1k · <a href="https://x.com/Yokohara_h/status/2138286985911685263">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="assets/gifs/199.gif" width="100%" alt="인류 역사상 모든 사람 1,170억 명이 한곳에 모인다면"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2135619409486168065">인류 역사상 모든 사람 1,170억 명이 한곳에 모인다면</a></b><br>
 <sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 3.1k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Yokohara_h/status/2138286985911685263"><img src="assets/gifs/642.gif" width="100%" alt="아이폰으로 찍은 영상의 카메라 움직임을 추적하고 블렌더 시뮬레이션을 합성"></a><br>
-<b><a href="https://x.com/Yokohara_h/status/2138286985911685263">아이폰으로 찍은 영상의 카메라 움직임을 추적하고 블렌더 시뮬레이션을 합성</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 2.9k · <a href="https://x.com/Yokohara_h/status/2138286985911685263">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/devteamdrew/status/2137593048309563437"><img src="assets/gifs/542.gif" width="100%" alt="지름 44미터의 작은 행성에서 잔디 깎기"></a><br>
 <b><a href="https://x.com/devteamdrew/status/2137593048309563437">지름 44미터의 작은 행성에서 잔디 깎기</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 2.7k · <a href="https://x.com/devteamdrew/status/2137593048309563437">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 2.7k · <a href="https://x.com/devteamdrew/status/2137593048309563437">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ko.md">전체 95개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.ko.md">전체 96개 보기 →</a></b></p>
 
 ## 🤝 기여하기
 
@@ -915,8 +915,8 @@ Claude Opus 5.6으로 만든 작품 547개와 데모 영상 95개를 모았습�
 
 ## 📰 소식
 
+- **2027-01-01**: 작품 +25, 영상 데모 +1.
 - **2026-12-31**: 작품 +20, 영상 데모 +8.
 - **2026-12-30**: 작품 +43, 영상 데모 +10.
 - **2026-12-29**: 작품 +46, 영상 데모 +10.
-- **2026-12-28**: 작품 +59, 영상 데모 +7.
 - **2026-11-26**: 첫 공개 — 작품 13개 + 영상 데모 7개, 모두 GIF 미리보기 포함.
