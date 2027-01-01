@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 63 個
+# 🎬 動畫與短片 · 全部 64 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.8k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ 影片</a></sub><br>
 <sub>一根粉筆在黑板上自己寫起字來。這部講述技術奇點的短片用程式碼生成畫面和聲音。</sub>
 </td>
 <td width="33%" valign="top">
@@ -29,7 +29,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride：81.6 秒短片"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride：81.6 秒短片</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.7k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 影片</a></sub><br>
 <sub>一個 HTML 檔裡的 81.6 秒短片，同一份樂譜同時驅動合成器和畫面。純 three.js，網格、貼圖、音符全是程式碼，零素材。</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,16 +74,16 @@
 <sub>跟著工蜂飛出蜂巢，採蜜歸來。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 影片</a></sub><br>
+<sub>從馬桶裡的水滴視角，跟著沖水的漩渦鑽進管道。附 Blender 場景和模擬程式碼。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
 <b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
 <sub><a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ 影片</a></sub><br>
 <sub>雨夜，一架競速無人機在港口追逐貨運列車。45 秒一鏡到底。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
-<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.1k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 影片</a></sub><br>
-<sub>從馬桶裡的水滴視角，跟著沖水的漩渦鑽進管道。附 Blender 場景和模擬程式碼。</sub>
 </td>
 </tr>
 <tr>
@@ -96,13 +96,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide：程式碼唱的《Danny Boy》"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide：程式碼唱的《Danny Boy》</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 989 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 影片</a></sub><br>
 <sub>用純 Python 寫出的人聲唱《Danny Boy》，畫面也是程式碼手繪；不用 TTS、不用取樣、不用函式庫，一個 HTML 檔，儲存庫附提示詞。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 850 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 影片</a></sub><br>
 <sub>一台小機器在沙地醒來，每遇到障礙就改造自己的身體。附 Python 和 Slang 原始碼。</sub>
 </td>
 </tr>
@@ -116,13 +116,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light"><img src="../assets/gifs/573.gif" width="100%" alt="Slow Light"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light">Slow Light</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 552 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 551 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ 影片</a></sub><br>
 <sub>如果光速只有每秒 8 公尺，世界會是什麼樣？這段 Blender 動畫示範了紅移、藍移和光行差。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 影片</a></sub><br>
 <sub>瀏覽器分頁一關，畫裡的鵜鶘就墜入零號島上空的風暴。</sub>
 </td>
 </tr>
@@ -130,7 +130,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 439 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 440 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 影片</a></sub><br>
 <sub>從滑雪者的視角衝下雪坡，沿途的樹木、雪花和呼出的白氣都由 Python 生成，在 Blender 裡算繪。</sub>
 </td>
 <td width="33%" valign="top">
@@ -156,7 +156,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up：城市站起來"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up：城市站起來</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 303 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 302 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ 影片</a></sub><br>
 <sub>一次生成、沒有修改：城市站起來變成 600 公尺的機器人大戰海中巨獸。66 秒 3D 短片加可玩的格鬥，一個 three.js HTML 檔；提示詞和原始碼都在儲存庫。</sub>
 </td>
 <td width="33%" valign="top">
@@ -182,7 +182,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper — 天空拉鍊"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper — 天空拉鍊</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 166 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 影片</a></sub><br>
 <sub>在這部 40 秒的 three.js 短片中，一個孩子拉開天空，露出一片珊瑚海。</sub>
 </td>
 </tr>
@@ -223,7 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/city-after-dark"><img src="../assets/gifs/349.gif" width="100%" alt="City After Dark"></a><br>
 <b><a href="https://github.com/Leonxlnx/city-after-dark">City After Dark</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 125 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 126 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ 影片</a></sub><br>
 <sub>用程式碼生成三萬棟樓，看這座虛構城市從紅色暮光走向清晨。</sub>
 </td>
 </tr>
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/hsanni1/20-45"><img src="../assets/gifs/623.gif" width="100%" alt="20:45"></a><br>
 <b><a href="https://github.com/hsanni1/20-45">20:45</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · ♥ 111 · <a href="https://x.com/Haleeeemahh/status/2138254335570018522">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · ♥ 112 · <a href="https://x.com/Haleeeemahh/status/2138254335570018522">▶ 影片</a></sub><br>
 <sub>一鏡到底的 62 秒短片。時鐘跳到 20:45，咖啡裡出現黑洞，鏡頭穿過去，看見技術奇點之後的城市。附原始碼。</sub>
 </td>
 </tr>
@@ -257,7 +257,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open"><img src="../assets/gifs/215.gif" width="100%" alt="Wide Open"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open">Wide Open</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 97 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 98 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ 影片</a></sub><br>
 <sub>107 秒的第一人稱長鏡頭，穿越時空和七個世界。</sub>
 </td>
 <td width="33%" valign="top">
@@ -302,33 +302,39 @@
 <sub>用 HyperFrames 和程式碼重製 Grok Bot 的展示短片，附原版對照。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 67 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 影片</a></sub><br>
+<sub>一盞水晶吊燈從高處墜落，在地板上摔得粉碎。30 秒短片附 Blender 專案。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
 <b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
 <sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 65 · <a href="https://x.com/alexmichael/status/2135801226419941540">▶ 影片</a></sub><br>
 <sub>鏡頭鑽進傳送按鈕，跟著一段提示詞穿過海底，進入晶片。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 62 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 63 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ 影片</a></sub><br>
 <sub>小機器人抱著布偶太空人奔向飛船，身後掀起 1.2 公里高的巨浪。整部短片用 Three.js 製作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 61 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 影片</a></sub><br>
 <sub>一個頭部是攝影機的人走進廢棄的地鐵站，列車醒了。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
 <b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
 <sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 影片</a></sub><br>
 <sub>一名警員趕到沙漠加油站，燈亮著，咖啡還是熱的，卻不見一個人。98 秒的 Three.js 恐怖短片。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
 <b><a href="https://github.com/Andretuta/carcara">Carcará</a></b><br>
@@ -341,30 +347,24 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 54 · <a href="https://x.com/RezAIT00/status/2135773635918889292">▶ 影片</a></sub><br>
 <sub>作者憑記憶用程式碼重製電影院映前的彩色雷射秀。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike"><img src="../assets/gifs/291.gif" width="100%" alt="One Strike"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike">One Strike</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 52 · <a href="https://x.com/RezAIT00/status/2136210700192375228">▶ 影片</a></sub><br>
 <sub>暴雨中，兩名蒙面武士在積水的寺院裡交鋒，刀刃劈開一滴雨。用 Opus 5.6 和 Astra 6.3 製作。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 52 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 影片</a></sub><br>
-<sub>一盞水晶吊燈從高處墜落，在地板上摔得粉碎。30 秒短片附 Blender 專案。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/marcyxoxo/last-christmas-delivery"><img src="../assets/gifs/400.gif" width="100%" alt="The Last Christmas Delivery"></a><br>
 <b><a href="https://github.com/marcyxoxo/last-christmas-delivery">The Last Christmas Delivery</a></b><br>
-<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 41 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 42 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ 影片</a></sub><br>
 <sub>小精靈皮普在平安夜發現一份被遺忘的禮物。每個鏡頭都用 Python 在 Blender 中生成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 41 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 42 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ 影片</a></sub><br>
 <sub>這部 89 秒的 Three.js 懸疑短片以第一人稱呈現。你冒著暴風雪開車來到一座廢棄的雷達站，發現一群人正仰望天空。</sub>
 </td>
 </tr>
@@ -372,7 +372,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up"><img src="../assets/gifs/575.gif" width="100%" alt="Bubbles All the Way Up"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up">Bubbles All the Way Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 35 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ 影片</a></sub><br>
 <sub>鏡頭從空間泡沫一路拉遠，直到整片星系又變成泡沫。</sub>
 </td>
 <td width="33%" valign="top">
@@ -410,6 +410,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal"><img src="../assets/gifs/677.gif" width="100%" alt="Dot"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal">Dot</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 11 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ 影片</a></sub><br>
+<sub>用 Blender 製作的概念短片，想像 OpenAI 的首款硬體可能是什麼樣子，附原始碼。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
 <b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
 <sub><a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 9 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ 影片</a></sub><br>
@@ -421,6 +427,8 @@
 <sub><a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 9 · <a href="https://x.com/askKlaus/status/2137250868949123554">▶ 影片</a></sub><br>
 <sub>提燈人涉水穿過被淹沒的大教堂。用 Python 製作的 30 秒恐怖短片。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://voyager.so/vault/eric-zheng/i-made-it-snow"><img src="../assets/gifs/397.gif" width="100%" alt="I Made It Snow in New York"></a><br>
 <b><a href="https://voyager.so/vault/eric-zheng/i-made-it-snow">I Made It Snow in New York</a></b><br>

@@ -1,4 +1,4 @@
-# 🎬 Animation & Film · alle 63
+# 🎬 Animation & Film · alle 64
 
 [← Zurück zur Liste](../README.de.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · **Deutsch** · [Русский](animation.ru.md)
 
@@ -9,7 +9,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.8k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Video</a></sub><br>
 <sub>In diesem Kurzfilm über die technologische Singularität schreibt ein Stück Kreide von selbst. Bild und Ton entstehen durch Code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -29,7 +29,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride – ein 81,6-Sekunden-Film"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride – ein 81,6-Sekunden-Film</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.7k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Video</a></sub><br>
 <sub>Ein 81,6-Sekunden-Film in einer HTML-Datei, in dem eine Partitur Synthesizer und Bild zugleich steuert. Reines three.js: jedes Mesh, jede Textur und jede Note ist Code, keine Assets.</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,16 +74,16 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Folge einer Arbeiterin vom Bienenstock bis zur Rückkehr mit Nektar.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ Video</a></sub><br>
+<sub>Folge der Toilettenspülung aus Sicht eines Wassertropfens durch die Rohre. Blender-Szenen und Simulationscode sind enthalten.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
 <b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
 <sub><a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ Video</a></sub><br>
 <sub>In einer regnerischen Nacht verfolgt eine Renndrohne einen Güterzug durch den Hafen. Eine einzige 45 Sekunden lange Einstellung.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
-<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.1k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ Video</a></sub><br>
-<sub>Folge der Toilettenspülung aus Sicht eines Wassertropfens durch die Rohre. Blender-Szenen und Simulationscode sind enthalten.</sub>
 </td>
 </tr>
 <tr>
@@ -96,13 +96,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide – „Danny Boy“, gesungen von Code"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide – „Danny Boy“, gesungen von Code</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 989 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Video</a></sub><br>
 <sub>„Danny Boy“, gesungen von einer in reinem Python geschriebenen Stimme, das Bild per Code von Hand gezeichnet. Kein TTS, keine Samples, keine Bibliotheken, eine HTML-Datei; der Prompt liegt im Repo.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 850 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Video</a></sub><br>
 <sub>Eine kleine Maschine erwacht im Sand und baut sich für jedes Hindernis um. Mit Quellcode in Python und Slang.</sub>
 </td>
 </tr>
@@ -116,13 +116,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light"><img src="../assets/gifs/573.gif" width="100%" alt="Slow Light"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light">Slow Light</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 552 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 551 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ Video</a></sub><br>
 <sub>Was wäre, wenn sich Licht mit 8 m/s bewegte? Eine Blender-Animation zeigt Rotverschiebung, Blauverschiebung und Aberration.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Video</a></sub><br>
 <sub>Als sich ein Browser-Tab schließt, fällt ein Pelikan aus einer Zeichnung in einen Sturm über Null Island.</sub>
 </td>
 </tr>
@@ -130,7 +130,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 439 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 440 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Video</a></sub><br>
 <sub>Eine Skiabfahrt aus der Ichperspektive. Bäume, Schneeflocken und Atemwolken entstanden in Python und wurden in Blender gerendert.</sub>
 </td>
 <td width="33%" valign="top">
@@ -156,7 +156,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up – die Stadt steht auf"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up – die Stadt steht auf</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 303 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 302 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Video</a></sub><br>
 <sub>Ein Versuch, keine Korrekturen: Eine Stadt erhebt sich als 600-m-Roboter und kämpft gegen einen Meerestitanen. Ein 66-Sekunden-3D-Film plus spielbarer Kampf in einer three.js-HTML-Datei; Prompt und Quellcode im Repo.</sub>
 </td>
 <td width="33%" valign="top">
@@ -182,7 +182,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 166 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Video</a></sub><br>
 <sub>In diesem 40 Sekunden langen three.js-Kurzfilm öffnet ein Kind den Reißverschluss des Himmels und entdeckt ein Korallenmeer.</sub>
 </td>
 </tr>
@@ -223,7 +223,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/city-after-dark"><img src="../assets/gifs/349.gif" width="100%" alt="City After Dark"></a><br>
 <b><a href="https://github.com/Leonxlnx/city-after-dark">City After Dark</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 125 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 126 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ Video</a></sub><br>
 <sub>Eine Stadt mit 30.000 per Code erzeugten Gebäuden vom Abendrot bis zum Morgengrauen in einer Minute.</sub>
 </td>
 </tr>
@@ -243,7 +243,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/hsanni1/20-45"><img src="../assets/gifs/623.gif" width="100%" alt="20:45"></a><br>
 <b><a href="https://github.com/hsanni1/20-45">20:45</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · ♥ 111 · <a href="https://x.com/Haleeeemahh/status/2138254335570018522">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · ♥ 112 · <a href="https://x.com/Haleeeemahh/status/2138254335570018522">▶ Video</a></sub><br>
 <sub>In einer 62 Sekunden langen Einstellung springt die Uhr auf 20:45. In einer Tasse Kaffee öffnet sich ein schwarzes Loch, durch das die Kamera in eine Stadt nach der Singularität fliegt. Mit Quellcode.</sub>
 </td>
 </tr>
@@ -257,7 +257,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open"><img src="../assets/gifs/215.gif" width="100%" alt="Wide Open"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open">Wide Open</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 97 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 98 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ Video</a></sub><br>
 <sub>Eine 107 Sekunden lange Kamerafahrt aus der Ich-Perspektive führt durch Raum, Zeit und sieben Welten.</sub>
 </td>
 <td width="33%" valign="top">
@@ -302,33 +302,39 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Eine mit HyperFrames nachprogrammierte Grok-Bot-Demo im direkten Vergleich mit dem Original.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 67 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ Video</a></sub><br>
+<sub>Ein Kristallleuchter fällt zu Boden und zersplittert. Zum 30 Sekunden langen Kurzfilm gehört das Blender-Projekt.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
 <b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
 <sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 65 · <a href="https://x.com/alexmichael/status/2135801226419941540">▶ Video</a></sub><br>
 <sub>Tauche in den Sendeknopf ein und folge einem Prompt unter dem Meer bis in einen Chip.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 62 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Video</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 63 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Video</a></sub><br>
 <sub>Ein kleiner Roboter trägt einen Stoffastronauten zum Schiff. Hinter ihnen türmt sich eine 1,2 km hohe Welle auf. Ein Kurzfilm in Three.js.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 61 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ Video</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ Video</a></sub><br>
 <sub>Ein Mann mit einem Camcorder als Kopf betritt einen verlassenen U-Bahnhof. Der Zug erwacht.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
 <b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
 <sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ Video</a></sub><br>
 <sub>Ein Polizist erreicht eine Tankstelle in der Wüste. Das Licht brennt, der Kaffee ist heiß, doch niemand ist da. Ein 98 Sekunden langer Horrorfilm in Three.js.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
 <b><a href="https://github.com/Andretuta/carcara">Carcará</a></b><br>
@@ -341,30 +347,24 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 54 · <a href="https://x.com/RezAIT00/status/2135773635918889292">▶ Video</a></sub><br>
 <sub>Eine Lasershow aus dem Kinovorprogramm, aus dem Gedächtnis nachprogrammiert.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike"><img src="../assets/gifs/291.gif" width="100%" alt="One Strike"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike">One Strike</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 52 · <a href="https://x.com/RezAIT00/status/2136210700192375228">▶ Video</a></sub><br>
 <sub>Zwei maskierte Samurai stehen sich in einem überfluteten Tempelhof gegenüber. Eine Klinge teilt einen Regentropfen. Erstellt mit Opus 5.6 und Astra 6.3.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 52 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ Video</a></sub><br>
-<sub>Ein Kristallleuchter fällt zu Boden und zersplittert. Zum 30 Sekunden langen Kurzfilm gehört das Blender-Projekt.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/marcyxoxo/last-christmas-delivery"><img src="../assets/gifs/400.gif" width="100%" alt="The Last Christmas Delivery"></a><br>
 <b><a href="https://github.com/marcyxoxo/last-christmas-delivery">The Last Christmas Delivery</a></b><br>
-<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 41 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ Video</a></sub><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 42 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ Video</a></sub><br>
 <sub>Elf Pip findet an Heiligabend ein vergessenes Geschenk. Jede Einstellung entstand mit Python in Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 41 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ Video</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 42 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ Video</a></sub><br>
 <sub>In diesem 89 Sekunden langen Mystery-Kurzfilm aus der Ich-Perspektive, umgesetzt mit Three.js, fährst du durch einen Schneesturm zu einer verlassenen Radarstation. Dort starrt eine Menschenmenge in den Himmel.</sub>
 </td>
 </tr>
@@ -372,7 +372,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up"><img src="../assets/gifs/575.gif" width="100%" alt="Bubbles All the Way Up"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up">Bubbles All the Way Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 35 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ Video</a></sub><br>
 <sub>Die Kamera fährt ohne Schnitt vom Raumschaum zurück, bis Galaxien dasselbe Muster bilden.</sub>
 </td>
 <td width="33%" valign="top">
@@ -410,6 +410,12 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal"><img src="../assets/gifs/677.gif" width="100%" alt="Dot"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal">Dot</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 11 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ Video</a></sub><br>
+<sub>Ein in Blender erstellter Konzeptfilm zeigt, wie das erste Gerät von OpenAI aussehen könnte. Die Quelldateien sind enthalten.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
 <b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
 <sub><a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 9 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ Video</a></sub><br>
@@ -421,6 +427,8 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 9 · <a href="https://x.com/askKlaus/status/2137250868949123554">▶ Video</a></sub><br>
 <sub>Eine Gestalt mit Laterne watet durch eine überflutete Kathedrale. Ein 30-sekündiger Horrorfilm aus Python-Code.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://voyager.so/vault/eric-zheng/i-made-it-snow"><img src="../assets/gifs/397.gif" width="100%" alt="I Made It Snow in New York"></a><br>
 <b><a href="https://voyager.so/vault/eric-zheng/i-made-it-snow">I Made It Snow in New York</a></b><br>

@@ -1,4 +1,4 @@
-# 🎬 Анимация и фильмы · все 63
+# 🎬 Анимация и фильмы · все 64
 
 [← Назад к списку](../README.ru.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · **Русский**
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/avenoxai/tebesir"><img src="../assets/gifs/103.gif" width="100%" alt="Tebeşir"></a><br>
 <b><a href="https://github.com/avenoxai/tebesir">Tebeşir</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.7k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 38.8k · <a href="https://x.com/Avenoxai/status/2135303038168686971">▶ Видео</a></sub><br>
 <sub>В короткометражке о технологической сингулярности мел сам начинает писать. Изображение и звук созданы кодом.</sub>
 </td>
 <td width="33%" valign="top">
@@ -29,7 +29,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/the-tea-ride"><img src="../assets/gifs/002.gif" width="100%" alt="The Tea Ride — фильм на 81,6 секунды"></a><br>
 <b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride — фильм на 81,6 секунды</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.7k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.8k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ Видео</a></sub><br>
 <sub>Фильм на 81,6 секунды в одном HTML-файле: одна партитура управляет и синтезатором, и картинкой. Чистый three.js — каждая сетка, текстура и нота сделаны кодом, без ассетов.</sub>
 </td>
 <td width="33%" valign="top">
@@ -74,16 +74,16 @@
 <sub>Проследите за рабочей пчелой от вылета из улья до возвращения с нектаром.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ Видео</a></sub><br>
+<sub>Взгляните на слив унитаза глазами капли воды и пронеситесь по трубам. В комплекте сцены Blender и код симуляции.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
 <b><a href="https://github.com/lennystepn-hue/night-train">Night Train</a></b><br>
 <sub><a href="https://x.com/lenny_enderle">@lenny_enderle</a> · ♥ 1.1k · <a href="https://x.com/lenny_enderle/status/2137312017983688941">▶ Видео</a></sub><br>
 <sub>Дождливой ночью гоночный дрон преследует товарный поезд в порту. Один кадр длиной 45 секунд.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
-<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.1k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ Видео</a></sub><br>
-<sub>Взгляните на слив унитаза глазами капли воды и пронеситесь по трубам. В комплекте сцены Blender и код симуляции.</sub>
 </td>
 </tr>
 <tr>
@@ -96,13 +96,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide — «Danny Boy» в исполнении кода"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide — «Danny Boy» в исполнении кода</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 990 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 989 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
 <sub>«Danny Boy» поёт голос, написанный на чистом Python, картинка тоже нарисована кодом. Без TTS, сэмплов и библиотек, один HTML-файл; промпт в репозитории.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 850 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ Видео</a></sub><br>
 <sub>Маленькая машина просыпается на песке и перестраивается перед каждым препятствием. Приложен код на Python и Slang.</sub>
 </td>
 </tr>
@@ -116,13 +116,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light"><img src="../assets/gifs/573.gif" width="100%" alt="Slow Light"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light">Slow Light</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 552 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 551 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ Видео</a></sub><br>
 <sub>Что, если бы свет двигался со скоростью 8 м/с? Анимация в Blender показывает красное и синее смещение и аберрацию света.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 475 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Видео</a></sub><br>
 <sub>Вкладка браузера закрывается, и пеликан с рисунка падает в бурю над островом Нулл.</sub>
 </td>
 </tr>
@@ -130,7 +130,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 439 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 440 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Видео</a></sub><br>
 <sub>Лыжный спуск от первого лица. Деревья, снежинки и пар от дыхания созданы на Python и отрисованы в Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -156,7 +156,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/the-city-stands-up"><img src="../assets/gifs/008.gif" width="100%" alt="The City Stands Up — город встаёт"></a><br>
 <b><a href="https://github.com/RezAIT00/the-city-stands-up">The City Stands Up — город встаёт</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 303 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 302 · <a href="https://x.com/RezAIT00/status/2125584762710466881">▶ Видео</a></sub><br>
 <sub>С первой попытки, без правок: город поднимается 600-метровым роботом и сражается с морским титаном. 66-секундный 3D-фильм и играбельный бой в одном HTML-файле на three.js; промпт и код в репозитории.</sub>
 </td>
 <td width="33%" valign="top">
@@ -182,7 +182,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 166 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Видео</a></sub><br>
 <sub>В этом 40-секундном фильме на three.js ребёнок расстёгивает молнию на небе и видит коралловое море.</sub>
 </td>
 </tr>
@@ -223,7 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/city-after-dark"><img src="../assets/gifs/349.gif" width="100%" alt="City After Dark"></a><br>
 <b><a href="https://github.com/Leonxlnx/city-after-dark">City After Dark</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 125 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 126 · <a href="https://x.com/LexnLin/status/2136610512896917876">▶ Видео</a></sub><br>
 <sub>За минуту город из 30 тысяч созданных кодом зданий проходит путь от алого заката до рассвета.</sub>
 </td>
 </tr>
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/hsanni1/20-45"><img src="../assets/gifs/623.gif" width="100%" alt="20:45"></a><br>
 <b><a href="https://github.com/hsanni1/20-45">20:45</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · ♥ 111 · <a href="https://x.com/Haleeeemahh/status/2138254335570018522">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · ♥ 112 · <a href="https://x.com/Haleeeemahh/status/2138254335570018522">▶ Видео</a></sub><br>
 <sub>Один непрерывный кадр длиной 62 секунды. На часах 20:45, в чашке кофе открывается чёрная дыра. Камера пролетает сквозь неё в город после сингулярности. Исходный код прилагается.</sub>
 </td>
 </tr>
@@ -257,7 +257,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open"><img src="../assets/gifs/215.gif" width="100%" alt="Wide Open"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/wide-open">Wide Open</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 97 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 98 · <a href="https://x.com/ZryMiller/status/2135888187176444228">▶ Видео</a></sub><br>
 <sub>Один 107-секундный кадр от первого лица проводит вас сквозь пространство, время и семь миров.</sub>
 </td>
 <td width="33%" valign="top">
@@ -302,33 +302,39 @@
 <sub>Демонстрация Grok Bot, воссозданная кодом в HyperFrames и показанная рядом с оригиналом.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 67 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ Видео</a></sub><br>
+<sub>Хрустальная люстра падает на пол и разлетается на осколки. К 30-секундному фильму прилагается проект Blender.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/itsalexm/look-behind-you"><img src="../assets/gifs/170.gif" width="100%" alt="Look Behind You"></a><br>
 <b><a href="https://github.com/itsalexm/look-behind-you">Look Behind You</a></b><br>
 <sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 65 · <a href="https://x.com/alexmichael/status/2135801226419941540">▶ Видео</a></sub><br>
 <sub>Нырните в кнопку отправки и проследите путь запроса под океаном до микросхемы.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/the-wave"><img src="../assets/gifs/310.gif" width="100%" alt="The Wave"></a><br>
 <b><a href="https://github.com/anstapnever/the-wave">The Wave</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 62 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 63 · <a href="https://x.com/anstapnever/status/2136441852572430450">▶ Видео</a></sub><br>
 <sub>Маленький робот несёт тряпичного космонавта к кораблю. Позади вырастает волна высотой 1,2 км. Короткометражка на Three.js.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 61 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ Видео</a></sub><br>
 <sub>Человек с видеокамерой вместо головы входит на заброшенную станцию метро. Поезд просыпается.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
 <b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
 <sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ Видео</a></sub><br>
 <sub>Полицейский приезжает на заправку в пустыне. Свет горит, кофе горячий, но вокруг ни души. Короткий хоррор на Three.js длится 98 секунд.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
 <b><a href="https://github.com/Andretuta/carcara">Carcará</a></b><br>
@@ -341,30 +347,24 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 54 · <a href="https://x.com/RezAIT00/status/2135773635918889292">▶ Видео</a></sub><br>
 <sub>Лазерное шоу перед сеансом в кинотеатре, воссозданное по памяти с помощью кода.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike"><img src="../assets/gifs/291.gif" width="100%" alt="One Strike"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/one-strike">One Strike</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 52 · <a href="https://x.com/RezAIT00/status/2136210700192375228">▶ Видео</a></sub><br>
 <sub>Два самурая в масках сходятся в затопленном дворе храма. Клинок рассекает каплю дождя. Создано с помощью Opus 5.6 и Astra 6.3.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 52 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ Видео</a></sub><br>
-<sub>Хрустальная люстра падает на пол и разлетается на осколки. К 30-секундному фильму прилагается проект Blender.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://github.com/marcyxoxo/last-christmas-delivery"><img src="../assets/gifs/400.gif" width="100%" alt="The Last Christmas Delivery"></a><br>
 <b><a href="https://github.com/marcyxoxo/last-christmas-delivery">The Last Christmas Delivery</a></b><br>
-<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 41 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · ♥ 42 · <a href="https://x.com/marcthecreatorr/status/2136905911130046634">▶ Видео</a></sub><br>
 <sub>В канун Рождества эльф Пип находит забытый подарок. Все кадры созданы на Python в Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Foxybotyy/the-audience"><img src="../assets/gifs/531.gif" width="100%" alt="The Audience"></a><br>
 <b><a href="https://github.com/Foxybotyy/the-audience">The Audience</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 41 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 42 · <a href="https://x.com/badboyfoxy/status/2137556040770068615">▶ Видео</a></sub><br>
 <sub>В этом 89-секундном мистическом фильме от первого лица на Three.js вы едете сквозь метель к заброшенной радиолокационной станции и видите толпу людей, устремивших взгляд в небо.</sub>
 </td>
 </tr>
@@ -372,7 +372,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up"><img src="../assets/gifs/575.gif" width="100%" alt="Bubbles All the Way Up"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up">Bubbles All the Way Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 35 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ Видео</a></sub><br>
 <sub>Камера непрерывно отдаляется от пены пространства, пока галактики не складываются в тот же узор.</sub>
 </td>
 <td width="33%" valign="top">
@@ -410,6 +410,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal"><img src="../assets/gifs/677.gif" width="100%" alt="Dot"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal">Dot</a></b><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 11 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ Видео</a></sub><br>
+<sub>Концептуальный ролик в Blender о том, как могло бы выглядеть первое устройство OpenAI. Исходники прилагаются.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/basitatube/the-box"><img src="../assets/gifs/191.gif" width="100%" alt="The Box"></a><br>
 <b><a href="https://github.com/basitatube/the-box">The Box</a></b><br>
 <sub><a href="https://x.com/BasetaTube">@BasetaTube</a> · ♥ 9 · <a href="https://x.com/BasetaTube/status/2135765074757156904">▶ Видео</a></sub><br>
@@ -421,6 +427,8 @@
 <sub><a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 9 · <a href="https://x.com/askKlaus/status/2137250868949123554">▶ Видео</a></sub><br>
 <sub>Фигура с фонарём бредёт по затопленному собору в 30-секундном фильме ужасов на Python.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://voyager.so/vault/eric-zheng/i-made-it-snow"><img src="../assets/gifs/397.gif" width="100%" alt="I Made It Snow in New York"></a><br>
 <b><a href="https://voyager.so/vault/eric-zheng/i-made-it-snow">I Made It Snow in New York</a></b><br>

@@ -1,4 +1,4 @@
-# 🧰 Páginas web y herramientas · los 50
+# 🧰 Páginas web y herramientas · los 52
 
 [← Volver a la lista](../README.es.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · **Español** · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -13,25 +13,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Una presentación sobre el futuro de la IA y la explosión de inteligencia, hecha con un solo prompt; los gráficos, el movimiento y las transiciones los eligió el modelo. El prompt está en la respuesta del autor. Carga lento; mejor en ordenador.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.3k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ Video</a></sub><br>
-<sub>Personaliza colores, trazos y animaciones de más de 8000 iconos y expórtalos en SVG o PNG.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">Publicación</a></sub><br>
 <sub>Experimento de código abierto para reescribir el compilador de TypeScript 7 en Rattle.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
 <b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ Video</a></sub><br>
 <sub>Crea y explora planetas en miniatura en un editor hecho con fal y Opus 5.6.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
 <b><a href="https://water-balloon.aidenier.workers.dev">Water Balloons 2.0</a></b><br>
@@ -44,25 +38,31 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 848 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Video</a></sub><br>
 <sub>Desplázate por la web de una marca ficticia para ver labiales y muestras de color dibujados con código.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 679 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 680 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ Video</a></sub><br>
 <sub>Usa Anima desde el navegador para generar ilustraciones con la CPU sin una tarjeta gráfica dedicada.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://icons.oma-kase.com/3d-icons"><img src="../assets/gifs/685.gif" width="100%" alt="Omakase 3D Icons"></a><br>
+<b><a href="https://icons.oma-kase.com/3d-icons">Omakase 3D Icons</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayrao">@jayrao</a> · ♥ 558 · <a href="https://x.com/jayrao/status/2138507780738953218">▶ Video</a></sub><br>
+<sub>Elige entre 297 iconos, prueba acabados de metal o vidrio y exporta una versión en 3D.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 484 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Video</a></sub><br>
 <sub>Explora 5.327 tareas de 806 profesiones y consulta el trabajo de la IA y sus calificaciones.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub><a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 410 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
+<sub><a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 409 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ Video</a></sub><br>
 <sub>Observa un corazón en 3D y descubre cómo se genera cada onda del ECG.</sub>
 </td>
 </tr>
@@ -91,20 +91,20 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 269 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Video</a></sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 270 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Video</a></sub><br>
 <sub>Convierte una ciudad en una maqueta de papel y cambia la estación, el tiempo y la hora del día.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 268 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ Video</a></sub><br>
 <sub>Modela el terreno, construye castillos y alterna entre 40 estilos visuales en tiempo real.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 180 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ Video</a></sub><br>
 <sub>Consulta la carga y las actualizaciones de Arch Linux. El autor rediseñó la interfaz de terminal con Opus 5.6.</sub>
 </td>
 </tr>
@@ -211,11 +211,26 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://tomreilly.dev/firework/"><img src="../assets/gifs/676.gif" width="100%" alt="Build a Firework"></a><br>
+<b><a href="https://tomreilly.dev/firework/">Build a Firework</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 20 · <a href="https://x.com/tomreilly_ai/status/2138781638867775651">▶ Video</a></sub><br>
+<sub>Dibuja una figura o una palabra con chispas y enciende la mecha para verla estallar sobre la ciudad.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/firework">GitHub</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mikemarianodesign/roblox-ui-editor"><img src="../assets/gifs/689.gif" width="100%" alt="Roblox UI Editor"></a><br>
+<b><a href="https://github.com/mikemarianodesign/roblox-ui-editor">Roblox UI Editor</a></b><br>
+<sub>🆕 · <a href="https://x.com/marianomike">@marianomike</a> · ♥ 20 · <a href="https://x.com/marianomike/status/2138730866813870257">▶ Video</a></sub><br>
+<sub>Diseña interfaces de Roblox en un navegador local, prueba las interacciones y sincroniza los cambios en ambos sentidos con Roblox Studio.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
 <b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
 <sub><a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ Video</a></sub><br>
 <sub>Compara la Luna pintada con el cielo real para estimar las fechas representadas en 78 cuadros.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
 <b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
@@ -229,14 +244,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/0x_kern">@0x_kern</a> · ♥ 18 · <a href="https://x.com/0x_kern/status/2138351763505700968">▶ Video</a></sub><br>
 <sub>Elige un lugar y usa las ventanas iluminadas como píxeles para dibujar una foto o un nombre. Al mover la cámara vuelven a ser luces de la ciudad. Incluye un archivo HTML independiente.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
 <b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
 <sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Video</a></sub><br>
 <sub>Teclado para iPhone creado con Opus 5.6. Usa las API de OpenAI para corregir, reescribir y tomar dictados.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
 <b><a href="https://rajupp.com">Raju PP</a></b><br>
@@ -249,14 +264,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/ferminrp">@ferminrp</a> · ♥ 16 · <a href="https://x.com/ferminrp/status/2138606767906992234">▶ Video</a></sub><br>
 <sub>Explora estancias y lodges de Argentina en un mapa y consulta fotos y precios por región.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Video</a></sub><br>
 <sub>Explora 19 escenas interactivas de una recreación del vídeo de lanzamiento de Claude en un solo archivo HTML.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
@@ -269,14 +284,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ Video</a></sub><br>
 <sub>Una página animada presenta un diario de café para recordar cada taza y con quién la compartiste.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://love-hate-ai.gruberbuilds.com/"><img src="../assets/gifs/369.gif" width="100%" alt="Love, Hate & AI"></a><br>
 <b><a href="https://love-hate-ai.gruberbuilds.com/">Love, Hate & AI</a></b><br>
 <sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ Video</a></sub><br>
 <sub>Acaricia a las criaturas o lánzales verduras y mira cómo cambia su ánimo con los votos de todo el mundo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
@@ -289,14 +304,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/sddamico">@sddamico</a> · ♥ 9 · <a href="https://x.com/sddamico/status/2137576631128523188">Publicación</a></sub><br>
 <sub>Un motor de inferencia local escrito en Blood y CUDA para ejecutar Muse Glimmer 1.5 en una RTX 5090.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
 <b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ Video</a></sub><br>
 <sub>Consulta las posiciones de los acordes de guitarra en una mano 3D, empezando por Am.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
 <b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
@@ -310,14 +325,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/akshatnerella">@akshatnerella</a> · ♥ 8 · <a href="https://x.com/akshatnerella/status/2138383395206074603">▶ Video</a></sub><br>
 <sub>Explora el portafolio de un ingeniero de hardware con mascotas electrónicas de escritorio y herramientas de hardware de código abierto. El sonido es opcional.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ Video</a></sub><br>
 <sub>Tira del hilo para deshacer esta web tejida como un jersey y teje tus propias palabras.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
@@ -330,14 +345,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ Video</a></sub><br>
 <sub>Desplázate por la línea de tiempo para ver cómo una torre atrapa primero el propulsor y después la nave.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">Publicación</a></sub><br>
 <sub>Rompe el sello de cera para leer un deseo navideño.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>

@@ -1,4 +1,4 @@
-# 🧰 웹 페이지와 도구 · 전체 50개
+# 🧰 웹 페이지와 도구 · 전체 52개
 
 [← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -13,25 +13,19 @@
 <sub>AI의 미래와 지능 폭발에 관한 프레젠테이션을 프롬프트 하나로 만들었습니다. 그래픽, 모션, 전환은 모두 모델이 직접 정했습니다. 프롬프트는 제작자 답글에 있습니다. 로딩이 느리니 PC로 보세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://icomo-ten.vercel.app/"><img src="../assets/gifs/416.gif" width="100%" alt="ICOMO"></a><br>
-<b><a href="https://icomo-ten.vercel.app/">ICOMO</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 3.3k · <a href="https://x.com/korodesign/status/2137060669749076111">▶ 영상</a></sub><br>
-<sub>아이콘 8천여 개의 색상, 선 굵기, 애니메이션을 조정하고 SVG 또는 PNG로 내보내세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/pingdotgg/ts-rattle"><img src="../assets/gifs/052.gif" width="100%" alt="ts-rattle"></a><br>
 <b><a href="https://github.com/pingdotgg/ts-rattle">ts-rattle</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.9k · <a href="https://x.com/theo/status/2135114423237067215">게시물</a></sub><br>
 <sub>TypeScript 7 컴파일러를 Rattle로 다시 만든 오픈 소스 실험입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://small-gravity.vercel.app/"><img src="../assets/gifs/131.gif" width="100%" alt="Small Gravity"></a><br>
 <b><a href="https://small-gravity.vercel.app/">Small Gravity</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.4k · <a href="https://x.com/kevin_t_ngo/status/2135614268926316634">▶ 영상</a></sub><br>
 <sub>fal과 Opus 5.6으로 만든 편집기에서 작은 행성을 만들고 탐험한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://water-balloon.aidenier.workers.dev"><img src="../assets/gifs/368.gif" width="100%" alt="Water Balloons 2.0"></a><br>
 <b><a href="https://water-balloon.aidenier.workers.dev">Water Balloons 2.0</a></b><br>
@@ -44,25 +38,31 @@
 <sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 848 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 영상</a></sub><br>
 <sub>가상의 립스틱 브랜드 사이트를 스크롤하면 코드로 그린 립스틱과 발색표가 나타난다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="../assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 679 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 680 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 영상</a></sub><br>
 <sub>브라우저에서 Anima를 조작해 별도의 그래픽 카드 없이 CPU로 일러스트를 생성하세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://icons.oma-kase.com/3d-icons"><img src="../assets/gifs/685.gif" width="100%" alt="Omakase 3D Icons"></a><br>
+<b><a href="https://icons.oma-kase.com/3d-icons">Omakase 3D Icons</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayrao">@jayrao</a> · ♥ 558 · <a href="https://x.com/jayrao/status/2138507780738953218">▶ 영상</a></sub><br>
+<sub>아이콘 297개 중 하나를 골라 금속이나 유리 질감을 입히고 3D로 내보내세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 484 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 영상</a></sub><br>
 <sub>806개 직종의 5,327가지 과제를 살펴보고 AI의 결과물과 평가를 확인하세요.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mq1995.github.io/ecg-study-tool/"><img src="../assets/gifs/379.gif" width="100%" alt="From Heart to ECG"></a><br>
 <b><a href="https://mq1995.github.io/ecg-study-tool/">From Heart to ECG</a></b><br>
-<sub><a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 410 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/dungeon_enjoyer">@dungeon_enjoyer</a> · ♥ 409 · <a href="https://x.com/dungeon_enjoyer/status/2136624331765551389">▶ 영상</a></sub><br>
 <sub>3D 심장이 뛰는 모습을 보며 심전도의 각 파형이 어떻게 생기는지 알아보세요.</sub>
 </td>
 </tr>
@@ -91,20 +91,20 @@
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 269 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 270 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ 영상</a></sub><br>
 <sub>도시를 종이 모형으로 만들고 계절과 날씨, 시간대를 바꿔 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/castle-editor/"><img src="../assets/gifs/449.gif" width="100%" alt="Castle Editor"></a><br>
 <b><a href="https://gokayfem.github.io/castle-editor/">Castle Editor</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 268 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 267 · <a href="https://x.com/gokayfem/status/2137141128227152256">▶ 영상</a></sub><br>
 <sub>지형을 다듬고 성을 지으며 40가지 화풍을 실시간으로 바꾼다.</sub><br>
 <sub><a href="https://github.com/gokayfem/castle-editor">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HANCORE-linux/rumb"><img src="../assets/gifs/130.gif" width="100%" alt="Rumb"></a><br>
 <b><a href="https://github.com/HANCORE-linux/rumb">Rumb</a></b><br>
-<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 180 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hancore_linux">@hancore_linux</a> · ♥ 179 · <a href="https://x.com/hancore_linux/status/2135307245403673070">▶ 영상</a></sub><br>
 <sub>Arch Linux의 부하와 업데이트를 확인한다. 제작자가 Opus 5.6으로 터미널 화면을 새로 디자인했다.</sub>
 </td>
 </tr>
@@ -211,11 +211,26 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://tomreilly.dev/firework/"><img src="../assets/gifs/676.gif" width="100%" alt="Build a Firework"></a><br>
+<b><a href="https://tomreilly.dev/firework/">Build a Firework</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 20 · <a href="https://x.com/tomreilly_ai/status/2138781638867775651">▶ 영상</a></sub><br>
+<sub>불꽃으로 그림이나 글자를 만들고 도화선에 불을 붙여 도시의 밤하늘에 띄워 보세요.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/firework">GitHub</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mikemarianodesign/roblox-ui-editor"><img src="../assets/gifs/689.gif" width="100%" alt="Roblox UI Editor"></a><br>
+<b><a href="https://github.com/mikemarianodesign/roblox-ui-editor">Roblox UI Editor</a></b><br>
+<sub>🆕 · <a href="https://x.com/marianomike">@marianomike</a> · ♥ 20 · <a href="https://x.com/marianomike/status/2138730866813870257">▶ 영상</a></sub><br>
+<sub>로컬 브라우저에서 Roblox 인터페이스를 만들고 상호작용을 미리 보며 Roblox Studio와 양방향으로 변경 사항을 동기화하세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
 <b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
 <sub><a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ 영상</a></sub><br>
 <sub>그림 속 달과 실제 밤하늘을 비교해 그림 78점에 담긴 날짜를 추정합니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
 <b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
@@ -229,14 +244,14 @@
 <sub>🆕 · <a href="https://x.com/0x_kern">@0x_kern</a> · ♥ 18 · <a href="https://x.com/0x_kern/status/2138351763505700968">▶ 영상</a></sub><br>
 <sub>랜드마크를 고르면 주변 건물의 창문 불빛으로 사진이나 이름을 그릴 수 있어요. 시점을 바꾸면 그림이 도시의 불빛으로 흩어져요. 독립 실행형 HTML 파일 포함.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/diegocp01/smart-keyboard"><img src="../assets/gifs/465.gif" width="100%" alt="Smart Keyboard"></a><br>
 <b><a href="https://github.com/diegocp01/smart-keyboard">Smart Keyboard</a></b><br>
 <sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ 영상</a></sub><br>
 <sub>Opus 5.6으로 만든 iPhone 키보드. OpenAI API를 이용해 교정, 재작성, 받아쓰기를 지원한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
 <b><a href="https://rajupp.com">Raju PP</a></b><br>
@@ -249,14 +264,14 @@
 <sub>🆕 · <a href="https://x.com/ferminrp">@ferminrp</a> · ♥ 16 · <a href="https://x.com/ferminrp/status/2138606767906992234">▶ 영상</a></sub><br>
 <sub>지도에서 아르헨티나의 전원 농장과 산장을 둘러보고 지역별 사진과 가격을 확인하세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/one-arc"><img src="../assets/gifs/097.gif" width="100%" alt="One Arc"></a><br>
 <b><a href="https://sael.net/one-arc">One Arc</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ 영상</a></sub><br>
 <sub>HTML 파일 하나로 재현한 Claude 출시 영상의 19개 장면을 직접 조작해 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
@@ -269,14 +284,14 @@
 <sub><a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 12 · <a href="https://x.com/clockendbader/status/2135186564065972542">▶ 영상</a></sub><br>
 <sub>마신 커피와 함께한 사람을 기록하는 커피 일기 앱을 애니메이션으로 소개합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://love-hate-ai.gruberbuilds.com/"><img src="../assets/gifs/369.gif" width="100%" alt="Love, Hate & AI"></a><br>
 <b><a href="https://love-hate-ai.gruberbuilds.com/">Love, Hate & AI</a></b><br>
 <sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ 영상</a></sub><br>
 <sub>동물을 쓰다듬거나 채소를 던져 보세요. 세계 각지 방문자들의 선택에 따라 동물의 기분이 달라집니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
@@ -289,14 +304,14 @@
 <sub><a href="https://x.com/sddamico">@sddamico</a> · ♥ 9 · <a href="https://x.com/sddamico/status/2137576631128523188">게시물</a></sub><br>
 <sub>RTX 5090에서 Muse Glimmer 1.5를 실행하도록 Blood와 CUDA로 개발한 로컬 추론 엔진입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gitarnotalari.com/akor/am"><img src="../assets/gifs/152.gif" width="100%" alt="Gitar Notaları"></a><br>
 <b><a href="https://gitarnotalari.com/akor/am">Gitar Notaları</a></b><br>
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 8 · <a href="https://x.com/gurolcaydas/status/2135268971146567951">▶ 영상</a></sub><br>
 <sub>Am부터 시작해 3D 손 모델로 기타 코드 운지법을 확인한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tools.onyro.com"><img src="../assets/gifs/503.gif" width="100%" alt="Onyro Tools"></a><br>
 <b><a href="https://tools.onyro.com">Onyro Tools</a></b><br>
@@ -310,14 +325,14 @@
 <sub>🆕 · <a href="https://x.com/akshatnerella">@akshatnerella</a> · ♥ 8 · <a href="https://x.com/akshatnerella/status/2138383395206074603">▶ 영상</a></sub><br>
 <sub>탁상용 전자 반려동물과 오픈 소스 하드웨어 도구를 소개하는 엔지니어의 포트폴리오입니다. 소리를 켜고 둘러볼 수 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread"><img src="../assets/gifs/063.gif" width="100%" alt="Same Sheep, One Thread"></a><br>
 <b><a href="https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread">Same Sheep, One Thread</a></b><br>
 <sub><a href="https://x.com/satvikps">@satvikps</a> · ♥ 7 · <a href="https://x.com/satvikps/status/2135194700147785895">▶ 영상</a></sub><br>
 <sub>실 끝을 당겨 스웨터처럼 짜인 웹페이지를 풀고 원하는 단어를 짜 넣어 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://getsoz.com/smog"><img src="../assets/gifs/147.gif" width="100%" alt="Söz"></a><br>
 <b><a href="https://getsoz.com/smog">Söz</a></b><br>
@@ -330,14 +345,14 @@
 <sub><a href="https://x.com/techedlaksh">@techedlaksh</a> · ♥ 6 · <a href="https://x.com/techedlaksh/status/2135506557031121132">▶ 영상</a></sub><br>
 <sub>시간축을 움직여 하나의 발사탑이 부스터와 우주선을 차례로 잡는 과정을 본다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://giftxmas.site"><img src="../assets/gifs/082.gif" width="100%" alt="Sealed with Love"></a><br>
 <b><a href="https://giftxmas.site">Sealed with Love</a></b><br>
 <sub><a href="https://x.com/BreejeAnadkat">@BreejeAnadkat</a> · ♥ 5 · <a href="https://x.com/BreejeAnadkat/status/2135263433352491396">게시물</a></sub><br>
 <sub>편지의 밀랍 봉인을 열고 크리스마스 인사를 읽어 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://orangescrum.com/whats-new"><img src="../assets/gifs/101.gif" width="100%" alt="Orangescrum What’s New"></a><br>
 <b><a href="https://orangescrum.com/whats-new">Orangescrum What’s New</a></b><br>
