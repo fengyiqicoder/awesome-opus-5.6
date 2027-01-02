@@ -55,7 +55,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
 <b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.4k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 视频</a></sub><br>
 <sub>从马桶里的水滴视角，跟着冲水的漩涡钻进管道。附 Blender 场景和模拟代码。</sub>
 </td>
 <td width="33%" valign="top">
@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 850 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 视频</a></sub><br>
 <sub>一台小机器在沙地上醒来，每遇到一道障碍就改造自己的身体。附 Python 和 Slang 源码。</sub>
 </td>
 </tr>
@@ -150,7 +150,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 336 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 338 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 视频</a></sub><br>
 <sub>四分钟的代码动画，讲述一张能变成万物的纸和折纸人的故事。</sub>
 </td>
 <td width="33%" valign="top">
@@ -298,7 +298,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 73 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 74 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 视频</a></sub><br>
 <sub>一盏水晶吊灯从高处坠落，在地板上摔得粉碎。30 秒短片附 Blender 工程。</sub>
 </td>
 <td width="33%" valign="top">
@@ -322,18 +322,18 @@
 <sub>小机器人抱着布偶宇航员奔向飞船，身后掀起 1.2 公里高的巨浪。整部短片用 Three.js 制作。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
-<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 视频</a></sub><br>
-<sub>一个头部长着摄像机的人走进废弃地铁站，列车醒了。</sub>
+<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
+<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 视频</a></sub><br>
+<sub>一名警员赶到沙漠加油站，灯亮着，咖啡还是热的，却不见一个人。98 秒的 Three.js 恐怖短片。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
-<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 视频</a></sub><br>
-<sub>一名警员赶到沙漠加油站，灯亮着，咖啡还是热的，却不见一个人。98 秒的 Three.js 恐怖短片。</sub>
+<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 视频</a></sub><br>
+<sub>一个头部长着摄像机的人走进废弃地铁站，列车醒了。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
@@ -384,7 +384,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Moh4696/sahara-was-green"><img src="../assets/gifs/639.gif" width="100%" alt="The Sahara Was Green"></a><br>
 <b><a href="https://github.com/Moh4696/sahara-was-green">The Sahara Was Green</a></b><br>
-<sub>🆕 · <a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 23 · <a href="https://x.com/exploraX_/status/2138201278488465711">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 24 · <a href="https://x.com/exploraX_/status/2138201278488465711">▶ 视频</a></sub><br>
 <sub>从绿树环绕的湖泊飞向沙漠，用 60 秒的长镜头呈现撒哈拉 8000 年的变迁。附源码。</sub>
 </td>
 </tr>

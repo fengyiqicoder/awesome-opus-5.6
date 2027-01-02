@@ -1,4 +1,4 @@
-# 🎮 게임 · 전체 345개
+# 🎮 게임 · 전체 355개
 
 [← 메인 목록으로](../README.ko.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · **한국어** · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -35,7 +35,7 @@
 <td width="33%" valign="top">
 <a href="https://anstap-ride.pages.dev/"><img src="../assets/gifs/625.gif" width="100%" alt="Down the Wall"></a><br>
 <b><a href="https://anstap-ride.pages.dev/">Down the Wall</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.2k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.3k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 영상</a></sub><br>
 <sub>산악자전거로 가파른 비탈을 질주하며 바위를 피하고 점프할 때 착지 지점을 노리세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -76,13 +76,13 @@
 <td width="33%" valign="top">
 <a href="https://anstap-bliss.pages.dev"><img src="../assets/gifs/649.gif" width="100%" alt="bliss.exe"></a><br>
 <b><a href="https://anstap-bliss.pages.dev">bliss.exe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 2.5k · <a href="https://x.com/anstapnever/status/2138666558079852938">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 2.6k · <a href="https://x.com/anstapnever/status/2138666558079852938">▶ 영상</a></sub><br>
 <sub>자전거를 타고 Windows XP 배경 화면의 푸른 언덕을 넘어 반대편을 구경하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://moongoons.app"><img src="../assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
 <b><a href="https://moongoons.app">Moongoons</a></b><br>
-<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.4k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.5k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 영상</a></sub><br>
 <sub>우주선 여섯 대 중 하나를 골라 지구 궤도에서 다른 플레이어와 공중전을 벌이세요.</sub>
 </td>
 </tr>
@@ -169,6 +169,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://qingmian.dev"><img src="../assets/gifs/214.gif" width="100%" alt="青面"></a><br>
+<b><a href="https://qingmian.dev">青面</a></b><br>
+<sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 1.2k · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ 영상</a></sub><br>
+<sub>횡스크롤로 진시황릉의 병마용갱을 탐험하며 점토 조각을 모으세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rain.dhruvsaroha.space/"><img src="../assets/gifs/364.gif" width="100%" alt="Rain Stage VIII"></a><br>
 <b><a href="https://rain.dhruvsaroha.space/">Rain Stage VIII</a></b><br>
 <sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · ♥ 1.1k · <a href="https://x.com/DhruvvSaroha/status/2136524324609892565">▶ 영상</a></sub><br>
@@ -180,19 +186,13 @@
 <sub><a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 1.1k · <a href="https://x.com/0xnickonchain/status/2137137775388594415">▶ 영상</a></sub><br>
 <sub>고속도로에서 차를 피해 역주행하는 닭을 조종한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://yellow-shift-nyc.vercel.app/"><img src="../assets/gifs/568.gif" width="100%" alt="Yellow Shift: Midtown Taxi"></a><br>
 <b><a href="https://yellow-shift-nyc.vercel.app/">Yellow Shift: Midtown Taxi</a></b><br>
 <sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 1.1k · <a href="https://x.com/ektelligence/status/2137914947170685301">▶ 영상</a></sub><br>
 <sub>노란 택시를 몰고 타임스스퀘어에서 그랜드 센트럴 터미널까지 60초 안에 도착하세요.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://qingmian.dev"><img src="../assets/gifs/214.gif" width="100%" alt="青面"></a><br>
-<b><a href="https://qingmian.dev">青面</a></b><br>
-<sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 1.1k · <a href="https://x.com/Saccc_c/status/2135989961950364110">▶ 영상</a></sub><br>
-<sub>횡스크롤로 진시황릉의 병마용갱을 탐험하며 점토 조각을 모으세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/fr/games/124300030487471/Short-Magic"><img src="../assets/gifs/412.gif" width="100%" alt="Short Magic"></a><br>
@@ -232,15 +232,23 @@
 <td width="33%" valign="top">
 <a href="https://half-breath.kviskr.workers.dev"><img src="../assets/gifs/161.gif" width="100%" alt="Half Breath"></a><br>
 <b><a href="https://half-breath.kviskr.workers.dev">Half Breath</a></b><br>
-<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 884 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 885 · <a href="https://x.com/MrAndy/status/2135692598358524070">▶ 영상</a></sub><br>
 <sub>처음에 약 335 MB를 내려받는 1인칭 저격 게임. 컴퓨터와 헤드폰을 권장한다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="http://secondreef.surf"><img src="../assets/gifs/160.gif" width="100%" alt="Second Reef"></a><br>
 <b><a href="http://secondreef.surf">Second Reef</a></b><br>
-<sub><a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 862 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/sobedominik">@sobedominik</a> · ♥ 860 · <a href="https://x.com/sobedominik/status/2135809222478909569">▶ 영상</a></sub><br>
 <sub>1인칭 시점으로 노를 저어 나가 일어서서 파도의 경사면을 탄다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://luohua-phz.pages.dev"><img src="../assets/gifs/518.gif" width="100%" alt="Falling Blossoms"></a><br>
+<b><a href="https://luohua-phz.pages.dev">Falling Blossoms</a></b><br>
+<sub><a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 858 · <a href="https://x.com/gkxspace/status/2137495909508558906">▶ 영상</a></sub><br>
+<sub>벚꽃이 만발한 애니메이션풍 마을을 거닐어 보세요.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://borisbikes.terminum.ai"><img src="../assets/gifs/206.gif" width="100%" alt="Boris Bikes"></a><br>
 <b><a href="https://borisbikes.terminum.ai">Boris Bikes</a></b><br>
@@ -248,24 +256,16 @@
 <sub>공유 자전거로 런던 도심을 달려 보세요.</sub><br>
 <sub><a href="https://github.com/terminum-labs/boris-bikes">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://aff.laurgrowth.com/night-cruise"><img src="../assets/gifs/159.gif" width="100%" alt="Laur’s Night Cruise"></a><br>
 <b><a href="http://aff.laurgrowth.com/night-cruise">Laur’s Night Cruise</a></b><br>
-<sub><a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 788 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/laurgrowth">@laurgrowth</a> · ♥ 787 · <a href="https://x.com/laurgrowth/status/2135405034997506299">▶ 영상</a></sub><br>
 <sub>밤에 절벽을 따라 달리며 게이트를 통과할 때마다 10초를 얻는다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://luohua-phz.pages.dev"><img src="../assets/gifs/518.gif" width="100%" alt="Falling Blossoms"></a><br>
-<b><a href="https://luohua-phz.pages.dev">Falling Blossoms</a></b><br>
-<sub><a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 777 · <a href="https://x.com/gkxspace/status/2137495909508558906">▶ 영상</a></sub><br>
-<sub>벚꽃이 만발한 애니메이션풍 마을을 거닐어 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://atlasscales.app/play/breakwater/"><img src="../assets/gifs/514.gif" width="100%" alt="Breakwater"></a><br>
 <b><a href="https://atlasscales.app/play/breakwater/">Breakwater</a></b><br>
-<sub><a href="https://x.com/atlastwts">@atlastwts</a> · ♥ 757 · <a href="https://x.com/atlastwts/status/2137498450426032341">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/atlastwts">@atlastwts</a> · ♥ 758 · <a href="https://x.com/atlastwts/status/2137498450426032341">▶ 영상</a></sub><br>
 <sub>항구 역에서 5대5 총격전을 벌이세요. 먼저 35점을 얻는 팀이 이깁니다.</sub>
 </td>
 </tr>
@@ -273,7 +273,7 @@
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/drive-to-2077/"><img src="../assets/gifs/134.gif" width="100%" alt="Drive to 2077"></a><br>
 <b><a href="https://kerem-turhan.github.io/drive-to-2077/">Drive to 2077</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 719 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 720 · <a href="https://x.com/mkeremturhan/status/2135495623927283985">▶ 영상</a></sub><br>
 <sub>1977년의 픽셀 화면에서 출발해 2077년을 향해 달린다. 충돌할 때마다 한 시대씩 후퇴한다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -285,7 +285,7 @@
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/fall-up/"><img src="../assets/gifs/230.gif" width="100%" alt="Fall Up"></a><br>
 <b><a href="https://kerem-turhan.github.io/fall-up/">Fall Up</a></b><br>
-<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 688 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 687 · <a href="https://x.com/mkeremturhan/status/2135870933550207080">▶ 영상</a></sub><br>
 <sub>다른 차에 바짝 붙어 에너지를 충전한 뒤 경사로를 타고 머리 위의 다음 세계로 떨어지세요.</sub><br>
 <sub><a href="https://github.com/kerem-turhan/fall-up">소스 코드</a></sub>
 </td>
@@ -306,7 +306,7 @@
 <td width="33%" valign="top">
 <a href="https://fjord-city.kviskr.workers.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="Fjord City"></a><br>
 <b><a href="https://fjord-city.kviskr.workers.dev/">Fjord City</a></b><br>
-<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 655 · <a href="https://x.com/MrAndy/status/2137215522223620296">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MrAndy">@MrAndy</a> · ♥ 656 · <a href="https://x.com/MrAndy/status/2137215522223620296">▶ 영상</a></sub><br>
 <sub>오슬로 도심을 배경으로 한 1인칭 슈팅 게임.</sub>
 </td>
 </tr>
@@ -318,23 +318,29 @@
 <sub>안개 낀 계곡을 날며 고리를 차례로 통과한다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://shirokuma.luckyplayershirokuma.workers.dev"><img src="../assets/gifs/695.gif" width="100%" alt="SHIROKUMA"></a><br>
+<b><a href="https://shirokuma.luckyplayershirokuma.workers.dev">SHIROKUMA</a></b><br>
+<sub>🆕 · <a href="https://x.com/monadx1">@monadx1</a> · ♥ 620 · <a href="https://x.com/monadx1/status/2138895034883973439">▶ 영상</a></sub><br>
+<sub>휴대폰이나 컴퓨터 브라우저에서 눈 덮인 슬로프를 질주하며 스키 점프를 즐기세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://tokyo-night-ride.pages.dev"><img src="../assets/gifs/125.gif" width="100%" alt="Tokyo Night Ride"></a><br>
 <b><a href="https://tokyo-night-ride.pages.dev">Tokyo Night Ride</a></b><br>
 <sub><a href="https://x.com/masa_motopocket">@masa_motopocket</a> · ♥ 616 · <a href="https://x.com/masa_motopocket/status/2135407585532739645">▶ 영상</a></sub><br>
 <sub>밤에 도쿄 고속도로를 오토바이로 달린다. Astra 6.3과 Opus 5.6을 함께 사용했다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kalaanakonda.github.io/descenso/"><img src="../assets/gifs/477.gif" width="100%" alt="Descenso"></a><br>
 <b><a href="https://kalaanakonda.github.io/descenso/">Descenso</a></b><br>
 <sub><a href="https://x.com/suriadesign">@suriadesign</a> · ♥ 608 · <a href="https://x.com/suriadesign/status/2137204747455402114">▶ 영상</a></sub><br>
 <sub>산악자전거로 새로 추가된 눈 덮인 코스를 질주한다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://playoverdeep.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="OVERDEEP"></a><br>
 <b><a href="https://playoverdeep.pages.dev">OVERDEEP</a></b><br>
-<sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 599 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 600 · <a href="https://x.com/SnooptyX/status/2135407715656909009">▶ 영상</a></sub><br>
 <sub>외계 행성의 하늘에 바다를 떠받치는 기계를 수리하세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,24 +349,32 @@
 <sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 596 · <a href="https://x.com/alexmichael/status/2137038885255610576">▶ 영상</a></sub><br>
 <sub>클래식카 6대로 스위스와 프랑스 남부의 고갯길을 달린다.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://anstap-kart.pages.dev"><img src="../assets/gifs/694.gif" width="100%" alt="Low Orbit"></a><br>
+<b><a href="https://anstap-kart.pages.dev">Low Orbit</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 594 · <a href="https://x.com/anstapnever/status/2138983600230174834">▶ 영상</a></sub><br>
+<sub>지구 상공 420km의 유리 트랙에서 카트로 드리프트하고 측면 분사기로 경로를 조절하세요.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://dragonballtft.online/"><img src="../assets/gifs/331.gif" width="100%" alt="FighterZ Tactics"></a><br>
 <b><a href="https://dragonballtft.online/">FighterZ Tactics</a></b><br>
-<sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 578 · <a href="https://x.com/GamefxAI/status/2136586503178592306">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 579 · <a href="https://x.com/GamefxAI/status/2136586503178592306">▶ 영상</a></sub><br>
 <sub>드래곤볼 전사를 고르고 진형을 짠 뒤 자동으로 펼쳐지는 전투를 지켜보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/games/jakey/climb"><img src="../assets/gifs/399.gif" width="100%" alt="CLIMB"></a><br>
+<b><a href="https://patch.gg/games/jakey/climb">CLIMB</a></b><br>
+<sub><a href="https://x.com/jakeackerm">@jakeackerm</a> · ♥ 567 · <a href="https://x.com/jakeackerm/status/2136961791557001621">▶ 영상</a></sub><br>
+<sub>1인칭 시점으로 한 손씩 옮기며 로프 없이 엘캐피탄을 오르세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://patch.gg/games/jakey/climb"><img src="../assets/gifs/399.gif" width="100%" alt="CLIMB"></a><br>
-<b><a href="https://patch.gg/games/jakey/climb">CLIMB</a></b><br>
-<sub><a href="https://x.com/jakeackerm">@jakeackerm</a> · ♥ 569 · <a href="https://x.com/jakeackerm/status/2136961791557001621">▶ 영상</a></sub><br>
-<sub>1인칭 시점으로 한 손씩 옮기며 로프 없이 엘캐피탄을 오르세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://f1-race-theta.vercel.app"><img src="../assets/gifs/287.gif" width="100%" alt="F1 Race"></a><br>
 <b><a href="https://f1-race-theta.vercel.app">F1 Race</a></b><br>
-<sub><a href="https://x.com/MDdevaD">@MDdevaD</a> · ♥ 559 · <a href="https://x.com/MDdevaD/status/2136131379977138293">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MDdevaD">@MDdevaD</a> · ♥ 560 · <a href="https://x.com/MDdevaD/status/2136131379977138293">▶ 영상</a></sub><br>
 <sub>몬차나 스파에서 기록에 도전하거나 우천용 타이어로 바꾸고 다른 드라이버와 경쟁하세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -369,18 +383,18 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 555 · <a href="https://x.com/LexnLin/status/2135779173344194869">▶ 영상</a></sub><br>
 <sub>일본 숲길을 달린다. Releases에서 HTML 파일을 받으면 오프라인으로도 즐길 수 있다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://undertow.pplx.app/"><img src="../assets/gifs/367.gif" width="100%" alt="Undertow"></a><br>
 <b><a href="https://undertow.pplx.app/">Undertow</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 549 · <a href="https://x.com/AravSrinivas/status/2136358465413234784">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 552 · <a href="https://x.com/AravSrinivas/status/2136358465413234784">▶ 영상</a></sub><br>
 <sub>풀이 무성한 실내 수영장에서 출발해 연결된 열 곳을 탐험하며 살아남으세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/long-way-down"><img src="../assets/gifs/118.gif" width="100%" alt="The Long Way Down"></a><br>
 <b><a href="https://sael.net/long-way-down">The Long Way Down</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 545 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 546 · <a href="https://x.com/RyanSael/status/2135377475085697349">▶ 영상</a></sub><br>
 <sub>방열판을 타고 궤도에서 급강하해 동료가 땅에 떨어지기 전에 따라잡으세요.</sub><br>
 <sub><a href="https://sael.net/sundowner">Sundowner</a></sub>
 </td>
@@ -390,33 +404,25 @@
 <sub><a href="https://x.com/nick_shatilo">@nick_shatilo</a> · ♥ 540 · <a href="https://x.com/nick_shatilo/status/2136477834059059347">▶ 영상</a></sub><br>
 <sub>1755년 리스본 지진 이틀 전 지도 제작 견습생 토메가 이네스를 만납니다. 걷거나 말과 배를 타고 도시를 둘러보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://miettes.freudix.studio/"><img src="../assets/gifs/164.gif" width="100%" alt="Miettes"></a><br>
 <b><a href="https://miettes.freudix.studio/">Miettes</a></b><br>
 <sub><a href="https://x.com/freudix_">@freudix_</a> · ♥ 535 · <a href="https://x.com/freudix_/status/2135733556672667804">▶ 영상</a></sub><br>
 <sub>식탁을 트랙 삼아 친구들과 미니카 경주를 벌인다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://four-hours.vercel.app"><img src="../assets/gifs/577.gif" width="100%" alt="Four Hours"></a><br>
 <b><a href="https://four-hours.vercel.app">Four Hours</a></b><br>
-<sub><a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 503 · <a href="https://x.com/Alexxcastlee/status/2137986275068023123">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 508 · <a href="https://x.com/Alexxcastlee/status/2137986275068023123">▶ 영상</a></sub><br>
 <sub>제한 시간 안에 심장 이식 시뮬레이션의 58단계를 모두 마치세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://play.la-minute-ia.fr/brise-lance/"><img src="../assets/gifs/483.gif" width="100%" alt="Lancebreaker"></a><br>
 <b><a href="https://play.la-minute-ia.fr/brise-lance/">Lancebreaker</a></b><br>
-<sub><a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 496 · <a href="https://x.com/Mattioo81/status/2137291327360442519">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 497 · <a href="https://x.com/Mattioo81/status/2137291327360442519">▶ 영상</a></sub><br>
 <sub>1인칭 시점으로 마상 창 시합을 벌인다. 말에서 떨어지면 검으로 승부를 낸다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://anstap-kart.pages.dev"><img src="../assets/gifs/694.gif" width="100%" alt="Low Orbit"></a><br>
-<b><a href="https://anstap-kart.pages.dev">Low Orbit</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 471 · <a href="https://x.com/anstapnever/status/2138983600230174834">▶ 영상</a></sub><br>
-<sub>지구 상공 420km의 유리 트랙에서 카트로 드리프트하고 측면 분사기로 경로를 조절하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/z7fcke5zr5"><img src="../assets/gifs/042.gif" width="100%" alt="HARROW"></a><br>
@@ -424,14 +430,14 @@
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 446 · <a href="https://x.com/TokenGremlin/status/2135207447035854885">▶ 영상</a></sub><br>
 <sub>하나의 HTML 파일에 담은 3인칭 SF 생존 공포 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lazero.pages.dev/"><img src="../assets/gifs/235.gif" width="100%" alt="LAZARET"></a><br>
 <b><a href="https://lazero.pages.dev/">LAZARET</a></b><br>
-<sub><a href="https://x.com/luccacerf">@luccacerf</a> · ♥ 409 · <a href="https://x.com/luccacerf/status/2135532819648536611">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/luccacerf">@luccacerf</a> · ♥ 410 · <a href="https://x.com/luccacerf/status/2135532819648536611">▶ 영상</a></sub><br>
 <sub>어두운 복도에서 좀비를 물리치는 1인칭 슈팅 게임입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html"><img src="../assets/gifs/038.gif" width="100%" alt="Standing Rain"></a><br>
 <b><a href="https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html">Standing Rain</a></b><br>
@@ -441,37 +447,57 @@
 <td width="33%" valign="top">
 <a href="https://woodxbt.xyz/otter"><img src="../assets/gifs/638.gif" width="100%" alt="Otterly Guilty"></a><br>
 <b><a href="https://woodxbt.xyz/otter">Otterly Guilty</a></b><br>
-<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 369 · <a href="https://x.com/woodxbt/status/2138323810407628885">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 372 · <a href="https://x.com/woodxbt/status/2138323810407628885">▶ 영상</a></sub><br>
 <sub>과일 한 바구니를 훔친 수달 핌과 함께 거위를 피해 시장 여섯 곳을 달려 보세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.woodxbt.xyz/ufc"><img src="../assets/gifs/585.gif" width="100%" alt="GPT vs Claude"></a><br>
-<b><a href="https://www.woodxbt.xyz/ufc">GPT vs Claude</a></b><br>
-<sub><a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 342 · <a href="https://x.com/woodxbt/status/2137958686207398028">▶ 영상</a></sub><br>
-<sub>브라우저에서 회피와 방어, 연속기를 연습하고 난이도와 라운드 수를 정해 컴퓨터와 대결하세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://redwood.incodicelux.com"><img src="../assets/gifs/710.gif" width="100%" alt="Redwood Racer"></a><br>
+<b><a href="https://redwood.incodicelux.com">Redwood Racer</a></b><br>
+<sub>🆕 · <a href="https://x.com/EpicVogel">@EpicVogel</a> · ♥ 347 · <a href="https://x.com/EpicVogel/status/2139053473991717362">▶ 영상</a></sub><br>
+<sub>정해진 길이 없는 삼나무 숲을 질주하세요. 나무를 아슬아슬하게 스치면 부스트가 충전되고 부딪히면 끝입니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.woodxbt.xyz/ufc"><img src="../assets/gifs/585.gif" width="100%" alt="GPT vs Claude"></a><br>
+<b><a href="https://www.woodxbt.xyz/ufc">GPT vs Claude</a></b><br>
+<sub><a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 343 · <a href="https://x.com/woodxbt/status/2137958686207398028">▶ 영상</a></sub><br>
+<sub>브라우저에서 회피와 방어, 연속기를 연습하고 난이도와 라운드 수를 정해 컴퓨터와 대결하세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://playpulp.vercel.app"><img src="../assets/gifs/493.gif" width="100%" alt="PULP"></a><br>
 <b><a href="https://playpulp.vercel.app">PULP</a></b><br>
-<sub><a href="https://x.com/ErnestoSOFTWARE">@ErnestoSOFTWARE</a> · ♥ 329 · <a href="https://x.com/ErnestoSOFTWARE/status/2137324680964956385">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ErnestoSOFTWARE">@ErnestoSOFTWARE</a> · ♥ 330 · <a href="https://x.com/ErnestoSOFTWARE/status/2137324680964956385">▶ 영상</a></sub><br>
 <sub>눈앞으로 날아오는 과일을 베세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gta-hangzhou-v022.vercel.app/"><img src="../assets/gifs/594.gif" width="100%" alt="GTA Hangzhou"></a><br>
+<b><a href="https://gta-hangzhou-v022.vercel.app/">GTA Hangzhou</a></b><br>
+<sub><a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 330 · <a href="https://x.com/KinGao476942/status/2138096134321275330">▶ 영상</a></sub><br>
+<sub>항저우 시후 위를 날고 차로 첸장신청까지 달리거나 부두에서 배를 타세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://madebysourasith-sudo.github.io/living-chess-game/"><img src="../assets/gifs/714.gif" width="100%" alt="Living Chess"></a><br>
+<b><a href="https://madebysourasith-sudo.github.io/living-chess-game/">Living Chess</a></b><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 307 · <a href="https://x.com/titepommee/status/2139045961867669725">▶ 영상</a></sub><br>
+<sub>말을 잡을 때마다 결투가 벌어집니다. 패자는 돌로 변해 대국이 끝날 때까지 체스판 옆에 서 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://snooptyx.dev/gold-road"><img src="../assets/gifs/515.gif" width="100%" alt="Gold Road"></a><br>
 <b><a href="https://snooptyx.dev/gold-road">Gold Road</a></b><br>
-<sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 305 · <a href="https://x.com/SnooptyX/status/2137563801692352672">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 306 · <a href="https://x.com/SnooptyX/status/2137563801692352672">▶ 영상</a></sub><br>
 <sub>스포츠카를 타고 구불구불한 도로를 달려 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-times-table.netlify.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Times Table — 시대와 장르 전환"></a><br>
 <b><a href="https://play-times-table.netlify.app/">Times Table — 시대와 장르 전환</a></b><br>
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 293 · <a href="https://x.com/emollick/status/2135099327836024869">▶ 영상</a></sub><br>
 <sub>플레이 중 연도나 장르를 바꾸면 그래픽과 규칙도 바뀝니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://galsen-run.vercel.app/"><img src="../assets/gifs/366.gif" width="100%" alt="Galsen Run"></a><br>
 <b><a href="https://galsen-run.vercel.app/">Galsen Run</a></b><br>
@@ -481,23 +507,32 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/evenfall"><img src="../assets/gifs/240.gif" width="100%" alt="Evenfall: The First Night"></a><br>
 <b><a href="https://github.com/RezAIT00/evenfall">Evenfall: The First Night</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 287 · <a href="https://x.com/RezAIT00/status/2136076932391333959">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 288 · <a href="https://x.com/RezAIT00/status/2136076932391333959">▶ 영상</a></sub><br>
 <sub>Opus 5.6과 Astra 6.3으로 만든 Unreal Engine RPG입니다. 태양을 묶은 자를 찾아 100년 만에 첫 밤을 되찾으세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://gta-hangzhou-v022.vercel.app/"><img src="../assets/gifs/594.gif" width="100%" alt="GTA Hangzhou"></a><br>
-<b><a href="https://gta-hangzhou-v022.vercel.app/">GTA Hangzhou</a></b><br>
-<sub><a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 285 · <a href="https://x.com/KinGao476942/status/2138096134321275330">▶ 영상</a></sub><br>
-<sub>항저우 시후 위를 날고 차로 첸장신청까지 달리거나 부두에서 배를 타세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://demoland.fun/p/enough-wood"><img src="../assets/gifs/701.gif" width="100%" alt="Enough Wood"></a><br>
+<b><a href="https://demoland.fun/p/enough-wood">Enough Wood</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 288 · <a href="https://x.com/0xnickonchain/status/2139000382538018857">▶ 영상</a></sub><br>
+<sub>눈 덮인 숲에서 홀로 살며 나무를 베고 장작을 패서 불씨를 지키세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://tesana.com/game/gfl-gridiron-football-league/play"><img src="../assets/gifs/433.gif" width="100%" alt="GFL: Gridiron Football League"></a><br>
 <b><a href="https://tesana.com/game/gfl-gridiron-football-league/play">GFL: Gridiron Football League</a></b><br>
-<sub><a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 283 · <a href="https://x.com/M__Houser/status/2136977003224211540">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 285 · <a href="https://x.com/M__Houser/status/2136977003224211540">▶ 영상</a></sub><br>
 <sub>브라우저에서 미식축구 경기를 즐겨 보세요.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://flxrnc.github.io/the-floor-is-lava/"><img src="../assets/gifs/374.gif" width="100%" alt="The Floor Is Lava"></a><br>
+<b><a href="https://flxrnc.github.io/the-floor-is-lava/">The Floor Is Lava</a></b><br>
+<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 276 · <a href="https://x.com/flxrnc/status/2136537555688464584">▶ 영상</a></sub><br>
+<sub>거실 바닥이 용암으로 변했습니다. 가구 사이를 뛰고 활공하거나 줄을 타며 바닥을 피하세요.</sub><br>
+<sub><a href="https://github.com/flxrnc/the-floor-is-lava">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://roqueos.com.br/jogos/cota-900"><img src="../assets/gifs/380.gif" width="100%" alt="Cota 900"></a><br>
 <b><a href="https://roqueos.com.br/jogos/cota-900">Cota 900</a></b><br>
@@ -505,30 +540,15 @@
 <sub>구불구불한 산길을 질주하세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://redwood.incodicelux.com"><img src="../assets/gifs/710.gif" width="100%" alt="Redwood Racer"></a><br>
-<b><a href="https://redwood.incodicelux.com">Redwood Racer</a></b><br>
-<sub>🆕 · <a href="https://x.com/EpicVogel">@EpicVogel</a> · ♥ 276 · <a href="https://x.com/EpicVogel/status/2139053473991717362">▶ 영상</a></sub><br>
-<sub>정해진 길이 없는 삼나무 숲을 질주하세요. 나무를 아슬아슬하게 스치면 부스트가 충전되고 부딪히면 끝입니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://flxrnc.github.io/the-floor-is-lava/"><img src="../assets/gifs/374.gif" width="100%" alt="The Floor Is Lava"></a><br>
-<b><a href="https://flxrnc.github.io/the-floor-is-lava/">The Floor Is Lava</a></b><br>
-<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 275 · <a href="https://x.com/flxrnc/status/2136537555688464584">▶ 영상</a></sub><br>
-<sub>거실 바닥이 용암으로 변했습니다. 가구 사이를 뛰고 활공하거나 줄을 타며 바닥을 피하세요.</sub><br>
-<sub><a href="https://github.com/flxrnc/the-floor-is-lava">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://krnl.studio/games/last-drop/"><img src="../assets/gifs/133.gif" width="100%" alt="Last Drop"></a><br>
 <b><a href="https://krnl.studio/games/last-drop/">Last Drop</a></b><br>
-<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 268 · <a href="https://x.com/rohit3a/status/2135514191792574940">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 269 · <a href="https://x.com/rohit3a/status/2135514191792574940">▶ 영상</a></sub><br>
 <sub>뒤로 당겼다가 놓아 마지막 핏방울을 날리고 보스 셋에 도전한다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://apex-riviera.vercel.app/"><img src="../assets/gifs/570.gif" width="100%" alt="APEX Riviera"></a><br>
 <b><a href="https://apex-riviera.vercel.app/">APEX Riviera</a></b><br>
-<sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 267 · <a href="https://x.com/ektelligence/status/2137859660027990289">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 268 · <a href="https://x.com/ektelligence/status/2137859660027990289">▶ 영상</a></sub><br>
 <sub>해안 도로에서 드리프트로 니트로를 채우고 가속해 상대를 밀어내세요.</sub>
 </td>
 </tr>
@@ -536,7 +556,7 @@
 <td width="33%" valign="top">
 <a href="https://tidecrest-ride.vercel.app/"><img src="../assets/gifs/454.gif" width="100%" alt="Tidecrest"></a><br>
 <b><a href="https://tidecrest-ride.vercel.app/">Tidecrest</a></b><br>
-<sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 264 · <a href="https://x.com/ektelligence/status/2137214749595324881">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 267 · <a href="https://x.com/ektelligence/status/2137214749595324881">▶ 영상</a></sub><br>
 <sub>자전거를 타고 등대까지 경주한다. 점프하거나 절벽 길을 따라가자.</sub>
 </td>
 <td width="33%" valign="top">
@@ -546,10 +566,10 @@
 <sub>착륙하는 스타십을 잡아 보세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://shirokuma.luckyplayershirokuma.workers.dev"><img src="../assets/gifs/695.gif" width="100%" alt="SHIROKUMA"></a><br>
-<b><a href="https://shirokuma.luckyplayershirokuma.workers.dev">SHIROKUMA</a></b><br>
-<sub>🆕 · <a href="https://x.com/monadx1">@monadx1</a> · ♥ 257 · <a href="https://x.com/monadx1/status/2138895034883973439">▶ 영상</a></sub><br>
-<sub>휴대폰이나 컴퓨터 브라우저에서 눈 덮인 슬로프를 질주하며 스키 점프를 즐기세요.</sub>
+<a href="https://mud-wheels.mindblown.ai"><img src="../assets/gifs/350.gif" width="100%" alt="Mud Wheels"></a><br>
+<b><a href="https://mud-wheels.mindblown.ai">Mud Wheels</a></b><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 237 · <a href="https://x.com/mindblown_ai/status/2136566013315747911">▶ 영상</a></sub><br>
+<sub>사륜구동차로 비에 젖은 숲을 지나며 윈치로 진흙에서 벗어나 강을 건너세요.</sub>
 </td>
 </tr>
 <tr>
@@ -560,30 +580,44 @@
 <sub>털실과 유리로 만든 두 캐릭터를 번갈아 조작하거나 둘이 협력해 잃어버린 노트북을 찾으세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mud-wheels.mindblown.ai"><img src="../assets/gifs/350.gif" width="100%" alt="Mud Wheels"></a><br>
-<b><a href="https://mud-wheels.mindblown.ai">Mud Wheels</a></b><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 236 · <a href="https://x.com/mindblown_ai/status/2136566013315747911">▶ 영상</a></sub><br>
-<sub>사륜구동차로 비에 젖은 숲을 지나며 윈치로 진흙에서 벗어나 강을 건너세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://meshy.land/games/tidenook-xlfcimaf26dv"><img src="../assets/gifs/536.gif" width="100%" alt="Tidenook"></a><br>
 <b><a href="https://meshy.land/games/tidenook-xlfcimaf26dv">Tidenook</a></b><br>
 <sub><a href="https://x.com/tc_lnx">@tc_lnx</a> · ♥ 229 · <a href="https://x.com/tc_lnx/status/2137447906303152148">▶ 영상</a></sub><br>
 <sub>드래그해서 섬마을에 집을 짓고 직접 지은 집 안을 둘러보세요. 섬에 고양이 몇 마리도 데려올 수 있어요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://castle-siege-ochre.vercel.app"><img src="../assets/gifs/452.gif" width="100%" alt="Castle Siege"></a><br>
 <b><a href="https://castle-siege-ochre.vercel.app">Castle Siege</a></b><br>
 <sub><a href="https://x.com/askKlaus">@askKlaus</a> · ♥ 221 · <a href="https://x.com/askKlaus/status/2137168091691823320">▶ 영상</a></sub><br>
 <sub>낮에는 탑을 짓고 밤에는 번개와 운석으로 성을 지킨다.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://skydiveshot.vercel.app/"><img src="../assets/gifs/688.gif" width="100%" alt="Last Second"></a><br>
+<b><a href="https://skydiveshot.vercel.app/">Last Second</a></b><br>
+<sub>🆕 · <a href="https://x.com/HelloVyom">@HelloVyom</a> · ♥ 220 · <a href="https://x.com/HelloVyom/status/2138969674985750938">▶ 영상</a></sub><br>
+<sub>주황색 연기를 향해 낙하하며 안전하게 착지할 수 있는 마지막 순간에 낙하산을 펼치세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://canggu.cc"><img src="../assets/gifs/727.gif" width="100%" alt="Canggu Ride"></a><br>
+<b><a href="https://canggu.cc">Canggu Ride</a></b><br>
+<sub>🆕 · <a href="https://x.com/VictorMetelskiy">@VictorMetelskiy</a> · ♥ 217 · <a href="https://x.com/VictorMetelskiy/status/2138901259692437701">▶ 영상</a></sub><br>
+<sub>발리 짱구의 실제 도로를 재현한 40km 구간을 오토바이로 달리며 다섯 가지 임무를 완수하세요.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://desk-blackhole.pages.dev/"><img src="../assets/gifs/129.gif" width="100%" alt="机の上のブラックホール"></a><br>
 <b><a href="https://desk-blackhole.pages.dev/">机の上のブラックホール</a></b><br>
-<sub><a href="https://x.com/x1fl_">@x1fl_</a> · ♥ 208 · <a href="https://x.com/x1fl_/status/2135364153674207436">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/x1fl_">@x1fl_</a> · ♥ 209 · <a href="https://x.com/x1fl_/status/2135364153674207436">▶ 영상</a></sub><br>
 <sub>마우스로 책상 위 블랙홀을 움직여 글자를 삼키고 클릭해 중력파를 내보낸다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://chemistdefi.com/games/chemist-quest-survivors"><img src="../assets/gifs/711.gif" width="100%" alt="Chemist Survivors"></a><br>
+<b><a href="https://chemistdefi.com/games/chemist-quest-survivors">Chemist Survivors</a></b><br>
+<sub>🆕 · <a href="https://x.com/ChemistDeFi">@ChemistDeFi</a> · ♥ 199 · <a href="https://x.com/ChemistDeFi/status/2138988687140462706">▶ 영상</a></sub><br>
+<sub>매번 무작위 세계에서 시작해 몰려오는 적들을 막아 내고 그 세계의 보스와 맞서세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tilna-tengei.pages.dev"><img src="../assets/gifs/166.gif" width="100%" alt="天鯨 Tengei"></a><br>
@@ -591,14 +625,14 @@
 <sub><a href="https://x.com/tilna_atelier">@tilna_atelier</a> · ♥ 197 · <a href="https://x.com/tilna_atelier/status/2135525244870054204">▶ 영상</a></sub><br>
 <sub>소형 비행선을 몰고 구름 위의 거대한 고래를 쫓는다. PC 전용.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/body-cam-2-breach/play"><img src="../assets/gifs/435.gif" width="100%" alt="BODY-CAM 2: BREACH"></a><br>
 <b><a href="https://tesana.com/game/body-cam-2-breach/play">BODY-CAM 2: BREACH</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 194 · <a href="https://x.com/Rubzem/status/2136941941543809073">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 195 · <a href="https://x.com/Rubzem/status/2136941941543809073">▶ 영상</a></sub><br>
 <sub>보디캠 시점으로 인질 구출 임무나 5대5 대전을 즐기세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://demoland.fun/p/here-for-the-cardio"><img src="../assets/gifs/622.gif" width="100%" alt="Here for the Cardio"></a><br>
 <b><a href="https://demoland.fun/p/here-for-the-cardio">Here for the Cardio</a></b><br>
@@ -606,30 +640,16 @@
 <sub>줄이 바닥에 닿을 때마다 탭해서 로봇이 계속 줄넘기를 하게 해 보세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://skydiveshot.vercel.app/"><img src="../assets/gifs/688.gif" width="100%" alt="Last Second"></a><br>
-<b><a href="https://skydiveshot.vercel.app/">Last Second</a></b><br>
-<sub>🆕 · <a href="https://x.com/HelloVyom">@HelloVyom</a> · ♥ 187 · <a href="https://x.com/HelloVyom/status/2138969674985750938">▶ 영상</a></sub><br>
-<sub>주황색 연기를 향해 낙하하며 안전하게 착지할 수 있는 마지막 순간에 낙하산을 펼치세요.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://below-the-radar.mindblown.ai"><img src="../assets/gifs/088.gif" width="100%" alt="Below the Radar"></a><br>
 <b><a href="https://below-the-radar.mindblown.ai">Below the Radar</a></b><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 182 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 183 · <a href="https://x.com/mindblown_ai/status/2135159090829836425">▶ 영상</a></sub><br>
 <sub>전투기로 그랜드 캐니언을 누비며 UFO를 추격하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nonamesoccer.com/v2-preview/index.html"><img src="../assets/gifs/242.gif" width="100%" alt="Son Dakika"></a><br>
 <b><a href="https://nonamesoccer.com/v2-preview/index.html">Son Dakika</a></b><br>
-<sub><a href="https://x.com/hibrahimkalkan">@hibrahimkalkan</a> · ♥ 182 · <a href="https://x.com/hibrahimkalkan/status/2135963676985459198">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hibrahimkalkan">@hibrahimkalkan</a> · ♥ 183 · <a href="https://x.com/hibrahimkalkan/status/2135963676985459198">▶ 영상</a></sub><br>
 <sub>브라우저에서 3D 아케이드 축구를 즐겨 보세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://chemistdefi.com/games/chemist-quest-survivors"><img src="../assets/gifs/711.gif" width="100%" alt="Chemist Survivors"></a><br>
-<b><a href="https://chemistdefi.com/games/chemist-quest-survivors">Chemist Survivors</a></b><br>
-<sub>🆕 · <a href="https://x.com/ChemistDeFi">@ChemistDeFi</a> · ♥ 179 · <a href="https://x.com/ChemistDeFi/status/2138988687140462706">▶ 영상</a></sub><br>
-<sub>매번 무작위 세계에서 시작해 몰려오는 적들을 막아 내고 그 세계의 보스와 맞서세요.</sub>
 </td>
 </tr>
 <tr>
@@ -642,27 +662,21 @@
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/sitting-up/"><img src="../assets/gifs/517.gif" width="100%" alt="Sitting Up"></a><br>
 <b><a href="https://rezait00.github.io/sitting-up/">Sitting Up</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 173 · <a href="https://x.com/RezAIT00/status/2137562199254348281">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 174 · <a href="https://x.com/RezAIT00/status/2137562199254348281">▶ 영상</a></sub><br>
 <sub>Opus 5.6 에이전트 5개와 Astra 6.3 에이전트 5개가 함께 만든 침실 배경의 공포 게임입니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://demoland.fun/p/enough-wood"><img src="../assets/gifs/701.gif" width="100%" alt="Enough Wood"></a><br>
-<b><a href="https://demoland.fun/p/enough-wood">Enough Wood</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 171 · <a href="https://x.com/0xnickonchain/status/2139000382538018857">▶ 영상</a></sub><br>
-<sub>눈 덮인 숲에서 홀로 살며 나무를 베고 장작을 패서 불씨를 지키세요.</sub>
+<a href="https://boxing-time-pi.vercel.app/"><img src="../assets/gifs/686.gif" width="100%" alt="Boxing Time"></a><br>
+<b><a href="https://boxing-time-pi.vercel.app/">Boxing Time</a></b><br>
+<sub>🆕 · <a href="https://x.com/fedeluba">@fedeluba</a> · ♥ 168 · <a href="https://x.com/fedeluba/status/2138699206546071656">▶ 영상</a></sub><br>
+<sub>온라인으로 권투 대결을 펼치세요. 선수가 쓰러지는 모습과 반바지의 움직임을 물리 시뮬레이션으로 구현했습니다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://boxing-time-pi.vercel.app/"><img src="../assets/gifs/686.gif" width="100%" alt="Boxing Time"></a><br>
-<b><a href="https://boxing-time-pi.vercel.app/">Boxing Time</a></b><br>
-<sub>🆕 · <a href="https://x.com/fedeluba">@fedeluba</a> · ♥ 163 · <a href="https://x.com/fedeluba/status/2138699206546071656">▶ 영상</a></sub><br>
-<sub>온라인으로 권투 대결을 펼치세요. 선수가 쓰러지는 모습과 반바지의 움직임을 물리 시뮬레이션으로 구현했습니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://agentbattle.dev/exhibition/night-rally"><img src="../assets/gifs/243.gif" width="100%" alt="Night Rally"></a><br>
 <b><a href="https://agentbattle.dev/exhibition/night-rally">Night Rally</a></b><br>
-<sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 160 · <a href="https://x.com/ZazaGDev/status/2136068609273438424">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 161 · <a href="https://x.com/ZazaGDev/status/2136068609273438424">▶ 영상</a></sub><br>
 <sub>폭풍우가 치는 밤에 트럭으로 숲길을 질주하세요.</sub><br>
 <sub><a href="https://github.com/ZazaGdev/night-rally">소스 코드</a></sub>
 </td>
@@ -672,18 +686,18 @@
 <sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 159 · <a href="https://x.com/danluu/status/2138035377843880130">▶ 영상</a></sub><br>
 <sub>키보드 맨 위 글자 줄의 키로 근육을 하나씩 조종하세요. 첫걸음을 떼고 3D 광장을 얼마나 멀리 걸어갈 수 있는지 도전해 보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/mountain-king"><img src="../assets/gifs/211.gif" width="100%" alt="Mountain King"></a><br>
 <b><a href="https://starknightt.github.io/mountain-king">Mountain King</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 158 · <a href="https://x.com/prasenx/status/2135753672202260743">▶ 영상</a></sub><br>
 <sub>산속 초원에서 바위 거인과 맞서세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://fortyfloors.tazz.games/"><img src="../assets/gifs/631.gif" width="100%" alt="Forty Floors"></a><br>
 <b><a href="https://fortyfloors.tazz.games/">Forty Floors</a></b><br>
-<sub>🆕 · <a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 157 · <a href="https://x.com/ItsMeTazzDev/status/2138364585766006965">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 158 · <a href="https://x.com/ItsMeTazzDev/status/2138364585766006965">▶ 영상</a></sub><br>
 <sub>상사와 함께 엘리베이터를 타고 40층까지 가세요. 시끄러울 때 방귀를 뀌고 조용할 때는 참아야 해요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -692,13 +706,19 @@
 <sub><a href="https://x.com/ajay_2512x">@ajay_2512x</a> · ♥ 156 · <a href="https://x.com/ajay_2512x/status/2135283456213131576">▶ 영상</a></sub><br>
 <sub>제트스키를 타고 파도를 뛰어넘으며 부스트로 만을 가로지른다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lastdrop.tazz.games/"><img src="../assets/gifs/210.gif" width="100%" alt="Last Drop"></a><br>
 <b><a href="https://lastdrop.tazz.games/">Last Drop</a></b><br>
-<sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 154 · <a href="https://x.com/ItsMeTazzDev/status/2135774947419316557">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 155 · <a href="https://x.com/ItsMeTazzDev/status/2135774947419316557">▶ 영상</a></sub><br>
 <sub>길게 눌러 가속하고 놓아서 감속하세요. 연료가 떨어지기 전에 언덕을 넘으세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://shatterhog.com/"><img src="../assets/gifs/630.gif" width="100%" alt="Shatterhog"></a><br>
+<b><a href="https://shatterhog.com/">Shatterhog</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 155 · <a href="https://x.com/Jeremybtc/status/2138230193273835598">▶ 영상</a></sub><br>
+<sub>새총으로 블록 탑의 약점을 노려 무너뜨리세요. 총 52개 스테이지가 있어요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://quidditch.chirostudio.xyz/"><img src="../assets/gifs/571.gif" width="100%" alt="Windmere: The Lantern Cup"></a><br>
@@ -707,19 +727,13 @@
 <sub>낮 경기와 야간 경기 중 하나를 골라 빗자루를 타고 경기장을 누비며 링에 공을 넣으세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://shatterhog.com/"><img src="../assets/gifs/630.gif" width="100%" alt="Shatterhog"></a><br>
-<b><a href="https://shatterhog.com/">Shatterhog</a></b><br>
-<sub>🆕 · <a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 153 · <a href="https://x.com/Jeremybtc/status/2138230193273835598">▶ 영상</a></sub><br>
-<sub>새총으로 블록 탑의 약점을 노려 무너뜨리세요. 총 52개 스테이지가 있어요.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://memetuga.com"><img src="../assets/gifs/167.gif" width="100%" alt="Sai da frente, Guedes!"></a><br>
 <b><a href="https://memetuga.com">Sai da frente, Guedes!</a></b><br>
 <sub><a href="https://x.com/microchipgnu">@microchipgnu</a> · ♥ 150 · <a href="https://x.com/microchipgnu/status/2135462484123255100">▶ 영상</a></sub><br>
 <sub>방향키로 자전거를 조종해 포르투갈의 유명한 영상 속 결말을 바꿔 보자.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/apex-aeterna/play"><img src="../assets/gifs/228.gif" width="100%" alt="Apex Aeterna"></a><br>
 <b><a href="https://tesana.com/game/apex-aeterna/play">Apex Aeterna</a></b><br>
@@ -732,14 +746,14 @@
 <sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 139 · <a href="https://x.com/ektelligence/status/2137567106912968814">▶ 영상</a></sub><br>
 <sub>진흙투성이 논에서 황소 경주를 즐겨 보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://manxlab.com/games/windline"><img src="../assets/gifs/456.gif" width="100%" alt="Windline"></a><br>
 <b><a href="https://manxlab.com/games/windline">Windline</a></b><br>
-<sub><a href="https://x.com/manxlab">@manxlab</a> · ♥ 135 · <a href="https://x.com/manxlab/status/2137204529636462828">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/manxlab">@manxlab</a> · ♥ 137 · <a href="https://x.com/manxlab/status/2137204529636462828">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra와 Opus 5.6으로 만든 게임에서 스노보드를 타고 두 산을 내려온다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ghost-snow-leopard.vercel.app"><img src="../assets/gifs/583.gif" width="100%" alt="GHOST"></a><br>
 <b><a href="https://ghost-snow-leopard.vercel.app">GHOST</a></b><br>
@@ -752,18 +766,18 @@
 <sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 129 · <a href="https://x.com/ektelligence/status/2137167236217671863">▶ 영상</a></sub><br>
 <sub>주황색 GT로 협곡을 질주한다. 스페이스바를 눌러 변신하고 길게 눌러 가속한다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wakefire.vercel.app/?c=fumetto"><img src="../assets/gifs/236.gif" width="100%" alt="Wakefire"></a><br>
 <b><a href="https://wakefire.vercel.app/?c=fumetto">Wakefire</a></b><br>
 <sub><a href="https://x.com/Alexxcastlee">@Alexxcastlee</a> · ♥ 128 · <a href="https://x.com/Alexxcastlee/status/2135519285606859014">▶ 영상</a></sub><br>
 <sub>1인칭 멀티플레이 레이스에서 물 위를 질주하며 상대에게 사격하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pokeable.app/games/sleverest"><img src="../assets/gifs/092.gif" width="100%" alt="Sleverest"></a><br>
 <b><a href="https://pokeable.app/games/sleverest">Sleverest</a></b><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · ♥ 127 · <a href="https://x.com/0xRhinoX/status/2135371338156057003">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · ♥ 126 · <a href="https://x.com/0xRhinoX/status/2135371338156057003">▶ 영상</a></sub><br>
 <sub>썰매를 타고 에베레스트의 얼음 터널을 통과하며 눈사태를 피하세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -773,14 +787,14 @@
 <sub>공유 자전거로 리스본 언덕을 달리며 28번 트램과 경주한다.</sub><br>
 <sub><a href="https://github.com/drcollect/bike-lisbon">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nehorai.app"><img src="../assets/gifs/382.gif" width="100%" alt="Nehorai"></a><br>
 <b><a href="https://nehorai.app">Nehorai</a></b><br>
-<sub><a href="https://x.com/UBTaylor">@UBTaylor</a> · ♥ 120 · <a href="https://x.com/UBTaylor/status/2136876283791585440">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/UBTaylor">@UBTaylor</a> · ♥ 121 · <a href="https://x.com/UBTaylor/status/2136876283791585440">▶ 영상</a></sub><br>
 <sub>킥보드로 텔아비브를 누비고 하늘을 나는 차로 옥상 수영장에 착수하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://callofroque.roqueos.com"><img src="../assets/gifs/394.gif" width="100%" alt="Call of Roque"></a><br>
 <b><a href="https://callofroque.roqueos.com">Call of Roque</a></b><br>
@@ -790,17 +804,17 @@
 <td width="33%" valign="top">
 <a href="https://voxado.id/game/curam"><img src="../assets/gifs/613.gif" width="100%" alt="Curam"></a><br>
 <b><a href="https://voxado.id/game/curam">Curam</a></b><br>
-<sub><a href="https://x.com/ykbh_">@ykbh_</a> · ♥ 114 · <a href="https://x.com/ykbh_/status/2138193640187216134">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ykbh_">@ykbh_</a> · ♥ 115 · <a href="https://x.com/ykbh_/status/2138193640187216134">▶ 영상</a></sub><br>
 <sub>직접 만든 수레를 타고 마을의 가파른 비탈길을 달려 보세요. 브레이크는 발에 신은 슬리퍼뿐이에요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://games.fowllabs.com/opus-5-6/starch-enemies/"><img src="../assets/gifs/192.gif" width="100%" alt="Starch Enemies"></a><br>
 <b><a href="https://games.fowllabs.com/opus-5-6/starch-enemies/">Starch Enemies</a></b><br>
 <sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 111 · <a href="https://x.com/argofowl/status/2135783406533525662">▶ 영상</a></sub><br>
 <sub>감자 격투가를 조종해 온라인에서 친구와 대결한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://moonrally.racing/"><img src="../assets/gifs/586.gif" width="100%" alt="Moon Rally"></a><br>
 <b><a href="https://moonrally.racing/">Moon Rally</a></b><br>
@@ -814,8 +828,6 @@
 <sub>오로라 여우를 따라 눈 덮인 마을에서 눈사람을 만들고 얼어붙은 호수를 쓸어 해를 되찾으세요.</sub><br>
 <sub><a href="https://github.com/flxrnc/black-ice">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/instar/"><img src="../assets/gifs/050.gif" width="100%" alt="INSTAR"></a><br>
 <b><a href="https://samg-coder.github.io/instar/">INSTAR</a></b><br>
@@ -823,24 +835,18 @@
 <sub>2~8인 실시간 전략 게임에서 곤충 제국을 건설하세요.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/instar">소스 코드</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://madebysourasith-sudo.github.io/living-chess-game/"><img src="../assets/gifs/714.gif" width="100%" alt="Living Chess"></a><br>
-<b><a href="https://madebysourasith-sudo.github.io/living-chess-game/">Living Chess</a></b><br>
-<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 108 · <a href="https://x.com/titepommee/status/2139045961867669725">▶ 영상</a></sub><br>
-<sub>말을 잡을 때마다 결투가 벌어집니다. 패자는 돌로 변해 대국이 끝날 때까지 체스판 옆에 서 있습니다.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://squirrel-brain-games.itch.io/maxrider"><img src="../assets/gifs/334.gif" width="100%" alt="MaxRider"></a><br>
 <b><a href="https://squirrel-brain-games.itch.io/maxrider">MaxRider</a></b><br>
 <sub><a href="https://x.com/PSDWizzard">@PSDWizzard</a> · ♥ 106 · <a href="https://x.com/PSDWizzard/status/2136185626345312571">▶ 영상</a></sub><br>
 <sub>여덟 코스에서 네 명이 겨루는 스노보드 경주를 혼자 또는 친구와 즐기세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://thinair.hridya.tech"><img src="../assets/gifs/370.gif" width="100%" alt="Thin Air"></a><br>
 <b><a href="https://thinair.hridya.tech">Thin Air</a></b><br>
-<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 106 · <a href="https://x.com/hridyaagrawal/status/2136201081353121887">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 105 · <a href="https://x.com/hridyaagrawal/status/2136201081353121887">▶ 영상</a></sub><br>
 <sub>스키와 소형 패러글라이더를 타고 산장에서 얼어붙은 호수까지 내려가세요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -849,14 +855,14 @@
 <sub><a href="https://x.com/M__Houser">@M__Houser</a> · ♥ 104 · <a href="https://x.com/M__Houser/status/2136239174030446727">▶ 영상</a></sub><br>
 <sub>기병의 돌격 경로를 그리고 뿔피리를 불어 1만 명이 넘는 병사들이 맞붙는 모습을 지켜보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ride-manchester.vercel.app"><img src="../assets/gifs/316.gif" width="100%" alt="Ride Manchester"></a><br>
 <b><a href="https://ride-manchester.vercel.app">Ride Manchester</a></b><br>
 <sub><a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 100 · <a href="https://x.com/defisensei7/status/2136533892211294650">▶ 영상</a></sub><br>
 <sub>비 내리는 맨체스터에서 자전거를 빌려 여덟 곳을 원하는 순서로 돌거나 자유롭게 달리세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/soulgate"><img src="../assets/gifs/045.gif" width="100%" alt="Soulgate"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></b><br>
@@ -864,10 +870,24 @@
 <sub>브라우저에서 다른 플레이어와 오픈 월드를 탐험하고 던전과 레이드에 도전하거나 PvP로 겨뤄 보세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://meshy.land/games/frog-crossing"><img src="../assets/gifs/719.gif" width="100%" alt="Frog Crossing"></a><br>
+<b><a href="https://meshy.land/games/frog-crossing">Frog Crossing</a></b><br>
+<sub>🆕 · <a href="https://x.com/Vanderinaa">@Vanderinaa</a> · ♥ 98 · <a href="https://x.com/Vanderinaa/status/2138980075194466312">▶ 영상</a></sub><br>
+<sub>떠내려가는 나무껍질과 낙엽을 밟고 강을 건너세요. 열 단계를 깨면 무한 모드에 도전할 수 있습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://www.hashimkhawaja.com/drive-around-soma"><img src="../assets/gifs/180.gif" width="100%" alt="SoMa Drive"></a><br>
 <b><a href="https://www.hashimkhawaja.com/drive-around-soma">SoMa Drive</a></b><br>
 <sub><a href="https://x.com/HIk217">@HIk217</a> · ♥ 96 · <a href="https://x.com/HIk217/status/2135840571172512143">▶ 영상</a></sub><br>
 <sub>샌프란시스코 SoMa 지구를 달리며 승객을 태운다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://snooptyx.dev/moto"><img src="../assets/gifs/699.gif" width="100%" alt="Blossom Moto"></a><br>
+<b><a href="https://snooptyx.dev/moto">Blossom Moto</a></b><br>
+<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 96 · <a href="https://x.com/SnooptyX/status/2139075388332732684">▶ 영상</a></sub><br>
+<sub>모토크로스 바이크로 화산 지대를 가로지르고 굴곡진 흙길에서 점프하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rally.ui8.dev"><img src="../assets/gifs/294.gif" width="100%" alt="Rally"></a><br>
@@ -900,7 +920,7 @@
 <td width="33%" valign="top">
 <a href="https://play.la-minute-ia.fr/cendremont/"><img src="../assets/gifs/550.gif" width="100%" alt="Cindermount"></a><br>
 <b><a href="https://play.la-minute-ia.fr/cendremont/">Cindermount</a></b><br>
-<sub><a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 85 · <a href="https://x.com/Mattioo81/status/2137577656405172393">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 86 · <a href="https://x.com/Mattioo81/status/2137577656405172393">▶ 영상</a></sub><br>
 <sub>12명의 캐릭터 중 하나를 골라 6개 지역을 탐험하고 191가지 주문을 써 보는 픽셀 아트 로그라이크 게임입니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -912,7 +932,7 @@
 <td width="33%" valign="top">
 <a href="https://breadandbolts.dmytrokrasun.com/"><img src="../assets/gifs/650.gif" width="100%" alt="Bread and Bolts"></a><br>
 <b><a href="https://breadandbolts.dmytrokrasun.com/">Bread and Bolts</a></b><br>
-<sub>🆕 · <a href="https://x.com/DmytroKrasun">@DmytroKrasun</a> · ♥ 83 · <a href="https://x.com/DmytroKrasun/status/2138575091185185091">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DmytroKrasun">@DmytroKrasun</a> · ♥ 84 · <a href="https://x.com/DmytroKrasun/status/2138575091185185091">▶ 영상</a></sub><br>
 <sub>석궁을 들고 발이 묶인 로마의 소금 수송대를 동이 틀 때까지 지키세요.</sub>
 </td>
 </tr>
@@ -946,19 +966,25 @@
 <sub><a href="https://github.com/TKY-27/flow-pk">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://break-the-ring-wild.vercel.app/"><img src="../assets/gifs/675.gif" width="100%" alt="Break the Ring"></a><br>
+<b><a href="https://break-the-ring-wild.vercel.app/">Break the Ring</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 77 · <a href="https://x.com/ektelligence/status/2138738637961592969">▶ 영상</a></sub><br>
+<sub>실버백 고릴라가 되어 사냥꾼 50명의 포위망을 뚫고 강둑을 되찾으세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://living-room-chaos.pages.dev"><img src="../assets/gifs/388.gif" width="100%" alt="The Living Room"></a><br>
 <b><a href="https://living-room-chaos.pages.dev">The Living Room</a></b><br>
 <sub><a href="https://x.com/premwomp">@premwomp</a> · ♥ 76 · <a href="https://x.com/premwomp/status/2136818915347226696">▶ 영상</a></sub><br>
 <sub>3D 거실에 있는 물건들을 마음껏 부숴 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/"><img src="../assets/gifs/309.gif" width="100%" alt="Hard Shoulder"></a><br>
 <b><a href="https://games.fowllabs.com/opus-5-6/hard-shoulder/">Hard Shoulder</a></b><br>
 <sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 75 · <a href="https://x.com/argofowl/status/2136441045751857510">▶ 영상</a></sub><br>
 <sub>최대 8명이 온라인으로 절벽 옆 도로를 달리며 서로 자리를 두고 겨룹니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lucienapps.pages.dev/junglow"><img src="../assets/gifs/599.gif" width="100%" alt="JUNGLOW"></a><br>
 <b><a href="https://lucienapps.pages.dev/junglow">JUNGLOW</a></b><br>
@@ -966,25 +992,13 @@
 <sub>정글 사원과 사막 유적을 끝없이 달리며 장애물을 피하세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://break-the-ring-wild.vercel.app/"><img src="../assets/gifs/675.gif" width="100%" alt="Break the Ring"></a><br>
-<b><a href="https://break-the-ring-wild.vercel.app/">Break the Ring</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 75 · <a href="https://x.com/ektelligence/status/2138738637961592969">▶ 영상</a></sub><br>
-<sub>실버백 고릴라가 되어 사냥꾼 50명의 포위망을 뚫고 강둑을 되찾으세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://midnight-sprint-seven.vercel.app"><img src="../assets/gifs/424.gif" width="100%" alt="Midnight Sprint"></a><br>
 <b><a href="https://midnight-sprint-seven.vercel.app">Midnight Sprint</a></b><br>
-<sub><a href="https://x.com/heistruthX">@heistruthX</a> · ♥ 72 · <a href="https://x.com/heistruthX/status/2136858239035937008">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/heistruthX">@heistruthX</a> · ♥ 71 · <a href="https://x.com/heistruthX/status/2136858239035937008">▶ 영상</a></sub><br>
 <sub>네온사인이 빛나는 밤거리를 질주하세요.</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://moh4696.github.io/cold-smoke/"><img src="../assets/gifs/143.gif" width="100%" alt="Cold Smoke"></a><br>
-<b><a href="https://moh4696.github.io/cold-smoke/">Cold Smoke</a></b><br>
-<sub><a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 69 · <a href="https://x.com/exploraX_/status/2135626407544062345">▶ 영상</a></sub><br>
-<sub>오토바이로 설산을 달리며 기록에 도전하고 체크포인트 11곳을 통과한다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://black-salt-convoy.vercel.app/"><img src="../assets/gifs/418.gif" width="100%" alt="Black Salt"></a><br>
 <b><a href="https://black-salt-convoy.vercel.app/">Black Salt</a></b><br>
@@ -992,39 +1006,45 @@
 <sub>차로 사막을 가로지르며 수송대를 습격하세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://lagos-run.ayyoweb3.workers.dev"><img src="../assets/gifs/687.gif" width="100%" alt="Lagos Run"></a><br>
+<b><a href="https://lagos-run.ayyoweb3.workers.dev">Lagos Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/ayyowebb3">@ayyowebb3</a> · ♥ 69 · <a href="https://x.com/ayyowebb3/status/2138863149352988680">▶ 영상</a></sub><br>
+<sub>요금을 내지 않고 미니버스에서 뛰어내렸습니다. 라고스 거리의 장애물을 뛰어넘어 차장을 따돌리세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://moh4696.github.io/cold-smoke/"><img src="../assets/gifs/143.gif" width="100%" alt="Cold Smoke"></a><br>
+<b><a href="https://moh4696.github.io/cold-smoke/">Cold Smoke</a></b><br>
+<sub><a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 68 · <a href="https://x.com/exploraX_/status/2135626407544062345">▶ 영상</a></sub><br>
+<sub>오토바이로 설산을 달리며 기록에 도전하고 체크포인트 11곳을 통과한다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://mauricioaugustobr.github.io/vento-sul/"><img src="../assets/gifs/267.gif" width="100%" alt="Vento Sul"></a><br>
 <b><a href="https://mauricioaugustobr.github.io/vento-sul/">Vento Sul</a></b><br>
 <sub><a href="https://x.com/mauriciouser">@mauriciouser</a> · ♥ 68 · <a href="https://x.com/mauriciouser/status/2136224892521513174">게시물</a></sub><br>
 <sub>가상의 브라질 도시를 누비며 갑작스러운 정전을 겪고 자전거 타는 말을 찾아보세요.</sub><br>
 <sub><a href="https://github.com/mauricioaugustobr/vento-sul">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://lagos-run.ayyoweb3.workers.dev"><img src="../assets/gifs/687.gif" width="100%" alt="Lagos Run"></a><br>
-<b><a href="https://lagos-run.ayyoweb3.workers.dev">Lagos Run</a></b><br>
-<sub>🆕 · <a href="https://x.com/ayyowebb3">@ayyowebb3</a> · ♥ 67 · <a href="https://x.com/ayyowebb3/status/2138863149352988680">▶ 영상</a></sub><br>
-<sub>요금을 내지 않고 미니버스에서 뛰어내렸습니다. 라고스 거리의 장애물을 뛰어넘어 차장을 따돌리세요.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/fastlane-open-world-racing/play"><img src="../assets/gifs/482.gif" width="100%" alt="FASTLANE"></a><br>
 <b><a href="https://tesana.com/game/fastlane-open-world-racing/play">FASTLANE</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 65 · <a href="https://x.com/Rubzem/status/2137253896317964371">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 66 · <a href="https://x.com/Rubzem/status/2137253896317964371">▶ 영상</a></sub><br>
 <sub>최대 100명이 참여하는 오픈 월드에서 14종의 차량으로 경주한다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fetch-midtown.vercel.app/"><img src="../assets/gifs/653.gif" width="100%" alt="FETCH: The Midtown Sprint"></a><br>
+<b><a href="https://fetch-midtown.vercel.app/">FETCH: The Midtown Sprint</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 66 · <a href="https://x.com/ektelligence/status/2138627517686919454">▶ 영상</a></sub><br>
+<sub>골든 리트리버 Maple이 되어 타임스스퀘어를 달리세요. 택시와 공사장 발판을 뛰어넘고 결승점에서 공을 받으세요.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rezait00.github.io/blue-hour/"><img src="../assets/gifs/495.gif" width="100%" alt="Blue Hour"></a><br>
 <b><a href="https://rezait00.github.io/blue-hour/">Blue Hour</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 65 · <a href="https://x.com/RezAIT00/status/2137270655678878201">▶ 영상</a></sub><br>
 <sub>제트팩을 메고 뉴욕 소호의 거리를 날아보세요.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fetch-midtown.vercel.app/"><img src="../assets/gifs/653.gif" width="100%" alt="FETCH: The Midtown Sprint"></a><br>
-<b><a href="https://fetch-midtown.vercel.app/">FETCH: The Midtown Sprint</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 65 · <a href="https://x.com/ektelligence/status/2138627517686919454">▶ 영상</a></sub><br>
-<sub>골든 리트리버 Maple이 되어 타임스스퀘어를 달리세요. 택시와 공사장 발판을 뛰어넘고 결승점에서 공을 받으세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://szougame.itch.io/cinderhunt"><img src="../assets/gifs/458.gif" width="100%" alt="CINDERHUNT"></a><br>
@@ -1082,25 +1102,31 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://highwire-1600.vercel.app"><img src="../assets/gifs/702.gif" width="100%" alt="Highwire"></a><br>
+<b><a href="https://highwire-1600.vercel.app">Highwire</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 58 · <a href="https://x.com/ektelligence/status/2139098335109894631">▶ 영상</a></sub><br>
+<sub>센트럴 파크 상공 약 488m에 매달린 그네를 타고 맨해튼을 내려다보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kiraz-gecidi.vercel.app"><img src="../assets/gifs/439.gif" width="100%" alt="Kiraz Geçidi"></a><br>
+<b><a href="https://kiraz-gecidi.vercel.app">Kiraz Geçidi</a></b><br>
+<sub><a href="https://x.com/Buraclaude">@Buraclaude</a> · ♥ 57 · <a href="https://x.com/Buraclaude/status/2136886544296464766">▶ 영상</a></sub><br>
+<sub>일본차 여덟 대 중 한 대를 골라 산길에서 드리프트하세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://room-307-6fz.pages.dev"><img src="../assets/gifs/351.gif" width="100%" alt="Room 307"></a><br>
 <b><a href="https://room-307-6fz.pages.dev">Room 307</a></b><br>
 <sub><a href="https://x.com/0xKense1">@0xKense1</a> · ♥ 56 · <a href="https://x.com/0xKense1/status/2136196504914157792">▶ 영상</a></sub><br>
 <sub>여름 끝자락의 해변 호텔에서 사라진 307호 열쇠를 찾아 물과 잔해 사이를 탐색하세요.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kiraz-gecidi.vercel.app"><img src="../assets/gifs/439.gif" width="100%" alt="Kiraz Geçidi"></a><br>
-<b><a href="https://kiraz-gecidi.vercel.app">Kiraz Geçidi</a></b><br>
-<sub><a href="https://x.com/Buraclaude">@Buraclaude</a> · ♥ 56 · <a href="https://x.com/Buraclaude/status/2136886544296464766">▶ 영상</a></sub><br>
-<sub>일본차 여덟 대 중 한 대를 골라 산길에서 드리프트하세요.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://night-market-blade.vercel.app/"><img src="../assets/gifs/558.gif" width="100%" alt="Night Market: Sword Run"></a><br>
 <b><a href="https://night-market-blade.vercel.app/">Night Market: Sword Run</a></b><br>
 <sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 56 · <a href="https://x.com/ektelligence/status/2137792295802216455">▶ 영상</a></sub><br>
 <sub>비 내리는 야시장을 달리며 앞을 가로막는 과일을 베고 거대한 수박을 두 쪽 내세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"><img src="../assets/gifs/041.gif" width="100%" alt="우키요에 레이싱"></a><br>
 <b><a href="https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2">우키요에 레이싱</a></b><br>
@@ -1113,34 +1139,34 @@
 <sub><a href="https://x.com/oguzhankocakli">@oguzhankocakli</a> · ♥ 54 · <a href="https://x.com/oguzhankocakli/status/2135735543317381296">게시물</a></sub><br>
 <sub>이스탄불의 페리 선장이 되어 보스포루스 해협을 항해하세요.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://danluu.com/game/bof/"><img src="../assets/gifs/667.gif" width="100%" alt="Base of Fire"></a><br>
+<b><a href="https://danluu.com/game/bof/">Base of Fire</a></b><br>
+<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 54 · <a href="https://x.com/danluu/status/2138578714812379562">▶ 영상</a></sub><br>
+<sub>제2차 세계 대전의 보병 분대를 지휘하세요. 첫 전투는 노르망디의 돌로 지은 농가에서 벌어집니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://20000leagues.rionwu.com"><img src="../assets/gifs/137.gif" width="100%" alt="Twenty Thousand Leagues Under the Seas"></a><br>
 <b><a href="https://20000leagues.rionwu.com">Twenty Thousand Leagues Under the Seas</a></b><br>
 <sub><a href="https://x.com/rionaifantasy">@rionaifantasy</a> · ♥ 53 · <a href="https://x.com/rionaifantasy/status/2135405140777607540">▶ 영상</a></sub><br>
 <sub>노틸러스호에 올라 황동 계기와 잠수 헬멧을 가까이서 살펴본다. 제작자는 Opus 5.6과 다른 모델을 함께 썼다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://last-rinse-30.vercel.app/"><img src="../assets/gifs/658.gif" width="100%" alt="Last Rinse: Block 13"></a><br>
 <b><a href="https://last-rinse-30.vercel.app/">Last Rinse: Block 13</a></b><br>
 <sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 53 · <a href="https://x.com/ektelligence/status/2138666479155630413">▶ 영상</a></sub><br>
 <sub>으스스한 교도소 복도에서 비누가 떨어지지 않게 균형을 잡으며 30초 안에 출구에 도착하세요.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://danluu.com/game/bof/"><img src="../assets/gifs/667.gif" width="100%" alt="Base of Fire"></a><br>
-<b><a href="https://danluu.com/game/bof/">Base of Fire</a></b><br>
-<sub>🆕 · <a href="https://x.com/danluu">@danluu</a> · ♥ 52 · <a href="https://x.com/danluu/status/2138578714812379562">▶ 영상</a></sub><br>
-<sub>제2차 세계 대전의 보병 분대를 지휘하세요. 첫 전투는 노르망디의 돌로 지은 농가에서 벌어집니다.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@samgcoder/knockout"><img src="../assets/gifs/386.gif" width="100%" alt="Knockout"></a><br>
 <b><a href="https://www.spawn.co/@samgcoder/knockout">Knockout</a></b><br>
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 51 · <a href="https://x.com/SamGCoder/status/2136734581802058034">▶ 영상</a></sub><br>
 <sub>슛을 쏜 뒤에도 공의 방향을 조절해 다음 선수보다 먼저 득점하세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://a4-racer.vercel.app"><img src="../assets/gifs/684.gif" width="100%" alt="A4 Racer"></a><br>
 <b><a href="https://a4-racer.vercel.app">A4 Racer</a></b><br>
@@ -1153,19 +1179,33 @@
 <sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 48 · <a href="https://x.com/ItsMeTazzDev/status/2136585414735720841">▶ 영상</a></sub><br>
 <sub>물에 잠긴 목욕탕의 파이프 사이로 참새를 날려 다섯 마리 새끼에게 돌아가세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/loreandlag/paintfield"><img src="../assets/gifs/508.gif" width="100%" alt="Paintfield"></a><br>
 <b><a href="https://github.com/loreandlag/paintfield">Paintfield</a></b><br>
 <sub><a href="https://x.com/LoreAndLag">@LoreAndLag</a> · ♥ 48 · <a href="https://x.com/LoreAndLag/status/2137360520319750516">▶ 영상</a></sub><br>
 <sub>숲에서 봇 팀원 4명과 함께 5대5 페인트볼을 즐기세요. WebGPU 게임 소스 코드가 포함돼 있습니다.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://osananajimi.net/koubou/files.html#MZ2800"><img src="../assets/gifs/665.gif" width="100%" alt="Lumina Strike"></a><br>
+<b><a href="https://osananajimi.net/koubou/files.html#MZ2800">Lumina Strike</a></b><br>
+<sub>🆕 · <a href="https://x.com/kanegonMZ">@kanegonMZ</a> · ♥ 48 · <a href="https://x.com/kanegonMZ/status/2138657730181370344">▶ 영상</a></sub><br>
+<sub>샤프 MZ-2800용 슈팅 게임으로 가로 화면과 세로 화면 버전이 있습니다. MS-DOS가 필요합니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://blade-lab.pages.dev/"><img src="../assets/gifs/420.gif" width="100%" alt="Blade Lab"></a><br>
 <b><a href="https://blade-lab.pages.dev/">Blade Lab</a></b><br>
 <sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 47 · <a href="https://x.com/Haruk9an/status/2136934086082257165">▶ 영상</a></sub><br>
 <sub>1인칭 시점에서 물건을 베고 활을 쏘며 검술 대결의 시간을 늦춰 보세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play-echoes-of-the-monsoon.vercel.app"><img src="../assets/gifs/652.gif" width="100%" alt="Echoes of the Monsoon"></a><br>
+<b><a href="https://play-echoes-of-the-monsoon.vercel.app">Echoes of the Monsoon</a></b><br>
+<sub>🆕 · <a href="https://x.com/AlfinCodes">@AlfinCodes</a> · ♥ 47 · <a href="https://x.com/AlfinCodes/status/2138577711857864962">▶ 영상</a></sub><br>
+<sub>떠다니는 섬 사이를 활공하며 잠든 숲을 깨우고 폭풍 속으로 날아가 비를 되찾으세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://drone-lisbon.vercel.app/?christmas"><img src="../assets/gifs/247.gif" width="100%" alt="Drone Lisbon"></a><br>
@@ -1184,6 +1224,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://max-lindberg.github.io/skispil/"><img src="../assets/gifs/498.gif" width="100%" alt="Crab Park"></a><br>
+<b><a href="https://max-lindberg.github.io/skispil/">Crab Park</a></b><br>
+<sub><a href="https://x.com/maxlindberg">@maxlindberg</a> · ♥ 46 · <a href="https://x.com/maxlindberg/status/2137352234413244764">▶ 영상</a></sub><br>
+<sub>스키 점프대에서 뛰어올라 공중회전을 하고 착지 장면을 다시 보세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rift.loreandlag.com"><img src="../assets/gifs/559.gif" width="100%" alt="Rift Downhill"></a><br>
 <b><a href="https://rift.loreandlag.com">Rift Downhill</a></b><br>
 <sub><a href="https://x.com/LoreAndLag">@LoreAndLag</a> · ♥ 46 · <a href="https://x.com/LoreAndLag/status/2137718170995523619">▶ 영상</a></sub><br>
@@ -1191,25 +1237,13 @@
 <sub><a href="https://github.com/loreandlag/rift-downhill">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://play-echoes-of-the-monsoon.vercel.app"><img src="../assets/gifs/652.gif" width="100%" alt="Echoes of the Monsoon"></a><br>
-<b><a href="https://play-echoes-of-the-monsoon.vercel.app">Echoes of the Monsoon</a></b><br>
-<sub>🆕 · <a href="https://x.com/AlfinCodes">@AlfinCodes</a> · ♥ 46 · <a href="https://x.com/AlfinCodes/status/2138577711857864962">▶ 영상</a></sub><br>
-<sub>떠다니는 섬 사이를 활공하며 잠든 숲을 깨우고 폭풍 속으로 날아가 비를 되찾으세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://osananajimi.net/koubou/files.html#MZ2800"><img src="../assets/gifs/665.gif" width="100%" alt="Lumina Strike"></a><br>
-<b><a href="https://osananajimi.net/koubou/files.html#MZ2800">Lumina Strike</a></b><br>
-<sub>🆕 · <a href="https://x.com/kanegonMZ">@kanegonMZ</a> · ♥ 46 · <a href="https://x.com/kanegonMZ/status/2138657730181370344">▶ 영상</a></sub><br>
-<sub>샤프 MZ-2800용 슈팅 게임으로 가로 화면과 세로 화면 버전이 있습니다. MS-DOS가 필요합니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://tashkentdrive.com/en"><img src="../assets/gifs/360.gif" width="100%" alt="Tashkent Drive"></a><br>
 <b><a href="https://tashkentdrive.com/en">Tashkent Drive</a></b><br>
 <sub><a href="https://x.com/KhikmatPulatov">@KhikmatPulatov</a> · ♥ 45 · <a href="https://x.com/KhikmatPulatov/status/2136485560525127894">▶ 영상</a></sub><br>
 <sub>타슈켄트에서 택시 승객을 태우거나 운전 시험에 도전하고 친구와 경주하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-pokhara.vercel.app"><img src="../assets/gifs/421.gif" width="100%" alt="Pokhara"></a><br>
 <b><a href="https://play-pokhara.vercel.app">Pokhara</a></b><br>
@@ -1222,14 +1256,14 @@
 <sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 44 · <a href="https://x.com/diegocabezas01/status/2136085484266766360">▶ 영상</a></sub><br>
 <sub>카메라가 발코니에서 운전석으로 뛰어듭니다. 4위로 운전대를 잡고 남은 두 바퀴 안에 시상대에 오르세요.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://slipstream-tags.vercel.app/"><img src="../assets/gifs/682.gif" width="100%" alt="Slipstream"></a><br>
+<b><a href="https://slipstream-tags.vercel.app/">Slipstream</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 44 · <a href="https://x.com/ektelligence/status/2138930240474992692">▶ 영상</a></sub><br>
+<sub>윙슈트를 입고 카파도키아 상공을 날며 상대 뒤의 고리를 통과해 리본을 빼앗으세요. 결승선에서 리본이 가장 길면 이깁니다.</sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://max-lindberg.github.io/skispil/"><img src="../assets/gifs/498.gif" width="100%" alt="Crab Park"></a><br>
-<b><a href="https://max-lindberg.github.io/skispil/">Crab Park</a></b><br>
-<sub><a href="https://x.com/maxlindberg">@maxlindberg</a> · ♥ 44 · <a href="https://x.com/maxlindberg/status/2137352234413244764">▶ 영상</a></sub><br>
-<sub>스키 점프대에서 뛰어올라 공중회전을 하고 착지 장면을 다시 보세요.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://aegis-skybound.mogami.dev"><img src="../assets/gifs/509.gif" width="100%" alt="AEGIS SKYBOUND"></a><br>
 <b><a href="https://aegis-skybound.mogami.dev">AEGIS SKYBOUND</a></b><br>
@@ -1242,13 +1276,25 @@
 <sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · ♥ 43 · <a href="https://x.com/ItsMeTazzDev/status/2137994670739222959">▶ 영상</a></sub><br>
 <sub>달리는 기차 창밖으로 휴대폰을 내밀어 풍경을 찍으세요. 오래 찍을수록 점수가 오르지만 장애물에 부딪히기 전에 거둬야 합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://clawdwins.pages.dev/"><img src="../assets/gifs/481.gif" width="100%" alt="Clawd Wins"></a><br>
 <b><a href="https://clawdwins.pages.dev/">Clawd Wins</a></b><br>
 <sub><a href="https://x.com/jaspreetdesign_">@jaspreetdesign_</a> · ♥ 42 · <a href="https://x.com/jaspreetdesign_/status/2137162946010874338">▶ 영상</a></sub><br>
 <sub>눈밭에서 잃어버린 전구 10개를 찾고 친구들과 썰매 경주를 한다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cuichunxue.github.io/Mini_game/#/play/sumo-king-3d"><img src="../assets/gifs/552.gif" width="100%" alt="Sumo King 3D"></a><br>
+<b><a href="https://cuichunxue.github.io/Mini_game/#/play/sumo-king-3d">Sumo King 3D</a></b><br>
+<sub><a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 42 · <a href="https://x.com/cuichunxue1984/status/2137666902914671004">게시물</a></sub><br>
+<sub>작은 체구의 스모 선수가 되어 거대한 상대의 돌진을 피하고 타이밍을 맞춰 메치세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.woodxbt.xyz/fruitninja"><img src="../assets/gifs/732.gif" width="100%" alt="RIPE"></a><br>
+<b><a href="https://www.woodxbt.xyz/fruitninja">RIPE</a></b><br>
+<sub>🆕 · <a href="https://x.com/woodxbt">@woodxbt</a> · ♥ 42 · <a href="https://x.com/woodxbt/status/2138687919263256604">▶ 영상</a></sub><br>
+<sub>꼬마 닌자로 달리고 점프하고 구르세요. 마우스로 선을 그어 거대한 과일을 자를 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/pgd8kjhp7i?c=021268"><img src="../assets/gifs/375.gif" width="100%" alt="Cold Deck"></a><br>
@@ -1256,19 +1302,13 @@
 <sub><a href="https://x.com/MeticulAi">@MeticulAi</a> · ♥ 41 · <a href="https://x.com/MeticulAi/status/2136288667127742677">▶ 영상</a></sub><br>
 <sub>해 질 녘 지중해가 내려다보이는 수영장 옆에서 로봇 셋과 포커를 즐기세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://whiteout-freestyle.vercel.app/"><img src="../assets/gifs/471.gif" width="100%" alt="Mudline"></a><br>
 <b><a href="https://whiteout-freestyle.vercel.app/">Mudline</a></b><br>
 <sub><a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 41 · <a href="https://x.com/ektelligence/status/2137271600269688901">▶ 영상</a></sub><br>
 <sub>사륜구동차로 정글의 굽잇길을 드리프트하고 경사로에서 공중제비를 돈 뒤 착지한다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://cuichunxue.github.io/Mini_game/#/play/sumo-king-3d"><img src="../assets/gifs/552.gif" width="100%" alt="Sumo King 3D"></a><br>
-<b><a href="https://cuichunxue.github.io/Mini_game/#/play/sumo-king-3d">Sumo King 3D</a></b><br>
-<sub><a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 41 · <a href="https://x.com/cuichunxue1984/status/2137666902914671004">게시물</a></sub><br>
-<sub>작은 체구의 스모 선수가 되어 거대한 상대의 돌진을 피하고 타이밍을 맞춰 메치세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://powder.app"><img src="../assets/gifs/292.gif" width="100%" alt="Powder"></a><br>
@@ -1311,19 +1351,25 @@
 <sub>공룡을 조종해 협곡과 숲을 달리며 장애물을 뛰어넘으세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://playcydonia.com"><img src="../assets/gifs/703.gif" width="100%" alt="Cydonia: The Mars Mission"></a><br>
+<b><a href="https://playcydonia.com">Cydonia: The Mars Mission</a></b><br>
+<sub>🆕 · <a href="https://x.com/mananathinks">@mananathinks</a> · ♥ 39 · <a href="https://x.com/mananathinks/status/2139093393208918332">▶ 영상</a></sub><br>
+<sub>화성 식민지를 자유롭게 탐험하며 거리와 기지를 지날 때 남은 산소를 확인하세요.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://island.greimel.me"><img src="../assets/gifs/390.gif" width="100%" alt="Surprise Island"></a><br>
 <b><a href="https://island.greimel.me">Surprise Island</a></b><br>
 <sub><a href="https://x.com/acevail_">@acevail_</a> · ♥ 38 · <a href="https://x.com/acevail_/status/2136881061242318966">▶ 영상</a></sub><br>
 <sub>공룡과 숨은 재미가 가득한 섬을 탐험하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://catvstree-game.netlify.app"><img src="../assets/gifs/523.gif" width="100%" alt="Cat vs Tree"></a><br>
 <b><a href="https://catvstree-game.netlify.app">Cat vs Tree</a></b><br>
 <sub><a href="https://x.com/evgenia_vibes">@evgenia_vibes</a> · ♥ 38 · <a href="https://x.com/evgenia_vibes/status/2137627997146329138">▶ 영상</a></sub><br>
 <sub>산타 모자를 쓴 고양이가 되어 20초 안에 크리스마스트리를 쓰러뜨리세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://overdrive-caponero.vercel.app/"><img src="../assets/gifs/576.gif" width="100%" alt="Overdrive: Capo Nero"></a><br>
 <b><a href="https://overdrive-caponero.vercel.app/">Overdrive: Capo Nero</a></b><br>
@@ -1331,25 +1377,33 @@
 <sub>파란 차보다 먼저 결승선을 통과하세요. 기어를 바꿀 때마다 40년에 걸친 레이싱 게임 그래픽이 한 시대씩 바뀝니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://downrush.net"><img src="../assets/gifs/698.gif" width="100%" alt="Downrush"></a><br>
+<b><a href="https://downrush.net">Downrush</a></b><br>
+<sub>🆕 · <a href="https://x.com/Ami_27_Epstein">@Ami_27_Epstein</a> · ♥ 37 · <a href="https://x.com/Ami_27_Epstein/status/2138865406332764177">▶ 영상</a></sub><br>
+<sub>매일 새로운 설산에서 최단 경로를 찾아 내려오고 경로가 공개되면 가장 빠른 기록과 겨뤄 보세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://a-place-to-fall.vercel.app/"><img src="../assets/gifs/073.gif" width="100%" alt="A Place to Fall"></a><br>
 <b><a href="https://a-place-to-fall.vercel.app/">A Place to Fall</a></b><br>
 <sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2135149756439764995">▶ 영상</a></sub><br>
 <sub>제작자가 자신의 X 프로필 배너를 흑백 어드벤처 게임으로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://downrush.net"><img src="../assets/gifs/698.gif" width="100%" alt="Downrush"></a><br>
-<b><a href="https://downrush.net">Downrush</a></b><br>
-<sub>🆕 · <a href="https://x.com/Ami_27_Epstein">@Ami_27_Epstein</a> · ♥ 36 · <a href="https://x.com/Ami_27_Epstein/status/2138865406332764177">▶ 영상</a></sub><br>
-<sub>매일 새로운 설산에서 최단 경로를 찾아 내려오고 경로가 공개되면 가장 빠른 기록과 겨뤄 보세요.</sub>
+<a href="https://opengame.io/g/7b7inf6mff"><img src="../assets/gifs/729.gif" width="100%" alt="MELTLINE"></a><br>
+<b><a href="https://opengame.io/g/7b7inf6mff">MELTLINE</a></b><br>
+<sub>🆕 · <a href="https://x.com/voxvienne">@voxvienne</a> · ♥ 36 · <a href="https://x.com/voxvienne/status/2138979118062391373">▶ 영상</a></sub><br>
+<sub>4인 분대에 합류해 거점을 차지하세요. 적을 표시하고 보급을 요청하거나 의무병으로 팀원을 소생시킬 수 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sugarbowl-resort.replit.app"><img src="../assets/gifs/116.gif" width="100%" alt="Sugar Bowl"></a><br>
 <b><a href="https://sugarbowl-resort.replit.app">Sugar Bowl</a></b><br>
 <sub><a href="https://x.com/samuel_spitz">@samuel_spitz</a> · ♥ 35 · <a href="https://x.com/samuel_spitz/status/2135468736899686404">▶ 영상</a></sub><br>
 <sub>위성 사진과 라이다 고도 데이터로 재현한 스키장에서 자유롭게 활강하거나 경주하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://coo.mx/"><img src="../assets/gifs/422.gif" width="100%" alt="COO"></a><br>
 <b><a href="https://coo.mx/">COO</a></b><br>
@@ -1362,18 +1416,18 @@
 <sub><a href="https://x.com/xujennyc">@xujennyc</a> · ♥ 34 · <a href="https://x.com/xujennyc/status/2135249064426078284">▶ 영상</a></sub><br>
 <sub>대학생 Jenny가 되어 파티에서 다양한 선택을 하고 여러 결말을 만나 보세요. 제작자는 Astra 6.3과 Opus 5.6을 함께 사용했습니다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://apex-torque.alpine-run.workers.dev/"><img src="../assets/gifs/723.gif" width="100%" alt="Apex Torque"></a><br>
+<b><a href="https://apex-torque.alpine-run.workers.dev/">Apex Torque</a></b><br>
+<sub>🆕 · <a href="https://x.com/beingsalluu">@beingsalluu</a> · ♥ 33 · <a href="https://x.com/beingsalluu/status/2139189751442010543">▶ 영상</a></sub><br>
+<sub>스포츠카를 골라 조작감을 조정하고 혼자 달리거나 온라인에서 다른 플레이어와 경주하세요.</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://slipstream-tags.vercel.app/"><img src="../assets/gifs/682.gif" width="100%" alt="Slipstream"></a><br>
-<b><a href="https://slipstream-tags.vercel.app/">Slipstream</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 34 · <a href="https://x.com/ektelligence/status/2138930240474992692">▶ 영상</a></sub><br>
-<sub>윙슈트를 입고 카파도키아 상공을 날며 상대 뒤의 고리를 통과해 리본을 빼앗으세요. 결승선에서 리본이 가장 길면 이깁니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://whitewaterride.lovable.app/"><img src="../assets/gifs/464.gif" width="100%" alt="Whitewater Ride"></a><br>
 <b><a href="https://whitewaterride.lovable.app/">Whitewater Ride</a></b><br>
-<sub><a href="https://x.com/menrva33">@menrva33</a> · ♥ 33 · <a href="https://x.com/menrva33/status/2137215528506667173">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/menrva33">@menrva33</a> · ♥ 32 · <a href="https://x.com/menrva33/status/2137215528506667173">▶ 영상</a></sub><br>
 <sub>몸을 움직여 노를 저으며 실제 지형을 따라 만든 강을 내려간다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1382,8 +1436,6 @@
 <sub><a href="https://x.com/thenuridev">@thenuridev</a> · ♥ 32 · <a href="https://x.com/thenuridev/status/2138288986720497794">▶ 영상</a></sub><br>
 <sub>새벽 3시, 보디캠 시점으로 지하 주차장에 잠입하세요. 복면을 쓴 경비원 여섯 명을 피해 하이퍼카를 훔쳐 내세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://porsche-911-umber.vercel.app"><img src="../assets/gifs/521.gif" width="100%" alt="911 GT3 RS"></a><br>
 <b><a href="https://porsche-911-umber.vercel.app">911 GT3 RS</a></b><br>
@@ -1391,6 +1443,8 @@
 <sub>포르쉐 911 GT3 RS의 운전석 시점으로 서킷을 달려 보세요.</sub><br>
 <sub><a href="https://github.com/TanishqJangir/porsche-911">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gullycricket.wahabshaikh.com"><img src="../assets/gifs/078.gif" width="100%" alt="Gully Cricket"></a><br>
 <b><a href="https://gullycricket.wahabshaikh.com">Gully Cricket</a></b><br>
@@ -1403,14 +1457,14 @@
 <sub><a href="https://x.com/NickelX">@NickelX</a> · ♥ 30 · <a href="https://x.com/NickelX/status/2137262290235977749">▶ 영상</a></sub><br>
 <sub>노을 지는 옥상에서 연을 날리고 바람을 이용해 상대의 연줄을 끊으세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://updraftheros.com"><img src="../assets/gifs/596.gif" width="100%" alt="Updraft"></a><br>
 <b><a href="https://updraftheros.com">Updraft</a></b><br>
 <sub><a href="https://x.com/Jakeronthia_">@Jakeronthia_</a> · ♥ 30 · <a href="https://x.com/Jakeronthia_/status/2138016418759110971">▶ 영상</a></sub><br>
 <sub>여섯 도시 상공에서 친구들과 초능력 대결을 벌이고 상대를 벽 너머로 내던지세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://castle.kensei-ai.com/"><img src="../assets/gifs/633.gif" width="100%" alt="Northmere"></a><br>
 <b><a href="https://castle.kensei-ai.com/">Northmere</a></b><br>
@@ -1423,14 +1477,14 @@
 <sub><a href="https://x.com/kumarpranav">@kumarpranav</a> · ♥ 29 · <a href="https://x.com/kumarpranav/status/2136269952156123515">▶ 영상</a></sub><br>
 <sub>UC 어바인의 올드리치 공원에서 캠퍼스 경찰을 따돌리며 스케이터 세 명과 겨뤄 보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rojineko.zokko.dev"><img src="../assets/gifs/606.gif" width="100%" alt="Roji Neko"></a><br>
 <b><a href="https://rojineko.zokko.dev">Roji Neko</a></b><br>
 <sub><a href="https://x.com/zokko_dev">@zokko_dev</a> · ♥ 29 · <a href="https://x.com/zokko_dev/status/2138049886235009206">▶ 영상</a></sub><br>
 <sub>고양이의 눈으로 일본 마을을 탐험하세요. 지붕에 오르고 다른 고양이를 쫓고 선반 위 물건을 떨어뜨려 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://fireline-rescue-27.vercel.app/"><img src="../assets/gifs/659.gif" width="100%" alt="FIRELINE: Air & Ground Rescue"></a><br>
 <b><a href="https://fireline-rescue-27.vercel.app/">FIRELINE: Air & Ground Rescue</a></b><br>
@@ -1443,14 +1497,14 @@
 <sub><a href="https://x.com/insidethekumo">@insidethekumo</a> · ♥ 28 · <a href="https://x.com/insidethekumo/status/2135511156143816985">▶ 영상</a></sub><br>
 <sub>어두운 복도에서 퍼즐을 풀며 물에 빠지지 않도록 조심하자. 모바일과 PC에서 플레이할 수 있다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://engine-9wblxganu-playcanvas.vercel.app/#/demos/splash-one"><img src="../assets/gifs/251.gif" width="100%" alt="Splash One"></a><br>
 <b><a href="https://engine-9wblxganu-playcanvas.vercel.app/#/demos/splash-one">Splash One</a></b><br>
 <sub><a href="https://x.com/ValigurskyM">@ValigurskyM</a> · ♥ 28 · <a href="https://x.com/ValigurskyM/status/2136108185194746119">▶ 영상</a></sub><br>
 <sub>세 계절의 산과 바다 위에서 제트기를 몰아 입체 구름을 통과하세요. 데스크톱 WebGPU가 필요합니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://blur.chirostudio.xyz/"><img src="../assets/gifs/522.gif" width="100%" alt="Monsoon Riot"></a><br>
 <b><a href="https://blur.chirostudio.xyz/">Monsoon Riot</a></b><br>
@@ -1463,14 +1517,14 @@
 <sub><a href="https://x.com/Hector14mv">@Hector14mv</a> · ♥ 27 · <a href="https://x.com/Hector14mv/status/2136594980789452885">▶ 영상</a></sub><br>
 <sub>산악자전거로 다운힐과 타임 트라이얼에 도전하거나 자유롭게 달리세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://playsidecut.com"><img src="../assets/gifs/462.gif" width="100%" alt="Sidecut"></a><br>
 <b><a href="https://playsidecut.com">Sidecut</a></b><br>
 <sub><a href="https://x.com/super__regional">@super__regional</a> · ♥ 27 · <a href="https://x.com/super__regional/status/2136914241374589133">게시물</a></sub><br>
 <sub>실제 고도 데이터로 만든 비탈을 스노보드로 내려온다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://archery.mindblown.ai"><img src="../assets/gifs/175.gif" width="100%" alt="Archery"></a><br>
 <b><a href="https://archery.mindblown.ai">Archery</a></b><br>
@@ -1483,13 +1537,19 @@
 <sub><a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 26 · <a href="https://x.com/KinGao476942/status/2136291575466709208">▶ 영상</a></sub><br>
 <sub>어린 양을 이끌고 줄지어 있는 빨간 등롱 위를 뛰어 다섯 단계를 통과하고 새해 인사를 확인하세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/red-light"><img src="../assets/gifs/299.gif" width="100%" alt="Red Light"></a><br>
 <b><a href="https://opengame.io/@ball-zee/red-light">Red Light</a></b><br>
 <sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 26 · <a href="https://x.com/KaladinOG/status/2135876735166247160">▶ 영상</a></sub><br>
 <sub>100명이 함께하는 무궁화꽃이 피었습니다 게임입니다. 초록불에 달리고 빨간불에 멈추며 1인칭과 3인칭 시점을 전환할 수 있습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fogline.asumacodes.xyz"><img src="../assets/gifs/715.gif" width="100%" alt="Fogline"></a><br>
+<b><a href="https://fogline.asumacodes.xyz">Fogline</a></b><br>
+<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 26 · <a href="https://x.com/AsumaCodes/status/2139021333002670349">▶ 영상</a></sub><br>
+<sub>비가 그친 해 질 녘, 샌프란시스코 거리에서 일곱 명의 상대와 한 바퀴로 승부를 가리세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.mrhyde.dev"><img src="../assets/gifs/142.gif" width="100%" alt="Hyde Games"></a><br>
@@ -1506,6 +1566,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://penguin-last-ice.vercel.app/"><img src="../assets/gifs/655.gif" width="100%" alt="The Last Penguin"></a><br>
+<b><a href="https://penguin-last-ice.vercel.app/">The Last Penguin</a></b><br>
+<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 25 · <a href="https://x.com/ektelligence/status/2138552567764533461">▶ 영상</a></sub><br>
+<sub>펭귄 100마리를 이끌고 건너편 빙붕까지 헤엄치세요. 한 마리도 뒤처지지 않게 돌봐야 합니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://pedra-branca-vercel-seven.vercel.app/"><img src="../assets/gifs/117.gif" width="100%" alt="Pedra Branca"></a><br>
 <b><a href="https://pedra-branca-vercel-seven.vercel.app/">Pedra Branca</a></b><br>
 <sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · ♥ 24 · <a href="https://x.com/qingzhoucloud/status/2135370410460066010">▶ 영상</a></sub><br>
@@ -1517,14 +1583,14 @@
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 24 · <a href="https://x.com/nemumusitocha/status/2136080312606351380">▶ 영상</a></sub><br>
 <sub>구름 위의 천문대 섬 사이를 비행하세요. 장애물에 가까이 스칠수록 빨라집니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-sperm-race.vercel.app"><img src="../assets/gifs/535.gif" width="100%" alt="Sperm Race"></a><br>
 <b><a href="https://play-sperm-race.vercel.app">Sperm Race</a></b><br>
 <sub><a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 24 · <a href="https://x.com/defisensei7/status/2137640382036840954">▶ 영상</a></sub><br>
 <sub>구불구불한 터널에서 일곱 경쟁자와 겨루세요. 회전하는 막대와 면역 세포를 피하고 적절한 순간에 가속해 가장 먼저 난자에 도달하세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://catch-the-holy-grail.vercel.app/"><img src="../assets/gifs/609.gif" width="100%" alt="Catch the Holy Grail"></a><br>
 <b><a href="https://catch-the-holy-grail.vercel.app/">Catch the Holy Grail</a></b><br>
@@ -1537,25 +1603,13 @@
 <sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 24 · <a href="https://x.com/ektelligence/status/2138366024806535373">▶ 영상</a></sub><br>
 <sub>밤의 도쿄 고속도로에서 자동차 축구를 즐기세요. 차로 공을 들이받아 상대 골대에 넣어 보세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://alpine-run.alpine-run.workers.dev"><img src="../assets/gifs/662.gif" width="100%" alt="Alpine Run"></a><br>
 <b><a href="https://alpine-run.alpine-run.workers.dev">Alpine Run</a></b><br>
 <sub>🆕 · <a href="https://x.com/beingsalluu">@beingsalluu</a> · ♥ 24 · <a href="https://x.com/beingsalluu/status/2138321372980134205">▶ 영상</a></sub><br>
 <sub>오토바이로 가파른 구시가지를 지나 산길을 따라 고갯마루까지 달리세요. 시간제한 없이 자유롭게 탐험할 수 있습니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://highwire-1600.vercel.app"><img src="../assets/gifs/702.gif" width="100%" alt="Highwire"></a><br>
-<b><a href="https://highwire-1600.vercel.app">Highwire</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 24 · <a href="https://x.com/ektelligence/status/2139098335109894631">▶ 영상</a></sub><br>
-<sub>센트럴 파크 상공 약 488m에 매달린 그네를 타고 맨해튼을 내려다보세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://fogline.asumacodes.xyz"><img src="../assets/gifs/715.gif" width="100%" alt="Fogline"></a><br>
-<b><a href="https://fogline.asumacodes.xyz">Fogline</a></b><br>
-<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 24 · <a href="https://x.com/AsumaCodes/status/2139021333002670349">▶ 영상</a></sub><br>
-<sub>비가 그친 해 질 녘, 샌프란시스코 거리에서 일곱 명의 상대와 한 바퀴로 승부를 가리세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nthlap.com/"><img src="../assets/gifs/401.gif" width="100%" alt="Nth Lap"></a><br>
@@ -1563,28 +1617,20 @@
 <sub><a href="https://x.com/macewen">@macewen</a> · ♥ 23 · <a href="https://x.com/macewen/status/2136520169086214302">▶ 영상</a></sub><br>
 <sub>포뮬러 4 경주차로 팔머 서킷의 14개 코너에 도전하세요.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://penguin-last-ice.vercel.app/"><img src="../assets/gifs/655.gif" width="100%" alt="The Last Penguin"></a><br>
-<b><a href="https://penguin-last-ice.vercel.app/">The Last Penguin</a></b><br>
-<sub>🆕 · <a href="https://x.com/ektelligence">@ektelligence</a> · ♥ 23 · <a href="https://x.com/ektelligence/status/2138552567764533461">▶ 영상</a></sub><br>
-<sub>펭귄 100마리를 이끌고 건너편 빙붕까지 헤엄치세요. 한 마리도 뒤처지지 않게 돌봐야 합니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1"><img src="../assets/gifs/024.gif" width="100%" alt="전술 FPS"></a><br>
 <b><a href="https://claude.ai/artifact/f18bfe1c-1396-4355-8a8b-08ed5b9679d1">전술 FPS</a></b><br>
 <sub><a href="https://x.com/adarshzpatel">@adarshzpatel</a> · ♥ 22 · <a href="https://x.com/adarshzpatel/status/2135143514380050941">▶ 영상</a></sub><br>
 <sub>three.js와 Blender로 만든 1인칭 전술 슈팅 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://forkedpush.itch.io/brrrrt-dogfight"><img src="../assets/gifs/095.gif" width="100%" alt="Brrrrt Dogfight"></a><br>
 <b><a href="https://forkedpush.itch.io/brrrrt-dogfight">Brrrrt Dogfight</a></b><br>
 <sub><a href="https://x.com/ForkedPush">@ForkedPush</a> · ♥ 22 · <a href="https://x.com/ForkedPush/status/2135294658268053989">▶ 영상</a></sub><br>
 <sub>Blender로 모델링한 A-10을 조종하는 Godot 공중전 게임입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/match/37-pinball"><img src="../assets/gifs/123.gif" width="100%" alt="Vesperwing"></a><br>
 <b><a href="https://agentbattle.dev/match/37-pinball">Vesperwing</a></b><br>
@@ -1597,20 +1643,28 @@
 <sub><a href="https://x.com/ferminrp">@ferminrp</a> · ♥ 22 · <a href="https://x.com/ferminrp/status/2135869308311892116">▶ 영상</a></sub><br>
 <sub>상품을 주문하고 진열대를 채우고 주문을 포장한 뒤 직원을 고용해 창고를 운영하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jessecorrington.com/games/snow-day/"><img src="../assets/gifs/423.gif" width="100%" alt="Snow Day"></a><br>
 <b><a href="https://jessecorrington.com/games/snow-day/">Snow Day</a></b><br>
 <sub><a href="https://x.com/systemsweird">@systemsweird</a> · ♥ 22 · <a href="https://x.com/systemsweird/status/2136626990757384564">▶ 영상</a></sub><br>
 <sub>3대3 눈싸움에서 눈 벽을 세우고 눈덩이로 구멍을 내세요.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://benswk.itch.io/loupe"><img src="../assets/gifs/725.gif" width="100%" alt="Loupe"></a><br>
+<b><a href="https://benswk.itch.io/loupe">Loupe</a></b><br>
+<sub>🆕 · <a href="https://x.com/Ben_swk_">@Ben_swk_</a> · ♥ 22 · <a href="https://x.com/Ben_swk_/status/2139036942389960704">▶ 영상</a></sub><br>
+<sub>거인이 되어 사진을 단서로 마을의 인파 속에 숨은 다섯 명을 찾으세요.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://splash-gp.netlify.app/christmas"><img src="../assets/gifs/252.gif" width="100%" alt="Splash GP: The Christmas Race"></a><br>
 <b><a href="https://splash-gp.netlify.app/christmas">Splash GP: The Christmas Race</a></b><br>
 <sub><a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 21 · <a href="https://x.com/defisensei7/status/2136155500425465961">▶ 영상</a></sub><br>
 <sub>크리스마스 수상 코스에서 부스터를 쓰고 공중에서 뒤로 회전하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://microtools.online/minigames/drey/"><img src="../assets/gifs/313.gif" width="100%" alt="Drey"></a><br>
 <b><a href="https://microtools.online/minigames/drey/">Drey</a></b><br>
@@ -1623,14 +1677,14 @@
 <sub><a href="https://x.com/0xnickonchain">@0xnickonchain</a> · ♥ 21 · <a href="https://x.com/0xnickonchain/status/2136882234095550970">▶ 영상</a></sub><br>
 <sub>분화하는 에트나산에서 스키를 타세요. 지난번에 남긴 자국은 용암으로 변합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tramontane.freudix.studio"><img src="../assets/gifs/176.gif" width="100%" alt="Tramontane"></a><br>
 <b><a href="https://tramontane.freudix.studio">Tramontane</a></b><br>
 <sub><a href="https://x.com/freudix_">@freudix_</a> · ♥ 20 · <a href="https://x.com/freudix_/status/2135679830847099107">▶ 영상</a></sub><br>
 <sub>혼자 또는 온라인에서 친구와 함께 산악자전거로 숲길을 질주한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.astrocade.com/s/3cyLpWpaDz"><img src="../assets/gifs/298.gif" width="100%" alt="Ragdoll Hero: City Breaker"></a><br>
 <b><a href="https://www.astrocade.com/s/3cyLpWpaDz">Ragdoll Hero: City Breaker</a></b><br>
@@ -1643,14 +1697,14 @@
 <sub><a href="https://x.com/SomnathMhnta">@SomnathMhnta</a> · ♥ 20 · <a href="https://x.com/SomnathMhnta/status/2137450983173304527">▶ 영상</a></sub><br>
 <sub>애니메이션풍 도로를 스케이트보드로 내려가며 코너에서 드리프트하고 킥플립을 성공시켜 보세요. 멀티플레이로 친구들과 눈길 코스에도 도전할 수 있어요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sorairo-neko.com/ennichi/neko-punch/play/"><img src="../assets/gifs/601.gif" width="100%" alt="Neko Punch"></a><br>
 <b><a href="https://sorairo-neko.com/ennichi/neko-punch/play/">Neko Punch</a></b><br>
 <sub><a href="https://x.com/yuru_se_kou">@yuru_se_kou</a> · ♥ 20 · <a href="https://x.com/yuru_se_kou/status/2138032325237559581">▶ 영상</a></sub><br>
 <sub>좌우에서 다가오는 로봇 팔을 고양이 주먹으로 쳐내세요. 도시가 얼마나 남을까요?</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tire-money.vercel.app/"><img src="../assets/gifs/025.gif" width="100%" alt="TIRE MONEY — 드리프트 레이싱"></a><br>
 <b><a href="https://tire-money.vercel.app/">TIRE MONEY — 드리프트 레이싱</a></b><br>
@@ -1662,6 +1716,12 @@
 <b><a href="https://www.yrevash.com/without-ticket">Without Ticket</a></b><br>
 <sub><a href="https://x.com/yrevash">@yrevash</a> · ♥ 19 · <a href="https://x.com/yrevash/status/2136818605677527300">▶ 영상</a></sub><br>
 <sub>뭄바이 열차 지붕 위를 달리며 22개 역을 지나는 동안 검표원을 따돌리세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://war-zone.gr/games"><img src="../assets/gifs/499.gif" width="100%" alt="Athens Summer Games"></a><br>
+<b><a href="https://war-zone.gr/games">Athens Summer Games</a></b><br>
+<sub><a href="https://x.com/ElGreco97547844">@ElGreco97547844</a> · ♥ 19 · <a href="https://x.com/ElGreco97547844/status/2137221814808170841">▶ 영상</a></sub><br>
+<sub>최대 8명이 온라인에서 36개 여름 스포츠 종목을 겨룰 수 있습니다.</sub>
 </td>
 </tr>
 <tr>
@@ -1706,25 +1766,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://snooptyx.dev/moto"><img src="../assets/gifs/699.gif" width="100%" alt="Blossom Moto"></a><br>
-<b><a href="https://snooptyx.dev/moto">Blossom Moto</a></b><br>
-<sub>🆕 · <a href="https://x.com/SnooptyX">@SnooptyX</a> · ♥ 18 · <a href="https://x.com/SnooptyX/status/2139075388332732684">▶ 영상</a></sub><br>
-<sub>모토크로스 바이크로 화산 지대를 가로지르고 굴곡진 흙길에서 점프하세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://playcydonia.com"><img src="../assets/gifs/703.gif" width="100%" alt="Cydonia: The Mars Mission"></a><br>
-<b><a href="https://playcydonia.com">Cydonia: The Mars Mission</a></b><br>
-<sub>🆕 · <a href="https://x.com/mananathinks">@mananathinks</a> · ♥ 18 · <a href="https://x.com/mananathinks/status/2139093393208918332">▶ 영상</a></sub><br>
-<sub>화성 식민지를 자유롭게 탐험하며 거리와 기지를 지날 때 남은 산소를 확인하세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://col-des-brumes.freudix.studio"><img src="../assets/gifs/145.gif" width="100%" alt="Col des Brumes"></a><br>
 <b><a href="https://col-des-brumes.freudix.studio">Col des Brumes</a></b><br>
 <sub><a href="https://x.com/freudix_">@freudix_</a> · ♥ 17 · <a href="https://x.com/freudix_/status/2135640628826710150">▶ 영상</a></sub><br>
 <sub>산악 랠리 코스를 골라 기록에 도전하거나 친구와 온라인으로 겨룬다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lag1r.github.io/verano-bay/"><img src="../assets/gifs/262.gif" width="100%" alt="Verano Bay"></a><br>
 <b><a href="https://lag1r.github.io/verano-bay/">Verano Bay</a></b><br>
@@ -1738,25 +1784,19 @@
 <sub><a href="https://x.com/Turner_exe">@Turner_exe</a> · ♥ 17 · <a href="https://x.com/Turner_exe/status/2136519348412166177">▶ 영상</a></sub><br>
 <sub>태그 매치에서 캐릭터를 교대하며 친구나 무작위 상대와 싸우세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/fall-damage/"><img src="../assets/gifs/392.gif" width="100%" alt="Fall Damage"></a><br>
 <b><a href="https://kerem-turhan.github.io/fall-damage/">Fall Damage</a></b><br>
 <sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 17 · <a href="https://x.com/mkeremturhan/status/2136776993794601403">▶ 영상</a></sub><br>
 <sub>세게 착지할수록 지구가 더 큰 피해를 입습니다. 베개는 피하세요!</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wyltekindustries.com/games/scoville-valley/"><img src="../assets/gifs/478.gif" width="100%" alt="Scoville Valley"></a><br>
 <b><a href="https://wyltekindustries.com/games/scoville-valley/">Scoville Valley</a></b><br>
 <sub><a href="https://x.com/wyltek1">@wyltek1</a> · ♥ 17 · <a href="https://x.com/wyltek1/status/2137026912459641327">▶ 영상</a></sub><br>
 <sub>작은 농장을 운영한다. 개발자가 Opus 5.6으로 그래픽을 개선했다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://war-zone.gr/games"><img src="../assets/gifs/499.gif" width="100%" alt="Athens Summer Games"></a><br>
-<b><a href="https://war-zone.gr/games">Athens Summer Games</a></b><br>
-<sub><a href="https://x.com/ElGreco97547844">@ElGreco97547844</a> · ♥ 17 · <a href="https://x.com/ElGreco97547844/status/2137221814808170841">▶ 영상</a></sub><br>
-<sub>최대 8명이 온라인에서 36개 여름 스포츠 종목을 겨룰 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://splash-gp-on-the-beat.vercel.app/"><img src="../assets/gifs/610.gif" width="100%" alt="Splash GP: On the Beat"></a><br>
@@ -1767,25 +1807,32 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://projectphantom.pages.dev"><img src="../assets/gifs/680.gif" width="100%" alt="Project Phantom"></a><br>
+<b><a href="https://projectphantom.pages.dev">Project Phantom</a></b><br>
+<sub>🆕 · <a href="https://x.com/beingsalluu">@beingsalluu</a> · ♥ 17 · <a href="https://x.com/beingsalluu/status/2138883719348003208">▶ 영상</a></sub><br>
+<sub>브라우저에서 이야기를 따라 Port Solace의 거리를 탐험해 보세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lateascent.github.io/the-floor-is-winning/"><img src="../assets/gifs/716.gif" width="100%" alt="The Floor Is Winning"></a><br>
+<b><a href="https://lateascent.github.io/the-floor-is-winning/">The Floor Is Winning</a></b><br>
+<sub>🆕 · <a href="https://x.com/lateascent">@lateascent</a> · ♥ 17 · <a href="https://x.com/lateascent/status/2139064201318445266">▶ 영상</a></sub><br>
+<sub>60초 안에 집 안 곳곳에 함정을 설치한 뒤 숨어서 도둑 두 명이 걸려드는 모습을 지켜보세요.</sub><br>
+<sub><a href="https://github.com/lateascent/the-floor-is-winning">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://engine-k6z5abmlp-playcanvas.vercel.app/#/demos/dune-runner"><img src="../assets/gifs/253.gif" width="100%" alt="Dune Runner"></a><br>
 <b><a href="https://engine-k6z5abmlp-playcanvas.vercel.app/#/demos/dune-runner">Dune Runner</a></b><br>
 <sub><a href="https://x.com/ValigurskyM">@ValigurskyM</a> · ♥ 16 · <a href="https://x.com/ValigurskyM/status/2136062872203501599">▶ 영상</a></sub><br>
 <sub>제트 버기를 몰고 사하라를 달리며 바퀴가 모래를 일으키는 모습을 보세요.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://souranyp-stack.github.io/midnight-mouse/"><img src="../assets/gifs/472.gif" width="100%" alt="The Midnight Mouse"></a><br>
-<b><a href="https://souranyp-stack.github.io/midnight-mouse/">The Midnight Mouse</a></b><br>
-<sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 16 · <a href="https://x.com/SouranyPhomhome/status/2137234037353910409">▶ 영상</a></sub><br>
-<sub>키 9cm의 생쥐가 되어 고양이를 피해 치즈를 훔친다.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-the-beast.vercel.app/"><img src="../assets/gifs/560.gif" width="100%" alt="The Beast"></a><br>
 <b><a href="https://play-the-beast.vercel.app/">The Beast</a></b><br>
 <sub><a href="https://x.com/defisensei7">@defisensei7</a> · ♥ 16 · <a href="https://x.com/defisensei7/status/2137719866903662966">▶ 영상</a></sub><br>
 <sub>차량 행렬이 습격당한 뒤 장갑차로 대통령을 안전한 곳까지 호송하세요. 연막과 전자기 펄스로 추격자를 따돌리세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://thefuturrjfhejh.github.io/aurora-8/"><img src="../assets/gifs/612.gif" width="100%" alt="Aurora 8"></a><br>
 <b><a href="https://thefuturrjfhejh.github.io/aurora-8/">Aurora 8</a></b><br>
@@ -1794,17 +1841,10 @@
 <sub><a href="https://github.com/thefuturrjfhejh/aurora-8">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://projectphantom.pages.dev"><img src="../assets/gifs/680.gif" width="100%" alt="Project Phantom"></a><br>
-<b><a href="https://projectphantom.pages.dev">Project Phantom</a></b><br>
-<sub>🆕 · <a href="https://x.com/beingsalluu">@beingsalluu</a> · ♥ 16 · <a href="https://x.com/beingsalluu/status/2138883719348003208">▶ 영상</a></sub><br>
-<sub>브라우저에서 이야기를 따라 Port Solace의 거리를 탐험해 보세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://lateascent.github.io/the-floor-is-winning/"><img src="../assets/gifs/716.gif" width="100%" alt="The Floor Is Winning"></a><br>
-<b><a href="https://lateascent.github.io/the-floor-is-winning/">The Floor Is Winning</a></b><br>
-<sub>🆕 · <a href="https://x.com/lateascent">@lateascent</a> · ♥ 16 · <a href="https://x.com/lateascent/status/2139064201318445266">▶ 영상</a></sub><br>
-<sub>60초 안에 집 안 곳곳에 함정을 설치한 뒤 숨어서 도둑 두 명이 걸려드는 모습을 지켜보세요.</sub><br>
-<sub><a href="https://github.com/lateascent/the-floor-is-winning">소스 코드</a></sub>
+<a href="https://make-it-float.skizzyy2.workers.dev/play/"><img src="../assets/gifs/669.gif" width="100%" alt="Paper Boat"></a><br>
+<b><a href="https://make-it-float.skizzyy2.workers.dev/play/">Paper Boat</a></b><br>
+<sub>🆕 · <a href="https://x.com/skizzyy2">@skizzyy2</a> · ♥ 16 · <a href="https://x.com/skizzyy2/status/2138671555936935975">▶ 영상</a></sub><br>
+<sub>폭우가 쏟아지는 밤, 공책 한 장으로 접은 종이배를 조종해 장애물을 피하세요.</sub>
 </td>
 </tr>
 <tr>
@@ -1837,31 +1877,31 @@
 <sub>오토릭샤를 몰고 벵갈루루 MG 로드를 질주하며 지하철 고가 기둥 사이를 누비세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://souranyp-stack.github.io/midnight-mouse/"><img src="../assets/gifs/472.gif" width="100%" alt="The Midnight Mouse"></a><br>
+<b><a href="https://souranyp-stack.github.io/midnight-mouse/">The Midnight Mouse</a></b><br>
+<sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 15 · <a href="https://x.com/SouranyPhomhome/status/2137234037353910409">▶ 영상</a></sub><br>
+<sub>키 9cm의 생쥐가 되어 고양이를 피해 치즈를 훔친다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.siavashmemar.com/breakwaternine"><img src="../assets/gifs/500.gif" width="100%" alt="Breakwater Nine"></a><br>
 <b><a href="https://www.siavashmemar.com/breakwaternine">Breakwater Nine</a></b><br>
 <sub><a href="https://x.com/designersiavash">@designersiavash</a> · ♥ 15 · <a href="https://x.com/designersiavash/status/2137278885666643981">▶ 영상</a></sub><br>
 <sub>고정 포대에서 바다와 하늘로 몰려오는 적을 막고 해변을 지키세요.</sub><br>
 <sub><a href="https://github.com/siavash-m/breakwater-nine">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cuichunxue.github.io/Mini_game/#/play/dodge-king"><img src="../assets/gifs/549.gif" width="100%" alt="Dodge King"></a><br>
 <b><a href="https://cuichunxue.github.io/Mini_game/#/play/dodge-king">Dodge King</a></b><br>
 <sub><a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 15 · <a href="https://x.com/cuichunxue1984/status/2137666828730347879">▶ 영상</a></sub><br>
 <sub>피구 경기에서 상대가 던진 공을 피하거나 잡은 뒤 필살 슛으로 반격하세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.furrow-game.workers.dev/"><img src="../assets/gifs/628.gif" width="100%" alt="FURROW"></a><br>
 <b><a href="https://play.furrow-game.workers.dev/">FURROW</a></b><br>
 <sub>🆕 · <a href="https://x.com/andriy_uiux">@andriy_uiux</a> · ♥ 15 · <a href="https://x.com/andriy_uiux/status/2138205805581381750">▶ 영상</a></sub><br>
 <sub>푸른 소금을 훔쳐 거대한 모래벌레에게 따라잡히기 전에 차로 저장고까지 운반하세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://make-it-float.skizzyy2.workers.dev/play/"><img src="../assets/gifs/669.gif" width="100%" alt="Paper Boat"></a><br>
-<b><a href="https://make-it-float.skizzyy2.workers.dev/play/">Paper Boat</a></b><br>
-<sub>🆕 · <a href="https://x.com/skizzyy2">@skizzyy2</a> · ♥ 15 · <a href="https://x.com/skizzyy2/status/2138671555936935975">▶ 영상</a></sub><br>
-<sub>폭우가 쏟아지는 밤, 공책 한 장으로 접은 종이배를 조종해 장애물을 피하세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://water-boat-ride.vercel.app/"><img src="../assets/gifs/071.gif" width="100%" alt="What the Water Gives Back"></a><br>
@@ -1904,10 +1944,30 @@
 <sub>스타십을 뒤집고 엔진을 점화해 속도를 줄여 발사탑의 로봇 팔에 안착시키세요.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://pixel-town-demo.diego-arias94.chatgpt.site/"><img src="../assets/gifs/563.gif" width="100%" alt="Pixel Town"></a><br>
+<b><a href="https://pixel-town-demo.diego-arias94.chatgpt.site/">Pixel Town</a></b><br>
+<sub><a href="https://x.com/diegoarias941">@diegoarias941</a> · ♥ 14 · <a href="https://x.com/diegoarias941/status/2137754337338073506">▶ 영상</a></sub><br>
+<sub>픽셀 아트 마을을 운영하며 주변 소리에 귀 기울이고 곳곳의 미니게임을 즐겨 보세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://meshy.land/games/wings-200-km-h-hqvnc2yf2btu"><img src="../assets/gifs/579.gif" width="100%" alt="WINGS — 200 KM/H"></a><br>
 <b><a href="https://meshy.land/games/wings-200-km-h-hqvnc2yf2btu">WINGS — 200 KM/H</a></b><br>
 <sub><a href="https://x.com/Robin_QQQ">@Robin_QQQ</a> · ♥ 14 · <a href="https://x.com/Robin_QQQ/status/2137904635189047608">▶ 영상</a></sub><br>
 <sub>날갯짓 타이밍을 맞춰 시속 200km로 맨해튼의 옥상과 도쿄의 네온 거리를 스쳐 지나가세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ring-hook-sim.pages.dev/"><img src="../assets/gifs/602.gif" width="100%" alt="Ring Hook Lab"></a><br>
+<b><a href="https://ring-hook-sim.pages.dev/">Ring Hook Lab</a></b><br>
+<sub><a href="https://x.com/wen_osakanasan">@wen_osakanasan</a> · ♥ 14 · <a href="https://x.com/wen_osakanasan/status/2137604291045286112">▶ 영상</a></sub><br>
+<sub>크레인 게임에서 고리 크기와 갈고리 수, 방향을 바꿔 어떤 설정에서 가장 잘 걸리는지 확인하세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pinball.asumacodes.xyz"><img src="../assets/gifs/656.gif" width="100%" alt="Lee Shore"></a><br>
+<b><a href="https://pinball.asumacodes.xyz">Lee Shore</a></b><br>
+<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2138660916959011027">▶ 영상</a></sub><br>
+<sub>빗물이 흐르는 유리 아래에서 핀볼을 즐기세요. 표적을 연달아 맞히면 폭풍이 거세집니다.</sub>
 </td>
 </tr>
 <tr>
@@ -1924,33 +1984,19 @@
 <sub>스포츠카나 헬기로 연결된 세 도시를 누비고 질주하는 열차에 뛰어오르세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pixel-town-demo.diego-arias94.chatgpt.site/"><img src="../assets/gifs/563.gif" width="100%" alt="Pixel Town"></a><br>
-<b><a href="https://pixel-town-demo.diego-arias94.chatgpt.site/">Pixel Town</a></b><br>
-<sub><a href="https://x.com/diegoarias941">@diegoarias941</a> · ♥ 13 · <a href="https://x.com/diegoarias941/status/2137754337338073506">▶ 영상</a></sub><br>
-<sub>픽셀 아트 마을을 운영하며 주변 소리에 귀 기울이고 곳곳의 미니게임을 즐겨 보세요.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://pinball.asumacodes.xyz"><img src="../assets/gifs/656.gif" width="100%" alt="Lee Shore"></a><br>
-<b><a href="https://pinball.asumacodes.xyz">Lee Shore</a></b><br>
-<sub>🆕 · <a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 13 · <a href="https://x.com/AsumaCodes/status/2138660916959011027">▶ 영상</a></sub><br>
-<sub>빗물이 흐르는 유리 아래에서 핀볼을 즐기세요. 표적을 연달아 맞히면 폭풍이 거세집니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://osananajimi.net/koubou/files.html#MZ700"><img src="../assets/gifs/666.gif" width="100%" alt="Neon Horizon 700"></a><br>
 <b><a href="https://osananajimi.net/koubou/files.html#MZ700">Neon Horizon 700</a></b><br>
 <sub>🆕 · <a href="https://x.com/kanegonMZ">@kanegonMZ</a> · ♥ 13 · <a href="https://x.com/kanegonMZ/status/2138650868534940000">▶ 영상</a></sub><br>
 <sub>비행선을 조종해 네온빛 지평선을 향해 날아가세요. 샤프 MZ-700용 테이프 이미지와 설명서가 포함되어 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tsuyatt.com/games/moji-race/"><img src="../assets/gifs/067.gif" width="100%" alt="ぷるぷる文字レース"></a><br>
 <b><a href="https://tsuyatt.com/games/moji-race/">ぷるぷる文字レース</a></b><br>
 <sub><a href="https://x.com/tsuyatsuyatt">@tsuyatsuyatt</a> · ♥ 12 · <a href="https://x.com/tsuyatsuyatt/status/2135245107645587618">▶ 영상</a></sub><br>
 <sub>글자 하나를 고르고 말랑말랑하게 흔들리는 글자가 10m를 달리는 모습을 지켜보세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://productprepa.com/medalla"><img src="../assets/gifs/225.gif" width="100%" alt="Medalla"></a><br>
 <b><a href="https://productprepa.com/medalla">Medalla</a></b><br>
@@ -1963,14 +2009,14 @@
 <sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · ♥ 12 · <a href="https://x.com/VibeCreAI/status/2135950572394053877">▶ 영상</a></sub><br>
 <sub>검 한 자루로 천 명의 적과 맞서세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://databallr.com/iso/explore/swish-kringle"><img src="../assets/gifs/326.gif" width="100%" alt="Swish Kringle"></a><br>
 <b><a href="https://databallr.com/iso/explore/swish-kringle">Swish Kringle</a></b><br>
 <sub><a href="https://x.com/databallr">@databallr</a> · ♥ 12 · <a href="https://x.com/databallr/status/2136595520772780383">▶ 영상</a></sub><br>
 <sub>크리스마스트리의 골대를 노리세요. 림에 닿지 않고 25번 넣으면 눈덩이가 열립니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://aimaxer404.github.io/redline-boys/"><img src="../assets/gifs/561.gif" width="100%" alt="Redline Boys"></a><br>
 <b><a href="https://aimaxer404.github.io/redline-boys/">Redline Boys</a></b><br>
@@ -1982,12 +2028,6 @@
 <b><a href="https://vesper.asumacodes.xyz">Vesper Glass</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 12 · <a href="https://x.com/AsumaCodes/status/2138184919994220958">▶ 영상</a></sub><br>
 <sub>패들로 공을 튕겨 알록달록한 유리 벽돌을 깨세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://ring-hook-sim.pages.dev/"><img src="../assets/gifs/602.gif" width="100%" alt="Ring Hook Lab"></a><br>
-<b><a href="https://ring-hook-sim.pages.dev/">Ring Hook Lab</a></b><br>
-<sub><a href="https://x.com/wen_osakanasan">@wen_osakanasan</a> · ♥ 12 · <a href="https://x.com/wen_osakanasan/status/2137604291045286112">▶ 영상</a></sub><br>
-<sub>크레인 게임에서 고리 크기와 갈고리 수, 방향을 바꿔 어떤 설정에서 가장 잘 걸리는지 확인하세요.</sub>
 </td>
 </tr>
 <tr>
@@ -2114,11 +2154,26 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://vibegamer.io/game/bealach-pass-of-the-cattle"><img src="../assets/gifs/636.gif" width="100%" alt="Bealach: Pass of the Cattle"></a><br>
+<b><a href="https://vibegamer.io/game/bealach-pass-of-the-cattle">Bealach: Pass of the Cattle</a></b><br>
+<sub>🆕 · <a href="https://x.com/kayf2010">@kayf2010</a> · ♥ 9 · <a href="https://x.com/kayf2010/status/2138319210056995084">▶ 영상</a></sub><br>
+<sub>클래식카를 타고 스코틀랜드의 17km 산길을 달려 보세요. 앞유리에 떨어지는 빗방울과 길에 나타나는 양을 조심하세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomreilly.dev/land-the-rocket/"><img src="../assets/gifs/718.gif" width="100%" alt="Land the Rocket"></a><br>
+<b><a href="https://tomreilly.dev/land-the-rocket/">Land the Rocket</a></b><br>
+<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 9 · <a href="https://x.com/tomreilly_ai/status/2139096478178013545">▶ 영상</a></sub><br>
+<sub>연료는 단 13초분입니다. 14층 건물 높이의 로켓을 움직이는 배 위에 착륙시키세요.</sub><br>
+<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/land-the-rocket">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://quimmedes.github.io/threnody/"><img src="../assets/gifs/058.gif" width="100%" alt="THRENODY"></a><br>
 <b><a href="https://quimmedes.github.io/threnody/">THRENODY</a></b><br>
 <sub><a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 8 · <a href="https://x.com/quimedesu/status/2135185464768504193">▶ 영상</a></sub><br>
 <sub>JavaScript, CSS, HTML만으로 만든 우주 배경 생존 공포 게임입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://glas.freudix.studio/"><img src="../assets/gifs/194.gif" width="100%" alt="Glas"></a><br>
 <b><a href="https://glas.freudix.studio/">Glas</a></b><br>
@@ -2132,14 +2187,14 @@
 <sub><a href="https://x.com/ProtoMauro">@ProtoMauro</a> · ♥ 8 · <a href="https://x.com/ProtoMauro/status/2136215978048716818">▶ 영상</a></sub><br>
 <sub>크리스마스이브에 작은 빛을 이끌고 종이로 만든 숲과 마을을 지나가세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://agentbattle.dev/exhibition/minefield"><img src="../assets/gifs/406.gif" width="100%" alt="Minefield"></a><br>
 <b><a href="https://agentbattle.dev/exhibition/minefield">Minefield</a></b><br>
 <sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · ♥ 8 · <a href="https://x.com/ZazaGDev/status/2136863119431663971">게시물</a></sub><br>
 <sub>잔디밭에서 즐기는 지뢰 찾기입니다. Opus 5.6이 설계하고 Sonnet 5.6이 코드 대부분을 작성했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tokyo-night-racer.vercel.app/"><img src="../assets/gifs/428.gif" width="100%" alt="Tokyo Night Racer"></a><br>
 <b><a href="https://tokyo-night-racer.vercel.app/">Tokyo Night Racer</a></b><br>
@@ -2153,14 +2208,14 @@
 <sub><a href="https://x.com/Mattioo81">@Mattioo81</a> · ♥ 8 · <a href="https://x.com/Mattioo81/status/2137260165875339303">▶ 영상</a></sub><br>
 <sub>충돌하면 찌그러지는 금속 팽이로 대결하세요. 혼자서도 최대 4명까지도 즐길 수 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cuichunxue.github.io/Mini_game/#/play/plane-landing-king"><img src="../assets/gifs/564.gif" width="100%" alt="Plane Landing King"></a><br>
 <b><a href="https://cuichunxue.github.io/Mini_game/#/play/plane-landing-king">Plane Landing King</a></b><br>
 <sub><a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · ♥ 8 · <a href="https://x.com/cuichunxue1984/status/2137347919330390393">▶ 영상</a></sub><br>
 <sub>여객기를 활주로에 맞추고 하강 속도를 조절해 부드럽게 착륙하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://redline-mx-storm-valley.netlify.app"><img src="../assets/gifs/582.gif" width="100%" alt="REDLINE MX: Storm Valley"></a><br>
 <b><a href="https://redline-mx-storm-valley.netlify.app">REDLINE MX: Storm Valley</a></b><br>
@@ -2168,25 +2223,24 @@
 <sub>폭풍우가 몰아치는 요크셔 계곡에서 모터크로스 바이크로 진흙 바퀴 자국을 가로지르고 점프하세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibegamer.io/game/bealach-pass-of-the-cattle"><img src="../assets/gifs/636.gif" width="100%" alt="Bealach: Pass of the Cattle"></a><br>
-<b><a href="https://vibegamer.io/game/bealach-pass-of-the-cattle">Bealach: Pass of the Cattle</a></b><br>
-<sub>🆕 · <a href="https://x.com/kayf2010">@kayf2010</a> · ♥ 8 · <a href="https://x.com/kayf2010/status/2138319210056995084">▶ 영상</a></sub><br>
-<sub>클래식카를 타고 스코틀랜드의 17km 산길을 달려 보세요. 앞유리에 떨어지는 빗방울과 길에 나타나는 양을 조심하세요.</sub>
+<a href="https://madebysourasith-sudo.github.io/brindle-game/"><img src="../assets/gifs/600.gif" width="100%" alt="Brindle"></a><br>
+<b><a href="https://madebysourasith-sudo.github.io/brindle-game/">Brindle</a></b><br>
+<sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 8 · <a href="https://x.com/titepommee/status/2138122244371239072">▶ 영상</a></sub><br>
+<sub>페인트볼로 좀비를 치료하고 팀에 합류시키세요.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://contact-ball-365.pages.dev"><img src="../assets/gifs/726.gif" width="100%" alt="Contact Ball 365"></a><br>
+<b><a href="https://contact-ball-365.pages.dev">Contact Ball 365</a></b><br>
+<sub>🆕 · <a href="https://x.com/Cygkichi">@Cygkichi</a> · ♥ 8 · <a href="https://x.com/Cygkichi/status/2139293009317687651">▶ 영상</a></sub><br>
+<sub>365일분의 콘택트렌즈를 겹겹이 붙여 공을 만들고 비탈길 아래로 굴려 보세요.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://tomreilly.dev/land-the-rocket/"><img src="../assets/gifs/718.gif" width="100%" alt="Land the Rocket"></a><br>
-<b><a href="https://tomreilly.dev/land-the-rocket/">Land the Rocket</a></b><br>
-<sub>🆕 · <a href="https://x.com/tomreilly_ai">@tomreilly_ai</a> · ♥ 8 · <a href="https://x.com/tomreilly_ai/status/2139096478178013545">▶ 영상</a></sub><br>
-<sub>연료는 단 13초분입니다. 14층 건물 높이의 로켓을 움직이는 배 위에 착륙시키세요.</sub><br>
-<sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/land-the-rocket">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://meshy.land/games/frog-crossing"><img src="../assets/gifs/719.gif" width="100%" alt="Frog Crossing"></a><br>
-<b><a href="https://meshy.land/games/frog-crossing">Frog Crossing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Vanderinaa">@Vanderinaa</a> · ♥ 8 · <a href="https://x.com/Vanderinaa/status/2138980075194466312">▶ 영상</a></sub><br>
-<sub>떠내려가는 나무껍질과 낙엽을 밟고 강을 건너세요. 열 단계를 깨면 무한 모드에 도전할 수 있습니다.</sub>
+<a href="https://promptandplay.games/play/rogue-swell/"><img src="../assets/gifs/730.gif" width="100%" alt="Rogue Swell"></a><br>
+<b><a href="https://promptandplay.games/play/rogue-swell/">Rogue Swell</a></b><br>
+<sub>🆕 · <a href="https://x.com/kayf2010">@kayf2010</a> · ♥ 8 · <a href="https://x.com/kayf2010/status/2139291340852900047">▶ 영상</a></sub><br>
+<sub>수중익 보드를 타고 바다 위를 질주하세요. 파도의 흐름에 맞춰 속도를 높일 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://quimmedes.github.io/tidebloom/"><img src="../assets/gifs/062.gif" width="100%" alt="Cookie Hunter"></a><br>
@@ -2194,14 +2248,14 @@
 <sub><a href="https://x.com/quimedesu">@quimedesu</a> · ♥ 7 · <a href="https://x.com/quimedesu/status/2135150686715465897">▶ 영상</a></sub><br>
 <sub>3D 섬을 탐험하세요. 달리다가 몸을 낮추고 점프하면 더 멀리 뛸 수 있어요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://shenxian-dajia.zan-n3n.chatgpt.site"><img src="../assets/gifs/102.gif" width="100%" alt="神仙打架"></a><br>
 <b><a href="https://shenxian-dajia.zan-n3n.chatgpt.site">神仙打架</a></b><br>
 <sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · ♥ 7 · <a href="https://x.com/xiaozhang0218/status/2135369693791916341">▶ 영상</a></sub><br>
 <sub>신선들이 대결하는 Three.js 격투 게임입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://game-production-0825b1ed.up.railway.app/"><img src="../assets/gifs/150.gif" width="100%" alt="World of Wrapcraft"></a><br>
 <b><a href="https://game-production-0825b1ed.up.railway.app/">World of Wrapcraft</a></b><br>
@@ -2214,14 +2268,14 @@
 <sub><a href="https://x.com/BrunoF566">@BrunoF566</a> · ♥ 7 · <a href="https://x.com/BrunoF566/status/2135480369663344718">▶ 영상</a></sub><br>
 <sub>스노보드로 점프와 공중제비를 하며 눈사태를 피해 내려간다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/g/9efsn7mtx6?c=a879c7"><img src="../assets/gifs/260.gif" width="100%" alt="Lotus"></a><br>
 <b><a href="https://opengame.io/g/9efsn7mtx6?c=a879c7">Lotus</a></b><br>
 <sub><a href="https://x.com/MeticulAi">@MeticulAi</a> · ♥ 7 · <a href="https://x.com/MeticulAi/status/2135790896620650998">▶ 영상</a></sub><br>
 <sub>헬멧 카메라 시점으로 우주 정거장 주변을 유영하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.fluffandtumble.workers.dev"><img src="../assets/gifs/322.gif" width="100%" alt="Fluff & Tumble"></a><br>
 <b><a href="https://play.fluffandtumble.workers.dev">Fluff & Tumble</a></b><br>
@@ -2234,14 +2288,14 @@
 <sub><a href="https://x.com/Csium7">@Csium7</a> · ♥ 7 · <a href="https://x.com/Csium7/status/2136466552924840130">▶ 영상</a></sub><br>
 <sub>선 하나에서 출발해 26개 스테이지를 거쳐 11차원까지 나아가세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kerem-turhan.github.io/dream-city/"><img src="../assets/gifs/327.gif" width="100%" alt="Fall Up: Dream City"></a><br>
 <b><a href="https://kerem-turhan.github.io/dream-city/">Fall Up: Dream City</a></b><br>
 <sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · ♥ 7 · <a href="https://x.com/mkeremturhan/status/2136189539937095879">▶ 영상</a></sub><br>
 <sub>머리 위로 도시가 접히면 경사로를 달려 위로 떨어지며 25개 세계를 넘나드세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samdunn.org/santa"><img src="../assets/gifs/357.gif" width="100%" alt="Christmas Abundance"></a><br>
 <b><a href="https://samdunn.org/santa">Christmas Abundance</a></b><br>
@@ -2255,13 +2309,19 @@
 <sub><a href="https://x.com/bu7emba">@bu7emba</a> · ♥ 7 · <a href="https://x.com/bu7emba/status/2137255290848305493">▶ 영상</a></sub><br>
 <sub>Google 지도에 있는 실제 동네에서 다른 플레이어와 함께 날거나 운전하세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.mapleshaw.me/sunloop/"><img src="../assets/gifs/690.gif" width="100%" alt="SUNLOOP"></a><br>
 <b><a href="https://play.mapleshaw.me/sunloop/">SUNLOOP</a></b><br>
 <sub>🆕 · <a href="https://x.com/msjiaozhu">@msjiaozhu</a> · ♥ 7 · <a href="https://x.com/msjiaozhu/status/2138463663388586494">▶ 영상</a></sub><br>
 <sub>해변 마을을 차로 돌아본 뒤 드론으로 원본 사진과 같은 구도를 찾아 다시 찍어 보세요.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ustad-motors.fuzzypan.workers.dev"><img src="../assets/gifs/731.gif" width="100%" alt="Ustad Motors"></a><br>
+<b><a href="https://ustad-motors.fuzzypan.workers.dev">Ustad Motors</a></b><br>
+<sub>🆕 · <a href="https://x.com/fuzzzypan">@fuzzzypan</a> · ♥ 7 · <a href="https://x.com/fuzzzypan/status/2139168547712467303">▶ 영상</a></sub><br>
+<sub>도로변 정비소에서 자동차를 수리하고 시운전해 보세요. 최대 네 명이 함께 운영할 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://drakesmoor.vercel.app"><img src="../assets/gifs/238.gif" width="100%" alt="Drakesmoor"></a><br>
@@ -2284,20 +2344,26 @@
 <sub>갈고리를 타고 창고를 누비며 8인 총격전이나 분대 배틀로얄을 즐기세요.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://madebysourasith-sudo.github.io/brindle-game/"><img src="../assets/gifs/600.gif" width="100%" alt="Brindle"></a><br>
-<b><a href="https://madebysourasith-sudo.github.io/brindle-game/">Brindle</a></b><br>
-<sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 6 · <a href="https://x.com/titepommee/status/2138122244371239072">▶ 영상</a></sub><br>
-<sub>페인트볼로 좀비를 치료하고 팀에 합류시키세요.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/planet-forest"><img src="../assets/gifs/674.gif" width="100%" alt="Planet Forest & Glassfall"></a><br>
 <b><a href="https://github.com/SamG-Coder/planet-forest">Planet Forest & Glassfall</a></b><br>
 <sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 6 · <a href="https://x.com/SamGCoder/status/2138778420020723776">▶ 영상</a></sub><br>
 <sub>회전하는 행성에 소리 나는 나무를 심거나 떨어지는 유리에 빛을 쏴서 깨뜨려 보세요.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/glassfall">Glassfall</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://frozengiants.freesoul.games/"><img src="../assets/gifs/724.gif" width="100%" alt="Frozen Giants"></a><br>
+<b><a href="https://frozengiants.freesoul.games/">Frozen Giants</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 6 · <a href="https://x.com/Alex_Vainshtein/status/2138916732446114137">▶ 영상</a></sub><br>
+<sub>얼음을 잘라 티라노사우루스를 구하고 보상으로 톱을 강화해 더 큰 동물들을 구하세요.</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://playwisht.com"><img src="../assets/gifs/728.gif" width="100%" alt="Wisht"></a><br>
+<b><a href="https://playwisht.com">Wisht</a></b><br>
+<sub>🆕 · <a href="https://x.com/willlamerton">@willlamerton</a> · ♥ 6 · <a href="https://x.com/willlamerton/status/2139030326546416118">▶ 영상</a></sub><br>
+<sub>혼자 또는 친구와 함께 다트무어 황야를 누비며 여덟 가지 수수께끼를 푸세요.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://popup-war.wespeaky.workers.dev"><img src="../assets/gifs/122.gif" width="100%" alt="Popup War"></a><br>
 <b><a href="https://popup-war.wespeaky.workers.dev">Popup War</a></b><br>
@@ -2310,14 +2376,14 @@
 <sub><a href="https://x.com/AiHubMix">@AiHubMix</a> · ♥ 5 · <a href="https://x.com/AiHubMix/status/2135689312587169913">▶ 영상</a></sub><br>
 <sub>정상에서 마을까지 스키를 타고 내려가며 절벽에서 뛰어내리고 눈사태를 피하세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://aetherwood.vercel.app/"><img src="../assets/gifs/528.gif" width="100%" alt="Aetherwood"></a><br>
 <b><a href="https://aetherwood.vercel.app/">Aetherwood</a></b><br>
 <sub><a href="https://x.com/selhamr9">@selhamr9</a> · ♥ 5 · <a href="https://x.com/selhamr9/status/2137486222914359440">▶ 영상</a></sub><br>
 <sub>글라이더를 타고 번개와 눈보라를 피하며 마법의 숲을 가로지르세요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://echohive.ai/experiments/breaking-down?model=opus&vehicle=atlas"><img src="../assets/gifs/548.gif" width="100%" alt="Breaking Down: Goliath"></a><br>
 <b><a href="https://echohive.ai/experiments/breaking-down?model=opus&vehicle=atlas">Breaking Down: Goliath</a></b><br>
@@ -2330,6 +2396,8 @@
 <sub><a href="https://x.com/Robin_QQQ">@Robin_QQQ</a> · ♥ 5 · <a href="https://x.com/Robin_QQQ/status/2137849007468949794">▶ 영상</a></sub><br>
 <sub>정확한 각도를 찾아 모든 스테이지에서 한 번에 공을 전부 넣으세요.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://benswk.itch.io/vivant"><img src="../assets/gifs/635.gif" width="100%" alt="Vivant"></a><br>
 <b><a href="https://benswk.itch.io/vivant">Vivant</a></b><br>

@@ -5,8 +5,8 @@
 <h3>用 Claude Opus 5.6 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-609-6b4eff)](#-游戏)
-[![Demos](https://img.shields.io/badge/视频演示-101-ff7a59)](#-只有视频)
+[![Works](https://img.shields.io/badge/可打开作品-620-6b4eff)](#-游戏)
+[![Demos](https://img.shields.io/badge/视频演示-109-ff7a59)](#-只有视频)
 [![Links checked](https://img.shields.io/badge/链接实测-2027--01--02-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,13 +14,13 @@
 
 </div>
 
-609 个可直接打开的作品和 101 个视频演示，均用 Claude Opus 5.6 制作。链接实测于 2027-01-02，每 12 小时查找一次新作品。
+620 个可直接打开的作品和 109 个视频演示，均用 Claude Opus 5.6 制作。链接实测于 2027-01-02，每 12 小时查找一次新作品。
 
 > Anthropic 于 2026 年 12 月 21 日[正式发布 Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)。清单也收录了早期测试作品，所用模型以作者自述为准。
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 345 · [🌍 3D 世界与场景](#-3d-世界与场景) 145 · [🧰 网页与工具](#-网页与工具) 55 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 64 · [📺 只有视频](#-只有视频) 101 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 355 · [🌍 3D 世界与场景](#-3d-世界与场景) 145 · [🧰 网页与工具](#-网页与工具) 56 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 64 · [📺 只有视频](#-只有视频) 109 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -74,15 +74,9 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://anstap-ride.pages.dev/"><img src="assets/gifs/625.gif" width="100%" alt="Down the Wall"></a><br>
-<b><a href="https://anstap-ride.pages.dev/">Down the Wall</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.2k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 视频</a></sub><br>
-<sub>骑山地车沿陡坡疾驰，绕过岩石，找准飞跃后的落点。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://anstap-bliss.pages.dev"><img src="assets/gifs/649.gif" width="100%" alt="bliss.exe"></a><br>
 <b><a href="https://anstap-bliss.pages.dev">bliss.exe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 2.5k · <a href="https://x.com/anstapnever/status/2138666558079852938">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 2.6k · <a href="https://x.com/anstapnever/status/2138666558079852938">▶ 视频</a></sub><br>
 <sub>骑上自行车，越过 Windows XP 壁纸里的绿丘，看看山那头是什么。</sub>
 </td>
 <td width="33%" valign="top">
@@ -90,6 +84,12 @@
 <b><a href="https://foresttrail.pages.dev/">Forest Trail</a></b><br>
 <sub>🆕 · <a href="https://x.com/diveshnaidoo">@diveshnaidoo</a> · ♥ 1.8k · <a href="https://x.com/diveshnaidoo/status/2138309050072703055">▶ 视频</a></sub><br>
 <sub>开着遥控卡车穿过泥地和溪流。每个轮胎由 150 块橡胶单元组成，能挤开泥浆。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mindblown.ai/world"><img src="assets/gifs/720.gif" width="100%" alt="Open World"></a><br>
+<b><a href="https://mindblown.ai/world">Open World</a></b><br>
+<sub>🆕 · <a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 1.2k · <a href="https://x.com/mindblown_ai/status/2139044273165070752">▶ 视频</a></sub><br>
+<sub>从地球上空飞到一座城市，再落到街面，沿真实路网步行探索。</sub>
 </td>
 </tr>
 </table>
@@ -127,7 +127,7 @@
 <td width="33%" valign="top">
 <a href="https://anstap-ride.pages.dev/"><img src="assets/gifs/625.gif" width="100%" alt="Down the Wall"></a><br>
 <b><a href="https://anstap-ride.pages.dev/">Down the Wall</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.2k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 6.3k · <a href="https://x.com/anstapnever/status/2138278962166181956">▶ 视频</a></sub><br>
 <sub>骑山地车沿陡坡疾驰，绕过岩石，找准飞跃后的落点。</sub>
 </td>
 <td width="33%" valign="top">
@@ -168,13 +168,13 @@
 <td width="33%" valign="top">
 <a href="https://anstap-bliss.pages.dev"><img src="assets/gifs/649.gif" width="100%" alt="bliss.exe"></a><br>
 <b><a href="https://anstap-bliss.pages.dev">bliss.exe</a></b><br>
-<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 2.5k · <a href="https://x.com/anstapnever/status/2138666558079852938">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 2.6k · <a href="https://x.com/anstapnever/status/2138666558079852938">▶ 视频</a></sub><br>
 <sub>骑上自行车，越过 Windows XP 壁纸里的绿丘，看看山那头是什么。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://moongoons.app"><img src="assets/gifs/352.gif" width="100%" alt="Moongoons"></a><br>
 <b><a href="https://moongoons.app">Moongoons</a></b><br>
-<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.4k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RayFernando1337">@RayFernando1337</a> · ♥ 2.5k · <a href="https://x.com/RayFernando1337/status/2136616607900434729">▶ 视频</a></sub><br>
 <sub>从六艘飞船中挑选座驾，在地球上空与其他玩家展开轨道空战。</sub>
 </td>
 </tr>
@@ -261,7 +261,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 345 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 355 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -338,23 +338,29 @@
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://mindblown.ai/world"><img src="assets/gifs/720.gif" width="100%" alt="Open World"></a><br>
+<b><a href="https://mindblown.ai/world">Open World</a></b><br>
+<sub>🆕 · <a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 1.2k · <a href="https://x.com/mindblown_ai/status/2139044273165070752">▶ 视频</a></sub><br>
+<sub>从地球上空飞到一座城市，再落到街面，沿真实路网步行探索。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://hand.qwinty.my"><img src="assets/gifs/207.gif" width="100%" alt="Lace Glove"></a><br>
 <b><a href="https://hand.qwinty.my">Lace Glove</a></b><br>
 <sub><a href="https://x.com/QwintyM">@QwintyM</a> · ♥ 1.0k · <a href="https://x.com/QwintyM/status/2135773988819288474">▶ 视频</a></sub><br>
 <sub>在桌面端用 WebGPU 旋转查看蕾丝针脚与珍珠反光。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/pocket_tank"><img src="assets/gifs/569.gif" width="100%" alt="Pocket Tank"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/pocket_tank">Pocket Tank</a></b><br>
 <sub><a href="https://x.com/shapoco">@shapoco</a> · ♥ 935 · <a href="https://x.com/shapoco/status/2137926476481913341">▶ 视频</a></sub><br>
 <sub>倾斜 CoreP4X，屏幕里的小鱼缸会跟着晃，水面和折射的光斑也随之变化。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tidetown.chirostudio.xyz"><img src="assets/gifs/286.gif" width="100%" alt="Tidetown"></a><br>
 <b><a href="https://tidetown.chirostudio.xyz">Tidetown</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 891 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 890 · <a href="https://x.com/chirovisuals/status/2136167495530840419">▶ 视频</a></sub><br>
 <sub>在地球仪上选一座城市，看它从海面升起，再为屋顶和墙面重新配色。</sub>
 </td>
 <td width="33%" valign="top">
@@ -363,6 +369,8 @@
 <sub><a href="https://x.com/albertgl06">@albertgl06</a> · ♥ 819 · <a href="https://x.com/albertgl06/status/2137603493229928725">▶ 视频</a></sub><br>
 <sub>细看巴塞罗那的人行道花砖，再设计一块自己的地砖。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html"><img src="assets/gifs/010.gif" width="100%" alt="骑自行车的鹈鹕"></a><br>
 <b><a href="https://tests.jazii.dev/tests/opus-next-pelican/index.html">骑自行车的鹈鹕</a></b><br>
@@ -370,8 +378,6 @@
 <sub>经典的「鹈鹕骑自行车」测试，做成了 3D 动画场景</sub><br>
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol"><img src="assets/gifs/269.gif" width="100%" alt="Pistol"></a><br>
 <b><a href="https://github.com/aimrdy/dotta-experiments/tree/main/skills/dotta-experiments/assets/starter/src/flat/pistol">Pistol</a></b><br>
@@ -384,18 +390,18 @@
 <sub><a href="https://x.com/simonw">@simonw</a> · ♥ 684 · <a href="https://x.com/simonw/status/2135105357316071447">▶ 视频</a></sub><br>
 <sub>旧金山机场的航站楼合体成巨型机器人，迈步穿过机场。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://claude-rome.surge.sh/opus/"><img src="assets/gifs/284.gif" width="100%" alt="Rome, AD 320"></a><br>
-<b><a href="https://claude-rome.surge.sh/opus/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 647 · <a href="https://x.com/petergostev/status/2135869246626230732">▶ 视频</a></sub><br>
-<sub>漫游公元 320 年的罗马，从斗兽场走到万神殿，或去大竞技场看战车赛。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude-rome.surge.sh/opus/"><img src="assets/gifs/284.gif" width="100%" alt="Rome, AD 320"></a><br>
+<b><a href="https://claude-rome.surge.sh/opus/">Rome, AD 320</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 646 · <a href="https://x.com/petergostev/status/2135869246626230732">▶ 视频</a></sub><br>
+<sub>漫游公元 320 年的罗马，从斗兽场走到万神殿，或去大竞技场看战车赛。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff"><img src="assets/gifs/347.gif" width="100%" alt="Winter Wood"></a><br>
 <b><a href="https://github.com/SamG-Coder/EnglandRPG/tree/winter-wood/tools/bluff">Winter Wood</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 607 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 608 · <a href="https://x.com/SamGCoder/status/2136663554896101588">▶ 视频</a></sub><br>
 <sub>从一张冬日照片重建的树林出发，沿小径走到河边，涉水游泳。附 Rust 和 Vulkan 引擎源码。</sub>
 </td>
 <td width="33%" valign="top">
@@ -404,19 +410,20 @@
 <sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 593 · <a href="https://x.com/Yokohara_h/status/2136832211794133249">▶ 视频</a></sub><br>
 <sub>两栋会奔跑的房子，附免费的 Blender 模型。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://mindblown.ai/world"><img src="assets/gifs/720.gif" width="100%" alt="Open World"></a><br>
-<b><a href="https://mindblown.ai/world">Open World</a></b><br>
-<sub>🆕 · <a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 550 · <a href="https://x.com/mindblown_ai/status/2139044273165070752">▶ 视频</a></sub><br>
-<sub>从地球上空飞到一座城市，再落到街面，沿真实路网步行探索。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://umberto-eco-library-3d.netlify.app/"><img src="assets/gifs/305.gif" width="100%" alt="Umberto Eco’s Library"></a><br>
 <b><a href="https://umberto-eco-library-3d.netlify.app/">Umberto Eco’s Library</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 542 · <a href="https://x.com/emollick/status/2136522121220120739">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 543 · <a href="https://x.com/emollick/status/2136522121220120739">▶ 视频</a></sub><br>
 <sub>走进根据影像和档案重建的米兰私人藏书室，按语言或主题给书架上的书着色。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://aureliengmz.github.io/Glowing-plankton/"><img src="assets/gifs/712.gif" width="100%" alt="Glowing Plankton"></a><br>
+<b><a href="https://aureliengmz.github.io/Glowing-plankton/">Glowing Plankton</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 538 · <a href="https://x.com/Aurelien_Gz/status/2139089954232021288">▶ 视频</a></sub><br>
+<sub>在夜色中的海面划动指尖，搅动发光的浮游生物，留下一道光迹。</sub><br>
+<sub><a href="https://github.com/Aureliengmz/Glowing-plankton">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/opus-next-meadow/index.html"><img src="assets/gifs/011.gif" width="100%" alt="第一人称温馨草地世界"></a><br>
@@ -424,12 +431,6 @@
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 524 · <a href="https://x.com/notjazii/status/2125583440859037877">▶ 视频</a></sub><br>
 <sub>可以第一人称走动的温馨草地小世界，作者说是他见过最干净的模型输出</sub><br>
 <sub><a href="https://tests.jazii.dev/">全部测试</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://ovnl.app/"><img src="assets/gifs/179.gif" width="100%" alt="OVNL"></a><br>
-<b><a href="https://ovnl.app/">OVNL</a></b><br>
-<sub><a href="https://x.com/mtttmmrmns">@mtttmmrmns</a> · ♥ 495 · <a href="https://x.com/mtttmmrmns/status/2135843582858735893">▶ 视频</a></sub><br>
-<sub>在荷兰三维地图上追踪实时运行的火车、电车、公交车和渡轮。</sub>
 </td>
 </tr>
 </table>
@@ -471,13 +472,13 @@
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 849 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 850 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ 视频</a></sub><br>
 <sub>滚动虚构口红品牌的网页，看代码画出的口红和试色。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/robustonian/anima-cpu"><img src="assets/gifs/554.gif" width="100%" alt="Anima CPU Web UI"></a><br>
 <b><a href="https://github.com/robustonian/anima-cpu">Anima CPU Web UI</a></b><br>
-<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 680 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gosrum">@gosrum</a> · ♥ 681 · <a href="https://x.com/gosrum/status/2137757266959118399">▶ 视频</a></sub><br>
 <sub>在浏览器里操作 Anima，用 CPU 生成插画，无需独立显卡。</sub>
 </td>
 </tr>
@@ -485,13 +486,13 @@
 <td width="33%" valign="top">
 <a href="https://icons.oma-kase.com/3d-icons"><img src="assets/gifs/685.gif" width="100%" alt="Omakase 3D Icons"></a><br>
 <b><a href="https://icons.oma-kase.com/3d-icons">Omakase 3D Icons</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayrao">@jayrao</a> · ♥ 626 · <a href="https://x.com/jayrao/status/2138507780738953218">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jayrao">@jayrao</a> · ♥ 633 · <a href="https://x.com/jayrao/status/2138507780738953218">▶ 视频</a></sub><br>
 <sub>从 297 个图标中挑一个，调节金属或玻璃材质，导出立体图标。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 485 · <a href="https://x.com/emollick/status/2135452156765303118">▶ 视频</a></sub><br>
 <sub>探索 806 种职业的 5,327 项任务，查看 AI 的作业和评分。</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">源码</a></sub>
 </td>
@@ -518,7 +519,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/koiusa/Image2Mecha"><img src="assets/gifs/516.gif" width="100%" alt="Image2Mecha"></a><br>
 <b><a href="https://github.com/koiusa/Image2Mecha">Image2Mecha</a></b><br>
-<sub><a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 308 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">原帖</a></sub><br>
+<sub><a href="https://x.com/xXxTRAILER">@xXxTRAILER</a> · ♥ 307 · <a href="https://x.com/xXxTRAILER/status/2137566500550844736">原帖</a></sub><br>
 <sub>把一张机甲原画做成能活动关节的 Blender 模型。附六个示例。</sub><br>
 <sub><a href="https://github.com/koiusa/Image2Mecha/tree/Demo">源码</a></sub>
 </td>
@@ -551,10 +552,17 @@
 <sub><a href="https://x.com/timourxyz">@timourxyz</a> · ♥ 125 · <a href="https://x.com/timourxyz/status/2135136242035810661">▶ 视频</a></sub><br>
 <sub>实时查看头顶有哪些卫星，点开卫星还能回看运载火箭的发射视频。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://imogames999.github.io/srpg-world-map-editor/"><img src="assets/gifs/704.gif" width="100%" alt="SRPG Studio Map Editors"></a><br>
+<b><a href="https://imogames999.github.io/srpg-world-map-editor/">SRPG Studio Map Editors</a></b><br>
+<sub>🆕 · <a href="https://x.com/LgeImoge">@LgeImoge</a> · ♥ 100 · <a href="https://x.com/LgeImoge/status/2138983624829509905">原帖</a></sub><br>
+<sub>用两款浏览器编辑器绘制世界地图和近景，生成山川，再细画城堡和街道。</sub><br>
+<sub><a href="https://imogames999.github.io/srpg-near-view-editor/">近景编辑器</a></sub>
+</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 55 个 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 56 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -611,7 +619,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
 <b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.4k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 视频</a></sub><br>
 <sub>从马桶里的水滴视角，跟着冲水的漩涡钻进管道。附 Blender 场景和模拟代码。</sub>
 </td>
 <td width="33%" valign="top">
@@ -658,7 +666,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 850 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 视频</a></sub><br>
 <sub>一台小机器在沙地上醒来，每遇到一道障碍就改造自己的身体。附 Python 和 Slang 源码。</sub>
 </td>
 </tr>
@@ -706,7 +714,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 336 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 338 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 视频</a></sub><br>
 <sub>四分钟的代码动画，讲述一张能变成万物的纸和折纸人的故事。</sub>
 </td>
 <td width="33%" valign="top">
@@ -741,6 +749,20 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Leo_Elory/status/2138710640244265329"><img src="assets/gifs/734.gif" width="100%" alt="百人对战大猩猩的浏览器游戏演示"></a><br>
+<b><a href="https://x.com/Leo_Elory/status/2138710640244265329">百人对战大猩猩的浏览器游戏演示</a></b><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 18.7k · <a href="https://x.com/Leo_Elory/status/2138710640244265329">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Leo_Elory/status/2139070947709833523"><img src="assets/gifs/721.gif" width="100%" alt="山谷溃坝洪水模拟"></a><br>
+<b><a href="https://x.com/Leo_Elory/status/2139070947709833523">山谷溃坝洪水模拟</a></b><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 17.6k · <a href="https://x.com/Leo_Elory/status/2139070947709833523">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Hacknaut/status/2136892104781844505"><img src="assets/gifs/484.gif" width="100%" alt="寄生虫把人类变成怪物的动画短片"></a><br>
 <b><a href="https://x.com/Hacknaut/status/2136892104781844505">寄生虫把人类变成怪物的动画短片</a></b><br>
 <sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 17.5k · <a href="https://x.com/Hacknaut/status/2136892104781844505">▶ 视频</a></sub><br>
@@ -752,28 +774,20 @@
 <sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 14.5k · <a href="https://x.com/emberclips_ai/status/2136980189309485546">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexyz/status/2136026353879134719"><img src="assets/gifs/275.gif" width="100%" alt="步行穿越艺术史"></a><br>
 <b><a href="https://x.com/alexyz/status/2136026353879134719">步行穿越艺术史</a></b><br>
 <sub><a href="https://x.com/alexyz">@alexyz</a> · ♥ 10.6k · <a href="https://x.com/alexyz/status/2136026353879134719">▶ 视频</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Leo_Elory/status/2139070947709833523"><img src="assets/gifs/721.gif" width="100%" alt="山谷溃坝洪水模拟"></a><br>
-<b><a href="https://x.com/Leo_Elory/status/2139070947709833523">山谷溃坝洪水模拟</a></b><br>
-<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 10.1k · <a href="https://x.com/Leo_Elory/status/2139070947709833523">▶ 视频</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BibonV/status/2137918449917788417"><img src="assets/gifs/588.gif" width="100%" alt="五分钟《战锤 40,000》短片《第二次阿米吉多顿战争》"></a><br>
 <b><a href="https://x.com/BibonV/status/2137918449917788417">五分钟《战锤 40,000》短片《第二次阿米吉多顿战争》</a></b><br>
-<sub><a href="https://x.com/BibonV">@BibonV</a> · ♥ 9.5k · <a href="https://x.com/BibonV/status/2137918449917788417">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/BibonV">@BibonV</a> · ♥ 9.8k · <a href="https://x.com/BibonV/status/2137918449917788417">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2135115179168072052"><img src="assets/gifs/061.gif" width="100%" alt="一次提示生成的纯代码赛车模拟"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2135115179168072052">一次提示生成的纯代码赛车模拟</a></b><br>
@@ -781,19 +795,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/PUNPUNinuhime/status/2137580197629300979"><img src="assets/gifs/546.gif" width="100%" alt="《白粉》日式恐怖动画"></a><br>
+<b><a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">《白粉》日式恐怖动画</a></b><br>
+<sub><a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 7.0k · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/ARTiV3RSE/status/2135631281547558982"><img src="assets/gifs/196.gif" width="100%" alt="水淹保龄球馆，Blender 动画"></a><br>
 <b><a href="https://x.com/ARTiV3RSE/status/2135631281547558982">水淹保龄球馆，Blender 动画</a></b><br>
 <sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · ♥ 6.8k · <a href="https://x.com/ARTiV3RSE/status/2135631281547558982">▶ 视频</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/PUNPUNinuhime/status/2137580197629300979"><img src="assets/gifs/546.gif" width="100%" alt="《白粉》日式恐怖动画"></a><br>
-<b><a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">《白粉》日式恐怖动画</a></b><br>
-<sub><a href="https://x.com/PUNPUNinuhime">@PUNPUNinuhime</a> · ♥ 6.6k · <a href="https://x.com/PUNPUNinuhime/status/2137580197629300979">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="assets/gifs/029.gif" width="100%" alt="用真实物体的运动驱动数字动画"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2135153900714160129">用真实物体的运动驱动数字动画</a></b><br>
@@ -803,17 +817,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hacknaut/status/2137576805812895819"><img src="assets/gifs/539.gif" width="100%" alt="一位母亲和女儿的动画故事"></a><br>
 <b><a href="https://x.com/Hacknaut/status/2137576805812895819">一位母亲和女儿的动画故事</a></b><br>
-<sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 5.3k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · ♥ 5.6k · <a href="https://x.com/Hacknaut/status/2137576805812895819">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2136980480818069751"><img src="assets/gifs/443.gif" width="100%" alt="带有日本平成初期风格的电脑动画短片"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2136980480818069751">带有日本平成初期风格的电脑动画短片</a></b><br>
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 5.1k · <a href="https://x.com/miyayu_jp/status/2136980480818069751">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2135162828592189906"><img src="assets/gifs/048.gif" width="100%" alt="一小时做出的巨浪冲浪游戏"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2135162828592189906">一小时做出的巨浪冲浪游戏</a></b><br>
@@ -826,20 +840,28 @@
 <sub><a href="https://x.com/DRPC777">@DRPC777</a> · ♥ 4.5k · <a href="https://x.com/DRPC777/status/2136142348652613996">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/haskologlu/status/2136195738828681468"><img src="assets/gifs/276.gif" width="100%" alt="Claude 把人类历史和自身发展放在一起看"></a><br>
 <b><a href="https://x.com/haskologlu/status/2136195738828681468">Claude 把人类历史和自身发展放在一起看</a></b><br>
 <sub><a href="https://x.com/haskologlu">@haskologlu</a> · ♥ 4.3k · <a href="https://x.com/haskologlu/status/2136195738828681468">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Leo_Elory/status/2136176405067223504"><img src="assets/gifs/280.gif" width="100%" alt="一个 HTML 文件做成的地铁车顶跑酷游戏"></a><br>
 <b><a href="https://x.com/Leo_Elory/status/2136176405067223504">一个 HTML 文件做成的地铁车顶跑酷游戏</a></b><br>
 <sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 4.0k · <a href="https://x.com/Leo_Elory/status/2136176405067223504">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/albertoomagno/status/2139140142950383908"><img src="assets/gifs/740.gif" width="100%" alt="扮演女巫召唤的死神，黑暗奇幻动作游戏原型"></a><br>
+<b><a href="https://x.com/albertoomagno/status/2139140142950383908">扮演女巫召唤的死神，黑暗奇幻动作游戏原型</a></b><br>
+<sub>🆕 · <a href="https://x.com/albertoomagno">@albertoomagno</a> · ♥ 3.9k · <a href="https://x.com/albertoomagno/status/2139140142950383908">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/014.gif" width="100%" alt="纯代码做的动漫短片"></a><br>
 <b><a href="https://x.com/chetaslua/status/2125226204764733481">纯代码做的动漫短片</a></b><br>
@@ -852,18 +874,18 @@
 <sub><a href="https://x.com/emberclips_ai">@emberclips_ai</a> · ♥ 3.8k · <a href="https://x.com/emberclips_ai/status/2137571072405078518">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="assets/gifs/015.gif" width="100%" alt="让它做一支讲递归自我改进（RSI）的视频"></a><br>
 <b><a href="https://x.com/fluxxrider/status/2125639426416202093">让它做一支讲递归自我改进（RSI）的视频</a></b><br>
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 3.5k · <a href="https://x.com/fluxxrider/status/2125639426416202093">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/edwinarbus/status/2135116148907888835"><img src="assets/gifs/027.gif" width="100%" alt="500 座藏在层层雪景球里的城市"></a><br>
 <b><a href="https://x.com/edwinarbus/status/2135116148907888835">500 座藏在层层雪景球里的城市</a></b><br>
-<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.4k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/edwinarbus">@edwinarbus</a> · ♥ 3.5k · <a href="https://x.com/edwinarbus/status/2135116148907888835">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -872,30 +894,16 @@
 <sub><a href="https://x.com/DaLucasGonzalez">@DaLucasGonzalez</a> · ♥ 3.4k · <a href="https://x.com/DaLucasGonzalez/status/2135110849840972190">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Yokohara_h/status/2138286985911685263"><img src="assets/gifs/642.gif" width="100%" alt="从 iPhone 实拍画面追踪镜头，把 Blender 模拟的物体合成进街景"></a><br>
 <b><a href="https://x.com/Yokohara_h/status/2138286985911685263">从 iPhone 实拍画面追踪镜头，把 Blender 模拟的物体合成进街景</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 3.2k · <a href="https://x.com/Yokohara_h/status/2138286985911685263">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Leo_Elory/status/2135818473142120490"><img src="assets/gifs/200.gif" width="100%" alt="五小时做出的开放世界驾驶游戏"></a><br>
-<b><a href="https://x.com/Leo_Elory/status/2135818473142120490">五小时做出的开放世界驾驶游戏</a></b><br>
-<sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 3.2k · <a href="https://x.com/Leo_Elory/status/2135818473142120490">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/imjustnewatai/status/2135619409486168065"><img src="assets/gifs/199.gif" width="100%" alt="如果古往今来的 1,170 亿人都站在一起"></a><br>
-<b><a href="https://x.com/imjustnewatai/status/2135619409486168065">如果古往今来的 1,170 亿人都站在一起</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 3.1k · <a href="https://x.com/imjustnewatai/status/2135619409486168065">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 3.3k · <a href="https://x.com/Yokohara_h/status/2138286985911685263">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.zh-CN.md">查看全部 101 个 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.zh-CN.md">查看全部 109 个 →</a></b></p>
 
 ## 🤝 投稿
 
@@ -915,7 +923,7 @@
 
 ## 📰 更新
 
-- **2027-01-02**：新增 27 个可打开作品和 2 个视频演示。
+- **2027-01-02**：新增 38 个可打开作品和 10 个视频演示。
 - **2027-01-01**：新增 42 个可打开作品和 4 个视频演示。
 - **2026-12-31**：新增 20 个可打开作品和 8 个视频演示。
 - **2026-12-30**：新增 42 个可打开作品和 10 个视频演示。

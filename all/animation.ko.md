@@ -55,7 +55,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
 <b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.4k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 영상</a></sub><br>
 <sub>물방울의 시점으로 변기의 소용돌이를 따라 배수관을 내려갑니다. 블렌더 장면과 시뮬레이션 코드를 제공합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/mechanical-evolution"><img src="../assets/gifs/346.gif" width="100%" alt="Mechanical Evolution"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/mechanical-evolution">Mechanical Evolution</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 850 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2136576984243388456">▶ 영상</a></sub><br>
 <sub>모래 위에서 깨어난 작은 기계가 장애물에 맞춰 몸을 바꿉니다. Python과 Slang 소스를 제공합니다.</sub>
 </td>
 </tr>
@@ -150,7 +150,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 336 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 338 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 영상</a></sub><br>
 <sub>무엇으로든 변하는 종이와 그 종이를 접은 여자의 이야기를 코드로 그린 4분짜리 애니메이션입니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -298,7 +298,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 73 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 74 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 영상</a></sub><br>
 <sub>크리스털 샹들리에가 추락해 바닥에서 산산조각 납니다. 30초짜리 단편과 Blender 프로젝트가 함께 제공됩니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -322,18 +322,18 @@
 <sub>작은 로봇이 천으로 만든 우주비행사를 안고 우주선으로 향하는 뒤로 1.2km 높이의 파도가 솟아오릅니다. Three.js로 만든 단편입니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
-<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 영상</a></sub><br>
-<sub>머리가 캠코더인 남자가 폐쇄된 지하철역에 들어서자 열차가 깨어납니다.</sub>
+<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
+<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 영상</a></sub><br>
+<sub>경관이 도착한 사막의 주유소에는 불이 켜져 있고 커피도 뜨겁지만 아무도 없습니다. Three.js로 만든 98초 공포 단편입니다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Foxybotyy/last-call-at-mesa"><img src="../assets/gifs/290.gif" width="100%" alt="Last Call at Mesa"></a><br>
-<b><a href="https://github.com/Foxybotyy/last-call-at-mesa">Last Call at Mesa</a></b><br>
-<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 58 · <a href="https://x.com/badboyfoxy/status/2136117787458162959">▶ 영상</a></sub><br>
-<sub>경관이 도착한 사막의 주유소에는 불이 켜져 있고 커피도 뜨겁지만 아무도 없습니다. Three.js로 만든 98초 공포 단편입니다.</sub>
+<a href="https://github.com/Foxybotyy/the-last-train"><img src="../assets/gifs/383.gif" width="100%" alt="The Last Train"></a><br>
+<b><a href="https://github.com/Foxybotyy/the-last-train">The Last Train</a></b><br>
+<sub><a href="https://x.com/badboyfoxy">@badboyfoxy</a> · ♥ 60 · <a href="https://x.com/badboyfoxy/status/2136778380712312949">▶ 영상</a></sub><br>
+<sub>머리가 캠코더인 남자가 폐쇄된 지하철역에 들어서자 열차가 깨어납니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Andretuta/carcara"><img src="../assets/gifs/234.gif" width="100%" alt="Carcará"></a><br>
@@ -384,7 +384,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Moh4696/sahara-was-green"><img src="../assets/gifs/639.gif" width="100%" alt="The Sahara Was Green"></a><br>
 <b><a href="https://github.com/Moh4696/sahara-was-green">The Sahara Was Green</a></b><br>
-<sub>🆕 · <a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 23 · <a href="https://x.com/exploraX_/status/2138201278488465711">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/exploraX_">@exploraX_</a> · ♥ 24 · <a href="https://x.com/exploraX_/status/2138201278488465711">▶ 영상</a></sub><br>
 <sub>숲이 우거진 호숫가에서 사막까지, 60초 동안 끊김 없이 날아가며 사하라의 8,000년을 보여 줍니다. 소스 코드 포함.</sub>
 </td>
 </tr>
