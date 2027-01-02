@@ -53,11 +53,19 @@
 <sub>用 Blender 制作的第一人称后院短片，附源码。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.4k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 视频</a></sub><br>
+<sub>从马桶里的水滴视角，跟着冲水的漩涡钻进管道。附 Blender 场景和模拟代码。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates：自写 WebGPU 渲染器的一镜到底"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates：自写 WebGPU 渲染器的一镜到底</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ 视频</a></sub><br>
 <sub>跑了 2 小时，自己从零写了 WebGPU 渲染器，不用 three.js、不用库、不用素材，巨浪凝成教堂、碎片化作飞鸟，结尾打出「I'm Opus. What should we make?」；目录里有提示词和生成结果</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="../assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
@@ -65,19 +73,11 @@
 <sub>一个刚拥有身体的角色冲下草坡，双腿快跟不上了。48 秒的 Blender 短片。</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/trenbolone1122/the-life-of-a-bee"><img src="../assets/gifs/376.gif" width="100%" alt="The Life of a Bee"></a><br>
 <b><a href="https://github.com/trenbolone1122/the-life-of-a-bee">The Life of a Bee</a></b><br>
 <sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 1.9k · <a href="https://x.com/AravSrinivas/status/2136854512023507365">▶ 视频</a></sub><br>
 <sub>跟随工蜂飞出蜂巢，采蜜归来。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
-<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ 视频</a></sub><br>
-<sub>从马桶里的水滴视角，跟着冲水的漩涡钻进管道。附 Blender 场景和模拟代码。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide：代码唱的《Danny Boy》"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide：代码唱的《Danny Boy》</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 989 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ 视频</a></sub><br>
 <sub>用纯 Python 写出的人声唱《Danny Boy》，画面也是代码手绘；不用 TTS、不用采样、不用库，一个 HTML 文件，仓库附提示词</sub>
 </td>
 <td width="33%" valign="top">
@@ -110,19 +110,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori 118 秒《龙珠》同人动画"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori 118 秒《龙珠》同人动画</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ 视频</a></sub><br>
 <sub>作者叫它「Opus Next」：118 秒同人动画，画面用 Python 画，配乐和演唱用零依赖 JavaScript 合成，仓库附提示词</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light"><img src="../assets/gifs/573.gif" width="100%" alt="Slow Light"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light">Slow Light</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 551 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 553 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ 视频</a></sub><br>
 <sub>如果光速只有每秒 8 米，世界会是什么样？这段 Blender 动画演示了红移、蓝移和光行差。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 477 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ 视频</a></sub><br>
 <sub>浏览器标签页一关，画里的鹈鹕就坠入零号岛上空的风暴。</sub>
 </td>
 </tr>
@@ -130,13 +130,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 440 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 441 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ 视频</a></sub><br>
 <sub>从滑雪者的视角冲下雪坡，沿途的树木、雪花和呼出的白气都由 Python 生成，在 Blender 里渲染。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 418 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 417 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ 视频</a></sub><br>
 <sub>云端的世界像蛋糕一样切开，镜头一路穿过八个国家。附 Blender 场景。</sub>
 </td>
 <td width="33%" valign="top">
@@ -150,7 +150,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 335 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 336 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ 视频</a></sub><br>
 <sub>四分钟的代码动画，讲述一张能变成万物的纸和折纸人的故事。</sub>
 </td>
 <td width="33%" valign="top">
@@ -182,7 +182,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper — 天空拉链"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper — 天空拉链</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 166 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ 视频</a></sub><br>
 <sub>在这部 40 秒的 three.js 短片里，一个孩子拉开天空，露出一片珊瑚海。</sub>
 </td>
 </tr>
@@ -190,7 +190,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="../assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
-<sub><a href="https://x.com/shapoco">@shapoco</a> · ♥ 154 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/shapoco">@shapoco</a> · ♥ 153 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ 视频</a></sub><br>
 <sub>冰湖上的旋转木马亮起灯，木马跃上冰面，在极光下飞向夜空。</sub>
 </td>
 <td width="33%" valign="top">
@@ -271,7 +271,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/closing-time"><img src="../assets/gifs/632.gif" width="100%" alt="Closing Time"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/closing-time">Closing Time</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 94 · <a href="https://x.com/RezAIT00/status/2138251744572223857">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 95 · <a href="https://x.com/RezAIT00/status/2138251744572223857">▶ 视频</a></sub><br>
 <sub>用 Blender 一镜到底穿过一座虚构的商场。附场景文件，画面含闪光。</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,16 +296,16 @@
 <sub>把 1858 年的一盘棋拍成战争短片，棋盘上每格都是一片战场。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 73 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 视频</a></sub><br>
+<sub>一盏水晶吊灯从高处坠落，在地板上摔得粉碎。30 秒短片附 Blender 工程。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
 <sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 69 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ 视频</a></sub><br>
 <sub>用 HyperFrames 和代码重制 Grok Bot 的演示短片，附原版对照。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 67 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ 视频</a></sub><br>
-<sub>一盏水晶吊灯从高处坠落，在地板上摔得粉碎。30 秒短片附 Blender 工程。</sub>
 </td>
 </tr>
 <tr>
@@ -372,7 +372,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up"><img src="../assets/gifs/575.gif" width="100%" alt="Bubbles All the Way Up"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up">Bubbles All the Way Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ 视频</a></sub><br>
 <sub>镜头从空间泡沫一路拉远，直到整片星系又变成泡沫。</sub>
 </td>
 <td width="33%" valign="top">
@@ -412,7 +412,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal"><img src="../assets/gifs/677.gif" width="100%" alt="Dot"></a><br>
 <b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal">Dot</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 11 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 12 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ 视频</a></sub><br>
 <sub>用 Blender 制作的概念短片，想象 OpenAI 的首款硬件可能是什么样子，附源码。</sub>
 </td>
 <td width="33%" valign="top">

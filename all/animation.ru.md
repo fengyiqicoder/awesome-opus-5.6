@@ -53,11 +53,19 @@
 <sub>Прогулка по заднему двору от первого лица. Короткометражка создана в Blender, исходный код доступен.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
+<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 2.4k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ Видео</a></sub><br>
+<sub>Взгляните на слив унитаза глазами капли воды и пронеситесь по трубам. В комплекте сцены Blender и код симуляции.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"><img src="../assets/gifs/007.gif" width="100%" alt="Opus Creates — фильм одним кадром на собственном WebGPU-рендерере"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything">Opus Creates — фильм одним кадром на собственном WebGPU-рендерере</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 2.1k · <a href="https://x.com/RezAIT00/status/2125766502985224495">▶ Видео</a></sub><br>
 <sub>Два часа работы: модель с нуля написала свой WebGPU-рендерер — без three.js, библиотек и ассетов. Волна застывает собором, осколки становятся птицами, а в конце появляется «I'm Opus. What should we make?». Промпт и результаты — в папке.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/agent-demos/prompts/grass-stains/"><img src="../assets/gifs/172.gif" width="100%" alt="Grass Stains"></a><br>
 <b><a href="https://millzach.github.io/agent-demos/prompts/grass-stains/">Grass Stains</a></b><br>
@@ -65,19 +73,11 @@
 <sub>В 48-секундном фильме на Blender герой впервые обретает тело и мчится под гору так быстро, что ноги не поспевают.</sub><br>
 <sub><a href="https://github.com/millZach/agent-demos/tree/main/prompts/grass-stains">Исходный код</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/trenbolone1122/the-life-of-a-bee"><img src="../assets/gifs/376.gif" width="100%" alt="The Life of a Bee"></a><br>
 <b><a href="https://github.com/trenbolone1122/the-life-of-a-bee">The Life of a Bee</a></b><br>
 <sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 1.9k · <a href="https://x.com/AravSrinivas/status/2136854512023507365">▶ Видео</a></sub><br>
 <sub>Проследите за рабочей пчелой от вылета из улья до возвращения с нектаром.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov"><img src="../assets/gifs/595.gif" width="100%" alt="Toilet Flush POV"></a><br>
-<b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/toilet-flush-pov">Toilet Flush POV</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 1.7k · <a href="https://x.com/ishuagra02/status/2138061501579891137">▶ Видео</a></sub><br>
-<sub>Взгляните на слив унитаза глазами капли воды и пронеситесь по трубам. В комплекте сцены Blender и код симуляции.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/lennystepn-hue/night-train"><img src="../assets/gifs/512.gif" width="100%" alt="Night Train"></a><br>
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/bide"><img src="../assets/gifs/004.gif" width="100%" alt="Bide — «Danny Boy» в исполнении кода"></a><br>
 <b><a href="https://github.com/ChetasLua/bide">Bide — «Danny Boy» в исполнении кода</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 989 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 991 · <a href="https://x.com/chetaslua/status/2125288009990103316">▶ Видео</a></sub><br>
 <sub>«Danny Boy» поёт голос, написанный на чистом Python, картинка тоже нарисована кодом. Без TTS, сэмплов и библиотек, один HTML-файл; промпт в репозитории.</sub>
 </td>
 <td width="33%" valign="top">
@@ -110,19 +110,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/go-satori"><img src="../assets/gifs/006.gif" width="100%" alt="Go Satori — 118-секундное фан-аниме по Dragon Ball"></a><br>
 <b><a href="https://github.com/ChetasLua/go-satori">Go Satori — 118-секундное фан-аниме по Dragon Ball</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 689 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 690 · <a href="https://x.com/chetaslua/status/2125533613907382396">▶ Видео</a></sub><br>
 <sub>Автор называет модель «Opus Next». Картинка нарисована на Python, музыка и пение синтезированы на JavaScript без зависимостей; промпт в репозитории.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light"><img src="../assets/gifs/573.gif" width="100%" alt="Slow Light"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light">Slow Light</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 551 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 553 · <a href="https://x.com/ZryMiller/status/2137991079530279156">▶ Видео</a></sub><br>
 <sub>Что, если бы свет двигался со скоростью 8 м/с? Анимация в Blender показывает красное и синее смещение и аберрацию света.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum"><img src="../assets/gifs/204.gif" width="100%" alt="St. Pelagia’s Asylum"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/pelican-asylum">St. Pelagia’s Asylum</a></b><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 476 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 477 · <a href="https://x.com/ZryMiller/status/2135722108260905439">▶ Видео</a></sub><br>
 <sub>Вкладка браузера закрывается, и пеликан с рисунка падает в бурю над островом Нулл.</sub>
 </td>
 </tr>
@@ -130,13 +130,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RWitzner/first-tracks-ski-film"><img src="../assets/gifs/308.gif" width="100%" alt="First Tracks"></a><br>
 <b><a href="https://github.com/RWitzner/first-tracks-ski-film">First Tracks</a></b><br>
-<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 440 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 441 · <a href="https://x.com/RobinDenmark/status/2136432492605550876">▶ Видео</a></sub><br>
 <sub>Лыжный спуск от первого лица. Деревья, снежинки и пар от дыхания созданы на Python и отрисованы в Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender"><img src="../assets/gifs/162.gif" width="100%" alt="World Slices XL"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xl-blender">World Slices XL</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 418 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 417 · <a href="https://x.com/RezAIT00/status/2135717604094578992">▶ Видео</a></sub><br>
 <sub>Мир над облаками раскрывается, как нарезанный торт, и камера пролетает через восемь стран. Прилагается сцена Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -150,7 +150,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/sarpstar/anything-anywhere"><img src="../assets/gifs/398.gif" width="100%" alt="Anything, Anywhere"></a><br>
 <b><a href="https://github.com/sarpstar/anything-anywhere">Anything, Anywhere</a></b><br>
-<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 335 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/sarpstar">@sarpstar</a> · ♥ 336 · <a href="https://x.com/sarpstar/status/2136862474318021098">▶ Видео</a></sub><br>
 <sub>Четырёхминутный мультфильм, созданный кодом, о листе бумаги, способном стать чем угодно, и женщине, которая его сложила.</sub>
 </td>
 <td width="33%" valign="top">
@@ -182,7 +182,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper"><img src="../assets/gifs/039.gif" width="100%" alt="The Zipper"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-zipper">The Zipper</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 166 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 167 · <a href="https://x.com/RezAIT00/status/2135008788591612065">▶ Видео</a></sub><br>
 <sub>В этом 40-секундном фильме на three.js ребёнок расстёгивает молнию на небе и видит коралловое море.</sub>
 </td>
 </tr>
@@ -190,7 +190,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel"><img src="../assets/gifs/266.gif" width="100%" alt="Midnight Carousel"></a><br>
 <b><a href="https://github.com/shapoco/sgfx-playground/tree/main/midnight_carousel">Midnight Carousel</a></b><br>
-<sub><a href="https://x.com/shapoco">@shapoco</a> · ♥ 154 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/shapoco">@shapoco</a> · ♥ 153 · <a href="https://x.com/shapoco/status/2135973899804500306">▶ Видео</a></sub><br>
 <sub>На замёрзшем озере зажигаются огни карусели. Лошадки спрыгивают на лёд и взлетают под северным сиянием.</sub>
 </td>
 <td width="33%" valign="top">
@@ -271,7 +271,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/closing-time"><img src="../assets/gifs/632.gif" width="100%" alt="Closing Time"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/closing-time">Closing Time</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 94 · <a href="https://x.com/RezAIT00/status/2138251744572223857">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 95 · <a href="https://x.com/RezAIT00/status/2138251744572223857">▶ Видео</a></sub><br>
 <sub>Один непрерывный кадр по вымышленному торговому центру, созданному в Blender. Файлы сцен прилагаются. В видео есть вспышки света.</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,16 +296,16 @@
 <sub>Шахматная партия 1858 года превращается в военный фильм. Каждая клетка становится полем боя.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 73 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ Видео</a></sub><br>
+<sub>Хрустальная люстра падает на пол и разлетается на осколки. К 30-секундному фильму прилагается проект Blender.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/hridaya423/revids/tree/main/grokbot"><img src="../assets/gifs/258.gif" width="100%" alt="Grok Bot 1.0"></a><br>
 <b><a href="https://github.com/hridaya423/revids/tree/main/grokbot">Grok Bot 1.0</a></b><br>
 <sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · ♥ 69 · <a href="https://x.com/hridyaagrawal/status/2136111766744559858">▶ Видео</a></sub><br>
 <sub>Демонстрация Grok Bot, воссозданная кодом в HyperFrames и показанная рядом с оригиналом.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall"><img src="../assets/gifs/660.gif" width="100%" alt="FREEFALL"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/releases/tag/freefall">FREEFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 67 · <a href="https://x.com/RezAIT00/status/2138668139671933171">▶ Видео</a></sub><br>
-<sub>Хрустальная люстра падает на пол и разлетается на осколки. К 30-секундному фильму прилагается проект Blender.</sub>
 </td>
 </tr>
 <tr>
@@ -372,7 +372,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up"><img src="../assets/gifs/575.gif" width="100%" alt="Bubbles All the Way Up"></a><br>
 <b><a href="https://github.com/millZach/agent-demos/tree/main/prompts/bubbles-all-the-way-up">Bubbles All the Way Up</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 36 · <a href="https://x.com/ZryMiller/status/2137945964019380403">▶ Видео</a></sub><br>
 <sub>Камера непрерывно отдаляется от пены пространства, пока галактики не складываются в тот же узор.</sub>
 </td>
 <td width="33%" valign="top">
@@ -412,7 +412,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal"><img src="../assets/gifs/677.gif" width="100%" alt="Dot"></a><br>
 <b><a href="https://github.com/ishuagrawal/animations/tree/main/projects/openai-device-concept-reveal">Dot</a></b><br>
-<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 11 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 12 · <a href="https://x.com/ishuagra02/status/2138725917430251948">▶ Видео</a></sub><br>
 <sub>Концептуальный ролик в Blender о том, как могло бы выглядеть первое устройство OpenAI. Исходники прилагаются.</sub>
 </td>
 <td width="33%" valign="top">

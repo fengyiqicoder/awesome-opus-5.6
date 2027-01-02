@@ -1,4 +1,4 @@
-# 🧰 Pages web et outils · les 52
+# 🧰 Pages web et outils · les 55
 
 [← Retour à la liste](../README.fr.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · **Français** · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -35,7 +35,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://itsmarinasid.pages.dev/demo/lipstick"><img src="../assets/gifs/444.gif" width="100%" alt="Hot Take"></a><br>
 <b><a href="https://itsmarinasid.pages.dev/demo/lipstick">Hot Take</a></b><br>
-<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 848 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · ♥ 849 · <a href="https://x.com/itsmarinasid/status/2136931686478950619">▶ Vidéo</a></sub><br>
 <sub>Faites défiler le site d’une marque fictive pour découvrir des rouges à lèvres et des échantillons de couleur dessinés en code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,13 +49,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://icons.oma-kase.com/3d-icons"><img src="../assets/gifs/685.gif" width="100%" alt="Omakase 3D Icons"></a><br>
 <b><a href="https://icons.oma-kase.com/3d-icons">Omakase 3D Icons</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayrao">@jayrao</a> · ♥ 558 · <a href="https://x.com/jayrao/status/2138507780738953218">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jayrao">@jayrao</a> · ♥ 626 · <a href="https://x.com/jayrao/status/2138507780738953218">▶ Vidéo</a></sub><br>
 <sub>Choisissez parmi 297 icônes, essayez des finitions en métal ou en verre et exportez une version 3D.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jagged-frontier-map.netlify.app"><img src="../assets/gifs/091.gif" width="100%" alt="The Jagged Frontier, Mapped"></a><br>
 <b><a href="https://jagged-frontier-map.netlify.app">The Jagged Frontier, Mapped</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 484 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 483 · <a href="https://x.com/emollick/status/2135452156765303118">▶ Vidéo</a></sub><br>
 <sub>Explorez 5 327 tâches de 806 métiers et consultez les travaux de l’IA et leurs notes.</sub><br>
 <sub><a href="https://github.com/emollick/onet-tasks">Code source</a></sub>
 </td>
@@ -91,7 +91,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://paper.alexmichael.net"><img src="../assets/gifs/120.gif" width="100%" alt="Paper City"></a><br>
 <b><a href="https://paper.alexmichael.net">Paper City</a></b><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 270 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 271 · <a href="https://x.com/alexmichael/status/2135582070638624813">▶ Vidéo</a></sub><br>
 <sub>Transformez une ville en maquette de papier et changez la saison, la météo et l’heure.</sub>
 </td>
 <td width="33%" valign="top">
@@ -130,6 +130,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://imogames999.github.io/srpg-world-map-editor/"><img src="../assets/gifs/704.gif" width="100%" alt="SRPG Studio Map Editors"></a><br>
+<b><a href="https://imogames999.github.io/srpg-world-map-editor/">SRPG Studio Map Editors</a></b><br>
+<sub>🆕 · <a href="https://x.com/LgeImoge">@LgeImoge</a> · ♥ 86 · <a href="https://x.com/LgeImoge/status/2138983624829509905">Publication</a></sub><br>
+<sub>Deux éditeurs en ligne pour créer le relief, dessiner une carte du monde et ajouter des châteaux et des rues aux vues rapprochées.</sub><br>
+<sub><a href="https://imogames999.github.io/srpg-near-view-editor/">Éditeur de vues rapprochées</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/"><img src="../assets/gifs/151.gif" width="100%" alt="Driftwood"></a><br>
 <b><a href="https://benchmarks.zzz.link/benchmark/2026-12-13/physics-sandbox-2d/anthropic/opus-5-6/claude/">Driftwood</a></b><br>
 <sub><a href="https://x.com/zzz_community">@zzz_community</a> · ♥ 48 · <a href="https://x.com/zzz_community/status/2135248213892612594">▶ Vidéo</a></sub><br>
@@ -141,14 +148,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 46 · <a href="https://x.com/seeconvm/status/2137262289493667980">▶ Vidéo</a></sub><br>
 <sub>Plongez dans un terrier où 82 sites insolites sont exposés dans des cadres.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/"><img src="../assets/gifs/140.gif" width="100%" alt="Seo So-young"></a><br>
 <b><a href="https://pages.eiaserinnys.me/d/pas-seosoyoung-sphere9-opus/">Seo So-young</a></b><br>
 <sub><a href="https://x.com/eiaserinnys">@eiaserinnys</a> · ♥ 45 · <a href="https://x.com/eiaserinnys/status/2135403048973517252">▶ Vidéo</a></sub><br>
 <sub>Faites glisser un portrait 2D en calques pour tourner la tête dans neuf directions.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/living-materials"><img src="../assets/gifs/436.gif" width="100%" alt="Living Materials"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/living-materials">Living Materials</a></b><br>
@@ -161,14 +168,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 39 · <a href="https://x.com/fluxxrider/status/2125189502700597647">Publication</a></sub><br>
 <sub>Une page de fan sur Anthropic et Opus, faite d'un seul coup et racontée en tuiles (tokens) : posez votre propre mot, regardez-le réfléchir et changez le niveau d'effort.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/STARMEXXX/inkling"><img src="../assets/gifs/013.gif" width="100%" alt="Inkling : une alternative open source à Grammarly"></a><br>
 <b><a href="https://github.com/STARMEXXX/inkling">Inkling : une alternative open source à Grammarly</a></b><br>
 <sub><a href="https://x.com/starmexxx">@starmexxx</a> · ♥ 37 · <a href="https://x.com/starmexxx/status/2125675394892206086">▶ Vidéo</a></sub><br>
 <sub>Une extension Chrome faite en 57 minutes qui souligne les fautes pendant la frappe dans Gmail, Notion et LinkedIn. Environ 100 Ko de JavaScript pur.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://altigen-istanbul.pages.dev/"><img src="../assets/gifs/173.gif" width="100%" alt="Altıgen İstanbul"></a><br>
 <b><a href="https://altigen-istanbul.pages.dev/">Altıgen İstanbul</a></b><br>
@@ -182,18 +189,18 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Secouez la fenêtre de la page. Elle réplique, se fissure et laisse échapper de l’eau de mer et des poissons.</sub><br>
 <sub><a href="https://github.com/souranyp-stack/escape-the-screen">Code source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://li-evan.github.io/intelligence-explosion/"><img src="../assets/gifs/219.gif" width="100%" alt="The Intelligence Explosion"></a><br>
 <b><a href="https://li-evan.github.io/intelligence-explosion/">The Intelligence Explosion</a></b><br>
 <sub><a href="https://x.com/LiEvancool">@LiEvancool</a> · ♥ 26 · <a href="https://x.com/LiEvancool/status/2135607372911640628">▶ Vidéo</a></sub><br>
 <sub>28 diapositives retracent le chemin du Big Bang à l’IA actuelle, en anglais et en chinois.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Simplypheyie96/claudes-dress-code"><img src="../assets/gifs/141.gif" width="100%" alt="Claude’s Dress Code"></a><br>
 <b><a href="https://github.com/Simplypheyie96/claudes-dress-code">Claude’s Dress Code</a></b><br>
-<sub><a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 24 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/simplypheyie">@simplypheyie</a> · ♥ 25 · <a href="https://x.com/simplypheyie/status/2135276892357890062">▶ Vidéo</a></sub><br>
 <sub>Combinez polices, couleurs et cadres animés dans les discussions de l’onglet Code de Claude sur ordinateur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -202,11 +209,25 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/gurolcaydas">@gurolcaydas</a> · ♥ 24 · <a href="https://x.com/gurolcaydas/status/2135813879930434047">Publication</a></sub><br>
 <sub>Testez les commandes, la planification de la production et la comptabilité dans un prototype d’ERP local avec les données d’une usine de vélos fictive.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mikemarianodesign/roblox-ui-editor"><img src="../assets/gifs/689.gif" width="100%" alt="Roblox UI Editor"></a><br>
+<b><a href="https://github.com/mikemarianodesign/roblox-ui-editor">Roblox UI Editor</a></b><br>
+<sub>🆕 · <a href="https://x.com/marianomike">@marianomike</a> · ♥ 22 · <a href="https://x.com/marianomike/status/2138730866813870257">▶ Vidéo</a></sub><br>
+<sub>Créez des interfaces Roblox dans votre navigateur en local, testez les interactions et synchronisez les modifications dans les deux sens avec Roblox Studio.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html"><img src="../assets/gifs/055.gif" width="100%" alt="圏外"></a><br>
 <b><a href="https://nikukyu.sitocha.cc/testllm/claude-opus-5-6/index.html">圏外</a></b><br>
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 20 · <a href="https://x.com/nemumusitocha/status/2135119624031412391">▶ Vidéo</a></sub><br>
 <sub>Une page japonaise de style cyberpunk pour un parapluie.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
+<b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
+<sub><a href="https://x.com/fplamana">@fplamana</a> · ♥ 20 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ Vidéo</a></sub><br>
+<sub>Comparez la Lune peinte au ciel réel pour estimer les dates des scènes de 78 tableaux.</sub>
 </td>
 </tr>
 <tr>
@@ -218,19 +239,11 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://github.com/thom-reilly/opus-demos/tree/main/firework">GitHub</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/mikemarianodesign/roblox-ui-editor"><img src="../assets/gifs/689.gif" width="100%" alt="Roblox UI Editor"></a><br>
-<b><a href="https://github.com/mikemarianodesign/roblox-ui-editor">Roblox UI Editor</a></b><br>
-<sub>🆕 · <a href="https://x.com/marianomike">@marianomike</a> · ♥ 20 · <a href="https://x.com/marianomike/status/2138730866813870257">▶ Vidéo</a></sub><br>
-<sub>Créez des interfaces Roblox dans votre navigateur en local, testez les interactions et synchronisez les modifications dans les deux sens avec Roblox Studio.</sub>
+<a href="https://badrep.pages.dev"><img src="../assets/gifs/706.gif" width="100%" alt="Bad Rep"></a><br>
+<b><a href="https://badrep.pages.dev">Bad Rep</a></b><br>
+<sub>🆕 · <a href="https://x.com/0x_kern">@0x_kern</a> · ♥ 20 · <a href="https://x.com/0x_kern/status/2138991465866915890">▶ Vidéo</a></sub><br>
+<sub>Tournez un disque de musculation pour comparer deux mouvements sur un modèle 3D et voir les différences en rouge.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://felipe05pl.github.io/the-moon-was-there/"><img src="../assets/gifs/314.gif" width="100%" alt="The Moon Was There"></a><br>
-<b><a href="https://felipe05pl.github.io/the-moon-was-there/">The Moon Was There</a></b><br>
-<sub><a href="https://x.com/fplamana">@fplamana</a> · ♥ 19 · <a href="https://x.com/fplamana/status/2136356276112154908">▶ Vidéo</a></sub><br>
-<sub>Comparez la Lune peinte au ciel réel pour estimer les dates des scènes de 78 tableaux.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://killedbyapixel.github.io/stereogram/"><img src="../assets/gifs/321.gif" width="100%" alt="Stereogram Generator"></a><br>
 <b><a href="https://killedbyapixel.github.io/stereogram/">Stereogram Generator</a></b><br>
@@ -238,6 +251,8 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Créez un stéréogramme en cachant un canard en plastique, des engrenages ou votre dessin dans un motif répété.</sub><br>
 <sub><a href="https://github.com/KilledByAPixel/stereogram">Code source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/0xkern/skyline/blob/main/my-city-screen.html"><img src="../assets/gifs/637.gif" width="100%" alt="Skyline: My City Screen"></a><br>
 <b><a href="https://github.com/0xkern/skyline/blob/main/my-city-screen.html">Skyline: My City Screen</a></b><br>
@@ -250,14 +265,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · ♥ 17 · <a href="https://x.com/diegocabezas01/status/2136873676234543226">▶ Vidéo</a></sub><br>
 <sub>Un clavier pour iPhone créé avec Opus 5.6. Il utilise les API d’OpenAI pour la correction, la reformulation et la dictée.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rajupp.com"><img src="../assets/gifs/467.gif" width="100%" alt="Raju PP"></a><br>
 <b><a href="https://rajupp.com">Raju PP</a></b><br>
 <sub><a href="https://x.com/rajupp">@rajupp</a> · ♥ 17 · <a href="https://x.com/rajupp/status/2137085777029054670">▶ Vidéo</a></sub><br>
 <sub>Après dix ans de pause, un site personnel revient avec un terrain de cricket en page d’accueil.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lodge.ar"><img src="../assets/gifs/663.gif" width="100%" alt="Lodge.ar"></a><br>
 <b><a href="https://lodge.ar">Lodge.ar</a></b><br>
@@ -270,14 +285,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 14 · <a href="https://x.com/RyanSael/status/2135297892994941389">▶ Vidéo</a></sub><br>
 <sub>Explorez 19 scènes interactives du film de lancement de Claude recréé dans un seul fichier HTML.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://snake.asumacodes.xyz"><img src="../assets/gifs/193.gif" width="100%" alt="Snake, All the Way Down"></a><br>
 <b><a href="https://snake.asumacodes.xyz">Snake, All the Way Down</a></b><br>
 <sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 14 · <a href="https://x.com/AsumaCodes/status/2135853261102129411">▶ Vidéo</a></sub><br>
 <sub>Zoomez dans une partie de Snake pour voir la carte électronique, la puce et les portes logiques qui font tourner le jeu.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nshrab.app/"><img src="../assets/gifs/064.gif" width="100%" alt="Nshrab"></a><br>
 <b><a href="https://nshrab.app/">Nshrab</a></b><br>
@@ -290,13 +305,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 11 · <a href="https://x.com/gruberbuilds/status/2136270853578883562">▶ Vidéo</a></sub><br>
 <sub>Caressez les petites bêtes ou lancez des légumes et observez comment les choix des visiteurs modifient leur humeur.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dan.dev"><img src="../assets/gifs/504.gif" width="100%" alt="dan.dev"></a><br>
 <b><a href="https://dan.dev">dan.dev</a></b><br>
 <sub><a href="https://x.com/dandotdev_">@dandotdev_</a> · ♥ 11 · <a href="https://x.com/dandotdev_/status/2137401181291102482">▶ Vidéo</a></sub><br>
 <sub>Sur le site personnel du créateur, les photos découpées en couches s’animent grâce à la parallaxe.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://when50k.vercel.app"><img src="../assets/gifs/707.gif" width="100%" alt="When 50K"></a><br>
+<b><a href="https://when50k.vercel.app">When 50K</a></b><br>
+<sub>🆕 · <a href="https://x.com/veyronchronics">@veyronchronics</a> · ♥ 11 · <a href="https://x.com/veyronchronics/status/2139035276257157459">▶ Vidéo</a></sub><br>
+<sub>Saisissez un identifiant X et regardez les 50 000 places du stade se remplir pendant que le site estime la date des 50 000 abonnés.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/sddamico/outshine-engine"><img src="../assets/gifs/566.gif" width="100%" alt="Outshine Engine"></a><br>
